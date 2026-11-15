@@ -1,0 +1,69 @@
+{
+  "id": "2026-18631",
+  "kind": "policy",
+  "legal_kind": "proposed_rule",
+  "headline": {
+    "en": "Proposal: workers on H-1B and similar visas would lose the 60-day grace period after a job ends",
+    "es": "Propuesta: trabajadores con visas H-1B y similares perderían el periodo de gracia de 60 días al terminar su empleo"
+  },
+  "what_happened": {
+    "en": "DHS proposes to remove the discretionary grace period of up to 60 days that certain temporary workers, and their dependents, now get after their job ends early. The grace period covers workers in E-1, E-2, E-3, H-1B, H-1B1, L-1, O-1, and TN status. Without it, a worker whose job ends would be expected to leave the United States immediately unless otherwise allowed to stay. DHS says the change would tie status more closely to the job that was its basis and reduce USCIS's administrative burden.",
+    "es": "El DHS propone eliminar el periodo de gracia discrecional de hasta 60 días que hoy reciben ciertos trabajadores temporales y sus dependientes cuando su empleo termina antes de tiempo. El periodo de gracia cubre a trabajadores con estatus E-1, E-2, E-3, H-1B, H-1B1, L-1, O-1 y TN. Sin él, se esperaría que un trabajador cuyo empleo termina salga de Estados Unidos de inmediato, salvo que tenga otra autorización para quedarse. El DHS dice que el cambio vincularía más el estatus con el empleo que le dio origen y reduciría la carga administrativa de USCIS."
+  },
+  "simple_terms": {
+    "en": "Today, if someone on an H-1B or similar work visa loses or leaves their job, they usually have up to 60 days to find a new employer, change to another status, or leave. This proposal would take that time away. The worker and their family would be expected to leave right away unless they have another legal basis to stay. This is only a proposal and is not in effect.",
+    "es": "Hoy, si alguien con una visa de trabajo H-1B o similar pierde o deja su empleo, normalmente tiene hasta 60 días para encontrar otro empleador, cambiar a otro estatus o salir del país. Esta propuesta eliminaría ese tiempo. Se esperaría que el trabajador y su familia salgan de inmediato, salvo que tengan otra base legal para quedarse. Esto es solo una propuesta y no está en vigor."
+  },
+  "before": {
+    "en": "Before 2017, there was no grace period for these workers: a worker was generally considered out of status the day after the job ended and was expected to leave immediately. A 2016 DHS rule (81 FR 82398), effective January 17, 2017, created the discretionary grace period of up to 60 days, or until the end of the authorized stay if shorter, at 8 CFR 214.1(l)(2). DHS can shorten or eliminate it, usually when deciding a later extension or change of status request.",
+    "es": "Antes de 2017 no existía un periodo de gracia para estos trabajadores: en general, se consideraba que el trabajador perdía su estatus al día siguiente de terminar el empleo y se esperaba que saliera de inmediato. Una regla del DHS de 2016 (81 FR 82398), vigente desde el 17 de enero de 2017, creó el periodo de gracia discrecional de hasta 60 días, o hasta el fin de la estadía autorizada si es antes, en 8 CFR 214.1(l)(2). El DHS puede acortarlo o eliminarlo, normalmente al decidir una solicitud posterior de extensión o cambio de estatus."
+  },
+  "what_changes": {
+    "en": [
+      "The up-to-60-day grace period at 8 CFR 214.1(l)(2) would be removed for E-1, E-2, E-3, H-1B, H-1B1, L-1, O-1, and TN workers and their dependents.",
+      "A worker whose job or qualifying activity ends would be expected to depart immediately, unless otherwise authorized to remain lawfully.",
+      "A technical change would remove a cross-reference to the grace period from another regulation (8 CFR 204.5(p)(1)(i)).",
+      "DHS says the change would marginally increase USCIS referrals to immigration court, and some workers would have to respond to a Notice to Appear, which starts removal proceedings."
+    ],
+    "es": [
+      "Se eliminaría el periodo de gracia de hasta 60 días de 8 CFR 214.1(l)(2) para trabajadores E-1, E-2, E-3, H-1B, H-1B1, L-1, O-1 y TN y sus dependientes.",
+      "Se esperaría que un trabajador cuyo empleo o actividad termina salga de inmediato, salvo que tenga otra autorización para permanecer legalmente.",
+      "Un cambio técnico eliminaría una referencia al periodo de gracia en otro reglamento (8 CFR 204.5(p)(1)(i)).",
+      "El DHS dice que el cambio aumentaría un poco los casos que USCIS envía a la corte de inmigración, y algunos trabajadores tendrían que responder a una Notificación de Comparecencia, que inicia un proceso de remoción."
+    ]
+  },
+  "who_affected": {
+    "en": "Workers in E-1, E-2, E-3, H-1B, H-1B1, L-1, O-1, and TN status whose employment ends before their authorized stay ends, their spouses and unmarried children under 21, and employers who want to hire them. DHS estimates an annual average of 65,752 primary workers who lost their job or changed employers (fiscal years 2021 to 2025) and about 208,187 dependents of primary workers per year.",
+    "es": "Trabajadores con estatus E-1, E-2, E-3, H-1B, H-1B1, L-1, O-1 y TN cuyo empleo termina antes de que acabe su estadía autorizada, sus cónyuges e hijos solteros menores de 21 años, y los empleadores que quieran contratarlos. El DHS calcula un promedio anual de 65,752 trabajadores principales que perdieron su empleo o cambiaron de empleador (años fiscales 2021 a 2025) y unos 208,187 dependientes de trabajadores principales al año."
+  },
+  "status": {
+    "en": "Proposed rule, published September 11, 2026 (91 FR 57807). It is not in effect. The public comment period closed November 10, 2026 (docket USCIS-2026-0364). The current up-to-60-day grace period stays in place unless DHS issues a final rule.",
+    "es": "Propuesta de regla, publicada el 11 de septiembre de 2026 (91 FR 57807). No está en vigor. El periodo de comentarios del público cerró el 10 de noviembre de 2026 (expediente USCIS-2026-0364). El periodo de gracia actual de hasta 60 días sigue vigente a menos que el DHS emita una regla final."
+  },
+  "why_it_matters": {
+    "en": "The grace period gives laid-off workers time to look for a new sponsoring employer or change status without leaving the country. DHS acknowledges that without it some workers could lose income because they would need to leave and return, and some employers could face extra costs. DHS says the change would better match the law and make adjudications simpler.",
+    "es": "El periodo de gracia da a los trabajadores despedidos tiempo para buscar otro empleador que los patrocine o cambiar de estatus sin salir del país. El DHS reconoce que sin él algunos trabajadores podrían perder ingresos porque tendrían que salir y volver, y algunos empleadores podrían tener costos adicionales. El DHS dice que el cambio se ajustaría mejor a la ley y simplificaría las decisiones."
+  },
+  "sources": [
+    {
+      "title": "Eliminating the Discretionary 60-Day Grace Period (proposed rule, 91 FR 57807)",
+      "publisher": "Federal Register / U.S. Department of Homeland Security",
+      "url": "https://www.federalregister.gov/documents/2026/09/11/2026-18631/eliminating-the-discretionary-60-day-grace-period",
+      "published": "2026-09-11",
+      "accessed": "2026-11-15",
+      "supports": "All statements: covered classifications, the proposed removal of 8 CFR 214.1(l)(2) and the 204.5(p) cross-reference, the pre-2017 rule and 2016 AC21 rule history, population estimates, NTA impact, comment deadline, and DHS's stated reasons."
+    }
+  ],
+  "time_sensitive_note": {
+    "en": "The comment period closed November 10, 2026. If DHS issues a final rule, this explanation will need to be updated.",
+    "es": "El periodo de comentarios cerró el 10 de noviembre de 2026. Si el DHS emite una regla final, habrá que actualizar esta explicación."
+  },
+  "review": {
+    "status": "verified",
+    "written_by": "Claude (AI writer)",
+    "written_on": "2026-11-13",
+    "checked_by": "independent checker (Claude subagent)",
+    "checked_on": "2026-11-15",
+    "notes": "Searched the Federal Register through 2026-11-13 and found no final rule. No court action applies to a proposal; none was found. The proposal does not state a separate effective date or transition rule. CHECKER (2026-11-15): Re-read the full NPRM. The 204.5(p) item described the provision as 'compelling circumstances' work permit rules, which the document does not say for that cross-reference; now states the technical change as written. Removed the Spanish term from the English NTA item and matched it to the document (marginal increase in referrals to EOIR; some must respond to an NTA). Other facts (classifications, 2016 AC21 rule effective January 17, 2017, pre-2017 rule, 65,752 and 208,187 estimates, lost income, employer return-transportation costs, comment deadline) match. No final rule found through 2026-11-15."
+  }
+}

@@ -1,0 +1,25 @@
+# Private settings (contains your API key)
+.env
+
+# Python virtual environment and caches
+.venv/
+__pycache__/
+.pytest_cache/
+
+# macOS
+.DS_Store
+
+# Saved articles and AI summaries (copyrighted / personal; kept only on this computer)
+articles/
+summaries/
+
+# Backups of old versions (kept only on this computer)
+backup/
+
+# data/cache/ IS published on purpose: it is a snapshot of free, public official
+# data, so the public website has something to show the moment it starts.
+# The website refreshes it automatically from the official sources.
+
+# Claude Code settings for this computer only
+.claude/settings.local.json
+.claude/launch.json

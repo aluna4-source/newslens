@@ -1,0 +1,610 @@
+{
+  "id": "immigration-courts",
+  "topic": "courts",
+  "order": 7,
+  "title": {
+    "en": "Inside Immigration Court",
+    "es": "Cómo funciona la corte de inmigración"
+  },
+  "subtitle": {
+    "en": "Who runs immigration court, what happens at hearings, and how representation and appeals work.",
+    "es": "Quién dirige la corte de inmigración, qué pasa en las audiencias y cómo funcionan la representación legal y las apelaciones."
+  },
+  "chapters": [
+    {
+      "id": "what-is-immigration-court",
+      "title": {
+        "en": "What Is Immigration Court?",
+        "es": "¿Qué es la corte de inmigración?"
+      },
+      "summary": {
+        "en": "Immigration courts are run by the Department of Justice, not by the regular court system.",
+        "es": "Las cortes de inmigración las dirige el Departamento de Justicia, no el sistema judicial común."
+      },
+      "levels": {
+        "simple": {
+          "en": [
+            "Immigration court is a special kind of court. It decides if a person must leave the United States. Leaving by government order is called removal, or deportation.",
+            "These courts belong to the U.S. Department of Justice. The office in charge is called EOIR. A judge in this court is called an immigration judge.",
+            "Immigration court is not criminal court. It does not decide if someone committed a crime. Two sides take part: the person and the government. The government side is the Department of Homeland Security, or DHS.",
+            "If someone disagrees with the judge, they can sometimes ask a higher office to review it. That office is the Board of Immigration Appeals, or BIA."
+          ],
+          "es": [
+            "La corte de inmigración es un tipo especial de corte. Decide si una persona debe salir de Estados Unidos. Salir por orden del gobierno se llama remoción o deportación.",
+            "Estas cortes pertenecen al Departamento de Justicia de EE. UU. La oficina a cargo se llama EOIR. Quien decide los casos es un juez de inmigración.",
+            "La corte de inmigración no es una corte penal. No decide si alguien cometió un delito. Hay dos partes: la persona y el gobierno. Al gobierno lo representa el Departamento de Seguridad Nacional (DHS).",
+            "Si alguien no está de acuerdo con el juez, a veces puede pedir que una oficina superior lo revise. Esa oficina es la Junta de Apelaciones de Inmigración (BIA)."
+          ]
+        },
+        "standard": {
+          "en": [
+            "Immigration courts are part of the Executive Office for Immigration Review (EOIR), an agency inside the U.S. Department of Justice. EOIR was created in 1983 and is headed by a Director who reports to the Deputy Attorney General. Its components include the Office of the Chief Immigration Judge, which oversees the immigration courts, and the Board of Immigration Appeals.",
+            "Immigration judges conduct immigration court proceedings. In removal proceedings, they decide whether a person is removable (subject to removal from the country) and whether the person is eligible for relief from removal, such as permission to stay. EOIR describes the courts and the Board as responsible for independently deciding cases under the immigration laws.",
+            "Immigration court is different from criminal court. The two parties are the noncitizen, called the respondent, and the Department of Homeland Security (DHS), which is represented by attorneys from U.S. Immigration and Customs Enforcement (ICE). EOIR notes that, as in most civil or administrative proceedings, the government does not provide a lawyer for the respondent.",
+            "The Board of Immigration Appeals (BIA) is EOIR's appeals body. EOIR calls it the highest administrative body for interpreting and applying immigration laws. It usually decides appeals by reviewing the written record rather than holding hearings in a courtroom, and most BIA decisions can be reviewed by federal courts."
+          ],
+          "es": [
+            "Las cortes de inmigración forman parte de la Oficina Ejecutiva de Revisión de Casos de Inmigración (EOIR, por sus siglas en inglés), una agencia dentro del Departamento de Justicia de EE. UU. La EOIR se creó en 1983 y la dirige un Director que responde al Fiscal General Adjunto. Entre sus oficinas están la Oficina del Juez Principal de Inmigración, que supervisa las cortes, y la Junta de Apelaciones de Inmigración.",
+            "Los jueces de inmigración llevan los procesos en la corte. En un proceso de remoción (removal proceedings) deciden si la persona es removible, es decir, si puede ser removida del país, y si puede recibir algún alivio o protección que le permita quedarse. Según la EOIR, las cortes y la Junta deciden los casos de forma independiente, conforme a las leyes de inmigración.",
+            "La corte de inmigración es distinta de una corte penal. Las dos partes son la persona extranjera, llamada demandado o respondent, y el Departamento de Seguridad Nacional (DHS), representado por abogados del Servicio de Inmigración y Control de Aduanas (ICE). La EOIR explica que, como en la mayoría de los procesos civiles o administrativos, el gobierno no le asigna un abogado a la persona.",
+            "La Junta de Apelaciones de Inmigración (BIA) es el órgano de apelaciones de la EOIR. La EOIR la describe como el órgano administrativo más alto para interpretar y aplicar las leyes de inmigración. Normalmente decide revisando el expediente escrito, sin audiencias en sala, y la mayoría de sus decisiones pueden ser revisadas por cortes federales."
+          ]
+        },
+        "detailed": {
+          "en": [
+            "The Executive Office for Immigration Review (EOIR) is a Department of Justice agency created on January 9, 1983, when the Board of Immigration Appeals was combined with the immigration judge function previously performed by the former Immigration and Naturalization Service. EOIR is headed by a Director who reports to the Deputy Attorney General. Its components include the Office of the Chief Immigration Judge (OCIJ), the Board of Immigration Appeals (BIA), and the Office of the Chief Administrative Hearing Officer.",
+            "OCIJ oversees the administration of the immigration courts nationwide, and immigration judges are responsible for conducting immigration court proceedings. Under INA § 240(a)(1), 8 U.S.C. § 1229a(a)(1), an immigration judge conducts proceedings for deciding the inadmissibility or deportability of a noncitizen. Section 240(a)(3) makes these proceedings, unless the Act provides otherwise, the sole and exclusive procedure for deciding whether a person may be admitted or must be removed; the statute itself notes exceptions, such as proceedings under INA § 238 (8 U.S.C. § 1228).",
+            "The parties in removal proceedings are the noncitizen, referred to as the respondent, and DHS, which is represented by its component U.S. Immigration and Customs Enforcement (ICE). EOIR's Policy Manual refers to DHS's lawyer as the Assistant Chief Counsel, the DHS attorney, or the government attorney.",
+            "Several features distinguish removal proceedings from a criminal prosecution. INA § 240(b)(4)(A) gives the respondent the privilege of being represented by counsel of their choosing, but at no expense to the Government, and EOIR's Policy Manual explains that, as in most civil or administrative proceedings, the government does not provide counsel. The statute also gives the respondent a reasonable opportunity to examine the evidence against them, present evidence, and cross-examine government witnesses, though this does not extend to certain national security information the government may offer (INA § 240(b)(4)(B)), and the judge's removability decision must be based only on evidence produced at the hearing (INA § 240(c)(1)(A)).",
+            "The BIA has nationwide jurisdiction and, according to EOIR, is the highest administrative body for interpreting and applying immigration laws. It hears appeals from certain decisions of immigration judges and DHS district directors, generally through paper review. Most of its appeals involve removal orders and applications for relief from removal, and it also decides motions to reopen and reconsider.",
+            "BIA decisions bind DHS officers and immigration judges unless the Attorney General or a federal court modifies or overrules them, and some BIA decisions are published as precedent. Most BIA decisions can be reviewed in the federal courts, which is how agency adjudication connects to the federal judiciary (see the chapter on appeals)."
+          ],
+          "es": [
+            "La Oficina Ejecutiva de Revisión de Casos de Inmigración (EOIR) es una agencia del Departamento de Justicia creada el 9 de enero de 1983, cuando se unió la Junta de Apelaciones de Inmigración con la función de los jueces de inmigración, que antes ejercía el antiguo Servicio de Inmigración y Naturalización (INS). La dirige un Director que responde al Fiscal General Adjunto. Sus oficinas incluyen la Oficina del Juez Principal de Inmigración (OCIJ), la Junta de Apelaciones de Inmigración (BIA) y la Oficina del Director Jefe de Audiencias Administrativas (OCAHO).",
+            "La OCIJ supervisa la administración de las cortes de inmigración en todo el país, y los jueces de inmigración son responsables de llevar los procesos. Según la sección 240(a)(1) de la Ley de Inmigración y Nacionalidad (INA), 8 U.S.C. § 1229a(a)(1), el juez de inmigración conduce los procesos para decidir si una persona es inadmisible o deportable. La sección 240(a)(3) establece que, salvo que la ley disponga otra cosa, este es el procedimiento único y exclusivo para decidir si una persona puede ser admitida o debe ser removida; la propia ley menciona excepciones, como los procesos de la sección 238 de la INA (8 U.S.C. § 1228).",
+            "Las partes en el proceso de remoción son la persona extranjera, llamada respondent (demandado), y el DHS, representado por su componente, el Servicio de Inmigración y Control de Aduanas (ICE). El Manual de Políticas de la EOIR llama al abogado del DHS Assistant Chief Counsel, abogado del DHS o abogado del gobierno.",
+            "Varias características distinguen este proceso de un juicio penal. La sección 240(b)(4)(A) de la INA permite que la persona tenga un abogado de su elección, pero sin costo para el gobierno, y el Manual de Políticas de la EOIR explica que, como en la mayoría de los procesos civiles o administrativos, el gobierno no proporciona abogado. La ley también le da una oportunidad razonable de examinar las pruebas en su contra, presentar pruebas y contrainterrogar a los testigos del gobierno, aunque esto no incluye cierta información de seguridad nacional que el gobierno presente (INA § 240(b)(4)(B)), y la decisión sobre la remoción debe basarse solo en las pruebas presentadas en la audiencia (INA § 240(c)(1)(A)).",
+            "La BIA tiene jurisdicción en todo el país y, según la EOIR, es el órgano administrativo más alto para interpretar y aplicar las leyes de inmigración. Revisa apelaciones de ciertas decisiones de jueces de inmigración y de directores de distrito del DHS, generalmente revisando documentos por escrito. La mayoría de sus apelaciones tratan de órdenes de remoción y solicitudes de alivio, y también decide mociones para reabrir y reconsiderar.",
+            "Las decisiones de la BIA obligan a los funcionarios del DHS y a los jueces de inmigración, salvo que el Fiscal General o una corte federal las modifique o anule, y algunas se publican como precedente. La mayoría de las decisiones de la BIA pueden revisarse en las cortes federales; así se conecta el sistema administrativo con el poder judicial federal (vea el capítulo sobre apelaciones)."
+          ]
+        }
+      },
+      "definitions": [
+        {
+          "term": {
+            "en": "Executive Office for Immigration Review (EOIR)",
+            "es": "Oficina Ejecutiva de Revisión de Casos de Inmigración (EOIR)"
+          },
+          "definition": {
+            "en": "The Department of Justice agency that runs the immigration courts and the Board of Immigration Appeals.",
+            "es": "La agencia del Departamento de Justicia que dirige las cortes de inmigración y la Junta de Apelaciones de Inmigración."
+          }
+        },
+        {
+          "term": {
+            "en": "Respondent",
+            "es": "Demandado (respondent)"
+          },
+          "definition": {
+            "en": "The name immigration court uses for the noncitizen whose case is being decided.",
+            "es": "El nombre que usa la corte de inmigración para la persona extranjera cuyo caso se decide."
+          }
+        },
+        {
+          "term": {
+            "en": "Board of Immigration Appeals (BIA)",
+            "es": "Junta de Apelaciones de Inmigración (BIA)"
+          },
+          "definition": {
+            "en": "EOIR's appeals body, which reviews certain immigration judge decisions, usually based on the written record.",
+            "es": "El órgano de apelaciones de la EOIR, que revisa ciertas decisiones de los jueces de inmigración, normalmente a partir del expediente escrito."
+          }
+        },
+        {
+          "term": {
+            "en": "Removable",
+            "es": "Removible (removable)"
+          },
+          "definition": {
+            "en": "Found by a judge to be subject to removal from the United States, either because the person is inadmissible or because the person is deportable.",
+            "es": "Cuando un juez determina que una persona puede ser removida de Estados Unidos, porque es inadmisible o porque es deportable."
+          }
+        }
+      ],
+      "example": {
+        "en": "Illustrative example (invented): Marta receives papers saying she must go to immigration court. She expects a jury and a criminal trial, like on TV. Instead she learns that this is not a criminal trial: an immigration judge hears her case, a DHS attorney speaks for the government, and the question is whether she must leave the country or may stay.",
+        "es": "Ejemplo ilustrativo (inventado): Marta recibe documentos que dicen que debe ir a la corte de inmigración. Ella espera un jurado y un juicio penal, como en la televisión. Pero se entera de que no es un juicio penal: un juez de inmigración escucha su caso, un abogado del DHS habla por el gobierno y la pregunta es si ella debe salir del país o puede quedarse."
+      },
+      "why_it_matters": {
+        "en": "Knowing that immigration court is an administrative court inside the Department of Justice helps explain why it works differently from criminal court, including the fact that the government generally does not provide a lawyer.",
+        "es": "Saber que la corte de inmigración es una corte administrativa dentro del Departamento de Justicia ayuda a entender por qué funciona distinto a una corte penal, incluso por qué el gobierno, en general, no proporciona abogado."
+      },
+      "time_sensitive": false,
+      "time_sensitive_note": null,
+      "sources": [
+        {
+          "title": "About the Office",
+          "publisher": "Executive Office for Immigration Review (EOIR), U.S. Department of Justice",
+          "url": "https://www.justice.gov/eoir/about-office",
+          "published": "2025-05-29",
+          "accessed": "2026-11-12",
+          "supports": "EOIR's creation in 1983, its place in DOJ, its Director, and its components"
+        },
+        {
+          "title": "Policy Manual, Part II, 1.2 - Function of the Office of the Chief Immigration Judge",
+          "publisher": "Executive Office for Immigration Review (EOIR), U.S. Department of Justice",
+          "url": "https://www.justice.gov/eoir/policy-manual-eoir/part-II/icpm/chapter-1-2",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "OCIJ oversees the courts; judges conduct proceedings and decide independently; DHS is a party represented by ICE"
+        },
+        {
+          "title": "Policy Manual, Part II, 3.3 - References to Parties and the Immigration Judge",
+          "publisher": "Executive Office for Immigration Review (EOIR), U.S. Department of Justice",
+          "url": "https://www.justice.gov/eoir/policy-manual-eoir/part-II/icpm/chapter-3-3",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "The parties are the respondent and DHS; names for the DHS attorney"
+        },
+        {
+          "title": "Policy Manual, Part I, 5.1 - Representation and Appearances Generally",
+          "publisher": "Executive Office for Immigration Review (EOIR), U.S. Department of Justice",
+          "url": "https://www.justice.gov/eoir/policy-manual-eoir/part-I/chapter-5-1",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "As in most civil or administrative proceedings, the government does not provide counsel"
+        },
+        {
+          "title": "Learn About Immigration Court",
+          "publisher": "Executive Office for Immigration Review (EOIR), U.S. Department of Justice",
+          "url": "https://www.justice.gov/eoir/learn-about-immigration-court",
+          "published": "2026-05-18",
+          "accessed": "2026-11-12",
+          "supports": "Immigration judges decide removability and eligibility for relief from removal"
+        },
+        {
+          "title": "Board of Immigration Appeals",
+          "publisher": "Executive Office for Immigration Review (EOIR), U.S. Department of Justice",
+          "url": "https://www.justice.gov/eoir/board-of-immigration-appeals",
+          "published": "2026-10-05",
+          "accessed": "2026-11-12",
+          "supports": "BIA role, paper review, binding effect of decisions, and federal court review"
+        },
+        {
+          "title": "8 U.S. Code § 1229a - Removal proceedings (INA § 240)",
+          "publisher": "Legal Information Institute, Cornell Law School",
+          "url": "https://www.law.cornell.edu/uscode/text/8/1229a",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "Judge's role, exclusive procedure, counsel at no expense to the Government, evidence rights, decision based on hearing evidence"
+        }
+      ],
+      "last_verified": "2026-11-12",
+      "reading_minutes": 4
+    },
+    {
+      "id": "notices-to-appear-and-hearings",
+      "title": {
+        "en": "Notices to Appear and Hearings",
+        "es": "La Notificación de Comparecencia y las audiencias"
+      },
+      "summary": {
+        "en": "A case starts with a Notice to Appear and usually moves from a short master calendar hearing to a longer individual hearing.",
+        "es": "Un caso empieza con una Notificación de Comparecencia y normalmente pasa de una audiencia breve de calendario general a una audiencia individual más larga."
+      },
+      "levels": {
+        "simple": {
+          "en": [
+            "A court case starts with a paper called a Notice to Appear, or NTA. The government gives it to the person. Then the government files it with the court. The NTA says why the government wants the person removed.",
+            "The first court date is a short hearing. It is called a master calendar hearing. The judge explains the person's rights. Later there may be a longer hearing. That one is called an individual hearing, or merits hearing. There, each side shows evidence.",
+            "If a person needs help with English, the court provides an interpreter. An interpreter is someone who translates what people say.",
+            "You can check some case details online with EOIR's case information website. If you move, you must tell the court your new address within five days. You do this with Form EOIR-33. Telling DHS is not the same as telling the court."
+          ],
+          "es": [
+            "Un caso en la corte empieza con un documento llamado Notificación de Comparecencia (Notice to Appear, NTA). El gobierno se lo entrega a la persona. Después lo presenta en la corte. El NTA dice por qué el gobierno quiere la remoción de la persona.",
+            "La primera cita en la corte es una audiencia corta. Se llama audiencia de calendario general (master calendar). El juez explica los derechos de la persona. Después puede haber una audiencia más larga. Se llama audiencia individual o de fondo. Ahí cada parte presenta pruebas.",
+            "Si una persona necesita ayuda con el inglés, la corte le da un intérprete. Un intérprete es alguien que traduce lo que dicen las personas.",
+            "Puede revisar algunos datos de su caso en el sitio web de información de casos de la EOIR. Si se muda, debe darle a la corte su nueva dirección dentro de cinco días. Esto se hace con el Formulario EOIR-33. Avisarle al DHS no es lo mismo que avisarle a la corte."
+          ]
+        },
+        "standard": {
+          "en": [
+            "According to EOIR, removal proceedings begin when the Department of Homeland Security files a Notice to Appear (Form I-862) with the immigration court. The NTA lists the government's factual allegations and the legal charges, tells the person they may have a lawyer, and explains that they must give the government an address and phone number and report any change. Under the law, the first hearing generally cannot be scheduled earlier than 10 days after the NTA is served, so the person has time to look for a lawyer, unless the person asks in writing for an earlier date.",
+            "The first appearance is usually a master calendar hearing. EOIR says these hearings are for pleadings (responding to the NTA's allegations and charges), scheduling, and similar matters, and the judge advises the person of their rights. If the person applies for relief from removal, the judge schedules an individual calendar hearing, also called a merits hearing. That is an evidentiary hearing on contested issues: both sides present evidence and arguments, witnesses testify under oath, and the person may testify and call witnesses. The judge may decide at the end of the hearing or later in writing.",
+            "If a person's English is not enough to fully understand and take part, the court provides an interpreter. EOIR encourages parties to request an interpreter for the individual hearing at the master calendar hearing.",
+            "EOIR runs an online Automated Case Information System (ACIS) where people can check some case status details using their A-Number (the alien registration number on their immigration papers). EOIR warns that not all cases, and not all information, are shown, and that bond hearing information is not included; for bond, contact the local immigration court. Because ACIS does not show everything, and EOIR says the site's information is not legally binding, it does not replace the notices the court sends.",
+            "People in proceedings must tell the immigration court about any change of address or phone number using Form EOIR-33/IC (or EOIR-33/BIA if the case is at the Board). For immigration court cases, the regulation (8 C.F.R. § 1003.15(d)(2)) says within five days of the change; for cases at the Board, the regulation (8 C.F.R. § 1003.38(e)) says within five working days. EOIR's Policy Manual says five days for both, EOIR's website says five working days for both, and the form can be submitted online, in person, or by mail. EOIR also states that telling DHS about a new address does not count as telling the court. Missing a hearing can have serious consequences, including an order of removal issued in the person's absence."
+          ],
+          "es": [
+            "Según la EOIR, el proceso de remoción empieza cuando el Departamento de Seguridad Nacional (DHS) presenta en la corte una Notificación de Comparecencia (Formulario I-862). El NTA enumera los hechos que el gobierno alega y los cargos legales, informa que la persona puede tener abogado y explica que debe dar al gobierno una dirección y un teléfono y avisar cualquier cambio. Según la ley, la primera audiencia en general no puede programarse antes de 10 días después de entregar el NTA, para que la persona tenga tiempo de buscar abogado, salvo que ella pida por escrito una fecha más temprana.",
+            "La primera comparecencia suele ser una audiencia de calendario general (master calendar hearing). La EOIR dice que estas audiencias sirven para que la persona responda a los hechos y cargos del NTA (pleadings), para fijar fechas y asuntos similares, y que el juez informa a la persona sobre sus derechos. Si la persona solicita un alivio contra la remoción, el juez programa una audiencia individual, también llamada audiencia de fondo (merits hearing). Es una audiencia con pruebas sobre los puntos en disputa: ambas partes presentan pruebas y argumentos, los testigos declaran bajo juramento y la persona puede declarar y llamar testigos. El juez puede decidir al final de la audiencia o después, por escrito.",
+            "Si el inglés de la persona no le alcanza para entender y participar plenamente, la corte le proporciona un intérprete. La EOIR recomienda pedir el intérprete para la audiencia individual durante la audiencia de calendario general.",
+            "La EOIR tiene un sistema en línea, el Automated Case Information System (ACIS, sistema automatizado de información de casos), donde se pueden ver algunos datos del caso con el Número A (el número de registro que aparece en sus documentos de inmigración). La EOIR advierte que no aparecen todos los casos ni toda la información, y que no incluye información sobre audiencias de fianza; para eso hay que contactar a la corte local. Como el ACIS no muestra todo, y la EOIR indica que la información del sitio no es legalmente vinculante, no reemplaza los avisos que envía la corte.",
+            "Las personas en proceso deben avisar a la corte de inmigración cualquier cambio de dirección o teléfono con el Formulario EOIR-33/IC (o EOIR-33/BIA si el caso está en la Junta). Para los casos en la corte de inmigración, el reglamento (8 C.F.R. § 1003.15(d)(2)) dice dentro de cinco días después del cambio; para los casos en la Junta, el reglamento (8 C.F.R. § 1003.38(e)) dice dentro de cinco días hábiles. El Manual de Políticas de la EOIR dice cinco días para ambos, el sitio web de la EOIR dice cinco días hábiles para ambos, y el formulario puede enviarse en línea, en persona o por correo. La EOIR también aclara que avisarle al DHS no cuenta como avisarle a la corte. Faltar a una audiencia puede tener consecuencias graves, incluida una orden de remoción dictada en ausencia."
+          ]
+        },
+        "detailed": {
+          "en": [
+            "The charging document in removal proceedings is the Notice to Appear (Form I-862). Under INA § 239(a)(1), 8 U.S.C. § 1229(a)(1), the NTA must be given in person, or by mail if personal service is not practicable, and must state the nature of the proceedings, the legal authority, the acts or conduct alleged to violate the law, the charges and the statutory provisions allegedly violated, the right to counsel (with time to obtain counsel and a current list of counsel), the duty to provide and update an address and telephone number, the time and place of the proceedings, and the consequences of failing to appear. EOIR states that proceedings begin when DHS files the NTA with the immigration court.",
+            "INA § 239(b)(1) provides that the hearing date shall not be scheduled earlier than 10 days after service of the NTA, so the person may secure counsel, unless the person requests an earlier date in writing.",
+            "EOIR's Policy Manual (Part II, 3.14) describes master calendar hearings as being held for pleadings, scheduling, and other similar matters. Contested matters, such as challenges to removability and applications for relief, are heard at individual calendar (merits) hearings (Part II, 3.15). At a merits hearing, all witnesses, including the respondent, testify under oath; the judge may question witnesses at any time; and the judge may render an oral decision at the end or issue a written decision later. The Manual also notes that the judge cannot grant certain relief until required background and security checks are complete.",
+            "If necessary, an interpreter is provided to a person whose command of English is inadequate. The Manual says interpreter requests for the individual calendar hearing should be made at the master calendar hearing.",
+            "Case status: EOIR's Automated Case Information System (ACIS) shows some case details by A-Number. EOIR states that not all cases or information are displayed, ACIS shows only the primary case, it shows the most recent case if there has been more than one under the same A-Number, and bond information must be obtained from the local immigration court.",
+            "Address changes: EOIR's Policy Manual (Part I, 5.1) requires people in proceedings to notify the immigration court or the BIA of a change of address using Form EOIR-33/IC or EOIR-33/BIA, and states that notifying DHS does not constitute notification to the court or the Board. The Manual section and 8 C.F.R. § 1003.15(d)(2) say within five days; EOIR's current address-update web page says within five working days, and for cases at the Board, 8 C.F.R. § 1003.38(e) also says five working days. Under INA § 240(b)(5)(A), a person who does not attend after written notice was provided shall be ordered removed in absentia if DHS establishes by clear, unequivocal, and convincing evidence that notice was given and that the person is removable; notice sent to the most recent address the person provided is sufficient, and under § 240(b)(5)(B) no written notice is required at all if the person failed to provide an address, and INA § 240(b)(7) bars certain forms of relief for 10 years after an in absentia order in some circumstances."
+          ],
+          "es": [
+            "El documento que inicia el proceso de remoción y presenta los cargos es la Notificación de Comparecencia (Formulario I-862). Según la sección 239(a)(1) de la INA, 8 U.S.C. § 1229(a)(1), el NTA debe entregarse en persona, o por correo si no es posible en persona, y debe indicar la naturaleza del proceso, la base legal, los actos que supuestamente violan la ley, los cargos y las disposiciones supuestamente violadas, el derecho a tener abogado (con tiempo para conseguirlo y una lista actual de abogados), la obligación de dar y actualizar dirección y teléfono, la fecha y el lugar del proceso, y las consecuencias de no presentarse. La EOIR indica que el proceso empieza cuando el DHS presenta el NTA en la corte.",
+            "La sección 239(b)(1) de la INA dispone que la audiencia no puede programarse antes de 10 días después de entregar el NTA, para que la persona pueda conseguir abogado, salvo que ella pida por escrito una fecha más temprana.",
+            "El Manual de Políticas de la EOIR (Parte II, 3.14) explica que las audiencias de calendario general sirven para alegaciones, programación y asuntos similares. Los asuntos en disputa, como impugnar la remoción o solicitar un alivio, se ven en audiencias individuales o de fondo (Parte II, 3.15). En ellas todos los testigos, incluida la persona, declaran bajo juramento; el juez puede hacer preguntas en cualquier momento; y puede dictar una decisión oral al final o una decisión escrita después. El Manual también indica que el juez no puede conceder ciertos alivios hasta que terminen las verificaciones de antecedentes y seguridad requeridas.",
+            "Cuando hace falta, se proporciona un intérprete a la persona cuyo inglés no es suficiente. El Manual indica que el intérprete para la audiencia individual debe pedirse en la audiencia de calendario general.",
+            "Estado del caso: el sistema ACIS de la EOIR muestra algunos datos del caso según el Número A. La EOIR aclara que no se muestran todos los casos ni toda la información, que el ACIS solo muestra el caso principal, que muestra el caso más reciente si hubo más de uno con el mismo Número A, y que la información de fianza debe pedirse a la corte local.",
+            "Cambios de dirección: el Manual de Políticas (Parte I, 5.1) exige que las personas en proceso avisen a la corte o a la BIA de un cambio de dirección con el Formulario EOIR-33/IC o EOIR-33/BIA, y aclara que avisarle al DHS no cuenta como aviso a la corte ni a la Junta. Esa sección del Manual y 8 C.F.R. § 1003.15(d)(2) dicen cinco días; la página web actual de la EOIR dice cinco días hábiles, y para los casos en la Junta, 8 C.F.R. § 1003.38(e) también dice cinco días hábiles. Según la sección 240(b)(5)(A) de la INA, si la persona no asiste después de que se le dio aviso por escrito, se ordenará su remoción en ausencia (in absentia) si el DHS demuestra con pruebas claras, inequívocas y convincentes que se dio el aviso y que la persona es removible; basta con el aviso enviado a la última dirección que la persona dio, y según la sección 240(b)(5)(B) no se requiere aviso por escrito si la persona no dio una dirección; y la sección 240(b)(7) impide ciertos alivios durante 10 años después de una orden en ausencia en algunas circunstancias."
+          ]
+        }
+      },
+      "definitions": [
+        {
+          "term": {
+            "en": "Notice to Appear (NTA)",
+            "es": "Notificación de Comparecencia (Notice to Appear, NTA)"
+          },
+          "definition": {
+            "en": "Form I-862, the document DHS files with the immigration court to start removal proceedings. It lists the allegations, charges, and hearing information.",
+            "es": "El Formulario I-862, el documento que el DHS presenta en la corte para iniciar el proceso de remoción. Incluye los hechos alegados, los cargos y la información de la audiencia."
+          }
+        },
+        {
+          "term": {
+            "en": "Master calendar hearing",
+            "es": "Audiencia de calendario general (master calendar)"
+          },
+          "definition": {
+            "en": "A short hearing for pleadings, scheduling, and similar matters. It is usually the first time a person appears before the judge.",
+            "es": "Una audiencia breve para alegaciones, programación y asuntos similares. Suele ser la primera vez que la persona se presenta ante el juez."
+          }
+        },
+        {
+          "term": {
+            "en": "Individual (merits) hearing",
+            "es": "Audiencia individual o de fondo (merits hearing)"
+          },
+          "definition": {
+            "en": "An evidentiary hearing on contested issues, where testimony is taken under oath and evidence is presented.",
+            "es": "Una audiencia con pruebas sobre los puntos en disputa, donde se toman declaraciones bajo juramento y se presentan pruebas."
+          }
+        },
+        {
+          "term": {
+            "en": "In absentia order",
+            "es": "Orden en ausencia (in absentia)"
+          },
+          "definition": {
+            "en": "A removal order issued when the person does not attend a hearing after written notice was sent to the last address they provided, or without notice if they never provided an address.",
+            "es": "Una orden de remoción dictada cuando la persona no asiste a la audiencia después de que se envió el aviso por escrito a la última dirección que dio, o sin aviso si nunca dio una dirección."
+          }
+        }
+      ],
+      "example": {
+        "en": "Illustrative example (invented): Diego moves to a new apartment while his case is pending. He updates his address with DHS but not with the court, thinking that is enough. A friend points out that EOIR says notifying DHS does not count as notifying the court, so Diego looks up Form EOIR-33/IC. He also checks EOIR's online case information system to confirm his next hearing date.",
+        "es": "Ejemplo ilustrativo (inventado): Diego se muda a otro apartamento mientras su caso sigue abierto. Actualiza su dirección con el DHS, pero no con la corte, porque cree que es suficiente. Una amiga le recuerda que, según la EOIR, avisarle al DHS no cuenta como avisarle a la corte, así que Diego busca el Formulario EOIR-33/IC. También revisa el sistema de información de casos de la EOIR para confirmar su próxima audiencia."
+      },
+      "why_it_matters": {
+        "en": "Hearing notices are sent to the address the court has on file, and missing a hearing can lead to a removal order issued in the person's absence. Knowing the hearing types and the address rules helps people follow their own cases.",
+        "es": "Los avisos de audiencia se envían a la dirección que tiene la corte, y faltar a una audiencia puede llevar a una orden de remoción en ausencia. Conocer los tipos de audiencia y las reglas de dirección ayuda a las personas a seguir su propio caso."
+      },
+      "time_sensitive": true,
+      "time_sensitive_note": {
+        "en": "As of November 12, 2026, the regulation for immigration court cases (8 C.F.R. § 1003.15(d)(2)) and the EOIR Policy Manual say a change of address must be reported on Form EOIR-33 within five days, while the regulation for cases at the Board (8 C.F.R. § 1003.38(e)) and EOIR's address-update page (updated May 18, 2026) say five working days; the statute (INA § 239(a)(1)(F)) describes a duty to report any change immediately. The form can be submitted online, in person, or by mail. EOIR's case information page (updated February 20, 2026) describes what the online ACIS system does and does not show. Procedures and online tools can change, so check EOIR's current pages.",
+        "es": "Al 12 de noviembre de 2026, el reglamento para los casos en la corte de inmigración (8 C.F.R. § 1003.15(d)(2)) y el Manual de Políticas de la EOIR dicen que un cambio de dirección debe informarse con el Formulario EOIR-33 dentro de cinco días, mientras que el reglamento para los casos en la Junta (8 C.F.R. § 1003.38(e)) y la página de la EOIR para actualizar datos (actualizada el 18 de mayo de 2026) dicen cinco días hábiles; la ley (INA § 239(a)(1)(F)) describe la obligación de informar cualquier cambio de inmediato. El formulario puede enviarse en línea, en persona o por correo. La página de información de casos de la EOIR (actualizada el 20 de febrero de 2026) describe lo que el sistema ACIS muestra y no muestra. Los procedimientos y las herramientas en línea pueden cambiar; consulte las páginas actuales de la EOIR."
+      },
+      "sources": [
+        {
+          "title": "Learn About Immigration Court",
+          "publisher": "Executive Office for Immigration Review (EOIR), U.S. Department of Justice",
+          "url": "https://www.justice.gov/eoir/learn-about-immigration-court",
+          "published": "2026-05-18",
+          "accessed": "2026-11-12",
+          "supports": "Proceedings begin when DHS files Form I-862; master calendar and individual (merits) hearings described"
+        },
+        {
+          "title": "8 U.S. Code § 1229 - Initiation of removal proceedings (INA § 239)",
+          "publisher": "Legal Information Institute, Cornell Law School",
+          "url": "https://www.law.cornell.edu/uscode/text/8/1229",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "Required contents of the NTA, address duties (including reporting changes immediately), and the 10-day minimum before the first hearing"
+        },
+        {
+          "title": "Policy Manual, Part II, 3.14 - Master Calendar Hearing",
+          "publisher": "Executive Office for Immigration Review (EOIR), U.S. Department of Justice",
+          "url": "https://www.justice.gov/eoir/policy-manual-eoir/part-II/icpm/chapter-3-14",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "Purpose of master calendar hearings; interpreter requests made at the master calendar"
+        },
+        {
+          "title": "Policy Manual, Part II, 3.15 - Individual Calendar Hearing",
+          "publisher": "Executive Office for Immigration Review (EOIR), U.S. Department of Justice",
+          "url": "https://www.justice.gov/eoir/policy-manual-eoir/part-II/icpm/chapter-3-15",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "Merits hearings, testimony under oath, interpreters, oral or written decisions, background checks"
+        },
+        {
+          "title": "EOIR Case Information",
+          "publisher": "Executive Office for Immigration Review (EOIR), U.S. Department of Justice",
+          "url": "https://www.justice.gov/eoir/eoir-case-information",
+          "published": "2026-02-20",
+          "accessed": "2026-11-12",
+          "supports": "What the Automated Case Information System (ACIS) shows and its limits"
+        },
+        {
+          "title": "Update Respondent or Alien Information",
+          "publisher": "Executive Office for Immigration Review (EOIR), U.S. Department of Justice",
+          "url": "https://www.justice.gov/eoir/update-respondent-or-alien-information",
+          "published": "2026-05-18",
+          "accessed": "2026-11-12",
+          "supports": "Form EOIR-33/IC and EOIR-33/BIA; five working days; online, in person, or by mail"
+        },
+        {
+          "title": "Policy Manual, Part I, 5.1 - Representation and Appearances Generally",
+          "publisher": "Executive Office for Immigration Review (EOIR), U.S. Department of Justice",
+          "url": "https://www.justice.gov/eoir/policy-manual-eoir/part-I/chapter-5-1",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "Duty to report address changes; notifying DHS does not count as notifying the court"
+        },
+        {
+          "title": "8 U.S. Code § 1229a - Removal proceedings (INA § 240)",
+          "publisher": "Legal Information Institute, Cornell Law School",
+          "url": "https://www.law.cornell.edu/uscode/text/8/1229a",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "In absentia removal orders (clear, unequivocal, and convincing evidence; notice to most recent address; no notice if no address provided) and the 10-year limit on certain relief"
+        },
+        {
+          "title": "8 CFR § 1003.15 - Contents of the order to show cause and notice to appear and notification of change of address",
+          "publisher": "Electronic Code of Federal Regulations (eCFR), National Archives",
+          "url": "https://www.ecfr.gov/current/title-8/section-1003.15",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "Change of address must be reported to the immigration court on Form EOIR-33 within five days"
+        },
+        {
+          "title": "8 C.F.R. § 1003.38 - Appeals (Board of Immigration Appeals)",
+          "publisher": "Electronic Code of Federal Regulations (eCFR)",
+          "url": "https://www.ecfr.gov/current/title-8/section-1003.38",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "Change of address must be reported to the Board on Form EOIR-33 within five working days (8 C.F.R. § 1003.38(e))"
+        },
+        {
+          "title": "Policy Memorandum 26-02: Deadline for Appealing an Immigration Judge Decision to the Board of Immigration Appeals",
+          "publisher": "Executive Office for Immigration Review (EOIR), U.S. Department of Justice",
+          "url": "https://www.justice.gov/eoir/media/1431061/dl",
+          "published": "2026-03-13",
+          "accessed": "2026-11-12",
+          "supports": "The ACIS website's disclaimer makes clear that information on the website is not legally binding"
+        }
+      ],
+      "last_verified": "2026-11-12",
+      "reading_minutes": 5
+    },
+    {
+      "id": "lawyers-representatives-appeals",
+      "title": {
+        "en": "Lawyers, Representatives, and Appeals",
+        "es": "Abogados, representantes y apelaciones"
+      },
+      "summary": {
+        "en": "The government generally does not provide a lawyer, but free help and accredited representatives exist, and decisions can be appealed.",
+        "es": "En general el gobierno no da abogado, pero existe ayuda gratuita y representantes acreditados, y las decisiones se pueden apelar."
+      },
+      "levels": {
+        "simple": {
+          "en": [
+            "In immigration court, a person can have a lawyer. But the government does not pay for one. A person can also speak for themselves.",
+            "EOIR keeps a list of groups and lawyers who may help for free. Free legal help is called pro bono. EOIR does not recommend any one group on the list.",
+            "Some helpers are not lawyers. They are called accredited representatives. The Department of Justice approves them. They must work with an approved nonprofit group.",
+            "If the judge decides against a person, they can often appeal to the BIA. An appeal asks a higher office to review the decision. There is a short deadline. Some BIA decisions can then go to a federal court."
+          ],
+          "es": [
+            "En la corte de inmigración, una persona puede tener abogado. Pero el gobierno no lo paga. La persona también puede representarse a sí misma.",
+            "La EOIR tiene una lista de grupos y abogados que tal vez ayuden gratis. La ayuda legal gratuita se llama pro bono. La EOIR no recomienda a ningún grupo de la lista.",
+            "Algunas personas que ayudan no son abogados. Se llaman representantes acreditados. El Departamento de Justicia los aprueba. Deben trabajar con una organización sin fines de lucro aprobada.",
+            "Si el juez decide en contra, muchas veces la persona puede apelar ante la BIA. Apelar es pedir que una oficina superior revise la decisión. El plazo es corto. Algunas decisiones de la BIA luego pueden llevarse a una corte federal."
+          ]
+        },
+        "standard": {
+          "en": [
+            "People in immigration court may represent themselves or be represented. The law allows representation by counsel of the person's choosing at no expense to the government, and EOIR explains that, as in most civil or administrative proceedings, the government does not provide a lawyer. The immigration court gives respondents a list of pro bono legal service providers.",
+            "EOIR's List of Pro Bono Legal Service Providers includes nonprofit organizations and private attorneys who have committed to provide free services before particular immigration courts, as well as referral services that connect people with free lawyers. EOIR publishes the list quarterly and states that it does not endorse any listed provider and is not responsible for their representation decisions or performance.",
+            "Besides attorneys, the Department of Justice can authorize specially qualified non-lawyers, called accredited representatives, to represent people. They must work or volunteer for a recognized organization, which is a nonprofit, federally tax-exempt organization approved by DOJ. A fully accredited representative may appear before both USCIS and EOIR (the immigration courts and the BIA); a partially accredited representative may appear before USCIS only. EOIR states that non-lawyer immigration specialists, visa consultants, and \"notarios\" are not authorized to represent people in immigration court.",
+            "A person who disagrees with an immigration judge's decision can generally appeal to the Board of Immigration Appeals using Form EOIR-26. EOIR says the BIA must receive the appeal within 30 calendar days of the judge's oral decision or the mailing of a written decision. After the BIA decides, many final removal orders can be challenged in a federal court of appeals through a petition for review, which the law requires to be filed no later than 30 days after the final order.",
+            "Because deadlines are short and rules are technical, people in this situation often speak with an immigration attorney or a DOJ-accredited representative as early as possible."
+          ],
+          "es": [
+            "Las personas en la corte de inmigración pueden representarse solas o tener representante. La ley permite tener un abogado de su elección sin costo para el gobierno, y la EOIR explica que, como en la mayoría de los procesos civiles o administrativos, el gobierno no proporciona abogado. La corte entrega a las personas una lista de proveedores de servicios legales gratuitos (pro bono).",
+            "La Lista de Proveedores de Servicios Legales Pro Bono de la EOIR incluye organizaciones sin fines de lucro y abogados privados que se han comprometido a dar servicios gratuitos ante ciertas cortes de inmigración, además de servicios de referido que conectan a las personas con abogados gratuitos. La EOIR publica la lista cada trimestre y aclara que no respalda a ningún proveedor ni es responsable de sus decisiones o de su trabajo.",
+            "Además de los abogados, el Departamento de Justicia puede autorizar a personas especialmente capacitadas que no son abogados, llamadas representantes acreditados, para representar a otros. Deben trabajar o ser voluntarios en una organización reconocida, es decir, una organización sin fines de lucro y exenta de impuestos federales aprobada por el DOJ. Un representante con acreditación completa puede actuar ante USCIS y ante la EOIR (cortes de inmigración y BIA); uno con acreditación parcial solo ante USCIS. La EOIR aclara que los especialistas en inmigración que no son abogados, los consultores de visas y los \"notarios\" no están autorizados para representar a personas en la corte de inmigración.",
+            "Quien no esté de acuerdo con la decisión del juez en general puede apelar ante la Junta de Apelaciones de Inmigración con el Formulario EOIR-26. La EOIR dice que la BIA debe recibir la apelación dentro de 30 días calendario desde la decisión oral del juez o desde el envío por correo de la decisión escrita. Después de la decisión de la BIA, muchas órdenes finales de remoción pueden impugnarse en una corte federal de apelaciones mediante una petición de revisión, que la ley exige presentar a más tardar 30 días después de la orden final.",
+            "Como los plazos son cortos y las reglas son técnicas, las personas en esta situación suelen consultar lo antes posible con un abogado de inmigración o con un representante acreditado por el DOJ."
+          ]
+        },
+        "detailed": {
+          "en": [
+            "Right to counsel: INA § 240(b)(4)(A), 8 U.S.C. § 1229a(b)(4)(A), gives the respondent the privilege of being represented, at no expense to the Government, by counsel of the respondent's choosing who is authorized to practice in the proceedings. EOIR's Policy Manual (Part I, 5.1) states that respondents may represent themselves or be represented by practitioners, and that, as in most civil or administrative proceedings, the government does not provide counsel. The NTA itself must inform the person of the right to counsel and that they will be given time to find counsel and a current list of counsel (INA § 239(a)(1)(E)).",
+            "Pro bono list: EOIR's Public Resources Program maintains the List of Pro Bono Legal Service Providers under 8 C.F.R. § 1003.61 et seq. Qualifying nonprofit organizations and private attorneys commit to at least 50 hours per year of pro bono services before the immigration court where they are listed; the List also includes pro bono referral services. The list is published quarterly. EOIR states that it does not endorse listed providers and does not participate in, and is not responsible for, their representation decisions or performance.",
+            "Accredited representatives: Through its Recognition and Accreditation Program, DOJ recognizes nonprofit, federally tax-exempt organizations located in the United States and accredits qualified non-attorney staff or volunteers of those organizations. Accreditation is tied to the recognized organization. Full accreditation permits representation before USCIS and EOIR (immigration courts and the BIA); partial accreditation permits representation before USCIS only. EOIR publishes rosters that can be used to verify recognized organizations and accredited representatives.",
+            "Appeal to the BIA: EOIR's Policy Manual (Part III, 3.5) states that a Notice of Appeal (Form EOIR-26) must be filed no later than 30 calendar days after the immigration judge renders an oral decision or mails a written decision. An interim final rule published February 6, 2026 amended 8 C.F.R. § 1003.38(b) to set a 10-day deadline for many categories of appeals, but EOIR Policy Memorandum 26-02 (March 13, 2026) states that this part of the rule was vacated by a federal court on March 8, 2026 and is not in effect, so the correct deadline is 30 days. The regulation's text on eCFR still shows 10 days. EOIR's Policy Manual explains that the BIA does not follow the mailbox rule: an appeal is timely only if it is received by the Clerk's Office by the deadline, and this applies equally to detained people. The appeal must also include the filing fee or a fee waiver request (Form EOIR-26A) within the deadline, or it is not considered properly filed (if a fee waiver request is rejected, the Manual allows 15 days to re-file, and the deadline is paused during that time), and the Board cannot extend the deadline, although the Manual recognizes limited exceptions, such as equitable tolling when a party shows diligence and an extraordinary circumstance (Matter of Morales-Morales) and certain unplanned e-filing system outages. EOIR also notes that the BIA cannot review credible fear or reasonable fear decisions.",
+            "Federal court review: Judicial review of a final order of removal is by petition for review in a U.S. court of appeals under INA § 242, 8 U.S.C. § 1252. The petition must be filed not later than 30 days after the date of the final order of removal (§ 1252(b)(1)), in the court of appeals for the judicial circuit in which the immigration judge completed the proceedings (§ 1252(b)(2)). A court may review a final order only if the person has exhausted all administrative remedies available as of right (§ 1252(d)(1)), which is one reason the BIA appeal usually comes first. Under § 1252(b)(3)(B), serving the petition does not stop removal while the court decides, unless the court orders otherwise. Section 1252 also contains limits on review in certain categories of cases, which are beyond this overview.",
+            "A separate route is a motion to reopen: INA § 240(c)(7) generally allows one motion to reopen within 90 days of a final administrative order of removal, subject to listed exceptions. People considering any of these steps often speak with an immigration attorney or a DOJ-accredited representative."
+          ],
+          "es": [
+            "Derecho a representación: la sección 240(b)(4)(A) de la INA, 8 U.S.C. § 1229a(b)(4)(A), permite que la persona sea representada, sin costo para el gobierno, por un abogado de su elección autorizado para actuar en el proceso. El Manual de Políticas de la EOIR (Parte I, 5.1) indica que las personas pueden representarse solas o con un profesional autorizado y que, como en la mayoría de los procesos civiles o administrativos, el gobierno no proporciona abogado. El propio NTA debe informar del derecho a tener abogado y de que la persona recibirá tiempo para conseguirlo y una lista actual de abogados (INA § 239(a)(1)(E)).",
+            "Lista pro bono: el Programa de Recursos Públicos de la EOIR mantiene la Lista de Proveedores de Servicios Legales Pro Bono según 8 C.F.R. § 1003.61 y siguientes. Las organizaciones sin fines de lucro y los abogados privados que califican se comprometen a dar al menos 50 horas al año de servicios gratuitos ante la corte donde aparecen; la Lista también incluye servicios de referido pro bono. La lista se publica cada trimestre. La EOIR aclara que no respalda a los proveedores y que no participa ni es responsable de sus decisiones de representación o de su desempeño.",
+            "Representantes acreditados: mediante su Programa de Reconocimiento y Acreditación, el DOJ reconoce organizaciones sin fines de lucro y exentas de impuestos federales ubicadas en Estados Unidos, y acredita a su personal o voluntarios calificados que no son abogados. La acreditación está ligada a la organización reconocida. La acreditación completa permite representar ante USCIS y la EOIR (cortes de inmigración y BIA); la parcial, solo ante USCIS. La EOIR publica listas oficiales para verificar organizaciones reconocidas y representantes acreditados.",
+            "Apelación ante la BIA: el Manual de Políticas de la EOIR (Parte III, 3.5) indica que el Aviso de Apelación (Formulario EOIR-26) debe presentarse a más tardar 30 días calendario después de que el juez dicte la decisión oral o envíe por correo la decisión escrita. Una regla final provisional publicada el 6 de febrero de 2026 modificó 8 C.F.R. § 1003.38(b) para fijar un plazo de 10 días para muchas categorías de apelaciones, pero el Memorando de Políticas 26-02 de la EOIR (13 de marzo de 2026) indica que esa parte de la regla fue anulada por una corte federal el 8 de marzo de 2026 y no está en vigor, así que el plazo correcto es de 30 días. El texto del reglamento en el eCFR todavía muestra 10 días. El Manual de Políticas explica que la BIA no aplica la regla del buzón (mailbox rule): la apelación es oportuna solo si la Oficina del Secretario la recibe dentro del plazo, y esto también aplica a personas detenidas. La apelación también debe incluir la tarifa o una solicitud de exención (Formulario EOIR-26A) dentro del plazo; si no, no se considera presentada correctamente (si se rechaza la solicitud de exención, el Manual da 15 días para volver a presentarla y el plazo se suspende durante ese tiempo), y la Junta no puede extender el plazo, aunque el Manual reconoce excepciones limitadas, como la suspensión equitativa del plazo (equitable tolling) cuando la parte demuestra diligencia y una circunstancia extraordinaria (Matter of Morales-Morales), y ciertas fallas imprevistas del sistema de presentación electrónica. La EOIR señala además que la BIA no puede revisar decisiones de temor creíble ni de temor razonable.",
+            "Revisión en cortes federales: la revisión judicial de una orden final de remoción se hace mediante una petición de revisión ante una corte federal de apelaciones según la sección 242 de la INA, 8 U.S.C. § 1252. La petición debe presentarse a más tardar 30 días después de la orden final (§ 1252(b)(1)), en la corte de apelaciones del circuito donde el juez de inmigración terminó el proceso (§ 1252(b)(2)). La corte solo puede revisar si la persona agotó los recursos administrativos disponibles por derecho (§ 1252(d)(1)); por eso normalmente se apela primero ante la BIA. Según la § 1252(b)(3)(B), entregar la petición no detiene la remoción mientras la corte decide, salvo que la corte ordene otra cosa. La sección 1252 también limita la revisión en ciertos tipos de casos, lo que va más allá de este resumen.",
+            "Otra vía es la moción para reabrir: la sección 240(c)(7) de la INA en general permite una moción para reabrir dentro de 90 días desde la orden administrativa final de remoción, con algunas excepciones. Las personas que consideran cualquiera de estos pasos suelen consultar con un abogado de inmigración o con un representante acreditado por el DOJ."
+          ]
+        }
+      },
+      "definitions": [
+        {
+          "term": {
+            "en": "Pro bono",
+            "es": "Pro bono"
+          },
+          "definition": {
+            "en": "Legal help given for free, without expecting payment.",
+            "es": "Ayuda legal gratuita, dada sin esperar pago."
+          }
+        },
+        {
+          "term": {
+            "en": "Accredited representative",
+            "es": "Representante acreditado"
+          },
+          "definition": {
+            "en": "A non-lawyer authorized by the Department of Justice to represent people in immigration matters while working for a DOJ-recognized nonprofit organization.",
+            "es": "Una persona que no es abogada, autorizada por el Departamento de Justicia para representar a otros en asuntos de inmigración mientras trabaja para una organización sin fines de lucro reconocida por el DOJ."
+          }
+        },
+        {
+          "term": {
+            "en": "Appeal",
+            "es": "Apelación"
+          },
+          "definition": {
+            "en": "A request for a higher body, such as the BIA, to review a decision.",
+            "es": "Una solicitud para que un órgano superior, como la BIA, revise una decisión."
+          }
+        },
+        {
+          "term": {
+            "en": "Petition for review",
+            "es": "Petición de revisión"
+          },
+          "definition": {
+            "en": "The filing used to ask a federal court of appeals to review a final order of removal.",
+            "es": "El escrito que se usa para pedir a una corte federal de apelaciones que revise una orden final de remoción."
+          }
+        }
+      ],
+      "example": {
+        "en": "Illustrative example (invented): After her master calendar hearing, Rosa receives the court's list of pro bono providers. She calls several organizations and finds one where an accredited representative can help. She confirms on EOIR's roster that the representative is fully accredited, which means he can appear in immigration court, not only before USCIS.",
+        "es": "Ejemplo ilustrativo (inventado): Después de su audiencia de calendario general, Rosa recibe la lista de proveedores pro bono de la corte. Llama a varias organizaciones y encuentra una donde un representante acreditado puede ayudarla. Ella confirma en la lista oficial de la EOIR que el representante tiene acreditación completa, lo que significa que puede actuar en la corte de inmigración y no solo ante USCIS."
+      },
+      "why_it_matters": {
+        "en": "Because the government generally does not provide a lawyer and appeal deadlines are short, knowing where free help and legitimate representatives can be found, and how appeals work, can make a real difference in following a case.",
+        "es": "Como el gobierno en general no da abogado y los plazos de apelación son cortos, saber dónde encontrar ayuda gratuita y representantes legítimos, y cómo funcionan las apelaciones, puede marcar una diferencia real al seguir un caso."
+      },
+      "time_sensitive": true,
+      "time_sensitive_note": {
+        "en": "As of November 12, 2026, EOIR's Policy Manual and its Learn About Immigration Court page (updated May 18, 2026) state a 30-calendar-day deadline for the BIA to receive Form EOIR-26. An interim final rule published February 6, 2026 would have changed the deadline from 30 days to 10 days for many categories of appeals, but EOIR Policy Memorandum 26-02 (March 13, 2026) states that this part of the rule was vacated by a federal court on March 8, 2026 (Amica Center for Immigrant Rights v. EOIR) and is not in effect, and it calls 30 days the correct deadline. The memo also says EOIR received unconfirmed reports that some immigration judges and its online case information system (ACIS) were showing a 10-day deadline. The regulation's text on eCFR still shows 10 days for most appeals. This could change again, so check EOIR's current pages. Filing fees and form editions change, so they are not listed here; check EOIR's current forms page. EOIR's pro bono list (page updated September 24, 2026) is published quarterly and changes over time.",
+        "es": "Al 12 de noviembre de 2026, el Manual de Políticas de la EOIR y su página Learn About Immigration Court (actualizada el 18 de mayo de 2026) indican un plazo de 30 días calendario para que la BIA reciba el Formulario EOIR-26. Una regla final provisional publicada el 6 de febrero de 2026 habría cambiado el plazo de 30 a 10 días para muchas categorías de apelaciones, pero el Memorando de Políticas 26-02 de la EOIR (13 de marzo de 2026) indica que esa parte de la regla fue anulada por una corte federal el 8 de marzo de 2026 (Amica Center for Immigrant Rights v. EOIR) y no está en vigor, y señala que el plazo correcto es de 30 días. El memorando también dice que la EOIR recibió reportes no confirmados de que algunos jueces de inmigración y su sistema de información de casos en línea (ACIS) mostraban un plazo de 10 días. El texto del reglamento en el eCFR todavía muestra 10 días para la mayoría de las apelaciones. Esto podría cambiar de nuevo; consulte las páginas actuales de la EOIR. Las tarifas y ediciones de formularios cambian, por eso no se incluyen aquí; consulte la página actual de formularios de la EOIR. La lista pro bono de la EOIR (página actualizada el 24 de septiembre de 2026) se publica cada trimestre y cambia con el tiempo."
+      },
+      "sources": [
+        {
+          "title": "8 U.S. Code § 1229a - Removal proceedings (INA § 240)",
+          "publisher": "Legal Information Institute, Cornell Law School",
+          "url": "https://www.law.cornell.edu/uscode/text/8/1229a",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "Counsel at no expense to the Government; one motion to reopen within 90 days"
+        },
+        {
+          "title": "Policy Manual, Part I, 5.1 - Representation and Appearances Generally",
+          "publisher": "Executive Office for Immigration Review (EOIR), U.S. Department of Justice",
+          "url": "https://www.justice.gov/eoir/policy-manual-eoir/part-I/chapter-5-1",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "Self-representation; government does not provide counsel; court provides pro bono list; notarios and visa consultants not authorized to represent"
+        },
+        {
+          "title": "List of Pro Bono Legal Service Providers",
+          "publisher": "Executive Office for Immigration Review (EOIR), U.S. Department of Justice",
+          "url": "https://www.justice.gov/eoir/list-pro-bono-legal-service-providers",
+          "published": "2026-09-24",
+          "accessed": "2026-11-12",
+          "supports": "Who is on the list, 50-hour commitment, quarterly publication, 8 C.F.R. § 1003.61, no endorsement"
+        },
+        {
+          "title": "Recognition and Accreditation Program Frequently Asked Questions",
+          "publisher": "Executive Office for Immigration Review (EOIR), U.S. Department of Justice",
+          "url": "https://www.justice.gov/eoir/recognition-and-accreditation-program-frequently-asked-questions",
+          "published": "2026-02-23",
+          "accessed": "2026-11-12",
+          "supports": "Definitions of recognized organization and accredited representative; full vs. partial accreditation; nonprofit requirement"
+        },
+        {
+          "title": "Policy Manual, Part III, 3.5 - Appeal Deadlines",
+          "publisher": "Executive Office for Immigration Review (EOIR), U.S. Department of Justice",
+          "url": "https://www.justice.gov/eoir/policy-manual-eoir/part-III/bia/chapter-3-5",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "30-calendar-day deadline for Form EOIR-26, no mailbox rule, applies to detained people, Board cannot extend the deadline; limited exceptions for unplanned ECAS outages, a 15-day cure period after a rejected fee waiver, and equitable tolling (Matter of Morales-Morales)"
+        },
+        {
+          "title": "Learn About Immigration Court",
+          "publisher": "Executive Office for Immigration Review (EOIR), U.S. Department of Justice",
+          "url": "https://www.justice.gov/eoir/learn-about-immigration-court",
+          "published": "2026-05-18",
+          "accessed": "2026-11-12",
+          "supports": "Appeal on Form EOIR-26 within 30 calendar days with fee or Form EOIR-26A; BIA cannot review credible or reasonable fear decisions"
+        },
+        {
+          "title": "Board of Immigration Appeals",
+          "publisher": "Executive Office for Immigration Review (EOIR), U.S. Department of Justice",
+          "url": "https://www.justice.gov/eoir/board-of-immigration-appeals",
+          "published": "2026-10-05",
+          "accessed": "2026-11-12",
+          "supports": "Most BIA decisions can be reviewed by federal courts"
+        },
+        {
+          "title": "8 U.S. Code § 1252 - Judicial review of orders of removal (INA § 242)",
+          "publisher": "Legal Information Institute, Cornell Law School",
+          "url": "https://www.law.cornell.edu/uscode/text/8/1252",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "Petition for review, 30-day deadline, venue, exhaustion requirement, no automatic stay of removal"
+        },
+        {
+          "title": "8 U.S. Code § 1229 - Initiation of removal proceedings (INA § 239)",
+          "publisher": "Legal Information Institute, Cornell Law School",
+          "url": "https://www.law.cornell.edu/uscode/text/8/1229",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "NTA must state the right to counsel and that the person will be given time to secure counsel and a current list of counsel"
+        },
+        {
+          "title": "Policy Memorandum 26-02 - Deadline for Appealing an Immigration Judge Decision to the Board of Immigration Appeals",
+          "publisher": "Executive Office for Immigration Review (EOIR), U.S. Department of Justice",
+          "url": "https://www.justice.gov/eoir/media/1431061/dl",
+          "published": "2026-03-13",
+          "accessed": "2026-11-12",
+          "supports": "The February 6, 2026 rule's change of the BIA appeal deadline from 30 to 10 days was vacated on March 8, 2026 (Amica Center for Immigrant Rights v. EOIR) and is not in effect; 30 days is the correct deadline; unconfirmed reports of a 10-day deadline from some judges and ACIS"
+        },
+        {
+          "title": "Appellate Procedures for the Board of Immigration Appeals (interim final rule)",
+          "publisher": "Federal Register",
+          "url": "https://www.federalregister.gov/documents/2026/02/06/2026-02326/appellate-procedures-for-the-board-of-immigration-appeals",
+          "published": "2026-02-06",
+          "accessed": "2026-11-12",
+          "supports": "Interim final rule published February 6, 2026 that changed the BIA appeal deadline from 30 to 10 days for many appeals"
+        },
+        {
+          "title": "8 CFR § 1003.38 - Appeals",
+          "publisher": "Electronic Code of Federal Regulations (eCFR), National Archives",
+          "url": "https://www.ecfr.gov/current/title-8/section-1003.38",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "Printed regulation text showing a 10-calendar-day deadline for most appeals; appeal not properly filed without fee or Form EOIR-26A within the deadline"
+        }
+      ],
+      "last_verified": "2026-11-12",
+      "reading_minutes": 5
+    }
+  ]
+}

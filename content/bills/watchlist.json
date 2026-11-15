@@ -1,0 +1,485 @@
+[
+  {
+    "congress": 119, "type": "s", "number": "5",
+    "topics": ["enforcement", "removal", "legislation"],
+    "explain": {
+      "what": {
+        "en": "This law requires the Department of Homeland Security (DHS) to hold in detention certain immigrants without legal status who are charged with or arrested for certain crimes. It also lets states sue the federal government over some immigration enforcement decisions.",
+        "es": "Esta ley obliga al Departamento de Seguridad Nacional (DHS) a mantener detenidos a ciertos inmigrantes sin estatus legal que sean acusados o arrestados por ciertos delitos. También permite que los estados demanden al gobierno federal por algunas decisiones sobre la aplicación de las leyes de inmigración."
+      },
+      "why": {
+        "en": "The sponsor, Sen. Katie Britt, said in a January 29, 2025 press release that the law was meant \"to protect American families and honor the life and legacy of Laken Riley.\"",
+        "es": "La patrocinadora, la senadora Katie Britt, dijo en un comunicado de prensa del 29 de enero de 2025 que la ley buscaba proteger a las familias estadounidenses y honrar la vida y el legado de Laken Riley."
+      },
+      "who": {
+        "en": "It affects people who are in the U.S. without legal status, or who arrived without the required entry documents, and who are charged with, arrested for, convicted of, or admit to certain crimes. It also affects state governments, which gained a new way to sue.",
+        "es": "Afecta a personas que están en EE. UU. sin estatus legal, o que llegaron sin los documentos de entrada requeridos, y que son acusadas, arrestadas, condenadas o admiten haber cometido ciertos delitos. También afecta a los gobiernos estatales, que obtuvieron una nueva forma de presentar demandas."
+      },
+      "change": {
+        "en": "It became law. DHS must detain these individuals if the case involves burglary, theft, larceny, shoplifting, assault of a law enforcement officer, or a crime that causes death or serious bodily injury. States can ask a court to order the federal government to act if a decision, such as releasing someone from custody or how parole is used, caused the state or its residents harm, including financial harm over $100.",
+        "es": "Se convirtió en ley. El DHS debe detener a estas personas si el caso involucra robo con allanamiento, hurto, robo en tiendas, agresión a un agente del orden o un delito que cause la muerte o lesiones graves. Los estados pueden pedir a un tribunal que ordene al gobierno federal actuar si una decisión, como liberar a alguien de la custodia o la forma de usar el permiso de permanencia temporal (parole), les causó daño a ellos o a sus residentes, incluido un daño económico de más de 100 dólares."
+      }
+    },
+    "impacts": {
+      "en": [
+        "Immigrants without legal status charged with or arrested for the listed crimes must be detained by DHS.",
+        "Detention is required even if the person has only been charged or arrested, not convicted.",
+        "States may sue over decisions on release from custody, parole, inspections at entry, visa sanctions, and detention after a removal order."
+      ],
+      "es": [
+        "Los inmigrantes sin estatus legal acusados o arrestados por los delitos indicados deben ser detenidos por el DHS.",
+        "La detención es obligatoria aunque la persona solo haya sido acusada o arrestada, sin condena.",
+        "Los estados pueden demandar por decisiones sobre liberación de la custodia, parole, inspecciones al entrar al país, sanciones de visas y detención después de una orden de deportación."
+      ]
+    },
+    "explained_from": "CRS summary (Public Law version, action date 2025-01-29) in the GovInfo BILLSTATUS XML, read 2026-11-12",
+    "sources": [
+      {"title": "S.5 - Laken Riley Act", "publisher": "Congress.gov", "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5", "accessed": "2026-11-12"},
+      {"title": "Bill status XML, S.5 (119th Congress)", "publisher": "GovInfo (U.S. Government Publishing Office)", "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5.xml", "accessed": "2026-11-12"},
+      {"title": "President Trump Signs U.S. Senator Katie Britt's Laken Riley Act into Law (press release, 2025-01-29)", "publisher": "Office of Sen. Katie Britt", "url": "https://www.britt.senate.gov/?p=9494", "accessed": "2026-11-12"}
+    ]
+  },
+  {
+    "congress": 119, "type": "s", "number": "2",
+    "topics": ["enforcement", "border", "legislation"],
+    "explain": {
+      "what": {
+        "en": "This law provides $70 billion to the Department of Homeland Security (DHS), U.S. Customs and Border Protection (CBP), and U.S. Immigration and Customs Enforcement (ICE) through fiscal year 2029. The money is for immigration enforcement, border security, and related work. It was passed as a budget reconciliation bill, a fast-track process that cannot be blocked by a Senate filibuster.",
+        "es": "Esta ley otorga 70 mil millones de dólares al Departamento de Seguridad Nacional (DHS), a la Oficina de Aduanas y Protección Fronteriza (CBP) y al Servicio de Inmigración y Control de Aduanas (ICE) hasta el año fiscal 2029. El dinero es para la aplicación de las leyes de inmigración, la seguridad fronteriza y tareas relacionadas. Se aprobó como proyecto de reconciliación presupuestaria, un proceso rápido que no se puede bloquear con una maniobra dilatoria (filibuster) en el Senado."
+      },
+      "why": {
+        "en": "In a June 5, 2026 statement, the sponsor, Sen. Lindsey Graham, said the Senate was \"approving $69.5 billion to fund Border Patrol and ICE through President Trump's entire second term.\"",
+        "es": "En una declaración del 5 de junio de 2026, el patrocinador, el senador Lindsey Graham, dijo que el Senado aprobaba 69,500 millones de dólares para financiar a la Patrulla Fronteriza y a ICE durante todo el segundo mandato del presidente Trump."
+      },
+      "who": {
+        "en": "It mainly affects DHS, CBP, ICE, and their staff, as well as state and local agencies that help with immigration enforcement. It also affects immigrants, because it funds ICE arrests, transportation, and 287(g) agreements, which let local police carry out some immigration enforcement tasks.",
+        "es": "Afecta principalmente al DHS, CBP, ICE y su personal, así como a las agencias estatales y locales que colaboran en la aplicación de las leyes de inmigración. También afecta a los inmigrantes, porque financia arrestos de ICE, traslados y los acuerdos 287(g), que permiten a la policía local realizar algunas tareas de control migratorio."
+      },
+      "change": {
+        "en": "It became law. It funds hiring and equipment for Border Patrol agents and ICE personnel, border surveillance and inspection technology, biometric entry and exit systems, and anti-drug-trafficking efforts at the borders. Some funds go to Homeland Security Investigations for child exploitation investigations. It bars spending on border surveillance towers that CBP has not tested and accepted as autonomous.",
+        "es": "Se convirtió en ley. Financia la contratación y el equipo de agentes de la Patrulla Fronteriza y personal de ICE, tecnología de vigilancia e inspección en la frontera, sistemas biométricos de entrada y salida, y esfuerzos contra el narcotráfico en las fronteras. Parte de los fondos va a Investigaciones de Seguridad Nacional (HSI) para investigar la explotación infantil. Prohíbe gastar en torres de vigilancia fronteriza que CBP no haya probado y aceptado como autónomas."
+      }
+    },
+    "impacts": {
+      "en": [
+        "ICE receives funding for immigration enforcement, including arrests, transportation, and 287(g) agreements with local police.",
+        "CBP receives funding to hire and equip more agents and buy border technology.",
+        "State and local agencies can receive support to take part in immigration enforcement."
+      ],
+      "es": [
+        "ICE recibe fondos para el control migratorio, incluidos arrestos, traslados y acuerdos 287(g) con la policía local.",
+        "CBP recibe fondos para contratar y equipar más agentes y comprar tecnología fronteriza.",
+        "Las agencias estatales y locales pueden recibir apoyo para participar en el control migratorio."
+      ]
+    },
+    "explained_from": "CRS summary (Public Law version, action date 2026-06-10) in the GovInfo BILLSTATUS XML, read 2026-11-12",
+    "sources": [
+      {"title": "S.2 - Secure America Act", "publisher": "Congress.gov", "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2", "accessed": "2026-11-12"},
+      {"title": "Bill status XML, S.2 (119th Congress)", "publisher": "GovInfo (U.S. Government Publishing Office)", "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2.xml", "accessed": "2026-11-12"},
+      {"title": "Chairman Graham Statement on Senate Passage of the Secure America Act (2026-06-05)", "publisher": "U.S. Senate Committee on the Budget", "url": "https://www.budget.senate.gov/chairman/newsroom/press/chairman-graham-statement-on-senate-passage-of-the-secure-america-act", "accessed": "2026-11-12"}
+    ]
+  },
+  {
+    "congress": 119, "type": "hr", "number": "30",
+    "topics": ["removal", "enforcement"],
+    "explain": {
+      "what": {
+        "en": "This bill would add new criminal grounds for keeping immigrants out of the U.S. (inadmissibility) and for deporting them. It focuses on sex offenses, domestic violence, stalking, and crimes against children.",
+        "es": "Este proyecto de ley añadiría nuevas causas penales para negar la entrada a inmigrantes a EE. UU. (inadmisibilidad) y para deportarlos. Se centra en delitos sexuales, violencia doméstica, acoso y delitos contra menores."
+      },
+      "why": {
+        "en": "The sponsor, Rep. Nancy Mace, said in a January 16, 2025 press release: \"Women should be able to walk down the street without fear.\"",
+        "es": "La patrocinadora, la representante Nancy Mace, dijo en un comunicado del 16 de enero de 2025 que las mujeres deberían poder caminar por la calle sin miedo."
+      },
+      "who": {
+        "en": "It would affect non-citizens who are convicted of, or admit to, acts such as stalking, child abuse or neglect, sex offenses, violating certain protection orders, or domestic violence.",
+        "es": "Afectaría a personas no ciudadanas condenadas por actos como acoso, abuso o abandono de menores, delitos sexuales, violación de ciertas órdenes de protección o violencia doméstica, o que admitan haberlos cometido."
+      },
+      "change": {
+        "en": "A non-citizen who admits to or is convicted of these acts would be inadmissible. Any sex offense, or conspiracy to commit one, would become a ground for deportation. The domestic violence grounds would expand to include physical or sexual abuse or a pattern of coercive behavior within certain close relationships.",
+        "es": "Una persona no ciudadana que admita o sea condenada por estos actos sería inadmisible. Cualquier delito sexual, o la conspiración para cometerlo, se convertiría en causa de deportación. Las causas por violencia doméstica se ampliarían para incluir el abuso físico o sexual o un patrón de conducta coercitiva dentro de ciertas relaciones cercanas."
+      }
+    },
+    "impacts": {
+      "en": [
+        "Non-citizens who admit to certain acts could be found inadmissible even without a conviction.",
+        "More sex offense convictions would make a non-citizen deportable.",
+        "Coercive behavior in close relationships would be added to domestic violence grounds."
+      ],
+      "es": [
+        "Las personas no ciudadanas que admitan ciertos actos podrían ser declaradas inadmisibles aun sin condena.",
+        "Más condenas por delitos sexuales harían deportable a una persona no ciudadana.",
+        "La conducta coercitiva en relaciones cercanas se añadiría a las causas por violencia doméstica."
+      ]
+    },
+    "explained_from": "CRS summary (Introduced in House version, action date 2025-01-03) in the GovInfo BILLSTATUS XML, read 2026-11-12",
+    "sources": [
+      {"title": "H.R.30 - Preventing Violence Against Women by Illegal Aliens Act", "publisher": "Congress.gov", "url": "https://www.congress.gov/bill/119th-congress/house-bill/30", "accessed": "2026-11-12"},
+      {"title": "Bill status XML, H.R.30 (119th Congress)", "publisher": "GovInfo (U.S. Government Publishing Office)", "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr30.xml", "accessed": "2026-11-12"},
+      {"title": "The Preventing Violence Against Women by Illegal Aliens Act Passes the House (2025-01-16)", "publisher": "Office of Rep. Nancy Mace", "url": "https://mace.house.gov/media/press-releases/preventing-violence-against-women-illegal-aliens-act-passes-house", "accessed": "2026-11-12"}
+    ]
+  },
+  {
+    "congress": 119, "type": "hr", "number": "1689",
+    "topics": ["removal", "work", "rights"],
+    "explain": {
+      "what": {
+        "en": "This bill would require the Department of Homeland Security (DHS) to designate Haiti for Temporary Protected Status (TPS). TPS lets eligible people from a designated country stay and work in the U.S. for a limited time. The official summary describes the bill as first introduced; the version the House voted on may differ.",
+        "es": "Este proyecto de ley obligaría al Departamento de Seguridad Nacional (DHS) a designar a Haití para el Estatus de Protección Temporal (TPS). El TPS permite que las personas elegibles de un país designado permanezcan y trabajen en EE. UU. por un tiempo limitado. El resumen oficial describe el proyecto tal como se presentó; la versión que votó la Cámara puede ser diferente."
+      },
+      "why": {
+        "en": "The sponsor, Rep. Laura Gillen, said in a March 3, 2025 press release that Haitian TPS holders \"now face being sent back to certain, life-threatening danger.\"",
+        "es": "La patrocinadora, la representante Laura Gillen, dijo en un comunicado del 3 de marzo de 2025 que los haitianos con TPS enfrentan ahora el riesgo de ser devueltos a un peligro mortal."
+      },
+      "who": {
+        "en": "It would affect eligible nationals of Haiti living in the United States.",
+        "es": "Afectaría a los ciudadanos de Haití elegibles que viven en Estados Unidos."
+      },
+      "change": {
+        "en": "As introduced, DHS would have to designate Haiti for TPS for 18 months beginning August 3, 2025. People with TPS may get permission to work, may not be detained because of their immigration status, and cannot be deported while they keep TPS. No official summary of the House-passed version was available.",
+        "es": "Según el texto presentado, el DHS tendría que designar a Haití para TPS por 18 meses a partir del 3 de agosto de 2025. Las personas con TPS pueden obtener permiso de trabajo, no pueden ser detenidas por su estatus migratorio y no pueden ser deportadas mientras mantengan el TPS. No había un resumen oficial de la versión aprobada por la Cámara."
+      }
+    },
+    "impacts": {
+      "en": [
+        "Eligible Haitian nationals could hold TPS for the period set by the bill.",
+        "TPS holders may receive work authorization.",
+        "TPS holders could not be detained for their status or deported while they keep TPS."
+      ],
+      "es": [
+        "Los haitianos elegibles podrían tener TPS durante el periodo que fija el proyecto.",
+        "Las personas con TPS pueden recibir permiso de trabajo.",
+        "Las personas con TPS no podrían ser detenidas por su estatus ni deportadas mientras lo mantengan."
+      ]
+    },
+    "explained_from": "CRS summary (Introduced in House version, action date 2025-02-27) in the GovInfo BILLSTATUS XML, read 2026-11-12; no CRS summary of the House-passed text was available",
+    "sources": [
+      {"title": "H.R.1689 - To require the Secretary of Homeland Security to designate Haiti for temporary protected status", "publisher": "Congress.gov", "url": "https://www.congress.gov/bill/119th-congress/house-bill/1689", "accessed": "2026-11-12"},
+      {"title": "Bill status XML, H.R.1689 (119th Congress)", "publisher": "GovInfo (U.S. Government Publishing Office)", "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1689.xml", "accessed": "2026-11-12"},
+      {"title": "Gillen Introduces Bipartisan Legislation to Extend Temporary Protected Status for Haitians (2025-03-03)", "publisher": "Office of Rep. Laura Gillen", "url": "https://gillen.house.gov/media/press-releases/gillen-introduces-bipartisan-legislation-extend-temporary-protected-status", "accessed": "2026-11-12"}
+    ]
+  },
+  {
+    "congress": 119, "type": "hr", "number": "993",
+    "topics": ["border"],
+    "explain": {
+      "what": {
+        "en": "This bill would require U.S. Customs and Border Protection (CBP) and the Department of Homeland Security's science office to make a plan to find and use new technology for border security. Examples include artificial intelligence, sensors, radar, and imaging systems.",
+        "es": "Este proyecto de ley exigiría que la Oficina de Aduanas y Protección Fronteriza (CBP) y la oficina de ciencia del Departamento de Seguridad Nacional preparen un plan para encontrar y usar nueva tecnología de seguridad fronteriza. Algunos ejemplos son la inteligencia artificial, los sensores, el radar y los sistemas de imágenes."
+      },
+      "why": {
+        "en": "The sponsor, Rep. J. Luis Correa, said in a March 10, 2025 press release that \"Congress will better-understand how our officers can use new technology to stop the fentanyl trade.\"",
+        "es": "El patrocinador, el representante J. Luis Correa, dijo en un comunicado del 10 de marzo de 2025 que el Congreso entenderá mejor cómo los agentes pueden usar nueva tecnología para frenar el tráfico de fentanilo."
+      },
+      "who": {
+        "en": "It would mainly affect CBP and DHS. The plan must also describe the expected privacy and security impact of the technology on border communities.",
+        "es": "Afectaría principalmente a CBP y al DHS. El plan también debe describir el impacto esperado de la tecnología en la privacidad y la seguridad de las comunidades fronterizas."
+      },
+      "change": {
+        "en": "CBP could create Innovation Teams to research and adapt commercial technology. CBP would have to give Congress the plan within 180 days, including goals, timelines, and ways to measure results, and report every year on the teams' work.",
+        "es": "CBP podría crear Equipos de Innovación para investigar y adaptar tecnología comercial. CBP tendría que entregar el plan al Congreso en un plazo de 180 días, con metas, plazos y formas de medir resultados, e informar cada año sobre el trabajo de los equipos."
+      }
+    },
+    "impacts": {
+      "en": [
+        "CBP would plan how to adopt new border technology and replace older systems.",
+        "Border communities would be addressed in the plan's privacy and security review.",
+        "Congress would receive the plan and yearly reports."
+      ],
+      "es": [
+        "CBP planificaría cómo adoptar nueva tecnología fronteriza y reemplazar sistemas antiguos.",
+        "El plan incluiría una revisión de privacidad y seguridad para las comunidades fronterizas.",
+        "El Congreso recibiría el plan e informes anuales."
+      ]
+    },
+    "explained_from": "CRS summary (Introduced in House version, action date 2025-02-05) in the GovInfo BILLSTATUS XML, read 2026-11-12",
+    "sources": [
+      {"title": "H.R.993 - Emerging Innovative Border Technologies Act", "publisher": "Congress.gov", "url": "https://www.congress.gov/bill/119th-congress/house-bill/993", "accessed": "2026-11-12"},
+      {"title": "Bill status XML, H.R.993 (119th Congress)", "publisher": "GovInfo (U.S. Government Publishing Office)", "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr993.xml", "accessed": "2026-11-12"},
+      {"title": "House Passes Correa, Luttrell Bipartisan Bill to Integrate Technology and Border Security (2025-03-10)", "publisher": "Office of Rep. J. Luis Correa", "url": "https://correa.house.gov/news/press-releases/03/11/2025/house-passes-correa-luttrell-bipartisan-bill-to-integrate-technology-and-border-security", "accessed": "2026-11-12"}
+    ]
+  },
+  {
+    "congress": 119, "type": "hr", "number": "3486",
+    "topics": ["border", "enforcement", "removal"],
+    "explain": {
+      "what": {
+        "en": "This bill would create or increase criminal penalties for people who enter the U.S. unlawfully and then commit a felony, or who re-enter after being denied entry or deported.",
+        "es": "Este proyecto de ley crearía o aumentaría las penas criminales para quienes entren a EE. UU. ilegalmente y luego cometan un delito grave, o para quienes vuelvan a entrar después de que se les negó la entrada o fueron deportados."
+      },
+      "why": {
+        "en": "The sponsor, Rep. Stephanie Bice, said in a September 11, 2025 press release: \"We must deter future illegal immigration.\"",
+        "es": "La patrocinadora, la representante Stephanie Bice, dijo en un comunicado del 11 de septiembre de 2025 que es necesario disuadir la inmigración ilegal en el futuro."
+      },
+      "who": {
+        "en": "It would affect non-citizens who enter or try to enter the U.S. unlawfully, especially those with prior removals, prior denials of entry, or felony convictions.",
+        "es": "Afectaría a personas no ciudadanas que entran o intentan entrar ilegalmente a EE. UU., sobre todo a quienes tienen deportaciones previas, entradas negadas antes o condenas por delitos graves."
+      },
+      "change": {
+        "en": "A person who entered unlawfully and is later convicted of a felony would face at least 5 years in prison and up to life. The maximum for repeated unlawful entry would rise from 2 to 5 years, and for re-entry after removal from 2 to 10 years. Re-entry after a felony conviction, or after two or more illegal re-entry convictions, would carry at least 10 years and up to life.",
+        "es": "Una persona que entró ilegalmente y luego es condenada por un delito grave enfrentaría al menos 5 años de prisión y hasta cadena perpetua. La pena máxima por entrada ilegal repetida subiría de 2 a 5 años, y por reingreso después de una deportación, de 2 a 10 años. Reingresar después de una condena por delito grave, o de dos o más condenas por reingreso ilegal, tendría una pena mínima de 10 años y hasta cadena perpetua."
+      }
+    },
+    "impacts": {
+      "en": [
+        "New mandatory minimum prison terms for certain unlawful entry and re-entry cases.",
+        "Higher maximum prison terms for repeated unlawful entry and re-entry after removal.",
+        "People removed three or more times who re-enter could face up to 10 years."
+      ],
+      "es": [
+        "Nuevas penas mínimas obligatorias de prisión para ciertos casos de entrada y reingreso ilegal.",
+        "Penas máximas más altas por entrada ilegal repetida y reingreso después de una deportación.",
+        "Quienes fueron deportados tres o más veces y reingresan podrían enfrentar hasta 10 años."
+      ]
+    },
+    "explained_from": "CRS summary (Introduced in House version, action date 2025-05-19) in the GovInfo BILLSTATUS XML, read 2026-11-12",
+    "sources": [
+      {"title": "H.R.3486 - Stop Illegal Entry Act of 2025", "publisher": "Congress.gov", "url": "https://www.congress.gov/bill/119th-congress/house-bill/3486", "accessed": "2026-11-12"},
+      {"title": "Bill status XML, H.R.3486 (119th Congress)", "publisher": "GovInfo (U.S. Government Publishing Office)", "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3486.xml", "accessed": "2026-11-12"},
+      {"title": "Release: House Passes Stop Illegal Entry Act (2025-09-11)", "publisher": "Office of Rep. Stephanie Bice", "url": "https://bice.house.gov/media/press-releases/release-house-passes-stop-illegal-entry-act", "accessed": "2026-11-12"}
+    ]
+  },
+  {
+    "congress": 119, "type": "hr", "number": "7640",
+    "topics": ["enforcement"],
+    "explain": {
+      "what": {
+        "en": "This bill deals with how state and local governments cooperate with federal immigration enforcement. It would ban limits on that cooperation, change the rules for immigration detainers (requests to hold a person for ICE), and cut certain funding for jurisdictions that do not comply.",
+        "es": "Este proyecto de ley trata sobre cómo los gobiernos estatales y locales cooperan con la aplicación federal de las leyes de inmigración. Prohibiría limitar esa cooperación, cambiaría las reglas de las órdenes de retención (solicitudes para mantener detenida a una persona para ICE) y recortaría ciertos fondos a las jurisdicciones que no cumplan."
+      },
+      "why": {
+        "en": "The sponsor, Rep. Tom McClintock, said in a March 5, 2026 press release that \"all of the local sheriffs in my district want desperately to cooperate with ICE.\"",
+        "es": "El patrocinador, el representante Tom McClintock, dijo en un comunicado del 5 de marzo de 2026 que todos los alguaciles locales de su distrito desean cooperar con ICE."
+      },
+      "who": {
+        "en": "It would affect state and local governments and their employees, people arrested for any criminal or traffic offense whom DHS believes are deportable or inadmissible, and victims of certain crimes.",
+        "es": "Afectaría a los gobiernos estatales y locales y a sus empleados, a las personas arrestadas por cualquier delito o infracción de tránsito que el DHS crea deportables o inadmisibles, y a víctimas de ciertos delitos."
+      },
+      "change": {
+        "en": "Government workers would have to be allowed to cooperate with immigration enforcement and ask about immigration status. DHS would have to issue a detainer for anyone arrested for a criminal or motor vehicle offense if it has probable cause the person is deportable or inadmissible. Non-complying jurisdictions would lose certain law enforcement or immigration funding, and crime victims could sue a state or local government that released someone despite a detainer.",
+        "es": "Se tendría que permitir que los empleados públicos cooperen con el control migratorio y pregunten por el estatus migratorio. El DHS tendría que emitir una orden de retención para cualquier persona arrestada por un delito o infracción de tránsito si tiene causa probable de que es deportable o inadmisible. Las jurisdicciones que no cumplan perderían ciertos fondos policiales o de inmigración, y las víctimas de delitos podrían demandar a un gobierno estatal o local que liberó a alguien a pesar de una orden de retención."
+      }
+    },
+    "impacts": {
+      "en": [
+        "Local policies that limit cooperation with ICE would not be allowed.",
+        "More people arrested for criminal or traffic offenses could be subject to ICE detainers.",
+        "Non-complying jurisdictions could lose some federal funding, which would go to complying ones.",
+        "Officials who comply would receive federal immunity."
+      ],
+      "es": [
+        "No se permitirían políticas locales que limiten la cooperación con ICE.",
+        "Más personas arrestadas por delitos o infracciones de tránsito podrían recibir órdenes de retención de ICE.",
+        "Las jurisdicciones que no cumplan podrían perder fondos federales, que pasarían a las que sí cumplen.",
+        "Los funcionarios que cumplan recibirían inmunidad federal."
+      ]
+    },
+    "explained_from": "CRS summary (Reported to House version, action date 2026-03-12) in the GovInfo BILLSTATUS XML, read 2026-11-12",
+    "sources": [
+      {"title": "H.R.7640 - Shut Down Sanctuary Policies Act of 2026", "publisher": "Congress.gov", "url": "https://www.congress.gov/bill/119th-congress/house-bill/7640", "accessed": "2026-11-12"},
+      {"title": "Bill status XML, H.R.7640 (119th Congress)", "publisher": "GovInfo (U.S. Government Publishing Office)", "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7640.xml", "accessed": "2026-11-12"},
+      {"title": "House Judiciary Committee Passes Landmark McClintock Immigration Legislation, Shut Down Sanctuary Policies Act (2026-03-05)", "publisher": "Office of Rep. Tom McClintock", "url": "https://mcclintock.house.gov/newsroom/press-releases/house-judiciary-committee-passes-landmark-mcclintock-immigration", "accessed": "2026-11-12"}
+    ]
+  },
+  {
+    "congress": 119, "type": "hr", "number": "1589",
+    "topics": ["daca", "green-cards", "citizenship"],
+    "explain": {
+      "what": {
+        "en": "This bill would create a path to permanent residence (a green card) for certain immigrants who came to the U.S. as children, and for certain people with Temporary Protected Status (TPS) or Deferred Enforced Departure (DED).",
+        "es": "Este proyecto de ley crearía un camino a la residencia permanente (green card) para ciertos inmigrantes que llegaron a EE. UU. siendo menores de edad, y para ciertas personas con Estatus de Protección Temporal (TPS) o Salida Forzada Diferida (DED)."
+      },
+      "why": {
+        "en": "In a September 15, 2025 letter released by the sponsor, Rep. Sylvia Garcia, and Rep. Delia Ramirez, they wrote that \"only Congress can enshrine protections into law.\"",
+        "es": "En una carta publicada el 15 de septiembre de 2025 por la patrocinadora, la representante Sylvia Garcia, y la representante Delia Ramirez, escribieron que solo el Congreso puede establecer estas protecciones en la ley."
+      },
+      "who": {
+        "en": "It would affect people who entered the U.S. as minors and are deportable or inadmissible, have TPS or DED, or are children of certain visa holders. It would also affect certain people who had or were eligible for TPS or DED on specific dates.",
+        "es": "Afectaría a personas que entraron a EE. UU. siendo menores y que son deportables o inadmisibles, tienen TPS o DED, o son hijos de ciertos titulares de visas. También afectaría a ciertas personas que tenían TPS o DED, o eran elegibles, en fechas específicas."
+      },
+      "change": {
+        "en": "Qualifying people who arrived as minors could get conditional permanent residence for 10 years if they have been in the U.S. continuously since January 1, 2021, pass a background check, and meet education requirements. The conditions could be removed through education, military service, or employment. Certain TPS and DED holders could apply for a green card within three years, and a federal restriction on states offering in-state college benefits to undocumented students would be repealed.",
+        "es": "Las personas elegibles que llegaron siendo menores podrían obtener residencia permanente condicional por 10 años si han estado en EE. UU. de forma continua desde el 1 de enero de 2021, pasan una verificación de antecedentes y cumplen requisitos de estudios. Las condiciones se podrían eliminar mediante estudios, servicio militar o empleo. Ciertas personas con TPS y DED podrían solicitar la green card dentro de tres años, y se derogaría una restricción federal que impide a los estados ofrecer beneficios universitarios a estudiantes indocumentados."
+      }
+    },
+    "impacts": {
+      "en": [
+        "People brought to the U.S. as children, including many Dreamers, could gain conditional permanent residence.",
+        "Certain TPS and DED holders could apply for permanent residence within three years.",
+        "States could offer higher education benefits to undocumented students without the current federal restriction."
+      ],
+      "es": [
+        "Personas traídas a EE. UU. siendo niños, incluidos muchos Dreamers, podrían obtener residencia permanente condicional.",
+        "Ciertas personas con TPS y DED podrían solicitar la residencia permanente dentro de tres años.",
+        "Los estados podrían ofrecer beneficios de educación superior a estudiantes indocumentados sin la restricción federal actual."
+      ]
+    },
+    "explained_from": "CRS summary (Introduced in House version, action date 2025-02-26) in the GovInfo BILLSTATUS XML, read 2026-11-12",
+    "sources": [
+      {"title": "H.R.1589 - American Dream and Promise Act of 2025", "publisher": "Congress.gov", "url": "https://www.congress.gov/bill/119th-congress/house-bill/1589", "accessed": "2026-11-12"},
+      {"title": "Bill status XML, H.R.1589 (119th Congress)", "publisher": "GovInfo (U.S. Government Publishing Office)", "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1589.xml", "accessed": "2026-11-12"},
+      {"title": "Reps. Garcia, Ramirez Urge Congressional Leaders to Stop Trump's Rollback of Immigrant Protections and Pass the American Dream and Promise Act (2025-09-15)", "publisher": "Office of Rep. Sylvia Garcia", "url": "https://sylviagarcia.house.gov/media/press-releases/reps-garcia-ramirez-urge-congressional-leaders-to-stop-trump-s-rollback-of-immigrant-protections-and-pass-the-american-dream-and-promise-act", "accessed": "2026-11-12"}
+    ]
+  },
+  {
+    "congress": 119, "type": "hr", "number": "4393",
+    "topics": ["daca", "work", "border", "green-cards"],
+    "explain": {
+      "what": {
+        "en": "This broad bill covers several immigration issues. It would create programs for people living in the U.S. without legal status, require all employers to use an electronic work-eligibility check like E-Verify, raise pay for Border Patrol agents, and change rules at the border.",
+        "es": "Este amplio proyecto de ley abarca varios temas migratorios. Crearía programas para personas que viven en EE. UU. sin estatus legal, exigiría que todos los empleadores usen un sistema electrónico de verificación laboral como E-Verify, aumentaría el salario de los agentes de la Patrulla Fronteriza y cambiaría reglas en la frontera."
+      },
+      "why": {
+        "en": "The sponsor, Rep. María Elvira Salazar, said in a July 15, 2025 press release that the bill \"offers the solution to our immigration crisis.\"",
+        "es": "La patrocinadora, la representante María Elvira Salazar, dijo en un comunicado del 15 de julio de 2025 que el proyecto ofrece la solución a la crisis migratoria."
+      },
+      "who": {
+        "en": "It would affect people without lawful status, including those with Deferred Action for Childhood Arrivals (DACA), U.S. employers, Border Patrol agents, asylum seekers at the border, and relatives of U.S. citizens facing removal.",
+        "es": "Afectaría a personas sin estatus legal, incluidas las que tienen Acción Diferida para los Llegados en la Infancia (DACA), a los empleadores en EE. UU., a los agentes de la Patrulla Fronteriza, a solicitantes de asilo en la frontera y a familiares de ciudadanos estadounidenses que enfrentan la deportación."
+      },
+      "change": {
+        "en": "A new Dignity Program would delay removal for eligible people without status for seven years at a time, renewable, if they meet work or education requirements, pay restitution, and meet other conditions. Qualified people, including DACA recipients, would have a path to permanent residence. The bill would also raise penalties for re-entry after removal, allow DNA tests to confirm family ties, create border campuses to process asylum seekers, and raise the per-country limits for family and employment visas.",
+        "es": "Un nuevo Programa Dignidad aplazaría la deportación de personas elegibles sin estatus por siete años a la vez, renovables, si cumplen requisitos de trabajo o estudios, pagan una restitución y cumplen otras condiciones. Las personas que califiquen, incluidas las beneficiarias de DACA, tendrían un camino a la residencia permanente. El proyecto también aumentaría las penas por reingreso después de una deportación, permitiría pruebas de ADN para confirmar lazos familiares, crearía centros en la frontera para procesar a solicitantes de asilo y aumentaría los límites por país de las visas familiares y de empleo."
+      }
+    },
+    "impacts": {
+      "en": [
+        "Eligible people without status could receive renewable seven-year protection from removal.",
+        "DACA recipients and other qualified individuals could gain a path to permanent residence.",
+        "All U.S. employers would have to use a nationwide electronic work-eligibility system.",
+        "Per-country caps on family and employment visas would increase."
+      ],
+      "es": [
+        "Personas elegibles sin estatus podrían recibir protección renovable contra la deportación por siete años.",
+        "Beneficiarios de DACA y otras personas que califiquen podrían tener un camino a la residencia permanente.",
+        "Todos los empleadores en EE. UU. tendrían que usar un sistema electrónico nacional de verificación laboral.",
+        "Aumentarían los límites por país de las visas familiares y de empleo."
+      ]
+    },
+    "explained_from": "CRS summary (Introduced in House version, action date 2025-07-15) in the GovInfo BILLSTATUS XML, read 2026-11-12",
+    "sources": [
+      {"title": "H.R.4393 - DIGNIDAD (Dignity) Act of 2025", "publisher": "Congress.gov", "url": "https://www.congress.gov/bill/119th-congress/house-bill/4393", "accessed": "2026-11-12"},
+      {"title": "Bill status XML, H.R.4393 (119th Congress)", "publisher": "GovInfo (U.S. Government Publishing Office)", "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr4393.xml", "accessed": "2026-11-12"},
+      {"title": "Rep. Salazar Introduces Historic Bipartisan DIGNITY Act to Finally Fix America's Broken Immigration System (2025-07-15)", "publisher": "Office of Rep. María Elvira Salazar", "url": "https://salazar.house.gov/media/press-releases/rep-salazar-introduces-historic-bipartisan-dignity-act-finally-fix-americas", "accessed": "2026-11-12"}
+    ]
+  },
+  {
+    "congress": 119, "type": "hr", "number": "3227",
+    "topics": ["work", "visas", "green-cards"],
+    "explain": {
+      "what": {
+        "en": "This bill would create a new legal status for foreign farmworkers, change the H-2A temporary agricultural worker visa program, and require farm employers to verify workers' eligibility electronically.",
+        "es": "Este proyecto de ley crearía un nuevo estatus legal para trabajadores agrícolas extranjeros, cambiaría el programa de visas H-2A para trabajadores agrícolas temporales y exigiría que los empleadores agrícolas verifiquen electrónicamente si sus trabajadores pueden trabajar legalmente."
+      },
+      "why": {
+        "en": "The sponsor, Rep. Zoe Lofgren, said in a May 7, 2025 press release that \"it is essential we provide stability to this critical workforce.\"",
+        "es": "La patrocinadora, la representante Zoe Lofgren, dijo en un comunicado del 7 de mayo de 2025 que es esencial dar estabilidad a esta fuerza laboral tan importante."
+      },
+      "who": {
+        "en": "It would affect foreign farmworkers already in the U.S. and their spouses and children, employers who hire farmworkers, and workers in the H-2A program.",
+        "es": "Afectaría a trabajadores agrícolas extranjeros que ya están en EE. UU. y a sus cónyuges e hijos, a los empleadores que contratan trabajadores agrícolas y a los trabajadores del programa H-2A."
+      },
+      "change": {
+        "en": "DHS could grant Certified Agricultural Worker (CAW) status, valid for 5.5 years and renewable, to people who meet farm work-hour and continuous-presence requirements, with a path to permanent residence. Applicants could not be detained or removed and could work while their application is pending. H-2A employers would have to guarantee minimum work hours, the program would also cover year-round farm work, and farm employers would have to use an E-Verify-style system.",
+        "es": "El DHS podría otorgar el estatus de Trabajador Agrícola Certificado (CAW), válido por 5.5 años y renovable, a quienes cumplan requisitos de horas de trabajo agrícola y presencia continua, con un camino a la residencia permanente. Los solicitantes no podrían ser detenidos ni deportados y podrían trabajar mientras su solicitud está pendiente. Los empleadores H-2A tendrían que garantizar un mínimo de horas de trabajo, el programa cubriría también trabajo agrícola durante todo el año y los empleadores agrícolas tendrían que usar un sistema similar a E-Verify."
+      }
+    },
+    "impacts": {
+      "en": [
+        "Eligible farmworkers could gain CAW status and later permanent residence; spouses and children could get dependent status.",
+        "H-2A workers would have guaranteed minimum work hours.",
+        "Farm employers would have to verify every new hire electronically.",
+        "A rural and farmworker housing program would be extended through FY2030."
+      ],
+      "es": [
+        "Trabajadores agrícolas elegibles podrían obtener el estatus CAW y luego la residencia permanente; cónyuges e hijos podrían obtener estatus de dependientes.",
+        "Los trabajadores H-2A tendrían un mínimo garantizado de horas de trabajo.",
+        "Los empleadores agrícolas tendrían que verificar electrónicamente a cada nuevo empleado.",
+        "Se extendería hasta el año fiscal 2030 un programa de vivienda rural y para trabajadores agrícolas."
+      ]
+    },
+    "explained_from": "CRS summary (Introduced in House version, action date 2025-05-07) in the GovInfo BILLSTATUS XML, read 2026-11-12",
+    "sources": [
+      {"title": "H.R.3227 - Farm Workforce Modernization Act of 2025", "publisher": "Congress.gov", "url": "https://www.congress.gov/bill/119th-congress/house-bill/3227", "accessed": "2026-11-12"},
+      {"title": "Bill status XML, H.R.3227 (119th Congress)", "publisher": "GovInfo (U.S. Government Publishing Office)", "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3227.xml", "accessed": "2026-11-12"},
+      {"title": "Bipartisan House Members Reintroduce the Farm Workforce Modernization Act of 2025 (2025-05-07)", "publisher": "Office of Rep. Zoe Lofgren", "url": "https://lofgren.house.gov/media/press-releases/bipartisan-house-members-reintroduce-farm-workforce-modernization-act-2025", "accessed": "2026-11-12"}
+    ]
+  },
+  {
+    "congress": 119, "type": "s", "number": "304",
+    "topics": ["citizenship"],
+    "explain": {
+      "what": {
+        "en": "This bill would limit birthright citizenship, the rule that people born in the U.S. are citizens. It would do this by redefining who is \"subject to the jurisdiction\" of the United States.",
+        "es": "Este proyecto de ley limitaría la ciudadanía por nacimiento, la regla según la cual las personas nacidas en EE. UU. son ciudadanas. Lo haría cambiando la definición de quién está \"sujeto a la jurisdicción\" de Estados Unidos."
+      },
+      "why": {
+        "en": "The official record does not state the reasons. Congress.gov lists the sponsor as Sen. Lindsey Graham (R-SC).",
+        "es": "El registro oficial no indica las razones. Congress.gov indica que el patrocinador es el senador Lindsey Graham (republicano de Carolina del Sur)."
+      },
+      "who": {
+        "en": "It would affect children born in the U.S. after the bill becomes law whose parents are not U.S. citizens or nationals, lawful permanent residents living in the U.S., or non-citizens in lawful status serving on active duty in the Armed Forces.",
+        "es": "Afectaría a niños nacidos en EE. UU. después de que el proyecto se convierta en ley cuyos padres no sean ciudadanos o nacionales de EE. UU., residentes permanentes legales que viven en EE. UU., ni personas no ciudadanas con estatus legal en servicio activo en las Fuerzas Armadas."
+      },
+      "change": {
+        "en": "A child born in the U.S. would be a citizen at birth only if at least one parent is a U.S. citizen or national, a lawful permanent resident living in the U.S., or a non-citizen in lawful status on active military duty. The bill would not change the citizenship of anyone born before it becomes law.",
+        "es": "Un niño nacido en EE. UU. sería ciudadano al nacer solo si al menos uno de sus padres es ciudadano o nacional de EE. UU., residente permanente legal que vive en EE. UU., o persona no ciudadana con estatus legal en servicio militar activo. El proyecto no cambiaría la ciudadanía de nadie nacido antes de que se convierta en ley."
+      }
+    },
+    "impacts": {
+      "en": [
+        "Children born in the U.S. to parents outside the listed groups would no longer be citizens at birth.",
+        "Children of U.S. citizens, nationals, resident green card holders, and lawful non-citizens on active military duty would keep birthright citizenship.",
+        "People born before enactment would not be affected."
+      ],
+      "es": [
+        "Los niños nacidos en EE. UU. de padres fuera de los grupos indicados ya no serían ciudadanos al nacer.",
+        "Los hijos de ciudadanos, nacionales, residentes permanentes y personas no ciudadanas con estatus legal en servicio militar activo mantendrían la ciudadanía por nacimiento.",
+        "Las personas nacidas antes de la aprobación no se verían afectadas."
+      ]
+    },
+    "explained_from": "CRS summary (Introduced in Senate version, action date 2025-01-29) in the GovInfo BILLSTATUS XML, read 2026-11-12",
+    "sources": [
+      {"title": "S.304 - Birthright Citizenship Act of 2025", "publisher": "Congress.gov", "url": "https://www.congress.gov/bill/119th-congress/senate-bill/304", "accessed": "2026-11-12"},
+      {"title": "Bill status XML, S.304 (119th Congress)", "publisher": "GovInfo (U.S. Government Publishing Office)", "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s304.xml", "accessed": "2026-11-12"}
+    ]
+  },
+  {
+    "congress": 119, "type": "hr", "number": "1312",
+    "topics": ["asylum"],
+    "explain": {
+      "what": {
+        "en": "This bill would bar anyone convicted of a felony or a misdemeanor from receiving asylum, with limited exceptions.",
+        "es": "Este proyecto de ley prohibiría que cualquier persona condenada por un delito grave (felony) o menor (misdemeanor) reciba asilo, con pocas excepciones."
+      },
+      "why": {
+        "en": "The sponsor, Rep. Mark Harris, said in a February 13, 2025 press release that he introduced the bill \"to end the abuse of our asylum laws.\"",
+        "es": "El patrocinador, el representante Mark Harris, dijo en un comunicado del 13 de febrero de 2025 que presentó el proyecto para poner fin al abuso de las leyes de asilo."
+      },
+      "who": {
+        "en": "It would affect people seeking asylum in the U.S. who have any criminal conviction.",
+        "es": "Afectaría a personas que piden asilo en EE. UU. y que tienen cualquier condena penal."
+      },
+      "change": {
+        "en": "Today, only certain convictions block asylum, such as an aggravated felony or a particularly serious crime that makes the person a danger to the U.S. Under the bill, any felony or misdemeanor conviction would block asylum. The Department of Homeland Security could name political offenses committed outside the U.S. that would not count.",
+        "es": "Hoy, solo ciertas condenas impiden el asilo, como un delito grave con agravantes (aggravated felony) o un delito particularmente grave que convierte a la persona en un peligro para EE. UU. Con este proyecto, cualquier condena por delito grave o menor impediría el asilo. El Departamento de Seguridad Nacional podría señalar delitos políticos cometidos fuera de EE. UU. que no contarían."
+      }
+    },
+    "impacts": {
+      "en": [
+        "Asylum seekers with any felony or misdemeanor conviction would be ineligible for asylum.",
+        "DHS could exempt certain political offenses committed abroad."
+      ],
+      "es": [
+        "Los solicitantes de asilo con cualquier condena por delito grave o menor no serían elegibles para asilo.",
+        "El DHS podría exceptuar ciertos delitos políticos cometidos en el extranjero."
+      ]
+    },
+    "explained_from": "CRS summary (Introduced in House version, action date 2025-02-13) in the GovInfo BILLSTATUS XML, read 2026-11-12",
+    "sources": [
+      {"title": "H.R.1312 - No Asylum for Criminals Act of 2025", "publisher": "Congress.gov", "url": "https://www.congress.gov/bill/119th-congress/house-bill/1312", "accessed": "2026-11-12"},
+      {"title": "Bill status XML, H.R.1312 (119th Congress)", "publisher": "GovInfo (U.S. Government Publishing Office)", "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1312.xml", "accessed": "2026-11-12"},
+      {"title": "Rep. Mark Harris fights to stop criminals from gaining asylum (2025-02-13)", "publisher": "Office of Rep. Mark Harris", "url": "https://markharris.house.gov/media/press-releases/rep-mark-harris-fights-stop-criminals-gaining-asylum", "accessed": "2026-11-12"}
+    ]
+  }
+]

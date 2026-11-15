@@ -1,0 +1,705 @@
+{
+  "id": "know-your-rights",
+  "topic": "rights",
+  "order": 9,
+  "title": {
+    "en": "Know Your Rights",
+    "es": "Conoce tus derechos"
+  },
+  "subtitle": {
+    "en": "General education about constitutional rights during encounters with immigration officers, at home, in public, and at the border.",
+    "es": "Información general sobre los derechos constitucionales en encuentros con agentes de inmigración, en casa, en público y en la frontera."
+  },
+  "chapters": [
+    {
+      "id": "constitutional-rights",
+      "title": {
+        "en": "Your Constitutional Rights, Whatever Your Status",
+        "es": "Tus derechos constitucionales, sin importar tu estatus"
+      },
+      "summary": {
+        "en": "Key protections in the U.S. Constitution, including protection from unreasonable searches and the right to remain silent, and why nonprofit legal groups say they apply regardless of immigration status.",
+        "es": "Protecciones clave de la Constitución de EE. UU., como la protección contra registros irrazonables y el derecho a guardar silencio, y por qué organizaciones legales sin fines de lucro dicen que se aplican sin importar el estatus migratorio."
+      },
+      "levels": {
+        "simple": {
+          "en": [
+            "The U.S. Constitution is the highest law in the country. The Fifth Amendment uses the words \"no person,\" not \"no citizen.\" Groups that defend immigrants, like the ACLU, say everyone has rights under the Constitution, whatever their immigration status.",
+            "The Fourth Amendment protects you from unreasonable searches. A search is when officers look through your home, body, or things. The Fifth Amendment says no person can lose their freedom without fair legal steps.",
+            "Groups that teach about rights say you can choose to stay silent if immigration officers ask where you were born or about your status. They suggest saying, \"I want to remain silent.\" The border is different. When arriving at the border or an airport from abroad, a noncitizen must show officers they are allowed to come in. A person facing quick removal gets an asylum interview only if they say they want asylum or are afraid to go back. Knowingly lying to federal officers can be a crime. Rights groups also say not to show false papers.",
+            "This is general information, not legal advice. A lawyer can explain how these rights apply to you."
+          ],
+          "es": [
+            "La Constitución de EE. UU. es la ley más alta del país. La Quinta Enmienda dice \"no person\" (ninguna persona), no \"ningún ciudadano\". Grupos que defienden a inmigrantes, como la ACLU, dicen que todas las personas tienen derechos bajo la Constitución, sin importar su estatus migratorio.",
+            "La Cuarta Enmienda te protege de registros irrazonables. Un registro es cuando los agentes revisan tu casa, tu cuerpo o tus cosas. La Quinta Enmienda dice que ninguna persona puede perder su libertad sin un proceso legal justo.",
+            "Los grupos que enseñan sobre derechos dicen que puedes elegir guardar silencio si agentes de inmigración te preguntan dónde naciste o sobre tu estatus. Sugieren decir: \"Quiero guardar silencio\". La frontera es distinta. Al llegar a la frontera o a un aeropuerto desde otro país, una persona no ciudadana debe mostrar a los agentes que puede entrar. Una persona que enfrenta una remoción rápida (remoción expedita) solo recibe una entrevista de asilo si dice que quiere pedir asilo o que tiene miedo de regresar. Mentir a sabiendas a agentes federales puede ser un delito. Los grupos de derechos también dicen que no muestres documentos falsos.",
+            "Esta es información general, no asesoría legal. Un abogado puede explicarte cómo se aplican estos derechos a tu caso."
+          ]
+        },
+        "standard": {
+          "en": [
+            "The American Civil Liberties Union (ACLU), a nonprofit legal organization, states: \"Regardless of your immigration status, you have guaranteed rights under the Constitution.\" Two parts of the Bill of Rights are especially important in encounters with officers.",
+            "The Fourth Amendment protects \"the right of the people to be secure in their persons, houses, papers, and effects\" against unreasonable searches and seizures. It also requires that warrants be based on probable cause and describe the place to be searched and the persons or things to be seized. This is why the type of warrant officers carry matters, as the next chapter explains.",
+            "The Fifth Amendment begins with the words \"No person,\" not \"no citizen.\" It says no person may be deprived of \"life, liberty, or property, without due process of law,\" and that no one may be compelled in a criminal case to be a witness against themselves.",
+            "Know-your-rights guides from nonprofit groups such as the Immigrant Legal Resource Center (ILRC) explain that you can choose to remain silent when immigration officers question you, including about where you were born or how you entered the U.S., and you can ask to speak with a lawyer. The ILRC's flyer says not to run and not to show false or foreign documents, and adds that after an arrest, the decision to stay silent may change depending on the facts, such as a fear of returning to your country. Separately, federal law makes knowingly and willfully making a materially false statement to federal officials a crime (18 U.S.C. § 1001), and falsely claiming U.S. citizenship makes a noncitizen inadmissible (INA § 212(a)(6)(C)(ii)). The ILRC notes one state exception: in Texas, intentionally failing to give your name, address, or date of birth in connection with a lawful arrest and detention may be a crime.",
+            "The rules are different at the border and at ports of entry. There, a noncitizen seeking admission must establish to the inspecting officer that they are entitled to enter, and may be required to state under oath information an immigration officer asks about the purpose of the trip (8 C.F.R. § 235.1(f); INA § 235(a)(5)). In expedited removal, a person is referred for an asylum interview only if they indicate an intention to apply for asylum or a fear of persecution (INA § 235(b)(1)). This chapter is general education. How these rights apply depends on the facts and the place. People with questions about their situation often speak with an immigration attorney or a DOJ-accredited representative."
+          ],
+          "es": [
+            "La Unión Americana de Libertades Civiles (ACLU), una organización legal sin fines de lucro, afirma que, sin importar tu estatus migratorio, tienes derechos garantizados por la Constitución. Dos partes de la Carta de Derechos son especialmente importantes en encuentros con agentes.",
+            "La Cuarta Enmienda protege el derecho de las personas a la seguridad de su persona, su casa, sus papeles y sus pertenencias frente a registros, detenciones e incautaciones irrazonables. También exige que las órdenes judiciales se basen en causa probable y describan el lugar que se va a registrar y las personas o cosas que se van a detener o incautar. Por eso importa el tipo de orden que llevan los agentes, como explica el siguiente capítulo.",
+            "La Quinta Enmienda empieza con las palabras \"No person\" (ninguna persona), no \"ningún ciudadano\". Dice que a ninguna persona se le puede privar de la vida, la libertad o la propiedad sin el debido proceso legal, y que nadie puede ser obligado en un caso penal a declarar contra sí mismo.",
+            "Las guías sobre derechos de organizaciones sin fines de lucro, como el Immigrant Legal Resource Center (ILRC), explican que puedes elegir guardar silencio cuando agentes de inmigración te hacen preguntas, incluso sobre dónde naciste o cómo entraste a EE. UU., y que puedes pedir hablar con un abogado. El volante del ILRC dice que no corras y que no muestres documentos falsos o extranjeros, y añade que, después de un arresto, la decisión de guardar silencio puede cambiar según los hechos, por ejemplo si tienes miedo de regresar a tu país. Aparte, la ley federal castiga como delito hacer a sabiendas y voluntariamente una declaración materialmente falsa ante funcionarios federales (18 U.S.C. § 1001), y declarar falsamente ser ciudadano de EE. UU. hace inadmisible a una persona no ciudadana (INA § 212(a)(6)(C)(ii)). El ILRC señala una excepción estatal: en Texas, negarse intencionalmente a dar tu nombre, dirección o fecha de nacimiento en relación con un arresto y una detención legales puede ser un delito.",
+            "Las reglas son distintas en la frontera y en los puertos de entrada. Allí, una persona no ciudadana que pide entrar debe demostrar al oficial de inspección que tiene derecho a entrar, y se le puede exigir declarar bajo juramento la información que un oficial de inmigración le pida sobre el propósito del viaje (8 C.F.R. § 235.1(f); INA § 235(a)(5)). En la remoción expedita, una persona solo es referida a una entrevista de asilo si indica que tiene la intención de pedir asilo o que teme ser perseguida (INA § 235(b)(1)). Este capítulo es información general. Cómo se aplican estos derechos depende de los hechos y del lugar. Quienes tienen preguntas sobre su situación suelen consultar con un abogado de inmigración o un representante acreditado por el Departamento de Justicia (DOJ)."
+          ]
+        },
+        "detailed": {
+          "en": [
+            "Constitutional text. The Fourth Amendment secures \"the right of the people to be secure in their persons, houses, papers, and effects\" against unreasonable searches and seizures, and provides that warrants issue only upon probable cause, supported by oath or affirmation, and particularly describing the place to be searched and the persons or things to be seized. The Fifth Amendment provides that \"No person\" shall be \"compelled in any criminal case to be a witness against himself, nor be deprived of life, liberty, or property, without due process of law.\"",
+            "Who is protected. The Fifth Amendment speaks of any \"person,\" and the Fourth Amendment of \"the people.\" The ACLU, a nonprofit, summarizes its position that people in the U.S. have constitutional rights regardless of immigration status. Courts have developed detailed doctrine on how far each protection reaches for noncitizens, and the scope can differ by setting, especially at the border (see Chapter 3). At a port of entry, for example, each noncitizen seeking admission \"must establish to the satisfaction of the inspecting officer\" that they are entitled to enter (8 C.F.R. § 235.1(f)(1)), and an applicant for admission \"may be required to state under oath any information sought by an immigration officer\" about the purposes and intentions of seeking admission (INA § 235(a)(5), 8 U.S.C. § 1225(a)(5)). This chapter does not attempt to summarize that case law.",
+            "Silence in practice. Nonprofit guides from the ILRC explain that a person may remain silent in response to immigration officers' questions and may ask whether they are free to go; if officers say yes, the ILRC suggests walking away calmly. Its flyer suggests stating clearly that you are choosing to remain silent, especially about birthplace, immigration status, or manner of entry, until speaking with a lawyer, and adds that after an arrest the decision may change depending on the facts, such as a fear of returning to one's country. Under INA § 235(b)(1)(A)(ii), 8 U.S.C. § 1225(b)(1)(A)(ii), a person in expedited removal is referred for an interview with an asylum officer only if they indicate \"either an intention to apply for asylum\" or \"a fear of persecution.\" Note that the Fifth Amendment's self-incrimination clause is written in terms of criminal cases, and removal proceedings are not criminal cases; the Supreme Court has held, however, that the privilege also allows a person not to answer official questions in other proceedings, civil or criminal, where the answers might incriminate them in future criminal proceedings (Lefkowitz v. Turley, 414 U.S. 70 (1973)). In removal proceedings the law places on the person \"the burden of proof\" to show the time, place, and manner of entry (8 U.S.C. § 1361), but when a person is charged with being present without admission or parole, DHS \"must first establish the alienage\" of the person (8 C.F.R. § 1240.8(c)). How silence is treated in a particular proceeding is a question for a lawyer.",
+            "Limits and cautions. The ILRC's flyer advises against running and against providing false or foreign documents. Separately, federal law makes it a crime to knowingly and willfully make a materially false statement in a matter within federal jurisdiction (18 U.S.C. § 1001), and a noncitizen who falsely claims to be a U.S. citizen for any purpose or benefit under federal or state law is inadmissible (INA § 212(a)(6)(C)(ii), 8 U.S.C. § 1182(a)(6)(C)(ii)). The ILRC FAQ also flags state-law variations: in Texas, intentionally withholding name, address, or date of birth during a lawful arrest may be a crime, and Texas law requires drivers not to intentionally refuse to provide a driver's license in certain stops. Rules can also differ under other state laws. Federal rules apply too: USCIS states that registered noncitizens age 18 or older must carry their evidence of registration at all times, and that failing to comply with the registration requirements may lead to criminal and civil penalties, up to and including misdemeanor prosecution.",
+            "Sources and labels. Constitutional text comes from the U.S. Constitution; statutory and regulatory rules come from the U.S. Code, the Code of Federal Regulations, and USCIS. Practical guidance in this chapter comes from established nonprofit legal organizations (ACLU and ILRC), labeled as such; it is general education and not a substitute for advice from an immigration attorney or a DOJ-accredited representative about a specific situation."
+          ],
+          "es": [
+            "Texto constitucional. La Cuarta Enmienda protege el derecho de las personas a la seguridad de su persona, casa, papeles y pertenencias frente a registros, detenciones e incautaciones irrazonables, y dispone que las órdenes judiciales solo se emitan con causa probable, respaldada por juramento o afirmación, y describiendo con precisión el lugar que se va a registrar y las personas o cosas que se van a detener o incautar. La Quinta Enmienda dispone que \"No person\" (ninguna persona) será obligada en un caso penal a declarar contra sí misma, ni privada de la vida, la libertad o la propiedad sin el debido proceso legal.",
+            "Quién está protegido. La Quinta Enmienda habla de cualquier \"person\" (persona), y la Cuarta de \"the people\" (el pueblo). La ACLU, una organización sin fines de lucro, resume su postura de que las personas en EE. UU. tienen derechos constitucionales sin importar su estatus migratorio. Los tribunales han desarrollado reglas detalladas sobre el alcance de cada protección para personas no ciudadanas, y ese alcance puede variar según el contexto, sobre todo en la frontera (ver el Capítulo 3). Por ejemplo, en un puerto de entrada, cada persona no ciudadana que pide entrar debe demostrar a satisfacción del oficial de inspección que tiene derecho a entrar (8 C.F.R. § 235.1(f)(1)), y a quien solicita la admisión se le puede exigir declarar bajo juramento la información que pida un oficial de inmigración sobre el propósito y las intenciones de su entrada (INA § 235(a)(5), 8 U.S.C. § 1225(a)(5)). Este capítulo no intenta resumir esa jurisprudencia.",
+            "El silencio en la práctica. Las guías del ILRC, una organización sin fines de lucro, explican que una persona puede guardar silencio ante las preguntas de agentes de inmigración y puede preguntar si es libre de irse; si le dicen que sí, el ILRC sugiere alejarse con calma. Su volante sugiere decir claramente que eliges guardar silencio, sobre todo sobre tu lugar de nacimiento, tu estatus migratorio o cómo entraste, hasta hablar con un abogado, y añade que, después de un arresto, la decisión puede cambiar según los hechos, por ejemplo si se tiene miedo de regresar al propio país. Según la INA § 235(b)(1)(A)(ii), 8 U.S.C. § 1225(b)(1)(A)(ii), una persona en remoción expedita solo es referida a una entrevista con un oficial de asilo si indica que tiene la intención de pedir asilo o que teme ser perseguida. Ten en cuenta que la cláusula de la Quinta Enmienda contra la autoincriminación se refiere a casos penales, y los procesos de remoción no son casos penales; sin embargo, la Corte Suprema ha decidido que ese privilegio también permite no contestar preguntas oficiales en otros procesos, civiles o penales, cuando las respuestas podrían incriminar a la persona en un futuro proceso penal (Lefkowitz v. Turley, 414 U.S. 70 (1973)). En los procesos de remoción, la ley pone sobre la persona la carga de la prueba para demostrar el momento, el lugar y la forma de su entrada (8 U.S.C. § 1361), pero cuando se acusa a una persona de estar en el país sin haber sido admitida ni haber recibido parole, el DHS primero debe demostrar que es extranjera (8 C.F.R. § 1240.8(c)). Cómo se trata el silencio en un proceso específico es una pregunta para un abogado.",
+            "Límites y precauciones. El volante del ILRC aconseja no correr y no presentar documentos falsos o extranjeros. Aparte, la ley federal castiga como delito hacer a sabiendas y voluntariamente una declaración materialmente falsa en un asunto de jurisdicción federal (18 U.S.C. § 1001), y una persona no ciudadana que declara falsamente ser ciudadana de EE. UU. para cualquier fin o beneficio bajo la ley federal o estatal es inadmisible (INA § 212(a)(6)(C)(ii), 8 U.S.C. § 1182(a)(6)(C)(ii)). El FAQ del ILRC también señala variaciones estatales: en Texas, negarse intencionalmente a dar nombre, dirección o fecha de nacimiento durante un arresto legal puede ser un delito, y la ley de Texas exige que el conductor no se niegue intencionalmente a mostrar su licencia en ciertas paradas. Las reglas también pueden variar según las leyes de otros estados. También hay reglas federales: USCIS dice que las personas no ciudadanas registradas de 18 años o más deben llevar consigo en todo momento su prueba de registro, y que no cumplir con los requisitos de registro puede traer sanciones penales y civiles, incluso un proceso por delito menor (misdemeanor).",
+            "Fuentes. El texto constitucional viene de la Constitución de EE. UU.; las reglas legales y reglamentarias vienen del Código de EE. UU., el Código de Regulaciones Federales y USCIS. La orientación práctica de este capítulo viene de organizaciones legales sin fines de lucro reconocidas (ACLU e ILRC), identificadas como tales; es información general y no reemplaza la asesoría de un abogado de inmigración o un representante acreditado por el DOJ sobre una situación específica."
+          ]
+        }
+      },
+      "definitions": [
+        {
+          "term": {
+            "en": "Fourth Amendment",
+            "es": "Cuarta Enmienda"
+          },
+          "definition": {
+            "en": "The part of the U.S. Constitution that protects against unreasonable searches and seizures and sets requirements for warrants.",
+            "es": "La parte de la Constitución de EE. UU. que protege contra registros, detenciones e incautaciones irrazonables y fija requisitos para las órdenes judiciales."
+          }
+        },
+        {
+          "term": {
+            "en": "Due process",
+            "es": "Debido proceso"
+          },
+          "definition": {
+            "en": "The Fifth Amendment guarantee that the government must follow fair legal procedures before taking away a person's life, liberty, or property.",
+            "es": "La garantía de la Quinta Enmienda de que el gobierno debe seguir procedimientos legales justos antes de quitarle a una persona la vida, la libertad o la propiedad."
+          }
+        },
+        {
+          "term": {
+            "en": "Right to remain silent",
+            "es": "Derecho a guardar silencio"
+          },
+          "definition": {
+            "en": "The ability to decline to answer officers' questions. Know-your-rights guides say you can state that you are choosing to remain silent and ask for a lawyer.",
+            "es": "La posibilidad de no contestar las preguntas de los agentes. Las guías de derechos dicen que puedes decir que eliges guardar silencio y pedir un abogado."
+          }
+        }
+      ],
+      "example": {
+        "en": "Illustrative example (invented): Rosa is walking to work when an officer asks where she was born. She remembers a know-your-rights card she got from a community group, calmly says she is choosing to remain silent, and asks if she is free to go. She does not run and does not show any false documents. Later she calls a legal aid clinic to talk about what happened.",
+        "es": "Ejemplo ilustrativo (inventado): Rosa camina al trabajo cuando un agente le pregunta dónde nació. Recuerda una tarjeta de derechos que recibió de un grupo comunitario, dice con calma que elige guardar silencio y pregunta si es libre de irse. No corre y no muestra ningún documento falso. Después llama a una clínica de ayuda legal para hablar de lo que pasó."
+      },
+      "why_it_matters": {
+        "en": "Many people do not know that the Fifth Amendment protects any \"person,\" not only citizens, and that legal groups such as the ACLU say key constitutional protections apply regardless of immigration status. Knowing them ahead of time can help people stay calm and avoid mistakes, like lying or signing papers they do not understand.",
+        "es": "Muchas personas no saben que la Quinta Enmienda protege a cualquier \"person\" (persona), no solo a los ciudadanos, y que grupos legales como la ACLU dicen que protecciones constitucionales clave se aplican sin importar el estatus migratorio. Conocerlas de antemano puede ayudar a mantener la calma y a evitar errores, como mentir o firmar papeles que no entienden."
+      },
+      "time_sensitive": true,
+      "time_sensitive_note": {
+        "en": "As of November 12, 2026: USCIS's Alien Registration Requirement page (last reviewed September 4, 2026) says registered noncitizens age 18 or older must carry evidence of registration at all times; registration rules can change. Nonprofit know-your-rights guidance cited here (ACLU, updated August 4, 2026; ILRC FAQ, January 20, 2026) reflects those groups' views at those dates, and state laws such as Texas's vary.",
+        "es": "Al 12 de noviembre de 2026: la página de USCIS sobre el requisito de registro (revisada por última vez el 4 de septiembre de 2026) dice que las personas no ciudadanas registradas de 18 años o más deben llevar consigo en todo momento su prueba de registro; las reglas de registro pueden cambiar. Las guías de derechos de organizaciones sin fines de lucro citadas aquí (ACLU, actualizada el 4 de agosto de 2026; FAQ del ILRC, 20 de enero de 2026) reflejan la opinión de esos grupos en esas fechas, y las leyes estatales, como las de Texas, varían."
+      },
+      "sources": [
+        {
+          "title": "Fourth Amendment, U.S. Constitution",
+          "publisher": "Legal Information Institute, Cornell Law School (text of the U.S. Constitution)",
+          "url": "https://www.law.cornell.edu/constitution/fourth_amendment",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "Text of the Fourth Amendment: protection against unreasonable searches and seizures; warrant requirements"
+        },
+        {
+          "title": "Fifth Amendment, U.S. Constitution",
+          "publisher": "Legal Information Institute, Cornell Law School (text of the U.S. Constitution)",
+          "url": "https://www.law.cornell.edu/constitution/fifth_amendment",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "Text of the Fifth Amendment: \"No person\"; self-incrimination in criminal cases; due process"
+        },
+        {
+          "title": "Immigrants' Rights (Know Your Rights)",
+          "publisher": "American Civil Liberties Union (ACLU), nonprofit legal organization",
+          "url": "https://www.aclu.org/know-your-rights/immigrants-rights",
+          "published": "2026-08-04",
+          "accessed": "2026-11-12",
+          "supports": "Nonprofit statement that people have constitutional rights regardless of immigration status"
+        },
+        {
+          "title": "Know Your Rights FAQ",
+          "publisher": "Immigrant Legal Resource Center (ILRC), nonprofit legal organization",
+          "url": "https://www.ilrc.org/community-resources/know-your-rights-faq",
+          "published": "2026-01-20",
+          "accessed": "2026-11-12",
+          "supports": "Right to remain silent before officers' questions; asking if free to go; Texas exceptions on withholding identifying information and driver's license; not showing foreign documents"
+        },
+        {
+          "title": "Know Your Rights When Confronted by ICE (Flyer)",
+          "publisher": "Immigrant Legal Resource Center (ILRC), nonprofit legal organization",
+          "url": "https://www.ilrc.org/community-resources/know-your-rights/know-your-rights-when-confronted-ice-flyer",
+          "published": "2025-05-15",
+          "accessed": "2026-11-12",
+          "supports": "Stating that you choose to remain silent about birthplace, status, or manner of entry; after an arrest, the decision to remain silent may change depending on the facts (e.g., fear of returning); not running; not providing false or foreign documents"
+        },
+        {
+          "title": "Article VI, U.S. Constitution",
+          "publisher": "Legal Information Institute, Cornell Law School (text of the U.S. Constitution)",
+          "url": "https://www.law.cornell.edu/constitution/articlevi",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "The Constitution and federal laws made under it are \"the supreme law of the land\""
+        },
+        {
+          "title": "8 C.F.R. § 235.1 - Scope of examination",
+          "publisher": "Legal Information Institute, Cornell Law School (text of the Code of Federal Regulations)",
+          "url": "https://www.law.cornell.edu/cfr/text/8/235.1",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "Each alien seeking admission at a port of entry must present required documents and establish to the satisfaction of the inspecting officer that the alien is entitled to enter"
+        },
+        {
+          "title": "8 U.S.C. § 1225 - Inspection by immigration officers; expedited removal (INA § 235)",
+          "publisher": "Legal Information Institute, Cornell Law School (text of the U.S. Code)",
+          "url": "https://www.law.cornell.edu/uscode/text/8/1225",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "Applicant for admission may be required to state under oath information sought by an immigration officer about the purposes and intentions of seeking admission (§ 1225(a)(5)); in expedited removal, referral for an asylum officer interview if the person indicates an intention to apply for asylum or a fear of persecution (§ 1225(b)(1)(A))"
+        },
+        {
+          "title": "18 U.S.C. § 1001 - Statements or entries generally",
+          "publisher": "Legal Information Institute, Cornell Law School (text of the U.S. Code)",
+          "url": "https://www.law.cornell.edu/uscode/text/18/1001",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "Knowingly and willfully making a materially false, fictitious, or fraudulent statement in a matter within federal jurisdiction is a crime"
+        },
+        {
+          "title": "8 U.S.C. § 1182 - Inadmissible aliens (INA § 212)",
+          "publisher": "Legal Information Institute, Cornell Law School (text of the U.S. Code)",
+          "url": "https://www.law.cornell.edu/uscode/text/8/1182",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "A noncitizen who falsely represents himself or herself to be a U.S. citizen for any purpose or benefit under federal or state law is inadmissible (§ 1182(a)(6)(C)(ii))"
+        },
+        {
+          "title": "8 U.S.C. § 1361 - Burden of proof upon alien (INA § 291)",
+          "publisher": "Legal Information Institute, Cornell Law School (text of the U.S. Code)",
+          "url": "https://www.law.cornell.edu/uscode/text/8/1361",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "In removal proceedings, the burden of proof is on the person to show the time, place, and manner of entry"
+        },
+        {
+          "title": "Alien Registration Requirement",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/alienregistration",
+          "published": "2026-09-04",
+          "accessed": "2026-11-12",
+          "supports": "Registered noncitizens age 18 or older must carry evidence of registration in their personal possession at all times; failure to comply may lead to criminal and civil penalties, up to and including misdemeanor prosecution"
+        },
+        {
+          "title": "Lefkowitz v. Turley, 414 U.S. 70 (1973)",
+          "publisher": "Legal Information Institute, Cornell Law School (U.S. Supreme Court opinion)",
+          "url": "https://www.law.cornell.edu/supremecourt/text/414/70",
+          "published": "1973-11-19",
+          "accessed": "2026-11-12",
+          "supports": "Fifth Amendment privilege applies to official questions in any proceeding, civil or criminal, where answers might incriminate in future criminal proceedings"
+        },
+        {
+          "title": "8 C.F.R. § 1240.8 - Burdens of proof in removal proceedings",
+          "publisher": "Legal Information Institute, Cornell Law School (text of the Code of Federal Regulations)",
+          "url": "https://www.law.cornell.edu/cfr/text/8/1240.8",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "For a respondent charged as present without admission or parole, DHS must first establish alienage (§ 1240.8(c))"
+        }
+      ],
+      "last_verified": "2026-11-12",
+      "reading_minutes": 5
+    },
+    {
+      "id": "officers-at-your-home",
+      "title": {
+        "en": "If Immigration Officers Come to Your Home",
+        "es": "Si agentes de inmigración llegan a tu casa"
+      },
+      "summary": {
+        "en": "The kind of warrant matters: ICE's own administrative warrants are signed by immigration officers, while a judicial warrant is signed by a judge.",
+        "es": "El tipo de orden importa: las órdenes administrativas de ICE las firman agentes de inmigración, mientras que una orden judicial la firma un juez."
+      },
+      "levels": {
+        "simple": {
+          "en": [
+            "Sometimes immigration officers knock on a home's door. Your home has strong protection under the Fourth Amendment. This is general information, not advice for your case.",
+            "A warrant is a paper that lets officers do something, like arrest someone. ICE (Immigration and Customs Enforcement) has its own warrants. ICE officers sign these, not a judge. A judicial warrant is different. A judge signs it.",
+            "Groups that teach about rights say you do not have to open the door. They say an ICE warrant alone does not let officers come inside. The government disagrees in one situation. DHS says ICE uses one kind of ICE warrant to go into a home when the person has a final deportation order from an immigration judge. This question is still being argued (see the note above). Rights groups suggest asking officers to slide the paper under the door. Then you can read who signed it.",
+            "Rights groups say opening the door can make it seem like you agree to let officers in. They say it is important to stay calm. You can stay silent. They also suggest not signing anything before talking to a lawyer. ICE says its officers use force when someone resists arrest."
+          ],
+          "es": [
+            "A veces, agentes de inmigración tocan la puerta de una casa. Tu casa tiene una protección fuerte bajo la Cuarta Enmienda. Esta es información general, no un consejo para tu caso.",
+            "Una orden (warrant) es un papel que permite a los agentes hacer algo, como arrestar a alguien. ICE (el Servicio de Inmigración y Control de Aduanas) tiene sus propias órdenes. Las firman agentes de ICE, no un juez. Una orden judicial es distinta. La firma un juez.",
+            "Los grupos que enseñan sobre derechos dicen que no tienes que abrir la puerta. Dicen que una orden de ICE, por sí sola, no permite que los agentes entren. El gobierno no está de acuerdo en un caso. El DHS dice que ICE usa un tipo de orden de ICE para entrar a una casa cuando la persona tiene una orden final de deportación de un juez de inmigración. Este tema todavía se está discutiendo (mira la nota de arriba). Las organizaciones sugieren pedir que pasen el papel por debajo de la puerta. Así puedes leer quién lo firmó.",
+            "Las organizaciones de derechos dicen que abrir la puerta puede dar a entender que aceptas que entren. Dicen que es importante mantener la calma. Puedes guardar silencio. También sugieren no firmar nada antes de hablar con un abogado. ICE dice que sus agentes usan la fuerza cuando alguien se resiste al arresto."
+          ]
+        },
+        "standard": {
+          "en": [
+            "ICE explains on its own website that it uses two civil administrative warrants. (These warrants are papers signed by officers; they are different from a \"final order of removal,\" which is an immigration judge's decision.) Form I-200 authorizes ICE to arrest people suspected of violating immigration law. Form I-205 authorizes ICE to remove people who have final orders of removal. ICE says trained, authorized immigration officers issue these warrants and that it does not need a judge to issue them. ICE also states it does not need judicial warrants to make arrests. In a February 4, 2026 press release, DHS went further: it said ICE \"currently uses these warrants to enter an illegal alien's residence only when the alien has received a final order of removal from an Immigration Judge,\" and argued that this is constitutional.",
+            "A judicial warrant is signed by a judge or magistrate. The Immigrant Legal Resource Center (ILRC), a nonprofit, explains that an administrative ICE warrant is signed by ICE officials, never by a judge, and that it does not by itself allow officers to enter a home. According to the ILRC, officers generally need either your consent or a judicial warrant to enter, unless there is an urgent or dangerous situation (often called \"exigent circumstances\"), and this applies even if someone in the home has a prior deportation order. This is where the ILRC and DHS directly disagree.",
+            "For that reason, nonprofit guides suggest not opening the door, even a little, because opening it could be treated as consent. They suggest asking officers to slip any warrant under the door or hold it up to a window, then checking whether a judge signed it, which court issued it, the date, the address, and whether it names someone in the home.",
+            "The ILRC says that if officers enter without consent or a valid judicial warrant, they are violating constitutional rights, and that people can still remain silent and refuse to sign anything without first speaking to an attorney. It stresses staying calm. ICE's FAQ says officers \"use reasonable and necessary force when someone resists arrest.\" For people who believe they were stopped or arrested unlawfully, its FAQ also suggests writing down what happened and discussing it with an immigration attorney, who may be able to use the information in the person's immigration case.",
+            "Practices and legal positions in this area are changing (see the time-sensitive note). The ILRC's flyer suggests making a plan with an attorney in advance."
+          ],
+          "es": [
+            "ICE explica en su propio sitio web que usa dos órdenes administrativas civiles (en inglés, warrants). (Estas órdenes son papeles firmados por agentes; son distintas de una \"orden final de remoción\", que es la decisión de un juez de inmigración). El Formulario I-200 autoriza a ICE a arrestar a personas sospechosas de violar la ley de inmigración. El Formulario I-205 autoriza a ICE a deportar a personas con una orden final de remoción. ICE dice que estas órdenes las emiten agentes de inmigración capacitados y autorizados, y que no necesita a un juez para emitirlas. ICE también afirma que no necesita órdenes judiciales para hacer arrestos. En un comunicado de prensa del 4 de febrero de 2026, el DHS fue más allá: dijo que ICE usa actualmente estas órdenes para entrar a la residencia de una persona solo cuando esa persona tiene una orden final de remoción de un juez de inmigración, y sostuvo que esto es constitucional.",
+            "Una orden judicial la firma un juez o magistrado. El Immigrant Legal Resource Center (ILRC), una organización sin fines de lucro, explica que una orden administrativa de ICE la firman funcionarios de ICE, nunca un juez, y que por sí sola no permite que los agentes entren a una casa. Según el ILRC, en general los agentes necesitan tu consentimiento o una orden judicial para entrar, salvo en una situación urgente o peligrosa (a menudo llamada \"circunstancias apremiantes\"), y esto se aplica incluso si alguien en la casa tiene una orden de deportación previa. En este punto, el ILRC y el DHS no están de acuerdo directamente.",
+            "Por eso, las guías de estas organizaciones sugieren no abrir la puerta, ni siquiera un poco, porque abrirla podría tomarse como consentimiento. Sugieren pedir que pasen la orden por debajo de la puerta o la muestren por una ventana, y luego revisar si la firmó un juez, qué tribunal la emitió, la fecha, la dirección y si nombra a alguien de la casa.",
+            "El ILRC dice que si los agentes entran sin consentimiento ni una orden judicial válida, están violando derechos constitucionales, y que las personas aún pueden guardar silencio y negarse a firmar cualquier cosa sin hablar antes con un abogado. Insiste en mantener la calma. Las preguntas frecuentes de ICE dicen que los agentes usan fuerza razonable y necesaria cuando alguien se resiste al arresto. Para quienes creen que fueron detenidos o arrestados de forma ilegal, sus preguntas frecuentes también sugieren anotar lo que pasó y hablarlo con un abogado de inmigración, que podría usar esa información en el caso migratorio de la persona.",
+            "Las prácticas y las posturas legales en este tema están cambiando (ver la nota sobre información que cambia con el tiempo). El volante del ILRC sugiere hacer un plan con anticipación con un abogado."
+          ]
+        },
+        "detailed": {
+          "en": [
+            "Constitutional baseline. The Fourth Amendment protects people's \"houses\" against unreasonable searches and seizures and requires warrants to be issued upon probable cause, supported by oath or affirmation, and particularly describing the place to be searched and the persons or things to be seized. Because the amendment names \"houses\" specifically, the difference between administrative and judicial warrants matters most at the door of a home.",
+            "Administrative warrants, as described by ICE. ICE's Immigration Enforcement FAQ (last updated February 4, 2026) states that Form I-200 warrants authorize ICE to arrest people suspected of violating immigration law and Form I-205 warrants authorize ICE to remove noncitizens with final orders of removal. ICE states that \"ICE doesn't need a judge to issue I-200 and I-205 warrants,\" that trained, authorized immigration officers issue them, that it issues I-205 warrants only after an immigration judge has issued an executable removal order, and that it does not need judicial warrants to make arrests. The ICE FAQ does not state whether these forms authorize entry into a home, but DHS has stated its position elsewhere. In a February 4, 2026 press release, DHS said that administrative warrants \"may satisfy the Fourth Amendment for any arrest of an illegal alien\" and that \"ICE currently uses these warrants to enter an illegal alien's residence only when the alien has received a final order of removal from an Immigration Judge,\" relying on the Fourth Amendment's reasonableness standard and on Eighth Circuit precedent. News organizations reported in January 2026 on a May 12, 2025 memo that, according to NBC News, \"reads that it is from\" Acting ICE Director Todd Lyons and reportedly authorizes entry into a home on an I-205 alone, after knocking and announcing; NewsLens could not read the memo itself. According to Sen. Richard Blumenthal's office, at his March 18, 2026 confirmation hearing Markwayne Mullin told senators that a judicial warrant would be used to enter houses except when pursuing someone; on March 31, 2026, after Mullin was sworn in as DHS Secretary, Sen. Blumenthal wrote asking him to confirm that the memo had been rescinded. Law360 reported on May 26, 2026 that the Secretary had told a senator earlier that month he had paused immigration agents' use of administrative warrants to enter private property, without officially revoking the policy. NewsLens could not read the full paywalled article or the Secretary's own statement, so the current practice should be treated as uncertain.",
+            "Judicial warrants and home entry, as described by nonprofits. The ILRC (FAQ dated January 20, 2026) distinguishes a judicial warrant, signed by a judge or magistrate, from an administrative warrant, signed by ICE officials. Its position is that an administrative warrant permits a civil immigration arrest but does not by itself authorize entry into a private home, so that entry requires consent, a judicial search warrant, or exigent circumstances (an urgent or dangerous situation). The ILRC states that even if someone in the home has a prior deportation order, officials still need either consent or a judicial search warrant to enter, which directly conflicts with DHS's stated position. The ILRC describes judicial warrants as signed by \"a federal or state judge.\"",
+            "Consent and the door. The ILRC cautions that opening the door could imply consent to enter. Its guidance is to keep the door closed, ask officers to slide the warrant under the door or show it through a window, and check the issuing court, date, address, scope, and whether it names someone in the home. According to the ILRC, officers with a judicial search warrant are \"only able to search the location that is identified in the warrant.\" ICE's FAQ adds that officers \"cannot show the warrants they are executing to people who aren't named or involved.\"",
+            "If officers enter anyway. The ILRC says entry without consent or a proper judicial warrant violates constitutional rights, and that if officials still violate a person's rights, the person \"might be able to use the information to defend yourself in immigration proceedings.\" In its answer about unlawful stops and arrests, its FAQ suggests writing down the entire incident and discussing it with an immigration attorney, and recording yourself retelling the incident soon afterward. It says people have a right to remain silent and a right not to sign anything without first speaking to an attorney, and it stresses remaining calm. ICE's FAQ, for its part, says officers \"use reasonable and necessary force when someone resists arrest.\" The ILRC's flyer adds that people in ICE custody should not sign anything without speaking with an attorney first, because, the flyer says, doing so \"could eliminate your right to speak with a lawyer or have a hearing in front of an immigration judge.\" (The flyer's tip to note badge numbers is aimed at bystanders who witness an arrest in public.)",
+            "Status of the law. ICE's FAQ does not address home entry, but DHS's February 2026 statement does, and for people with final removal orders it takes the opposite position from the ILRC. Because the agency and advocates disagree, and the practice was reported in May 2026 to have been paused without the policy being revoked, this area should be treated as unsettled and time-sensitive. People with a final removal order in particular should talk with an immigration attorney or DOJ-accredited representative about how this applies to them."
+          ],
+          "es": [
+            "Base constitucional. La Cuarta Enmienda protege las \"casas\" (houses) de las personas frente a registros y detenciones irrazonables, y exige que las órdenes se emitan con causa probable, respaldada por juramento o afirmación, y describiendo con precisión el lugar que se va a registrar y las personas o cosas que se van a detener o incautar. Como la enmienda menciona específicamente las \"casas\", la diferencia entre órdenes administrativas y judiciales importa sobre todo en la puerta de una casa.",
+            "Órdenes administrativas (warrants), según ICE. Las preguntas frecuentes de ICE sobre control migratorio (actualizadas el 4 de febrero de 2026) dicen que las órdenes del Formulario I-200 autorizan a ICE a arrestar a personas sospechosas de violar la ley de inmigración y que las del Formulario I-205 autorizan a ICE a deportar a personas no ciudadanas con orden final de remoción. ICE afirma que no necesita a un juez para emitir órdenes I-200 e I-205, que las emiten agentes de inmigración capacitados y autorizados, que emite órdenes I-205 solo después de que un juez de inmigración dicta una orden de remoción ejecutable, y que no necesita órdenes judiciales para hacer arrestos. Las preguntas frecuentes de ICE no dicen si estos formularios autorizan a entrar a una casa, pero el DHS ha expresado su postura en otro lugar. En un comunicado de prensa del 4 de febrero de 2026, el DHS dijo que las órdenes administrativas pueden cumplir con la Cuarta Enmienda para cualquier arresto, y que ICE usa actualmente estas órdenes para entrar a la residencia de una persona solo cuando tiene una orden final de remoción de un juez de inmigración, con base en el criterio de razonabilidad de la Cuarta Enmienda y en precedentes del Octavo Circuito. Medios de comunicación informaron en enero de 2026 sobre un memorando del 12 de mayo de 2025 que, según NBC News, aparece como enviado por el director interino de ICE, Todd Lyons, y que según esos informes autoriza a entrar a una casa solo con una I-205, después de tocar y anunciarse; NewsLens no pudo leer el memorando. Según la oficina del senador Richard Blumenthal, en su audiencia de confirmación del 18 de marzo de 2026 Markwayne Mullin dijo a los senadores que se usaría una orden judicial para entrar a casas, salvo cuando se persigue a alguien; el 31 de marzo de 2026, cuando Mullin ya era secretario del DHS, el senador Blumenthal le escribió para pedirle que confirmara que el memorando había sido anulado. Law360 informó el 26 de mayo de 2026 que el secretario le dijo a un senador a principios de ese mes que había pausado el uso de órdenes administrativas por parte de los agentes para entrar a propiedades privadas, sin revocar oficialmente la política. NewsLens no pudo leer el artículo completo, que es de pago, ni la declaración del propio secretario, así que la práctica actual debe considerarse incierta.",
+            "Órdenes judiciales y entrada a la casa, según organizaciones sin fines de lucro. El ILRC (preguntas frecuentes del 20 de enero de 2026) distingue entre una orden judicial, firmada por un juez o magistrado, y una orden administrativa, firmada por funcionarios de ICE. Su postura es que la orden administrativa permite un arresto migratorio civil, pero por sí sola no autoriza a entrar a una casa privada, de modo que la entrada requiere consentimiento, una orden judicial de registro o circunstancias apremiantes (una situación urgente o peligrosa). El ILRC afirma que, incluso si alguien en la casa tiene una orden de deportación previa, los agentes necesitan consentimiento o una orden judicial de registro para entrar, lo que contradice directamente la postura del DHS. El ILRC describe las órdenes judiciales como firmadas por \"un juez federal o estatal\".",
+            "El consentimiento y la puerta. El ILRC advierte que abrir la puerta podría implicar consentimiento para entrar. Su guía es mantener la puerta cerrada, pedir que pasen la orden por debajo de la puerta o la muestren por una ventana, y revisar el tribunal que la emitió, la fecha, la dirección, el alcance y si nombra a alguien de la casa. Según el ILRC, los agentes con una orden judicial de registro solo pueden buscar en el lugar que se indica en la orden. Las preguntas frecuentes de ICE agregan que los agentes no pueden mostrar las órdenes que están ejecutando a personas que no estén nombradas o involucradas.",
+            "Si los agentes entran de todos modos. El ILRC dice que entrar sin consentimiento ni una orden judicial adecuada viola derechos constitucionales, y que si los agentes aun así violan los derechos de una persona, esta \"tal vez podría usar esa información para defenderse en los procesos de inmigración\" (traducción de NewsLens). En su respuesta sobre detenciones y arrestos ilegales, sus preguntas frecuentes sugieren anotar todo el incidente y hablarlo con un abogado de inmigración, y grabarse contando lo que pasó poco después. Dice que las personas tienen derecho a guardar silencio y a no firmar nada sin hablar antes con un abogado, e insiste en mantener la calma. Por su parte, las preguntas frecuentes de ICE dicen que los agentes usan fuerza razonable y necesaria cuando alguien se resiste al arresto. El volante del ILRC añade que quienes están bajo custodia de ICE no deben firmar nada sin hablar antes con un abogado, porque, según el volante, eso podría eliminar su derecho a hablar con un abogado o a tener una audiencia ante un juez de inmigración (traducción de NewsLens). (El consejo del volante de anotar números de placa está dirigido a testigos de un arresto en público.)",
+            "Estado de la ley. Las preguntas frecuentes de ICE no tratan la entrada a casas, pero el comunicado del DHS de febrero de 2026 sí, y para personas con una orden final de remoción toma la postura contraria a la del ILRC. Como la agencia y las organizaciones no están de acuerdo, y en mayo de 2026 se informó que la práctica se había pausado sin revocar la política, este tema debe considerarse no resuelto y sujeto a cambios. En especial, las personas con una orden final de remoción deberían hablar con un abogado de inmigración o un representante acreditado por el DOJ sobre cómo se aplica esto a su caso."
+          ]
+        }
+      },
+      "definitions": [
+        {
+          "term": {
+            "en": "Judicial warrant",
+            "es": "Orden judicial"
+          },
+          "definition": {
+            "en": "A warrant issued by a court and signed by a judge or magistrate. A judicial search warrant describes the place to be searched.",
+            "es": "Una orden emitida por un tribunal y firmada por un juez o magistrado. Una orden judicial de registro describe el lugar que se va a registrar."
+          }
+        },
+        {
+          "term": {
+            "en": "Administrative warrant (Forms I-200 and I-205)",
+            "es": "Orden administrativa (Formularios I-200 e I-205)"
+          },
+          "definition": {
+            "en": "A civil immigration warrant issued by authorized immigration officers, not a judge. ICE says the I-200 authorizes arrest and the I-205 authorizes removal of a person with a final removal order. DHS says ICE uses I-205s to enter the home of a person with a final removal order; rights groups such as the ILRC say an administrative warrant does not allow entry without consent.",
+            "es": "Una orden migratoria civil emitida por agentes de inmigración autorizados, no por un juez. ICE dice que la I-200 autoriza un arresto y la I-205 autoriza la deportación de una persona con orden final de remoción. El DHS dice que ICE usa las I-205 para entrar a la casa de una persona con orden final de remoción; organizaciones como el ILRC dicen que una orden administrativa no permite entrar sin consentimiento."
+          }
+        },
+        {
+          "term": {
+            "en": "Consent",
+            "es": "Consentimiento"
+          },
+          "definition": {
+            "en": "Agreeing to let officers do something, such as enter a home. The ILRC warns that opening the door could imply consent to enter.",
+            "es": "Aceptar que los agentes hagan algo, como entrar a una casa. El ILRC advierte que abrir la puerta podría implicar consentimiento para entrar."
+          }
+        },
+        {
+          "term": {
+            "en": "Exigent circumstances",
+            "es": "Circunstancias apremiantes"
+          },
+          "definition": {
+            "en": "An urgent or dangerous situation that can be an exception to the usual need for a judicial warrant. The ILRC describes it as a situation that would make it impractical to wait for a warrant.",
+            "es": "Una situación urgente o peligrosa que puede ser una excepción a la necesidad habitual de una orden judicial. El ILRC la describe como una situación que haría poco práctico esperar una orden."
+          }
+        }
+      ],
+      "example": {
+        "en": "Illustrative example (invented): Early one morning, officers knock on Javier's door and say they have a warrant. Javier keeps the door closed and asks them to slide it under the door. He sees it is an ICE form signed by an immigration officer, not a judge or court. He tells them through the door that he is choosing to remain silent, does not sign anything, and afterward writes down what happened and calls a legal aid organization. (If the paper were an I-205 for someone with a final removal order, DHS says ICE may enter, while rights groups disagree. This example does not decide what would happen.)",
+        "es": "Ejemplo ilustrativo (inventado): Una mañana temprano, unos agentes tocan la puerta de Javier y dicen que tienen una orden. Javier mantiene la puerta cerrada y les pide que la pasen por debajo. Ve que es un formulario de ICE firmado por un agente de inmigración, no por un juez ni un tribunal. Les dice a través de la puerta que elige guardar silencio, no firma nada y después anota lo que pasó y llama a una organización de ayuda legal. (Si el papel fuera una I-205 para alguien con una orden final de remoción, el DHS dice que ICE puede entrar, y las organizaciones de derechos no están de acuerdo. Este ejemplo no decide qué pasaría.)"
+      },
+      "why_it_matters": {
+        "en": "Many people believe any paper called a \"warrant\" lets officers come inside. Knowing the difference between administrative and judicial warrants helps families understand the choices they have at the door.",
+        "es": "Muchas personas creen que cualquier papel llamado \"orden\" permite a los agentes entrar. Saber la diferencia entre órdenes administrativas y judiciales ayuda a las familias a entender las opciones que tienen en la puerta."
+      },
+      "time_sensitive": true,
+      "time_sensitive_note": {
+        "en": "As of November 12, 2026: ICE's Immigration Enforcement FAQ (updated February 4, 2026) says ICE does not need judicial warrants to make arrests but does not address entering homes. A DHS press release (February 4, 2026) says ICE \"currently uses\" I-205 administrative warrants to enter a person's home \"only when\" the person has a final order of removal from an immigration judge. The ILRC (January 20, 2026) says entry requires consent or a judicial search warrant even for people with prior deportation orders. A May 2025 ICE memo on home entry was reported in January 2026; on March 31, 2026 a senator asked the DHS Secretary to confirm that it had been rescinded, and Law360 reported on May 26, 2026 that the Secretary said he had paused agents' use of administrative warrants to enter private property without officially revoking the policy (NewsLens could not read the full paywalled article or the Secretary's own statement). In November 2026 the ICE website showed a notice that, due to a lapse in federal funding, it is not being actively managed. This can change quickly; check current guidance from a trusted legal service provider.",
+        "es": "Al 12 de noviembre de 2026: las preguntas frecuentes de ICE (actualizadas el 4 de febrero de 2026) dicen que ICE no necesita órdenes judiciales para hacer arrestos, pero no tratan la entrada a casas. Un comunicado del DHS (4 de febrero de 2026) dice que ICE usa actualmente las órdenes administrativas I-205 para entrar a la casa de una persona solo cuando tiene una orden final de remoción de un juez de inmigración. El ILRC (20 de enero de 2026) dice que entrar requiere consentimiento o una orden judicial de registro incluso para personas con órdenes de deportación previas. En enero de 2026 se informó sobre un memorando de ICE de mayo de 2025 sobre la entrada a casas; el 31 de marzo de 2026, un senador pidió al secretario del DHS que confirmara que había sido anulado, y Law360 informó el 26 de mayo de 2026 que el secretario dijo que había pausado el uso de órdenes administrativas por parte de los agentes para entrar a propiedades privadas, sin revocar oficialmente la política (NewsLens no pudo leer el artículo completo, que es de pago, ni la declaración del propio secretario). En noviembre de 2026, el sitio web de ICE mostraba un aviso de que, por la falta de fondos federales, no se está actualizando activamente. Esto puede cambiar rápido; consulta la orientación actual de un proveedor de servicios legales de confianza."
+      },
+      "sources": [
+        {
+          "title": "Immigration Enforcement Frequently Asked Questions",
+          "publisher": "U.S. Immigration and Customs Enforcement (ICE)",
+          "url": "https://www.ice.gov/immigration-enforcement-frequently-asked-questions",
+          "published": "2026-02-04",
+          "accessed": "2026-11-12",
+          "supports": "Forms I-200 and I-205 as civil administrative warrants issued by immigration officers without a judge; I-205 issued after an executable removal order; ICE does not need judicial warrants to make arrests; site notice (Nov. 2026) that it is not actively managed during the funding lapse; officers use reasonable and necessary force when someone resists arrest; officers cannot show warrants to people who aren't named or involved"
+        },
+        {
+          "title": "Know Your Rights FAQ",
+          "publisher": "Immigrant Legal Resource Center (ILRC), nonprofit legal organization",
+          "url": "https://www.ilrc.org/community-resources/know-your-rights-faq",
+          "published": "2026-01-20",
+          "accessed": "2026-11-12",
+          "supports": "Judicial vs. administrative warrants (judicial warrants signed by a federal or state judge); no obligation to open the door; slip the warrant under the door or show it at a window; opening the door could imply consent; remain calm; entry with a prior deportation order still requires consent or a judicial search warrant; entry without them violates rights; information might be used to defend yourself; for unlawful stops or arrests, write down the incident and discuss it with an attorney; a judicial search warrant limits the search to the location identified"
+        },
+        {
+          "title": "Know Your Rights When Confronted by ICE (Flyer)",
+          "publisher": "Immigrant Legal Resource Center (ILRC), nonprofit legal organization",
+          "url": "https://www.ilrc.org/community-resources/know-your-rights/know-your-rights-when-confronted-ice-flyer",
+          "published": "2025-05-15",
+          "accessed": "2026-11-12",
+          "supports": "An ICE warrant is not a judicial warrant; do not open the door even a little; remain silent; in ICE custody, do not sign anything without speaking with an attorney first (it could eliminate the right to a lawyer or a hearing); bystanders may note badge numbers; make a plan with an attorney; remain calm and do not run away (street encounters)"
+        },
+        {
+          "title": "Red Cards",
+          "publisher": "Immigrant Legal Resource Center (ILRC), nonprofit legal organization",
+          "url": "https://www.ilrc.org/red-cards",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "Free wallet cards explaining how people can exercise constitutional rights regardless of immigration status; not individualized legal advice"
+        },
+        {
+          "title": "Fourth Amendment, U.S. Constitution",
+          "publisher": "Legal Information Institute, Cornell Law School (text of the U.S. Constitution)",
+          "url": "https://www.law.cornell.edu/constitution/fourth_amendment",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "Protection of houses against unreasonable searches; probable cause and particularity requirements for warrants"
+        },
+        {
+          "title": "DHS Sets the Record Straight on Administrative Warrants and American Public Support of President Trump's Deportations of Illegal Aliens",
+          "publisher": "U.S. Department of Homeland Security (press release)",
+          "url": "https://www.dhs.gov/news/2026/02/04/dhs-sets-record-straight-administrative-warrants-and-american-public-support",
+          "published": "2026-02-04",
+          "accessed": "2026-11-12",
+          "supports": "DHS position: administrative warrants may satisfy the Fourth Amendment; ICE uses I-205s to enter a residence only when there is a final order of removal from an immigration judge"
+        },
+        {
+          "title": "Blumenthal Holds Mullin to Nomination Hearing Promise that He Will Overturn ICE Policy Allowing Agents to Forcibly Enter Homes Without a Judicial Warrant",
+          "publisher": "Office of U.S. Senator Richard Blumenthal (press release)",
+          "url": "https://www.blumenthal.senate.gov/newsroom/press/release/blumenthal-holds-mullin-nomination-hearing-promise-that-he-will-overturn-ice-policy-allowing-agents-to-forcibly-enter-homes-without-a-judicial-warrant",
+          "published": "2026-03-31",
+          "accessed": "2026-11-12",
+          "supports": "March 31, 2026 letter asking the DHS Secretary to confirm that the Lyons memo had been rescinded; the senator's account of Mullin's March 18, 2026 hearing statement about judicial warrants"
+        },
+        {
+          "title": "ICE says its officers can forcibly enter homes during immigration operations without judicial warrants: 2025 memo",
+          "publisher": "NBC News (news report)",
+          "url": "https://www.nbcnews.com/news/us-news/ice-policy-officers-enter-homes-immigration-without-judicial-warrant-rcna255305",
+          "published": "2026-01-21",
+          "accessed": "2026-11-12",
+          "supports": "Reporting on a May 12, 2025 memo that 'reads that it is from' Acting ICE Director Todd Lyons (memo itself not reviewed by NewsLens)"
+        },
+        {
+          "title": "DHS Pauses ICE Home Entries Under Administrative Warrants",
+          "publisher": "Law360 (news report; may require a subscription)",
+          "url": "https://www.law360.com/immigration/articles/2481704",
+          "published": "2026-05-26",
+          "accessed": "2026-11-12",
+          "supports": "Visible text (May 26, 2026): Secretary Mullin told a Democratic senator earlier that month he paused agents' use of administrative warrants to enter private property, without officially revoking the policy (full article paywalled; not reviewed in full by NewsLens)"
+        }
+      ],
+      "last_verified": "2026-11-12",
+      "reading_minutes": 6
+    },
+    {
+      "id": "stopped-or-detained",
+      "title": {
+        "en": "If You Are Stopped or Detained",
+        "es": "Si te detienen o te paran"
+      },
+      "summary": {
+        "en": "What general know-your-rights guidance says about stops on the street and in cars, how rules differ at the border, the right to a lawyer, and signing documents.",
+        "es": "Lo que dicen las guías generales sobre paradas en la calle y en el auto, cómo cambian las reglas en la frontera, el derecho a un abogado y la firma de documentos."
+      },
+      "levels": {
+        "simple": {
+          "en": [
+            "Groups that teach about rights say that if officers stop you on the street, you can ask, \"Am I free to go?\" If officers say yes, the groups suggest walking away calmly. They say not to run. They also say you can stay silent.",
+            "If you are in a car, these groups suggest pulling over safely and staying calm. They say officers usually need a judge's warrant or your OK to search the car. They say you can tell officers you do not agree to a search. Near the border, the rules are different. A federal law and a regulation let immigration officers search vehicles for noncitizens without a warrant within 100 miles of a U.S. border or coast. But the Supreme Court has set limits. Away from the border crossing itself, officers still need probable cause (strong reasons based on facts) or your OK to search a car. Officers on patrol need reasonable suspicion to stop a car. At fixed checkpoints, officers may stop cars briefly to ask questions, but they still need probable cause or your OK to search the car.",
+            "The border is different. At airports and border crossings, officers can check every traveler and their bags. Your rights there are more limited. A noncitizen must show officers they are allowed to come in. A person who may be sent back quickly gets an asylum interview only if they say they want asylum or are afraid to go back.",
+            "In immigration court you can have a lawyer. But the government usually does not pay for one. Some groups give free help. Groups that teach about rights say not to sign papers before talking to a lawyer."
+          ],
+          "es": [
+            "Los grupos que enseñan sobre derechos dicen que, si los agentes te paran en la calle, puedes preguntar: \"¿Soy libre de irme?\". Si los agentes dicen que sí, esos grupos sugieren alejarse con calma. Dicen que no corras. También dicen que puedes guardar silencio.",
+            "Si vas en un auto, estos grupos sugieren detenerte en un lugar seguro y mantener la calma. Dicen que, en general, los agentes necesitan una orden de un juez o tu permiso para registrar el auto. Dicen que puedes decirles a los agentes que no aceptas el registro. Cerca de la frontera, las reglas son distintas. Una ley federal y un reglamento permiten que los agentes de inmigración registren vehículos para buscar a personas no ciudadanas sin una orden, a menos de 100 millas de una frontera o costa de EE. UU. Pero la Corte Suprema ha puesto límites. Lejos del cruce fronterizo, los agentes siguen necesitando causa probable (razones fuertes basadas en hechos) o tu permiso para registrar un auto. Los agentes que patrullan necesitan sospecha razonable para parar un auto. En puestos de control fijos, los agentes pueden parar autos un momento para hacer preguntas, pero siguen necesitando causa probable o tu permiso para registrar el auto.",
+            "La frontera es distinta. En aeropuertos y cruces fronterizos, los agentes pueden revisar a todos los viajeros y su equipaje. Allí tus derechos son más limitados. Una persona no ciudadana debe mostrar a los agentes que puede entrar. Una persona a la que pueden devolver rápido solo recibe una entrevista de asilo si dice que quiere pedir asilo o que tiene miedo de regresar.",
+            "En la corte de inmigración puedes tener un abogado. Pero, en general, el gobierno no lo paga. Algunos grupos dan ayuda gratis. Los grupos que enseñan sobre derechos dicen que no firmes papeles antes de hablar con un abogado."
+          ]
+        },
+        "standard": {
+          "en": [
+            "On the street. The Immigrant Legal Resource Center (ILRC), a nonprofit, notes that immigration officers do not need a warrant to arrest someone in a public place. Its guidance is that you can stay silent, ask whether you are free to go, and, if the answer is yes, walk away calmly. Its flyer warns against running, which could give officers a reason to arrest you, and against showing false documents.",
+            "In a car. The ILRC suggests pulling over calmly rather than speeding away, and asking officers who they are and why you were stopped. According to the ILRC, federal immigration officers may search a vehicle only with a judicial warrant or consent (the Supreme Court cases described below require probable cause or consent for a warrantless vehicle search), and passengers can ask if they are free to go and decline to answer questions about status. Rules for drivers can vary by state; for example, the ILRC notes that in Texas a driver must not intentionally refuse to give a driver's license.",
+            "At the border and ports of entry, rights are different. A noncitizen seeking admission at a port of entry must establish to the inspecting officer that they are entitled to enter, and may be required to state under oath information an immigration officer asks about the purpose of the trip (8 C.F.R. § 235.1(f); INA § 235(a)(5)). In expedited removal, a person is referred for an asylum interview only if they indicate an intention to apply for asylum or a fear of persecution (INA § 235(b)(1)). U.S. Customs and Border Protection (CBP) says that all travelers crossing the U.S. border, regardless of citizenship, are subject to inspection, along with their baggage and belongings, and that its search authority extends to electronic devices such as phones. CBP says U.S. citizens will not be denied entry solely because a device could not be inspected; for noncitizens, CBP says it may consider a failure to present a device for inspection when making admissibility decisions. Away from ports of entry, federal law also gives immigration officers power, without a warrant, to board and search vehicles for noncitizens within a \"reasonable distance\" of the border (8 U.S.C. § 1357(a)(3)); a regulation defines that distance as up to 100 air miles from any external boundary, which includes the coasts (8 C.F.R. § 287.1(a)). The Supreme Court has limited this power: a roving-patrol search of a car without probable cause or consent violates the Fourth Amendment (Almeida-Sanchez v. United States, 1973), and, except at the border and its functional equivalents, roving patrols may stop a vehicle only with reasonable suspicion (United States v. Brignoni-Ponce, 1975). Brief stops for questioning at reasonably located fixed checkpoints do not require individualized suspicion (United States v. Martinez-Fuerte, 1976), but searching a car at such a checkpoint still requires consent or probable cause (United States v. Ortiz, 1975). Separately, the ILRC says that within 100 miles of the border, CBP claims authority to stop vehicles.",
+            "The right to a lawyer. Under the immigration law, a person in removal proceedings before an immigration judge has what the law calls \"the privilege of being represented\" by a lawyer, but \"at no expense to the Government.\" Unlike criminal court, the government generally does not appoint a free lawyer. The Executive Office for Immigration Review (EOIR), which runs the immigration courts, publishes a List of Pro Bono Legal Service Providers that offer free help.",
+            "Signing documents. Nonprofit guides say not to sign anything, especially in custody, without speaking with a lawyer, because some documents can give up the chance to see an immigration judge. People who are detained or worried about detention often speak with an immigration attorney or a DOJ-accredited representative."
+          ],
+          "es": [
+            "En la calle. El Immigrant Legal Resource Center (ILRC), una organización sin fines de lucro, señala que los agentes de inmigración no necesitan una orden para arrestar a alguien en un lugar público. Su guía dice que puedes guardar silencio, preguntar si eres libre de irte y, si la respuesta es sí, alejarte con calma. Su volante advierte que no corras, porque eso podría darles a los agentes una razón para arrestarte, y que no muestres documentos falsos.",
+            "En un auto. El ILRC sugiere detenerse con calma en lugar de huir, y preguntar a los agentes quiénes son y por qué te pararon. Según el ILRC, los agentes federales de inmigración solo pueden registrar un vehículo con una orden judicial o con consentimiento (los casos de la Corte Suprema descritos más abajo exigen causa probable o consentimiento para registrar un vehículo sin orden), y los pasajeros pueden preguntar si son libres de irse y negarse a contestar preguntas sobre su estatus. Las reglas para los conductores pueden variar por estado; por ejemplo, el ILRC señala que en Texas el conductor no debe negarse intencionalmente a mostrar su licencia.",
+            "En la frontera y en los puertos de entrada, los derechos son distintos. Una persona no ciudadana que pide entrar por un puerto de entrada debe demostrar al oficial de inspección que tiene derecho a entrar, y se le puede exigir declarar bajo juramento la información que un oficial de inmigración le pida sobre el propósito del viaje (8 C.F.R. § 235.1(f); INA § 235(a)(5)). En la remoción expedita, una persona solo es referida a una entrevista de asilo si indica que tiene la intención de pedir asilo o que teme ser perseguida (INA § 235(b)(1)). La Oficina de Aduanas y Protección Fronteriza (CBP) dice que todos los viajeros que cruzan la frontera de EE. UU., sin importar su ciudadanía, están sujetos a inspección, igual que su equipaje y pertenencias, y que su autoridad de registro incluye dispositivos electrónicos como teléfonos. CBP dice que a los ciudadanos estadounidenses no se les negará la entrada solo porque no se pudo inspeccionar un dispositivo; en el caso de las personas no ciudadanas, CBP dice que puede tomar en cuenta que no presenten un dispositivo para inspección al decidir si las admite. Lejos de los puertos de entrada, la ley federal también da a los oficiales de inmigración el poder de abordar y registrar vehículos, sin orden judicial, para buscar a personas no ciudadanas a una distancia razonable (\"reasonable distance\") de la frontera (8 U.S.C. § 1357(a)(3)); un reglamento define esa distancia como hasta 100 millas aéreas de cualquier frontera exterior, lo que incluye las costas (8 C.F.R. § 287.1(a)). La Corte Suprema ha limitado este poder: registrar un auto en una patrulla itinerante sin causa probable ni consentimiento viola la Cuarta Enmienda (Almeida-Sanchez v. United States, 1973) y, salvo en la frontera y sus equivalentes funcionales, las patrullas itinerantes solo pueden parar un vehículo con sospecha razonable (United States v. Brignoni-Ponce, 1975). Las paradas breves para hacer preguntas en puestos de control fijos bien ubicados no requieren sospecha individualizada (United States v. Martinez-Fuerte, 1976), pero registrar un auto en esos puestos sigue requiriendo consentimiento o causa probable (United States v. Ortiz, 1975). Por otra parte, el ILRC dice que, a menos de 100 millas de la frontera, CBP afirma tener autoridad para parar vehículos.",
+            "El derecho a un abogado. Según la ley de inmigración, una persona en un proceso de remoción ante un juez de inmigración tiene lo que la ley llama el privilegio de ser representada (\"the privilege of being represented\") por un abogado, pero sin costo para el Gobierno (\"at no expense to the Government\"). A diferencia de un tribunal penal, en general el gobierno no asigna un abogado gratis. La Oficina Ejecutiva de Revisión de Casos de Inmigración (EOIR), que administra las cortes de inmigración, publica una Lista de Proveedores de Servicios Legales Gratuitos (pro bono).",
+            "Firmar documentos. Las guías de organizaciones sin fines de lucro dicen que no firmes nada, sobre todo bajo custodia, sin hablar con un abogado, porque algunos documentos pueden hacerte renunciar a la oportunidad de ver a un juez de inmigración. Quienes están detenidos o temen ser detenidos suelen consultar con un abogado de inmigración o un representante acreditado por el DOJ."
+          ]
+        },
+        "detailed": {
+          "en": [
+            "Public encounters. According to the ILRC's Know Your Rights FAQ (January 20, 2026), immigration officers \"do not need a warrant to arrest you on the street,\" and officers may wait outside a home to make an arrest. The ILRC's guidance is that a person may remain silent, ask whether they are free to go, and say they want to speak with an attorney. Its May 2025 flyer cautions against running, consenting to searches of person or property, or providing false or foreign documents. Separately, USCIS states that registered noncitizens age 18 or older must carry their evidence of registration in their personal possession at all times.",
+            "Vehicle stops. The ILRC states its views that federal immigration officers need reasonable suspicion of lack of status to stop a vehicle and that a traffic violation alone generally does not justify a federal immigration stop; that after a lawful stop officers may ask everyone about citizenship and removability; that officers may order occupants out for safety; that a vehicle may be searched only with a judicial warrant or consent; and that an arrest requires probable cause and, for a warrantless arrest, a likelihood of escape before a warrant can be obtained. These are an advocacy organization's summaries of the law, and the legal standards for stops are being litigated. On September 8, 2025, the Supreme Court (Noem v. Vasquez Perdomo, No. 25A169) stayed, pending appeal, a July 11, 2025 district court order that had restricted immigration stops in the Los Angeles area. Justice Kavanaugh, concurring, wrote that apparent ethnicity alone cannot furnish reasonable suspicion but can be a \"relevant factor\" together with other factors; three Justices dissented. The case has continued in the district court in 2026. The ILRC also notes Texas-specific rules for drivers and identifying information.",
+            "Border and ports of entry. Rights are narrower at the border. Each noncitizen seeking admission at a port of entry \"must establish to the satisfaction of the inspecting officer\" that they are entitled to enter (8 C.F.R. § 235.1(f)(1)) and may be required to state under oath information an immigration officer seeks about the purposes and intentions of seeking admission (INA § 235(a)(5), 8 U.S.C. § 1225(a)(5)). In expedited removal, the officer refers the person for an asylum officer interview only if they indicate \"either an intention to apply for asylum\" or \"a fear of persecution\" (INA § 235(b)(1)(A)(ii), 8 U.S.C. § 1225(b)(1)(A)(ii)). CBP's page on border searches of electronic devices (last modified August 4, 2026) states that \"all travelers crossing the United States border are subject to CBP inspection,\" relies on longstanding border search authority under Titles 6, 8, and 19 of the U.S. Code and Supreme Court precedent, and says this authority extends to electronic devices. CBP policy requires reasonable suspicion or a national security concern, plus approval of a senior manager, for an \"advanced\" device search, but not for a basic search. Travelers must present devices in a condition allowing inspection; CBP says U.S. citizens will not be denied entry solely because a device was not inspected, while devices may be detained; for a noncitizen, CBP says it may consider the noncompliance and inability to inspect a device when making admissibility decisions. Away from ports of entry, INA § 287(a)(3), 8 U.S.C. § 1357(a)(3), authorizes immigration officers, without a warrant, \"within a reasonable distance from any external boundary of the United States,\" to board and search for aliens any vehicle; 8 C.F.R. § 287.1(a)(2) defines reasonable distance as \"within 100 air miles from any external boundary\" or a shorter distance set by CBP or ICE officials; \"external boundary\" includes the territorial sea (§ 287.1(a)(1)), and a longer distance may be approved in unusual circumstances (§ 287.1(b)). The Supreme Court has held that this authority is limited by the Fourth Amendment: a roving-patrol search of a car about 25 air miles from the border, made \"[i]n the absence of probable cause or consent,\" violated the Fourth Amendment (Almeida-Sanchez v. United States, 413 U.S. 266 (1973)); except at the border and its functional equivalents, roving patrols may stop vehicles only on reasonable suspicion based on \"specific articulable facts\" (United States v. Brignoni-Ponce, 422 U.S. 873 (1975)); brief questioning at reasonably located fixed checkpoints is allowed without individualized suspicion (United States v. Martinez-Fuerte, 428 U.S. 543 (1976)); and at checkpoints away from the border and its functional equivalents, officers \"may not search private vehicles without consent or probable cause\" (United States v. Ortiz, 422 U.S. 891 (1975)). Separately, the ILRC says that within 100 miles of the border, CBP claims authority to stop vehicles. The ACLU (August 2026) warns certain noncitizens, including people with DACA, TPS, parole, pending applications, or final orders, to consider the risks of air travel, even domestic flights.",
+            "Right to counsel. INA § 292, 8 U.S.C. § 1362, provides that in removal proceedings before an immigration judge and in related appeals, the person has \"the privilege of being represented\" by counsel authorized to practice, \"at no expense to the Government.\" There is generally no government-appointed counsel in immigration court. EOIR's List of Pro Bono Legal Service Providers (published quarterly in January, April, July, and October; the EOIR page was last updated September 24, 2026) lists nonprofits and attorneys who commit to pro bono work before particular immigration courts; EOIR states it does not endorse the listed providers. EOIR separately maintains a roster of recognized organizations and DOJ-accredited representatives.",
+            "Signing documents. The ILRC's flyer warns that signing documents in ICE custody without speaking with an attorney could affect the right to a hearing before an immigration judge, and its FAQ states \"You have the right to refuse to sign anything.\" Given that warning, people often ask for a lawyer or accredited representative to review any paper before signing."
+          ],
+          "es": [
+            "Encuentros en público. Según el FAQ del ILRC (20 de enero de 2026), los agentes de inmigración no necesitan una orden para arrestarte en la calle, y pueden esperar afuera de una casa para hacer un arresto. La guía del ILRC dice que una persona puede guardar silencio, preguntar si es libre de irse y decir que quiere hablar con un abogado. Su volante de mayo de 2025 advierte que no corras, no aceptes registros de tu persona o tus cosas y no presentes documentos falsos o extranjeros. Aparte, USCIS dice que las personas no ciudadanas registradas de 18 años o más deben llevar consigo en todo momento su prueba de registro.",
+            "Paradas de vehículos. El ILRC expone su opinión de que los agentes federales de inmigración necesitan sospecha razonable de falta de estatus para parar un vehículo y que una infracción de tránsito por sí sola en general no justifica una parada migratoria federal; que, tras una parada legal, los agentes pueden preguntar a todos sobre ciudadanía y posibilidad de deportación; que pueden ordenar a los ocupantes salir por seguridad; que solo pueden registrar el vehículo con orden judicial o consentimiento; y que un arresto requiere causa probable y, si es sin orden, probabilidad de fuga antes de obtenerla. Estos son resúmenes de la ley hechos por una organización de defensa, y los estándares legales para las paradas se están litigando. El 8 de septiembre de 2025, la Corte Suprema (Noem v. Vasquez Perdomo, n.º 25A169) suspendió, mientras se resuelve la apelación, una orden de una corte de distrito del 11 de julio de 2025 que había limitado las paradas migratorias en la zona de Los Ángeles. El juez Kavanaugh, en una opinión concurrente, escribió que la apariencia étnica por sí sola no basta para una sospecha razonable, pero puede ser un factor relevante junto con otros factores; tres jueces disintieron. El caso ha continuado en la corte de distrito en 2026. El ILRC también señala reglas propias de Texas para conductores y datos de identificación.",
+            "Frontera y puertos de entrada. Los derechos son más limitados en la frontera. Cada persona no ciudadana que pide entrar por un puerto de entrada debe demostrar a satisfacción del oficial de inspección que tiene derecho a entrar (8 C.F.R. § 235.1(f)(1)), y se le puede exigir declarar bajo juramento la información que pida un oficial de inmigración sobre el propósito y las intenciones de su entrada (INA § 235(a)(5), 8 U.S.C. § 1225(a)(5)). En la remoción expedita, el oficial refiere a la persona a una entrevista con un oficial de asilo solo si indica que tiene la intención de pedir asilo o que teme ser perseguida (INA § 235(b)(1)(A)(ii), 8 U.S.C. § 1225(b)(1)(A)(ii)). La página de CBP sobre registros de dispositivos electrónicos (última modificación: 4 de agosto de 2026) dice que todos los viajeros que cruzan la frontera de EE. UU. están sujetos a inspección de CBP, se basa en su autoridad de registro fronterizo de larga data bajo los Títulos 6, 8 y 19 del Código de EE. UU. y en precedentes de la Corte Suprema, y dice que esa autoridad incluye dispositivos electrónicos. La política de CBP exige sospecha razonable o una preocupación de seguridad nacional, más la aprobación de un gerente de alto nivel, para un registro \"avanzado\" de dispositivos, pero no para uno básico. Los viajeros deben presentar los dispositivos de forma que se puedan inspeccionar; CBP dice que a los ciudadanos estadounidenses no se les negará la entrada solo porque no se inspeccionó un dispositivo, aunque el dispositivo puede ser retenido; en el caso de una persona no ciudadana, CBP dice que puede tomar en cuenta el incumplimiento y la imposibilidad de inspeccionar el dispositivo al decidir sobre su admisión. Lejos de los puertos de entrada, la INA § 287(a)(3), 8 U.S.C. § 1357(a)(3), autoriza a los oficiales de inmigración, sin orden judicial, a abordar y registrar cualquier vehículo para buscar a personas no ciudadanas dentro de una distancia razonable de cualquier frontera exterior de EE. UU.; el 8 C.F.R. § 287.1(a)(2) define esa distancia razonable como hasta 100 millas aéreas de cualquier frontera exterior, o una distancia menor fijada por funcionarios de CBP o ICE; la frontera exterior incluye el mar territorial (§ 287.1(a)(1)), y en circunstancias inusuales se puede aprobar una distancia mayor (§ 287.1(b)). La Corte Suprema ha decidido que la Cuarta Enmienda limita esta autoridad: el registro de un auto por una patrulla itinerante a 25 millas aéreas de la frontera, sin causa probable ni consentimiento, fue inconstitucional (Almeida-Sanchez v. United States, 413 U.S. 266 (1973)); salvo en la frontera y sus equivalentes funcionales, las patrullas itinerantes solo pueden parar vehículos con sospecha razonable basada en hechos específicos y articulables (United States v. Brignoni-Ponce, 422 U.S. 873 (1975)); en puestos de control fijos bien ubicados se permiten preguntas breves sin sospecha individualizada (United States v. Martinez-Fuerte, 428 U.S. 543 (1976)); y en los puestos de control alejados de la frontera y sus equivalentes funcionales, los agentes no pueden registrar vehículos privados sin consentimiento o causa probable (United States v. Ortiz, 422 U.S. 891 (1975)). Por otra parte, el ILRC dice que, a menos de 100 millas de la frontera, CBP afirma tener autoridad para parar vehículos. La ACLU (agosto de 2026) advierte a ciertas personas no ciudadanas, incluidas las que tienen DACA, TPS, parole, solicitudes pendientes u órdenes finales, que consideren los riesgos de viajar en avión, incluso en vuelos nacionales.",
+            "Derecho a un abogado. La sección 292 de la INA, 8 U.S.C. § 1362, dispone que, en los procesos de remoción ante un juez de inmigración y en las apelaciones relacionadas, la persona tiene el privilegio de ser representada por un abogado autorizado, sin costo para el Gobierno (\"at no expense to the Government\"). En general, en la corte de inmigración no hay abogados asignados por el gobierno. La Lista de Proveedores de Servicios Legales Gratuitos de la EOIR (se publica cada trimestre, en enero, abril, julio y octubre; la página de la EOIR se actualizó por última vez el 24 de septiembre de 2026) incluye organizaciones sin fines de lucro y abogados que se comprometen a dar servicios pro bono ante ciertas cortes de inmigración; la EOIR aclara que no respalda a los proveedores de la lista. La EOIR mantiene por separado un registro de organizaciones reconocidas y representantes acreditados por el DOJ.",
+            "Firmar documentos. El volante del ILRC advierte que firmar documentos bajo custodia de ICE sin hablar con un abogado podría afectar el derecho a una audiencia ante un juez de inmigración, y su FAQ dice que tienes derecho a negarte a firmar cualquier cosa. Por esa advertencia, muchas personas piden que un abogado o representante acreditado revise cualquier papel antes de firmarlo."
+          ]
+        }
+      },
+      "definitions": [
+        {
+          "term": {
+            "en": "Port of entry",
+            "es": "Puerto de entrada"
+          },
+          "definition": {
+            "en": "A location the government designates as a point of entry into the U.S. for noncitizens and U.S. citizens. CBP inspects travelers who arrive there.",
+            "es": "Un lugar que el gobierno designa como punto de entrada a EE. UU. para personas no ciudadanas y ciudadanos estadounidenses. CBP inspecciona a los viajeros que llegan allí."
+          }
+        },
+        {
+          "term": {
+            "en": "Pro bono",
+            "es": "Pro bono"
+          },
+          "definition": {
+            "en": "Legal help provided without charge. EOIR publishes a list of pro bono legal service providers for immigration court.",
+            "es": "Ayuda legal que se da sin cobrar. La EOIR publica una lista de proveedores de servicios legales pro bono para la corte de inmigración."
+          }
+        },
+        {
+          "term": {
+            "en": "Removal proceedings",
+            "es": "Proceso de remoción"
+          },
+          "definition": {
+            "en": "The case in immigration court where an immigration judge decides whether a person can be deported and whether they qualify for any relief.",
+            "es": "El caso en la corte de inmigración en el que un juez de inmigración decide si una persona puede ser deportada y si califica para algún alivio."
+          }
+        },
+        {
+          "term": {
+            "en": "DOJ-accredited representative",
+            "es": "Representante acreditado por el DOJ"
+          },
+          "definition": {
+            "en": "A person whom EOIR, part of the Department of Justice, has authorized to represent immigration clients on behalf of a recognized organization. Only fully accredited representatives may appear in immigration court; partially accredited representatives may practice only before DHS.",
+            "es": "Una persona a quien la EOIR, que forma parte del Departamento de Justicia, ha autorizado para representar a clientes de inmigración en nombre de una organización reconocida. Solo los representantes con acreditación completa pueden actuar ante la corte de inmigración; los que tienen acreditación parcial solo pueden actuar ante el DHS."
+          }
+        }
+      ],
+      "example": {
+        "en": "Illustrative example (invented): Kevin is detained after a stop and an officer hands him a form in English he does not fully understand. He remembers that he can refuse to sign without talking to a lawyer, says he wants to speak with an attorney, and later his sister finds free legal help using EOIR's list of pro bono providers.",
+        "es": "Ejemplo ilustrativo (inventado): Kevin queda detenido después de una parada y un agente le da un formulario en inglés que no entiende del todo. Recuerda que puede negarse a firmar sin hablar con un abogado, dice que quiere hablar con un abogado y, después, su hermana encuentra ayuda legal gratuita en la lista de proveedores pro bono de la EOIR."
+      },
+      "why_it_matters": {
+        "en": "Stops can happen quickly and feel stressful. Knowing that rules differ between the street, a car, and the border, and that there is no automatic free lawyer in immigration court, helps people prepare and seek help early.",
+        "es": "Las paradas pueden pasar rápido y causar estrés. Saber que las reglas cambian entre la calle, un auto y la frontera, y que en la corte de inmigración no hay un abogado gratis automático, ayuda a prepararse y a buscar ayuda a tiempo."
+      },
+      "time_sensitive": true,
+      "time_sensitive_note": {
+        "en": "As of November 12, 2026: CBP's border device-search page (last modified August 4, 2026) describes current CBP policy, which can change. The ACLU's airport enforcement page (updated August 2026) warns certain noncitizens to consider the risks of air travel. Legal standards for immigration stops are being litigated; on September 8, 2025, the Supreme Court stayed, pending appeal, a district court order that had restricted immigration stops in the Los Angeles area (Noem v. Vasquez Perdomo, No. 25A169). State laws (for example in Texas) vary. EOIR's pro bono list is published quarterly (January, April, July, and October); the EOIR page read was last updated September 24, 2026. USCIS's Alien Registration Requirement page (last reviewed September 4, 2026) describes current registration rules, which can change.",
+        "es": "Al 12 de noviembre de 2026: la página de CBP sobre registros de dispositivos en la frontera (última modificación: 4 de agosto de 2026) describe la política actual de CBP, que puede cambiar. La página de la ACLU sobre control migratorio en aeropuertos (actualizada en agosto de 2026) advierte a ciertas personas no ciudadanas que consideren los riesgos de viajar en avión. Los estándares legales para las paradas migratorias se están litigando; el 8 de septiembre de 2025, la Corte Suprema suspendió, mientras se resuelve la apelación, una orden de una corte de distrito que había limitado las paradas migratorias en la zona de Los Ángeles (Noem v. Vasquez Perdomo, n.º 25A169). Las leyes estatales (por ejemplo, en Texas) varían. La lista pro bono de la EOIR se publica cada trimestre (enero, abril, julio y octubre); la página de la EOIR consultada se actualizó por última vez el 24 de septiembre de 2026. La página de USCIS sobre el requisito de registro (revisada por última vez el 4 de septiembre de 2026) describe las reglas de registro actuales, que pueden cambiar."
+      },
+      "sources": [
+        {
+          "title": "Know Your Rights FAQ",
+          "publisher": "Immigrant Legal Resource Center (ILRC), nonprofit legal organization",
+          "url": "https://www.ilrc.org/community-resources/know-your-rights-faq",
+          "published": "2026-01-20",
+          "accessed": "2026-11-12",
+          "supports": "Street arrests without a warrant; asking if free to go; vehicle stop guidance and Texas driver rules; refusing to sign; CBP's claimed 100-mile authority"
+        },
+        {
+          "title": "Know Your Rights When Confronted by ICE (Flyer)",
+          "publisher": "Immigrant Legal Resource Center (ILRC), nonprofit legal organization",
+          "url": "https://www.ilrc.org/community-resources/know-your-rights/know-your-rights-when-confronted-ice-flyer",
+          "published": "2025-05-15",
+          "accessed": "2026-11-12",
+          "supports": "Do not run; do not consent to searches; do not provide false documents; do not sign in custody without an attorney because it could affect the right to a hearing"
+        },
+        {
+          "title": "Border Search of Electronic Devices",
+          "publisher": "U.S. Customs and Border Protection (CBP)",
+          "url": "https://www.cbp.gov/travel/cbp-search-authority/border-search-electronic-devices",
+          "published": "2026-08-04",
+          "accessed": "2026-11-12",
+          "supports": "All travelers subject to inspection regardless of citizenship; border search authority extends to electronic devices; basic versus advanced searches (advanced requires senior manager approval); U.S. citizens not denied entry solely for uninspected device; CBP may consider a foreign national's noncompliance when making admissibility decisions"
+        },
+        {
+          "title": "Enforcement at the Airport",
+          "publisher": "American Civil Liberties Union (ACLU), nonprofit legal organization",
+          "url": "https://www.aclu.org/know-your-rights/enforcement-at-the-airport",
+          "published": "2026-08-05",
+          "accessed": "2026-11-12",
+          "supports": "Alert that certain noncitizens (including DACA, TPS, parole, pending applications, final orders) should consider the risks of flying, including domestic flights"
+        },
+        {
+          "title": "8 U.S.C. § 1362 - Right to counsel (INA § 292)",
+          "publisher": "Legal Information Institute, Cornell Law School (text of the U.S. Code)",
+          "url": "https://www.law.cornell.edu/uscode/text/8/1362",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "Privilege of representation by authorized counsel in removal proceedings, at no expense to the Government"
+        },
+        {
+          "title": "List of Pro Bono Legal Service Providers",
+          "publisher": "Executive Office for Immigration Review (EOIR), U.S. Department of Justice",
+          "url": "https://www.justice.gov/eoir/list-pro-bono-legal-service-providers",
+          "published": "2026-09-24",
+          "accessed": "2026-11-12",
+          "supports": "List published quarterly (January, April, July, and October) of nonprofits and attorneys providing pro bono help before immigration courts; page last updated September 24, 2026; EOIR does not endorse providers; separate roster of recognized organizations and accredited representatives"
+        },
+        {
+          "title": "8 C.F.R. § 235.1 - Scope of examination",
+          "publisher": "Legal Information Institute, Cornell Law School (text of the Code of Federal Regulations)",
+          "url": "https://www.law.cornell.edu/cfr/text/8/235.1",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "Each alien seeking admission at a port of entry must present required documents and establish to the satisfaction of the inspecting officer that the alien is entitled to enter"
+        },
+        {
+          "title": "8 U.S.C. § 1225 - Inspection by immigration officers; expedited removal (INA § 235)",
+          "publisher": "Legal Information Institute, Cornell Law School (text of the U.S. Code)",
+          "url": "https://www.law.cornell.edu/uscode/text/8/1225",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "Applicant for admission may be required to state under oath information sought by an immigration officer about the purposes and intentions of seeking admission (§ 1225(a)(5)); in expedited removal, referral for an asylum officer interview if the person indicates an intention to apply for asylum or a fear of persecution (§ 1225(b)(1)(A))"
+        },
+        {
+          "title": "8 U.S.C. § 1357 - Powers of immigration officers and employees (INA § 287)",
+          "publisher": "Legal Information Institute, Cornell Law School (text of the U.S. Code)",
+          "url": "https://www.law.cornell.edu/uscode/text/8/1357",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "Immigration officers may, without a warrant, within a reasonable distance from any external boundary, board and search for aliens any vehicle (§ 1357(a)(3))"
+        },
+        {
+          "title": "8 C.F.R. § 287.1 - Definitions",
+          "publisher": "Legal Information Institute, Cornell Law School (text of the Code of Federal Regulations)",
+          "url": "https://www.law.cornell.edu/cfr/text/8/287.1",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "Reasonable distance under INA § 287(a)(3) means within 100 air miles from any external boundary, or a shorter distance fixed by CBP or ICE officials; external boundary includes the land boundaries and the territorial sea (§ 287.1(a)(1)); a longer distance may be approved in unusual circumstances (§ 287.1(b))"
+        },
+        {
+          "title": "Alien Registration Requirement",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/alienregistration",
+          "published": "2026-09-04",
+          "accessed": "2026-11-12",
+          "supports": "Registered noncitizens age 18 or older must carry evidence of registration in their personal possession at all times; failure to comply may lead to criminal and civil penalties, up to and including misdemeanor prosecution"
+        },
+        {
+          "title": "Glossary",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/tools/glossary",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "Definition of port of entry as a location designated as a point of entry for aliens and U.S. citizens"
+        },
+        {
+          "title": "8 C.F.R. § 1292.1 - Representation of others",
+          "publisher": "Legal Information Institute, Cornell Law School (text of the Code of Federal Regulations)",
+          "url": "https://www.law.cornell.edu/cfr/text/8/1292.1",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "Definition of accredited representative: an individual whom EOIR has authorized to represent immigration clients on behalf of a recognized organization; partially accredited representatives may practice solely before DHS, fully accredited also before the Immigration Courts and the Board"
+        },
+        {
+          "title": "Almeida-Sanchez v. United States, 413 U.S. 266 (1973)",
+          "publisher": "Legal Information Institute, Cornell Law School (U.S. Supreme Court opinion)",
+          "url": "https://www.law.cornell.edu/supremecourt/text/413/266",
+          "published": "1973-06-21",
+          "accessed": "2026-11-12",
+          "supports": "Warrantless roving-patrol search of a car 25 air miles from the border, made without probable cause or consent, violated the Fourth Amendment despite § 287(a)(3); no Act of Congress can authorize a violation of the Constitution"
+        },
+        {
+          "title": "United States v. Brignoni-Ponce, 422 U.S. 873 (1975)",
+          "publisher": "Legal Information Institute, Cornell Law School (U.S. Supreme Court opinion)",
+          "url": "https://www.law.cornell.edu/supremecourt/text/422/873",
+          "published": "1975-06-30",
+          "accessed": "2026-11-12",
+          "supports": "Except at the border and its functional equivalents, patrolling officers may stop vehicles only on specific articulable facts reasonably warranting suspicion"
+        },
+        {
+          "title": "United States v. Martinez-Fuerte, 428 U.S. 543 (1976)",
+          "publisher": "Legal Information Institute, Cornell Law School (U.S. Supreme Court opinion)",
+          "url": "https://www.law.cornell.edu/supremecourt/text/428/543",
+          "published": "1976-07-06",
+          "accessed": "2026-11-12",
+          "supports": "Brief stops for questioning at reasonably located fixed checkpoints may be made without individualized suspicion"
+        },
+        {
+          "title": "Docket No. 25A169, Noem v. Vasquez Perdomo (order on application for stay)",
+          "publisher": "Supreme Court of the United States",
+          "url": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/25a169.html",
+          "published": "2025-09-08",
+          "accessed": "2026-11-12",
+          "supports": "Stay of the July 11, 2025 C.D. Cal. order pending appeal in the Ninth Circuit and any certiorari petition; Justice Kavanaugh concurring; Justices Sotomayor, Kagan, and Jackson dissenting"
+        },
+        {
+          "title": "Noem v. Vasquez Perdomo, 606 U.S. ___ (2025), order and opinions on application for stay",
+          "publisher": "Supreme Court of the United States",
+          "url": "https://www.supremecourt.gov/opinions/24pdf/25a169_5h25.pdf",
+          "published": "2025-09-08",
+          "accessed": "2026-11-12",
+          "supports": "Kavanaugh concurrence: apparent ethnicity alone cannot furnish reasonable suspicion but can be a \"relevant factor\" with other salient factors; enforcement in the Los Angeles area"
+        },
+        {
+          "title": "Vasquez Perdomo v. Noem, No. 2:25-cv-05605 (C.D. Cal. Feb. 19, 2026), order denying motion to dismiss except Count Eight",
+          "publisher": "Leagle (case-law database; U.S. District Court, C.D. California opinion)",
+          "url": "https://www.leagle.com/decision/infdco20260220b80",
+          "published": "2026-02-19",
+          "accessed": "2026-11-12",
+          "supports": "The district court case continued in 2026: order of February 19, 2026 denying defendants' motion to dismiss as to all claims except Count Eight"
+        },
+        {
+          "title": "United States v. Ortiz, 422 U.S. 891 (1975)",
+          "publisher": "Legal Information Institute, Cornell Law School",
+          "url": "https://www.law.cornell.edu/supremecourt/text/422/891",
+          "published": "1975-06-30",
+          "accessed": "2026-11-13",
+          "supports": "At traffic checkpoints removed from the border and its functional equivalents, officers may not search private vehicles without consent or probable cause"
+        }
+      ],
+      "last_verified": "2026-11-12",
+      "reading_minutes": 7
+    }
+  ]
+}

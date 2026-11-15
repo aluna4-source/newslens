@@ -1,0 +1,98 @@
+{
+  "id": "119-hr-1689",
+  "kind": "bill",
+  "legal_kind": "bill",
+  "headline": {
+    "en": "House-passed bill would require DHS to designate Haiti for Temporary Protected Status",
+    "es": "Proyecto aprobado por la Cámara obligaría al DHS a designar a Haití para el Estatus de Protección Temporal"
+  },
+  "what_happened": {
+    "en": "The version the House passed would require the Department of Homeland Security (DHS) to designate Haiti for Temporary Protected Status (TPS) until three months after January 20, 2029, notwithstanding any other provision of law. The bill as introduced would have set an 18-month designation beginning August 3, 2025; the House replaced that text with a substitute when it passed the bill on April 16, 2026.",
+    "es": "La versión aprobada por la Cámara de Representantes obligaría al Departamento de Seguridad Nacional (DHS) a designar a Haití para el Estatus de Protección Temporal (TPS) hasta tres meses después del 20 de enero de 2029, a pesar de cualquier otra disposición legal. El proyecto presentado originalmente fijaba una designación de 18 meses a partir del 3 de agosto de 2025; la Cámara reemplazó ese texto con uno sustituto al aprobar el proyecto el 16 de abril de 2026."
+  },
+  "simple_terms": {
+    "en": "TPS lets eligible people from a designated country stay and work in the U.S. for a limited time. This bill would make DHS give that protection to eligible people from Haiti until three months after January 20, 2029. It has passed the House but is not law.",
+    "es": "El TPS permite que las personas elegibles de un país designado permanezcan y trabajen en EE. UU. por un tiempo limitado. Este proyecto obligaría al DHS a dar esa protección a las personas elegibles de Haití hasta tres meses después del 20 de enero de 2029. Fue aprobado por la Cámara de Representantes, pero no es ley."
+  },
+  "before": null,
+  "what_changes": {
+    "en": [
+      "DHS would have to designate Haiti for TPS until three months after January 20, 2029, notwithstanding any other provision of law (House-passed text).",
+      "According to the official summary, eligible nationals of a TPS-designated country may get permission to work, may not be detained because of their immigration status, and cannot be removed while they keep TPS."
+    ],
+    "es": [
+      "El DHS tendría que designar a Haití para TPS hasta tres meses después del 20 de enero de 2029, a pesar de cualquier otra disposición legal (texto aprobado por la Cámara).",
+      "Según el resumen oficial, los ciudadanos elegibles de un país designado para TPS pueden obtener permiso de trabajo, no pueden ser detenidos por su estatus migratorio y no pueden ser objeto de remoción mientras mantengan el TPS."
+    ]
+  },
+  "who_affected": {
+    "en": "Eligible nationals of Haiti.",
+    "es": "Ciudadanos elegibles de Haití."
+  },
+  "status": {
+    "en": "A bill, not law. H.R. 1689 passed the House on April 16, 2026 (224-204) with an amendment in the nature of a substitute. The Senate received it on April 17, 2026, and on April 21, 2026 it was placed on the Senate Legislative Calendar (Calendar No. 374), which is the latest official action.",
+    "es": "Proyecto de ley, no es ley. La Cámara de Representantes aprobó H.R. 1689 el 16 de abril de 2026 (224 a 204) con una enmienda que sustituye todo el texto. El Senado lo recibió el 17 de abril de 2026 y el 21 de abril de 2026 lo colocó en su calendario legislativo (Calendario n.º 374), que es la acción oficial más reciente."
+  },
+  "why_it_matters": {
+    "en": "If enacted, the bill would require by law that Haiti be designated for TPS through a set end date, three months after January 20, 2029.",
+    "es": "Si se aprobara, el proyecto exigiría por ley que Haití sea designado para TPS hasta una fecha fija, tres meses después del 20 de enero de 2029."
+  },
+  "why_introduced": {
+    "en": "The sponsor, Rep. Laura Gillen, said in a March 3, 2025 press release that ending TPS for Haitians would have \"a devastating impact on Long Island\" and that Haitian neighbors \"now face being sent back to certain, life-threatening danger.\"",
+    "es": "La patrocinadora, la representante Laura Gillen, dijo en un comunicado del 3 de marzo de 2025 que poner fin al TPS para los haitianos tendría un impacto devastador en Long Island y que sus vecinos haitianos enfrentan ahora el riesgo de ser devueltos a un peligro mortal (traducción de NewsLens)."
+  },
+  "sources": [
+    {
+      "title": "Bill status XML, H.R.1689 (119th Congress)",
+      "publisher": "GovInfo (U.S. Government Publishing Office)",
+      "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1689.xml",
+      "published": null,
+      "accessed": "2026-11-13",
+      "supports": "Status, House vote with substitute amendment (H. Amdt. 174), Senate calendar placement (latest action 2026-04-21); CRS summary (Introduced in House, 2025-02-27) for the general TPS protections."
+    },
+    {
+      "title": "H.R. 1689, Engrossed in House (text as passed by the House)",
+      "publisher": "GovInfo (U.S. Government Publishing Office)",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr1689eh/xml/BILLS-119hr1689eh.xml",
+      "published": "2026-04-16",
+      "accessed": "2026-11-15",
+      "supports": "House-passed designation period (until three months after January 20, 2029) and 'notwithstanding any other provision of law'."
+    },
+    {
+      "title": "H.R. 1689, Introduced in House",
+      "publisher": "GovInfo (U.S. Government Publishing Office)",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr1689ih/xml/BILLS-119hr1689ih.xml",
+      "published": "2025-02-27",
+      "accessed": "2026-11-15",
+      "supports": "Introduced version's 18-month designation beginning August 3, 2025."
+    },
+    {
+      "title": "H.R.1689 - To require the Secretary of Homeland Security to designate Haiti for temporary protected status",
+      "publisher": "Congress.gov (Library of Congress)",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1689",
+      "published": null,
+      "accessed": "2026-11-13",
+      "supports": "Bill overview and actions (reference link; returned HTTP 403 to automated checking, so every fact was verified against the GovInfo record instead)."
+    },
+    {
+      "title": "Gillen Introduces Bipartisan Legislation to Extend Temporary Protected Status for Haitians",
+      "publisher": "Office of Rep. Laura Gillen",
+      "url": "https://gillen.house.gov/media/press-releases/gillen-introduces-bipartisan-legislation-extend-temporary-protected-status",
+      "published": "2025-03-03",
+      "accessed": "2026-11-13",
+      "supports": "Sponsor's stated reasons (why_introduced)."
+    }
+  ],
+  "time_sensitive_note": {
+    "en": "In the House-passed version, the designation would last until three months after January 20, 2029. The introduced version's 18-month period beginning August 3, 2025 was replaced.",
+    "es": "En la versión aprobada por la Cámara, la designación duraría hasta tres meses después del 20 de enero de 2029. Se reemplazó el periodo de 18 meses a partir del 3 de agosto de 2025 del proyecto presentado."
+  },
+  "review": {
+    "status": "verified",
+    "written_by": "NewsLens writer agent (Claude)",
+    "written_on": "2026-11-13",
+    "checked_by": "independent checker (Claude subagent)",
+    "checked_on": "2026-11-15",
+    "notes": "Only the introduced-version CRS summary exists. Checker (2026-11-15): read the House-engrossed text on GovInfo (BILLS-119hr1689eh). The passed substitute changes the designation from 18 months beginning August 3, 2025 to 'until the date that is 3 months after January 20, 2029'. The draft described only the introduced version; headline-level substance, what_happened, simple_terms, what_changes, why_it_matters and time_sensitive_note now describe the passed version. Removed the unsupported phrase 'instead of leaving the decision to DHS'. The TPS-protections sentence is attributed to the CRS summary. Before is null: the sources reviewed do not describe Haiti's prior TPS status. Sponsor quote checked against Gillen's March 3, 2025 release."
+  }
+}

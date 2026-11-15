@@ -1,0 +1,146 @@
+# NewsLens: Immigration, explained
+
+NewsLens is a free, bilingual (English / Español) website that explains U.S. immigration law and policy in plain language. It works like a reading app:
+
+- a **Library** of short books and chapters, each in three reading levels;
+- **Congress & Policy** pages that follow immigration bills and official policy changes;
+- **My Library**, where you can save chapters, highlight text, and track your reading progress.
+
+> NewsLens gives general educational information, **not legal advice**. Laws and policies change. Every page links to its official sources and shows when it was last checked.
+
+## How to start NewsLens on your Mac
+
+1. Open the **Terminal** app.
+2. Go to the project folder:
+   ```bash
+   cd ~/Desktop/NewsLens_Agentic_Project
+   ```
+3. Start NewsLens:
+   ```bash
+   .venv/bin/python app.py
+   ```
+4. Open **http://127.0.0.1:5050** in your browser.
+
+To stop NewsLens, click the Terminal window and press **Control-C**.
+
+> If you see "Address already in use", an older copy of NewsLens is still running. Find that Terminal window and press Control-C, then start it again.
+
+Nothing needs to be installed or paid for. The project's Python environment (`.venv`) already has everything.
+
+## What's in it
+
+| Page | What you can do |
+|---|---|
+| **Home** | Featured reading (a different chapter each day); **Today's Immigration Brief** (official updates with a plain-language explanation, source, publication date, and last-checked time, and an honest note when nothing new was published today); **Congress updates**; Continue Reading; Explore Topics |
+| **Library** | 9 books and 27 chapters: Asylum, DACA, Visas, Green Cards, Citizenship, Deportation & Removal, Immigration Courts, How Immigration Law Is Made, and Know Your Rights |
+| **Reading a chapter** | Switch between **Simple**, **Standard**, and **Detailed** (separately written versions), and between English and Spanish. Select words to highlight them, save the chapter, and see key terms, an example, "Why this matters", and sources. The chapter is marked as read when you reach the end. |
+| **Congress & Policy → Bills** | 12 immigration bills from the 119th Congress, each with a plain-language headline, status, sponsor, last action, a labeled progress bar ("Stage 3 of 6: Passed House"), filters, and links to Congress.gov. **Read the explanation** opens a full explainer page (see below). |
+| **Congress & Policy → Enacted laws** | Only the followed bills that became law (with a Public Law number) |
+| **Congress & Policy → Executive actions** | Presidential documents from the Federal Register |
+| **Congress & Policy → Agency rules & notices** | Final rules, proposed rules, and notices from USCIS, the immigration courts, ICE, and CBP. Items with a checked explanation open a full explainer page; the rest are clearly labeled **Awaiting review** and show only official data. |
+| **Explainer pages** (`#/bill/…`, `#/policy/…`) | Eight numbered sections in English and Spanish: 1 What happened · 2 In simple terms · 3 What the rule was before (only when verifiable) · 4 What would change · 5 Who could be affected · 6 Is this already law? · 7 Why it matters · 8 Sources, with the date each was checked. Bills also explain why they were introduced and show the live official status. |
+| **Congress & Policy → Court rulings** | Links to official court decision sources (not tracked automatically) |
+| **Congress & Policy → Agency news** | USCIS press releases from its official news feed, labeled as the agency's own announcements |
+| **My Library** | Saved items, highlights, reading progress, and history |
+| **Search** | A word search across chapters, key terms, bills, and policy documents |
+| **Settings** (Aa button) | Text size, reading level, and light / dark mode |
+
+## Where the information comes from
+
+| Part | Source | How it stays current |
+|---|---|---|
+| Library chapters | Written from official sources (USCIS, EOIR, DOJ, statutes, Congress, the Constitution; a few clearly labeled nonprofits for Know Your Rights) and saved in `content/library/` | Each chapter shows its sources and a "last checked" date. Chapters that can change are marked **Time-sensitive**. They need to be re-checked by a person. |
+| Bill status, sponsors, actions, official summaries | **GovInfo** Bill Status records (Library of Congress / Government Publishing Office). Free, no key. | Downloaded automatically, at most twice a day, or when you click **Check for updates**. |
+| **Explanation library** (bills and policy documents) | One JSON file per item in `content/explanations/bills/` and `content/explanations/policy/`, written from the official text (bill text, Federal Register document, court orders) and then checked sentence by sentence by a separate reviewer. See `content/explanations/EXPLANATION_GUIDE.md`. | Each file records its sources, the date each was accessed, who checked it, and when. The site shows **only** files marked `verified`. The live status block on bill pages updates on its own. |
+| Policy updates | **Federal Register API**. Free, no key. | Downloaded automatically, like bills |
+| Agency news | **USCIS News Releases RSS feed** (https://www.uscis.gov/news/rss-feed/23269). Free, no key. | Downloaded automatically, like bills. Shown word for word, labeled as the agency's own announcements. |
+
+Downloaded data is saved in `data/cache/` with the time it was fetched, and every page shows "Last verified with the official source: …". If the data is more than 24 hours old (because the last check failed), a warning appears. If the internet isn't available, NewsLens shows the last saved copy. If there is no saved copy, it says the data isn't available yet; it never makes anything up.
+
+**Legislative status** comes only from the official action record. NewsLens shows "Signed into law" only when the record lists a Public Law number. A bill that passed one chamber is shown as "Passed House" or "Passed Senate", never as law.
+
+## Optional: a free Congress.gov key (to find more bills)
+
+Without a key, NewsLens follows its list of 12 bills. With a **free** Congress.gov API key, it also finds other recently active immigration bills on its own.
+
+From the official Congress.gov API documentation (checked November 13, 2026):
+- The key is **free**, from api.data.gov.
+- The rate limit is **5,000 requests per hour**, far more than NewsLens needs.
+- The shared "DEMO_KEY" allows only about 10 requests, so NewsLens doesn't use it.
+- **Nothing in NewsLens costs money.**
+
+1. Sign up at https://api.congress.gov/sign-up/. The key is emailed to you.
+2. In the project folder, copy `.env.example` to a new file named `.env` (or open your existing `.env`), and add this line with your key:
+   ```
+   CONGRESS_API_KEY=your-key-here
+   ```
+3. Restart NewsLens.
+
+Never paste the key into a chat or share the `.env` file.
+
+## What is live, what is curated, what is simulated
+
+| Type | What | How current |
+|---|---|---|
+| **Retrieved live from official sources** | Bill status, actions, sponsors, and official summaries (GovInfo); rules, notices, and presidential documents (Federal Register); USCIS press releases (USCIS feed); other bills (Congress.gov, only with your free key) | Checked automatically at most every 12 hours, or when you click **Check for updates**. Each page shows when it was last verified. |
+| **Curated by hand** from official sources | The 27 library chapters; the explanation library (12 bills, 23 policy documents); topic list; court links | As of each file's "last checked" date (November 12–15, 2026). A person must re-check them. |
+| **Built from official data by fixed rules** | "In simple terms" lines for policy documents; "Is this already a law?" and "What happens next?" for bills; the daily Featured reading | Follows the live data |
+| **Simulated or demo data** | **None in the app.** Only the automated tests use small invented samples, labeled "TEST ONLY". | — |
+
+## How to test the main features yourself
+
+1. **Home:** check that Today's Immigration Brief says whether anything was published today, and that each card shows a source, a published date, and a "Last checked" time.
+2. **Library → Understanding Asylum → Chapter 1:** switch **Simple / Standard / Detailed** (the text changes), then **EN / ES**.
+3. **Highlight:** select a few words in the chapter and click **Highlight**. Then click the yellow text and **Remove highlight**.
+4. **Save:** click **Save**, then open **My Library**. The chapter is listed. Remove it there.
+5. **Progress:** scroll to the end of a chapter. "Chapter complete ✓" appears, and the chapter gets a check mark in its book.
+6. **Refresh the page (Command-R):** your level, language, saved items, and highlights are still there.
+7. **Congress & Policy → Bills:** click **Explain in simple terms** on a bill, and use the Status filter "Passed House". None of those should say "law".
+8. **Explainer pages:** in **Bills**, click **Read the explanation** on H.R. 1689; check the 8 numbered sections, the live status block, and the sources with "checked on" dates. Switch to **ES**. In **Agency rules & notices**, open the student-visa rule (2026-14439: "on hold by court order") and the public charge rule (2026-14539), which must say **awaiting review** and show no explanation.
+9. **Search:** try the suggested questions.
+10. **Phone size:** make the browser window narrow. The bottom navigation bar appears, and nothing is cut off.
+
+## Privacy
+
+- No account, no tracking, no AI service.
+- Bookmarks, highlights, progress, and settings are saved **only in your browser on this device** (in localStorage). They don't sync to other devices, and clearing your browser data deletes them. **My Library → Clear all my data** deletes them too.
+- The NewsLens server only listens on your own computer (127.0.0.1). When it downloads official data, it contacts govinfo.gov, federalregister.gov, and uscis.gov (and api.congress.gov if you added a key).
+
+## Running the automated tests (free, no internet needed)
+
+```bash
+.venv/bin/python -m pytest -q
+```
+
+The tests check that every explanation file is complete, bilingual, sourced, and not just a restated title; that only verified explanations reach the website; that an explanation never calls a bill a law unless the official record lists a Public Law number; legislative status rules (for example, "passed one chamber" is never "law"), policy status labels, that every chapter has all three levels in both languages plus sources, and the website's data endpoints.
+
+## Files
+
+| File / folder | What it does |
+|---|---|
+| `app.py` | The web server |
+| `sources.py` | Downloads and saves official data (GovInfo, Federal Register, optional Congress.gov) and works out each bill's status |
+| `content.py` | Loads and checks the library content |
+| `content/library/*.json` | The library books (English and Spanish, three levels each) |
+| `content/bills/watchlist.json` | The bills NewsLens follows |
+| `explanations.py` | Loads and checks the explanation library; only `verified` explanations are sent to the website |
+| `content/explanations/` | The explanation library (one file per bill or policy document) and `EXPLANATION_GUIDE.md` (how to write, check, and update one) |
+| `content/CONTENT_GUIDE.md` | Rules for writing or updating content (accuracy, levels, Spanish, format) |
+| `templates/index.html`, `static/` | The website (HTML, CSS, JavaScript; no outside libraries) |
+| `tests/` | Automated tests |
+| `PRODUCT_AUDIT.md` | Feature-by-feature audit: what was tested, what was fixed, what's still limited |
+| `CONTENT_REVIEW.md` | The fact-check of all 27 chapters, and the spot-checks for you |
+| `content/FACT_CHECK_GUIDE.md` | The written procedure every fact-checker and fixer followed |
+| `backup/v1.1-article-summarizer/` | A full copy of the previous version (the article summarizer) |
+| `library.py`, `summarizer.py`, `prompts.py`, `tools/` | Code from the previous version, kept for reference and its tests |
+
+## Limitations (please read)
+
+- **Content must be re-checked by a person.** Chapters were researched from official pages on November 12, 2026. Some official sites blocked automated reading, so a few facts were left out rather than guessed. Time-sensitive chapters (for example DACA, asylum policy, birthright citizenship) can go out of date quickly.
+- **Not every policy document has an explanation yet.** As of November 15, 2026, all 12 followed bills and 20 of the 23 explained policy documents are verified (32 of 35). Three are **awaiting review** because their court status could not be confirmed from court records: the public charge rule (2026-14539), the civil penalties rule (2026-21024), and the birthright citizenship order (2026-16403). The other 37 Federal Register documents in the feed have no explanation and are labeled awaiting review. Explanations were written and checked by Claude subagents against official sources; they have **not** been reviewed by a lawyer.
+- **NewsLens doesn't track lawsuits or court orders automatically.** The Court rulings tab links to official court sources.
+- **NewsLens doesn't track later changes to a policy automatically.** The "Federal Register effective date" label is the date printed in the document; a court may have delayed or blocked it since (for example, the student-visa rule 2026-14439 was postponed by a court on September 14, 2026). Verified explanations describe known court orders as of their "checked on" date.
+- **Only the followed bills have plain-language explanations.** Bills found automatically with a Congress.gov key show the official summary instead.
+- **Official titles, actions, and summaries are in English only.** The Spanish interface says so wherever that text appears.
+- **Search is a word search**, not an AI assistant or a lawyer.
+- The Spanish content was written carefully but hasn't been reviewed by a professional translator yet.

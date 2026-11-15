@@ -1,0 +1,92 @@
+{
+  "id": "119-hr-30",
+  "kind": "bill",
+  "legal_kind": "bill",
+  "headline": {
+    "en": "House-passed bill would bar entry and expand deportation for sex offenses, domestic violence, and crimes against children",
+    "es": "Proyecto aprobado por la Cámara negaría la entrada y ampliaría la deportación por delitos sexuales, violencia doméstica y delitos contra menores"
+  },
+  "what_happened": {
+    "en": "This bill would make non-citizens inadmissible, meaning they could be refused admission to the United States, if they are convicted of or admit to acts that make up stalking, child abuse, child neglect, child abandonment, a sex offense, conspiracy to commit a sex offense, violating certain protection orders, or domestic violence. It would also make any sex offense, or conspiracy to commit one, a ground for deportation, and widen the domestic violence grounds for deportation.",
+    "es": "Este proyecto de ley haría inadmisibles a las personas no ciudadanas, es decir, se les podría negar la admisión a Estados Unidos, si son condenadas o admiten actos que constituyen acoso (stalking), abuso, negligencia o abandono de menores, un delito sexual, conspiración para cometer un delito sexual, violación de ciertas órdenes de protección o violencia doméstica. También haría de cualquier delito sexual, o la conspiración para cometerlo, una causa de deportación, y ampliaría las causas de deportación por violencia doméstica."
+  },
+  "simple_terms": {
+    "en": "If this bill became law, a non-citizen who is convicted of, or admits to, crimes like stalking, child abuse, sex offenses, or domestic violence could be kept out of the country. Being convicted of any sex offense would also be a reason for deportation. It has passed the House but is not law.",
+    "es": "Si este proyecto se convirtiera en ley, una persona no ciudadana condenada por delitos como acoso, abuso de menores, delitos sexuales o violencia doméstica, o que admita haberlos cometido, podría ser excluida del país. Una condena por cualquier delito sexual también sería motivo de deportación. Fue aprobado por la Cámara de Representantes, pero no es ley."
+  },
+  "before": {
+    "en": "According to the Congressional Research Service, under current law a non-citizen is deportable for certain criminal convictions, including domestic violence, stalking, and child abuse.",
+    "es": "Según el Servicio de Investigación del Congreso (CRS), según la ley actual una persona no ciudadana puede ser deportada por ciertas condenas penales, entre ellas violencia doméstica, acoso y abuso de menores."
+  },
+  "what_changes": {
+    "en": [
+      "A non-citizen who is convicted of, or admits to acts that make up, stalking, child abuse, child neglect, child abandonment, a sex offense, conspiracy to commit a sex offense, violating certain protection orders, or domestic violence would be inadmissible.",
+      "Any sex offense, including crimes against minors, or conspiracy to commit one, would become a ground for deportation.",
+      "The domestic violence crimes that make a non-citizen deportable would expand to include physical or sexual abuse, or a pattern of coercive behavior, within certain close relationships."
+    ],
+    "es": [
+      "Una persona no ciudadana condenada por acoso, abuso, negligencia o abandono de menores, un delito sexual, conspiración para cometer un delito sexual, violación de ciertas órdenes de protección o violencia doméstica, o que admita actos que constituyen esos delitos, sería inadmisible.",
+      "Cualquier delito sexual, incluidos los delitos contra menores, o la conspiración para cometerlo, se convertiría en causa de deportación.",
+      "Los delitos de violencia doméstica que hacen deportable a una persona no ciudadana se ampliarían para incluir el abuso físico o sexual, o un patrón de conducta coercitiva, dentro de ciertas relaciones cercanas."
+    ]
+  },
+  "who_affected": {
+    "en": "Non-citizens who are convicted of, or admit to, the listed acts, including stalking, child abuse or neglect, sex offenses, protection order violations, and domestic violence.",
+    "es": "Personas no ciudadanas condenadas por los actos indicados, o que admitan haberlos cometido, entre ellos acoso, abuso o negligencia de menores, delitos sexuales, violaciones de órdenes de protección y violencia doméstica."
+  },
+  "status": {
+    "en": "A bill, not law. H.R. 30 passed the House on January 16, 2025 (274-145). It was received in the Senate on January 17, 2025 and referred to the Senate Judiciary Committee, which is the latest official action.",
+    "es": "Proyecto de ley, no es ley. La Cámara de Representantes aprobó H.R. 30 el 16 de enero de 2025 (274 a 145). El Senado lo recibió el 17 de enero de 2025 y lo envió a su Comité Judicial, que es la acción oficial más reciente."
+  },
+  "why_it_matters": {
+    "en": "If enacted, the bill would let immigration authorities deny entry based on an admission of certain acts, not only a conviction, and would add more crimes to the list that can lead to deportation.",
+    "es": "Si se aprobara, el proyecto permitiría a las autoridades de inmigración negar la entrada con base en la admisión de ciertos actos, no solo en una condena, y añadiría más delitos a la lista que puede llevar a la deportación."
+  },
+  "why_introduced": {
+    "en": "The sponsor, Rep. Nancy Mace, said in a January 16, 2025 press release: \"Women should be able to walk down the street without fear, and families should feel safe in their own neighborhoods.\"",
+    "es": "La patrocinadora, la representante Nancy Mace, dijo en un comunicado del 16 de enero de 2025 que las mujeres deberían poder caminar por la calle sin miedo y que las familias deberían sentirse seguras en sus vecindarios (traducción de NewsLens)."
+  },
+  "sources": [
+    {
+      "title": "Bill status XML, H.R.30 (119th Congress)",
+      "publisher": "GovInfo (U.S. Government Publishing Office)",
+      "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr30.xml",
+      "published": null,
+      "accessed": "2026-11-13",
+      "supports": "Status, House vote, Senate referral (latest action 2025-01-17); CRS summary (Introduced in House, 2025-01-03) for all described changes and prior law."
+    },
+    {
+      "title": "H.R. 30, Engrossed in House (text as passed by the House)",
+      "publisher": "GovInfo (U.S. Government Publishing Office)",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr30eh/xml/BILLS-119hr30eh.xml",
+      "published": "2025-01-16",
+      "accessed": "2026-11-15",
+      "supports": "House-passed text; compared with the introduced text and found identical in substance, so the CRS summary of the introduced version describes the passed bill."
+    },
+    {
+      "title": "H.R.30 - Preventing Violence Against Women by Illegal Aliens Act",
+      "publisher": "Congress.gov (Library of Congress)",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/30",
+      "published": null,
+      "accessed": "2026-11-13",
+      "supports": "Bill overview and actions (reference link; returned HTTP 403 to automated checking, so every fact was verified against the GovInfo record instead)."
+    },
+    {
+      "title": "The Preventing Violence Against Women by Illegal Aliens Act Passes the House",
+      "publisher": "Office of Rep. Nancy Mace",
+      "url": "https://mace.house.gov/media/press-releases/preventing-violence-against-women-illegal-aliens-act-passes-house",
+      "published": "2025-01-16",
+      "accessed": "2026-11-13",
+      "supports": "Sponsor's stated reasons (why_introduced)."
+    }
+  ],
+  "time_sensitive_note": null,
+  "review": {
+    "status": "verified",
+    "written_by": "NewsLens writer agent (Claude)",
+    "written_on": "2026-11-13",
+    "checked_by": "independent checker (Claude subagent)",
+    "checked_on": "2026-11-15",
+    "notes": "The only CRS summary is of the introduced version. Checker (2026-11-15): compared the introduced and House-engrossed texts on GovInfo; they are the same, so the summary applies to the passed bill. Verified status (House passed 274-145 on 2025-01-16; latest action Senate Judiciary referral 2025-01-17) and the sponsor quote (Mace release, 2025-01-16). Corrected: 'inadmissible' was explained as 'denied entry or legal status'; the source supports only being refused admission, so 'or legal status' was removed in both languages."
+  }
+}

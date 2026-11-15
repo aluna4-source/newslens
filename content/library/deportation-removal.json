@@ -1,0 +1,396 @@
+{
+  "id": "deportation-removal",
+  "topic": "removal",
+  "order": 6,
+  "title": {
+    "en": "Deportation and Removal",
+    "es": "Deportación y remoción"
+  },
+  "subtitle": {
+    "en": "How removal proceedings work, what expedited removal is, and the main forms of relief the law describes.",
+    "es": "Cómo funciona el proceso de remoción, qué es la remoción expedita y las principales formas de alivio que describe la ley."
+  },
+  "chapters": [
+    {
+      "id": "what-is-removal",
+      "title": {
+        "en": "What Is Removal?",
+        "es": "¿Qué es la remoción (removal)?"
+      },
+      "summary": {
+        "en": "Removal is the legal process for requiring a noncitizen to leave the United States, usually decided by an immigration judge.",
+        "es": "La remoción es el proceso legal para exigir que una persona extranjera salga de Estados Unidos; normalmente lo decide un juez de inmigración."
+      },
+      "levels": {
+        "simple": {
+          "en": [
+            "Removal means the government orders a person to leave the United States. Many people call it deportation. Today the law usually says removal.",
+            "In a regular removal case, an immigration judge decides. This is called a removal proceeding. The judge decides if the person must leave. The judge also decides if the person can get permission to stay.",
+            "Some people can be removed faster, without a judge. This is called expedited removal. It applies only to certain people. But a person who says they are afraid to go back gets an interview first.",
+            "Who is covered by expedited removal has changed over the years. Courts have also looked at it. That is why it is important to check official sources for the latest rules."
+          ],
+          "es": [
+            "Remoción (removal) quiere decir que el gobierno ordena a una persona salir de Estados Unidos. Mucha gente lo llama deportación. Hoy la ley en inglés suele usar la palabra removal (remoción).",
+            "En un caso regular de remoción, decide un juez de inmigración. Esto se llama proceso de remoción. El juez decide si la persona debe salir. También decide si puede recibir permiso para quedarse.",
+            "A algunas personas se las puede sacar del país más rápido, sin juez. Esto se llama remoción expedita (expedited removal). Solo aplica a ciertas personas. Pero si alguien dice que tiene miedo de regresar, primero recibe una entrevista.",
+            "Las personas cubiertas por la remoción expedita han cambiado con los años. Las cortes también la han revisado. Por eso es importante consultar fuentes oficiales para conocer las reglas actuales."
+          ]
+        },
+        "standard": {
+          "en": [
+            "Removal is the legal process the government uses to require a noncitizen to leave the United States. The main process is a removal proceeding under section 240 of the Immigration and Nationality Act (INA), held before an immigration judge. The law says that, unless it provides otherwise, this proceeding is the only way to decide whether a person may be admitted or must be removed.",
+            "In general, a person can be placed in removal proceedings if the government says they are removable. The law divides this into two groups. People who were never lawfully admitted can be charged as inadmissible. People who were admitted, including lawful permanent residents, can be charged as deportable. Removal proceedings begin when the Department of Homeland Security (DHS) files a Notice to Appear with the immigration court.",
+            "In the proceeding, the judge decides whether the person is removable and whether they qualify for any relief from removal. The person may have a lawyer at their own expense, may see and respond to the government's evidence, and may present their own evidence. If a person fails to attend after written notice, the judge must order them removed in their absence if DHS proves the notice was given and that the person is removable.",
+            "Expedited removal is a faster process in INA section 235. It allows an immigration officer, not a judge, to order certain people removed without a hearing, if they are found inadmissible for one of two specific reasons: lacking valid entry documents or using fraud or misrepresentation. It applies to people arriving at the border and, as designated by the government, to some people inside the country who were not admitted or paroled and cannot show two years of continuous presence. A person who says they want to apply for asylum or fears persecution is referred to an asylum officer for a credible fear interview instead of being removed right away.",
+            "The scope of expedited removal has changed several times and has been challenged in court. See the time-sensitive note for what an official source says and when."
+          ],
+          "es": [
+            "La remoción es el proceso legal que usa el gobierno para exigir que una persona extranjera salga de Estados Unidos. El proceso principal es el proceso de remoción de la sección 240 de la Ley de Inmigración y Nacionalidad (INA), que se lleva ante un juez de inmigración. La ley dice que, salvo que disponga otra cosa, este proceso es la única forma de decidir si una persona puede ser admitida o debe ser removida.",
+            "En general, a una persona se la puede poner en proceso de remoción si el gobierno dice que es removible. La ley distingue dos grupos. A quien nunca fue admitido legalmente se le puede acusar de ser inadmisible. A quien sí fue admitido, incluidos los residentes permanentes legales, se le puede acusar de ser deportable. El proceso empieza cuando el Departamento de Seguridad Nacional (DHS) presenta una Notificación de Comparecencia (NTA) en la corte.",
+            "En el proceso, el juez decide si la persona es removible y si califica para algún alivio contra la remoción. La persona puede tener abogado pagado por ella misma, puede ver y responder a las pruebas del gobierno y puede presentar sus propias pruebas. Si no asiste después de recibir aviso por escrito, el juez debe ordenar su remoción en ausencia si el DHS prueba que se dio el aviso y que la persona es removible.",
+            "La remoción expedita (expedited removal) es un proceso más rápido de la sección 235 de la INA. Permite que un oficial de inmigración, no un juez, ordene la remoción sin audiencia de ciertas personas, si se determina que son inadmisibles por una de dos razones específicas: no tener documentos de entrada válidos o haber usado fraude o declaración falsa. Aplica a personas que llegan a la frontera y, según lo designe el gobierno, a algunas personas dentro del país que no fueron admitidas ni recibieron permiso de permanencia temporal (parole) y no pueden demostrar dos años de presencia continua. Si la persona dice que quiere pedir asilo o que teme persecución, se la envía a un oficial de asilo para una entrevista de temor creíble en lugar de removerla de inmediato.",
+            "El alcance de la remoción expedita ha cambiado varias veces y ha sido impugnado en las cortes. Vea la nota sobre información sujeta a cambios para saber qué dice una fuente oficial y en qué fecha."
+          ]
+        },
+        "detailed": {
+          "en": [
+            "Removal proceedings are governed by INA § 240, 8 U.S.C. § 1229a. An immigration judge conducts proceedings for deciding the inadmissibility or deportability of a noncitizen (§ 1229a(a)(1)), and, unless otherwise specified in the Act, these proceedings are the sole and exclusive procedure for determining whether a person may be admitted or, if already admitted, removed (§ 1229a(a)(3)).",
+            "Under § 1229a(e)(2), removable means, for a person not admitted, being inadmissible under INA § 212 (8 U.S.C. § 1182), and, for a person who has been admitted, being deportable under INA § 237 (8 U.S.C. § 1227). Lawful permanent residents are admitted noncitizens and can be charged with deportability. EOIR states that proceedings begin when DHS files a Notice to Appear (Form I-862) with the immigration court.",
+            "Burdens and evidence: for a person who was admitted, DHS must prove deportability by clear and convincing evidence (§ 1229a(c)(3)(A)). A person applying for admission must show they are clearly and beyond doubt entitled to be admitted, or, if claiming lawful presence after a prior admission, must show that by clear and convincing evidence (§ 1229a(c)(2)). The removability decision must rest only on evidence produced at the hearing (§ 1229a(c)(1)(A)). The respondent may be represented at no expense to the Government and must have a reasonable opportunity to examine and present evidence and cross-examine government witnesses (§ 1229a(b)(4)). A person who fails to appear after written notice shall be ordered removed in absentia if DHS establishes by clear, unequivocal, and convincing evidence that notice was provided and the person is removable (§ 1229a(b)(5)(A)).",
+            "Expedited removal is authorized by INA § 235(b)(1), 8 U.S.C. § 1225(b)(1). If an immigration officer determines that a covered person is inadmissible under INA § 212(a)(6)(C) (fraud or misrepresentation) or § 212(a)(7) (lack of valid documents), the officer shall order the person removed without further hearing or review, unless the person indicates an intention to apply for asylum or a fear of persecution, in which case the person is referred for an interview by an asylum officer (§ 1225(b)(1)(A)(i)-(ii)). EOIR notes that immigration judges also conduct credible fear reviews.",
+            "Coverage is partly set by designation. Section 1225(b)(1)(A)(iii) allows the government, in its sole and unreviewable discretion, to apply expedited removal to people who have not been admitted or paroled and who cannot affirmatively show to an officer's satisfaction continuous physical presence for the two years immediately before the inadmissibility determination. The statute says such a designation may be modified at any time, which is why the practical scope has changed over time.",
+            "Because the designation in effect, and court rulings about it, can change, the current scope is reported only in the time-sensitive note with its date and source."
+          ],
+          "es": [
+            "El proceso de remoción se rige por la sección 240 de la INA, 8 U.S.C. § 1229a. El juez de inmigración conduce los procesos para decidir si una persona es inadmisible o deportable (§ 1229a(a)(1)) y, salvo que la ley disponga otra cosa, este es el procedimiento único y exclusivo para decidir si una persona puede ser admitida o, si ya fue admitida, removida (§ 1229a(a)(3)).",
+            "Según § 1229a(e)(2), ser removible significa, para quien no fue admitido, ser inadmisible según la sección 212 de la INA (8 U.S.C. § 1182) y, para quien sí fue admitido, ser deportable según la sección 237 de la INA (8 U.S.C. § 1227). Los residentes permanentes legales son personas admitidas y se les puede acusar de ser deportables. La EOIR indica que el proceso empieza cuando el DHS presenta una Notificación de Comparecencia (NTA) (Formulario I-862) en la corte.",
+            "Carga de la prueba y evidencia: si la persona fue admitida, el DHS debe probar con pruebas claras y convincentes que es deportable (§ 1229a(c)(3)(A)). Quien solicita admisión debe demostrar que tiene derecho a ser admitido de forma clara y sin lugar a dudas o, si alega presencia legal por una admisión anterior, demostrarlo con pruebas claras y convincentes (§ 1229a(c)(2)). La decisión sobre la remoción debe basarse solo en las pruebas presentadas en la audiencia (§ 1229a(c)(1)(A)). La persona puede tener representación sin costo para el gobierno y debe tener una oportunidad razonable de examinar y presentar pruebas y de contrainterrogar a los testigos del gobierno (§ 1229a(b)(4)). Quien no se presenta después de recibir aviso por escrito debe ser removido en ausencia si el DHS demuestra con pruebas claras, inequívocas y convincentes que se dio el aviso y que la persona es removible (§ 1229a(b)(5)(A)).",
+            "La remoción expedita está autorizada por la sección 235(b)(1) de la INA, 8 U.S.C. § 1225(b)(1). Si un oficial de inmigración determina que una persona cubierta es inadmisible según la sección 212(a)(6)(C) (fraude o declaración falsa) o 212(a)(7) (falta de documentos válidos), el oficial debe ordenar su remoción sin más audiencia ni revisión, salvo que la persona indique que quiere pedir asilo o que teme persecución; en ese caso se la envía a una entrevista con un oficial de asilo (§ 1225(b)(1)(A)(i)-(ii)). La EOIR señala que los jueces de inmigración también revisan determinaciones de temor creíble.",
+            "La cobertura depende en parte de una designación. La sección 1225(b)(1)(A)(iii) permite al gobierno, a su sola discreción y sin revisión, aplicar la remoción expedita a personas que no fueron admitidas ni recibieron parole y que no pueden demostrar, a satisfacción del oficial, presencia física continua durante los dos años inmediatamente anteriores. La ley dice que esa designación puede modificarse en cualquier momento; por eso el alcance práctico ha cambiado con el tiempo.",
+            "Como la designación vigente y las decisiones judiciales sobre ella pueden cambiar, el alcance actual se presenta solo en la nota sobre información sujeta a cambios, con su fecha y fuente."
+          ]
+        }
+      },
+      "definitions": [
+        {
+          "term": {
+            "en": "Removal",
+            "es": "Remoción (removal)"
+          },
+          "definition": {
+            "en": "The legal process of requiring a noncitizen to leave the United States. The older word deportation is still commonly used.",
+            "es": "El proceso legal para exigir que una persona extranjera salga de Estados Unidos. La palabra deportación todavía se usa mucho."
+          }
+        },
+        {
+          "term": {
+            "en": "Inadmissible vs. deportable",
+            "es": "Inadmisible y deportable"
+          },
+          "definition": {
+            "en": "Inadmissible grounds generally apply to people who were not admitted; deportable grounds apply to people who were admitted, including permanent residents. In some situations, such as returning after more than 180 days abroad, a permanent resident is treated as seeking admission and can face inadmissibility grounds.",
+            "es": "Las causales de inadmisibilidad aplican en general a quien no fue admitido; las de deportabilidad, a quien sí fue admitido, incluidos los residentes permanentes. En algunas situaciones, por ejemplo al regresar después de más de 180 días en el extranjero, se considera que un residente permanente está pidiendo admisión y se le pueden aplicar causales de inadmisibilidad."
+          }
+        },
+        {
+          "term": {
+            "en": "Expedited removal",
+            "es": "Remoción expedita (expedited removal)"
+          },
+          "definition": {
+            "en": "A faster process in which an immigration officer, not a judge, can order certain people removed without a hearing.",
+            "es": "Un proceso más rápido en el que un oficial de inmigración, no un juez, puede ordenar la remoción de ciertas personas sin audiencia."
+          }
+        },
+        {
+          "term": {
+            "en": "Credible fear interview",
+            "es": "Entrevista de temor creíble"
+          },
+          "definition": {
+            "en": "An interview with an asylum officer for a person in expedited removal who says they want asylum or fear persecution.",
+            "es": "Una entrevista con un oficial de asilo para una persona en remoción expedita que dice querer asilo o temer persecución."
+          }
+        }
+      ],
+      "example": {
+        "en": "Illustrative example (invented): Ana has been a lawful permanent resident for years. DHS files a Notice to Appear saying she is deportable. Because she was admitted, her case goes before an immigration judge in a removal proceeding, where she can present evidence and ask about relief. Expedited removal, which covers certain people who were not admitted, is a different process.",
+        "es": "Ejemplo ilustrativo (inventado): Ana es residente permanente legal desde hace años. El DHS presenta una Notificación de Comparecencia (NTA) diciendo que es deportable. Como ella fue admitida, su caso va ante un juez de inmigración en un proceso de remoción, donde puede presentar pruebas y preguntar por alivios. La remoción expedita, que cubre a ciertas personas que no fueron admitidas, es un proceso distinto."
+      },
+      "why_it_matters": {
+        "en": "Whether someone goes before an immigration judge or through expedited removal affects whether there is a hearing and what protections apply, so it helps to understand the difference and to check current official information.",
+        "es": "Que una persona vaya ante un juez de inmigración o pase por la remoción expedita influye en si hay audiencia y en qué protecciones aplican; por eso conviene entender la diferencia y consultar información oficial actual."
+      },
+      "time_sensitive": true,
+      "time_sensitive_note": {
+        "en": "As of November 12, 2026: In a notice published in the Federal Register on January 24, 2025 (effective January 21, 2025), DHS rescinded a March 2022 notice and designated for expedited removal, to the extent the statute allows, noncitizens found inadmissible for lacking valid entry documents or for fraud or misrepresentation, who were not admitted or paroled, and who cannot show they have been continuously present for two years, wherever they are apprehended in the United States, including within 100 air miles of a land border. The notice does not apply to people arriving at ports of entry, who are covered separately. This designation has been challenged in federal court. A federal district court paused it in 2025, and on June 23, 2026 the U.S. Court of Appeals for the D.C. Circuit, in a divided decision in Make The Road New York v. Mullin (No. 25-5320), vacated that pause, which allows DHS to apply the designation while the case continues (the American Immigration Lawyers Association, a lawyers' association, reports that the designation took effect after a further D.C. Circuit order on July 17, 2026). Its status as of November 2026 should be checked with DHS, the Federal Register, and the courts before relying on it. Separately, a January 20, 2025 presidential proclamation (Proclamation 10888) limited access to asylum at the southern border; on April 24, 2026 the D.C. Circuit held that the proclamation and related guidance are unlawful to the extent they circumvent the law's removal procedures, and the government has asked the Supreme Court to review that decision (No. 26-239; petition filed August 24, 2026, and distributed for the Court's November 6 and November 13, 2026 conferences; as of November 13, 2026, the docket showed no decision on the petition).",
+        "es": "Al 12 de noviembre de 2026: En un aviso publicado en el Federal Register (Registro Federal) el 24 de enero de 2025 (vigente desde el 21 de enero de 2025), el DHS anuló un aviso de marzo de 2022 y designó para remoción expedita, en la medida que la ley lo permite, a personas extranjeras que se determine que son inadmisibles por no tener documentos de entrada válidos o por fraude o declaración falsa, que no fueron admitidas ni recibieron parole y que no pueden demostrar dos años de presencia continua, sin importar en qué lugar de Estados Unidos sean detenidas, incluso a menos de 100 millas aéreas de una frontera terrestre. El aviso no se aplica a personas que llegan a puertos de entrada, que están cubiertas por otras reglas. Esta designación ha sido impugnada en cortes federales. Una corte federal de distrito la suspendió en 2025, y el 23 de junio de 2026 la Corte de Apelaciones de Estados Unidos para el Circuito de D.C., en una decisión dividida en el caso Make The Road New York v. Mullin (n.º 25-5320), anuló esa suspensión, lo que permite al DHS aplicar la designación mientras continúa el caso (la Asociación Americana de Abogados de Inmigración, AILA, una asociación de abogados, informa que la designación entró en vigor tras otra orden del Circuito de D.C. del 17 de julio de 2026). Su situación a noviembre de 2026 debe verificarse con el DHS, el Federal Register y las cortes antes de depender de ella. Por otra parte, una proclamación presidencial del 20 de enero de 2025 (Proclamación 10888) limitó el acceso al asilo en la frontera sur; el 24 de abril de 2026 la Corte de Apelaciones del Circuito de D.C. decidió que la proclamación y las instrucciones relacionadas son ilegales en la medida en que eluden los procedimientos de remoción de la ley, y el gobierno ha pedido a la Corte Suprema que revise esa decisión (n.º 26-239; petición presentada el 24 de agosto de 2026 y distribuida para las conferencias de la Corte del 6 y del 13 de noviembre de 2026; al 13 de noviembre de 2026, el expediente no mostraba ninguna decisión sobre la petición)."
+      },
+      "sources": [
+        {
+          "title": "8 U.S. Code § 1229a - Removal proceedings (INA § 240)",
+          "publisher": "Legal Information Institute, Cornell Law School",
+          "url": "https://www.law.cornell.edu/uscode/text/8/1229a",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "Removal proceedings, exclusive procedure, definition of removable, burdens (including DHS's burden to prove deportability for admitted persons), evidence rights, in absentia orders and DHS's burden for them"
+        },
+        {
+          "title": "8 U.S. Code § 1225 - Inspection by immigration officers; expedited removal (INA § 235)",
+          "publisher": "Legal Information Institute, Cornell Law School",
+          "url": "https://www.law.cornell.edu/uscode/text/8/1225",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "Expedited removal grounds, referral for asylum officer interview, designation authority and two-year rule"
+        },
+        {
+          "title": "Learn About Immigration Court",
+          "publisher": "Executive Office for Immigration Review (EOIR), U.S. Department of Justice",
+          "url": "https://www.justice.gov/eoir/learn-about-immigration-court",
+          "published": "2026-05-18",
+          "accessed": "2026-11-12",
+          "supports": "Proceedings begin when DHS files Form I-862; judges decide removability and relief and conduct credible fear reviews"
+        },
+        {
+          "title": "Designating Aliens for Expedited Removal (90 FR 8139)",
+          "publisher": "U.S. Department of Homeland Security, via Federal Register (GovInfo)",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2025-01-24/html/2025-01720.htm",
+          "published": "2025-01-24",
+          "accessed": "2026-11-12",
+          "supports": "January 2025 expedited removal designation, its scope, effective date, and rescission of the 2022 notice"
+        },
+        {
+          "title": "Make The Road New York v. Mullin, No. 25-5320 (opinion)",
+          "publisher": "U.S. Court of Appeals for the District of Columbia Circuit",
+          "url": "https://media.cadc.uscourts.gov/opinions/docs/2026/06/25-5320-2179963.pdf",
+          "published": "2026-06-23",
+          "accessed": "2026-11-12",
+          "supports": "June 23, 2026 divided decision vacating the district court's § 705 stay of the 2025 expedited removal designation"
+        },
+        {
+          "title": "Refugee and Immigrant Center for Education and Legal Services v. Noem, No. 25-5243 (opinion)",
+          "publisher": "U.S. Court of Appeals for the District of Columbia Circuit",
+          "url": "https://media.cadc.uscourts.gov/opinions/docs/2026/04/25-5243-2170245.pdf",
+          "published": "2026-04-24",
+          "accessed": "2026-11-12",
+          "supports": "Proclamation 10888 (January 20, 2025) and guidance unlawful to the extent they circumvent the INA's removal procedures; district court judgment affirmed"
+        },
+        {
+          "title": "Docket No. 26-239, Mullin v. Refugee and Immigrant Center for Education and Legal Services",
+          "publisher": "Supreme Court of the United States",
+          "url": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26-239.html",
+          "published": null,
+          "accessed": "2026-11-13",
+          "supports": "Government's petition for a writ of certiorari filed August 24, 2026, seeking review of the April 24, 2026 D.C. Circuit decision; distributed for the Court's November 13, 2026 conference; distributed for the Nov. 6 and Nov. 13, 2026 conferences, no decision shown as of Nov. 13, 2026"
+        },
+        {
+          "title": "D.C. Circuit Allows Expansion of Expedited Removal",
+          "publisher": "American Immigration Lawyers Association (AILA), a lawyers' association",
+          "url": "https://www.aila.org/library/d-c-circuit-allows-expansion-of-expedited-removal",
+          "published": "2026-07-20",
+          "accessed": "2026-11-12",
+          "supports": "Reported by AILA: on July 17, 2026 the D.C. Circuit granted the government's renewed motion in Make the Road New York v. Mullin, and the expedited removal expansion designation is unblocked and in effect"
+        }
+      ],
+      "last_verified": "2026-11-12",
+      "reading_minutes": 5
+    },
+    {
+      "id": "relief-and-voluntary-departure",
+      "title": {
+        "en": "Forms of Relief and Voluntary Departure",
+        "es": "Formas de alivio y salida voluntaria"
+      },
+      "summary": {
+        "en": "The law describes several ways a person in removal proceedings may be allowed to stay or to leave on their own, and a removal order can block a later return.",
+        "es": "La ley describe varias formas en que una persona en proceso de remoción puede quedarse o salir por su cuenta, y una orden de remoción puede impedir regresar después."
+      },
+      "levels": {
+        "simple": {
+          "en": [
+            "In removal proceedings, a person may ask the judge for relief. Relief is a legal way to stay, or to avoid being sent to a certain country. Each kind has its own rules.",
+            "Some kinds protect people who fear harm at home. These are asylum, withholding of removal, and protection under the Convention Against Torture. Other kinds are for people with long time in the U.S. or close family here. One is called cancellation of removal. Some people may also become permanent residents. This is called adjustment of status.",
+            "Another option is voluntary departure. The person leaves on their own, by a set date. If they do not leave in time, there are penalties.",
+            "A removal order can make it hard to come back later. The law sets waiting periods, often many years. Only a lawyer or accredited representative can explain how these rules apply to one person."
+          ],
+          "es": [
+            "En un proceso de remoción, una persona puede pedirle al juez un alivio. Un alivio es una forma legal de quedarse, o de no ser enviada a cierto país. Cada tipo tiene sus propias reglas.",
+            "Algunos tipos protegen a personas que temen daño en su país. Son el asilo, la suspensión de remoción y la protección de la Convención contra la Tortura. Otros son para personas con mucho tiempo en EE. UU. o con familia cercana aquí. Uno se llama cancelación de remoción. Algunas personas también pueden hacerse residentes permanentes. Esto se llama ajuste de estatus.",
+            "Otra opción es la salida voluntaria. La persona sale por su cuenta antes de una fecha fijada. Si no sale a tiempo, hay sanciones.",
+            "Una orden de remoción puede hacer difícil volver después. La ley fija periodos de espera, muchas veces de varios años. Solo un abogado o un representante acreditado puede explicar cómo aplican estas reglas a una persona."
+          ]
+        },
+        "standard": {
+          "en": [
+            "EOIR lists several forms of relief from removal that an immigration judge may consider: asylum, withholding of removal, protection under the Convention Against Torture (CAT), cancellation of removal for permanent residents, cancellation of removal for nonpermanent residents, special rule cancellation for certain battered spouses and children, adjustment of status, and voluntary departure. Each has its own requirements, and whether any of them fits a particular person is a question for a qualified legal professional.",
+            "Protection-based relief: USCIS describes asylum as protection for people who have suffered persecution or fear persecution because of race, religion, nationality, membership in a particular social group, or political opinion. A person in removal proceedings can ask for asylum defensively before an immigration judge, using Form I-589, which is also the application for withholding of removal. Withholding of removal requires showing that it is more likely than not that the person's life or freedom would be threatened in the country of removal because of one of those same grounds. CAT protection requires showing it is more likely than not that the person would be tortured there; it can be granted as withholding or as deferral of removal.",
+            "Cancellation of removal is discretionary: a judge may grant it to someone who meets the requirements. The time periods generally stop counting when the person is served a Notice to Appear or commits certain offenses. For permanent residents, the law requires at least five years as a permanent resident, seven years of continuous residence after admission, and no aggravated felony conviction. For people who are not permanent residents, it requires 10 years of continuous physical presence, good moral character, no disqualifying convictions, and proof that removal would cause exceptional and extremely unusual hardship to a U.S. citizen or permanent resident spouse, parent, or child. The law generally caps grants of cancellation with adjustment of status (the kind for people who are not permanent residents) at 4,000 per fiscal year. Adjustment of status may be possible in court if an immigrant visa is immediately available.",
+            "Voluntary departure lets a person leave at their own expense instead of being ordered removed. It can be granted before proceedings end (for up to 120 days) or at the end of proceedings (for up to 60 days, with added requirements). A person who voluntarily fails to leave on time generally faces a civil penalty of $1,000 to $5,000 and becomes ineligible for certain relief for 10 years.",
+            "Consequences of a removal order: the law makes people who were removed inadmissible for a period, generally 5 years for someone removed upon arrival and 10 years for others, 20 years after a second removal, and at any time after an aggravated felony conviction, unless the government consents to reapplication. Separate bars apply for unlawful presence and for reentering without admission after a removal or long unlawful presence."
+          ],
+          "es": [
+            "La EOIR enumera varias formas de alivio contra la remoción que puede considerar un juez de inmigración: asilo, suspensión de remoción (withholding of removal), protección según la Convención contra la Tortura (CAT), cancelación de remoción para residentes permanentes, cancelación de remoción para no residentes permanentes, cancelación por regla especial para ciertos cónyuges e hijos maltratados, ajuste de estatus y salida voluntaria. Cada una tiene sus propios requisitos, y si alguna corresponde a una persona en particular es algo que debe evaluar un profesional legal calificado.",
+            "Alivio basado en protección: USCIS describe el asilo como protección para personas que han sufrido persecución o temen sufrirla por su raza, religión, nacionalidad, pertenencia a un grupo social en particular u opinión política. Una persona en proceso de remoción puede pedir asilo de forma defensiva ante el juez con el Formulario I-589, que también es la solicitud de suspensión de remoción. La suspensión de remoción exige demostrar que es más probable que no que la vida o la libertad de la persona estarían amenazadas en el país de remoción por uno de esos mismos motivos. La protección CAT exige demostrar que es más probable que no que la persona sería torturada allí; puede concederse como suspensión de remoción o como aplazamiento de remoción (deferral of removal).",
+            "La cancelación de remoción es discrecional: un juez puede concederla a alguien que cumple los requisitos. En general, los plazos dejan de contarse cuando la persona recibe una Notificación de Comparecencia (NTA) o comete ciertos delitos. Para residentes permanentes, la ley exige al menos cinco años como residente permanente, siete años de residencia continua después de la admisión y no tener condena por un delito grave agravado (aggravated felony). Para quienes no son residentes permanentes, exige 10 años de presencia física continua, buena conducta moral, no tener ciertas condenas y demostrar que la remoción causaría un perjuicio excepcional y sumamente inusual a un cónyuge, padre, madre o hijo que sea ciudadano o residente permanente. En general, la ley limita a 4,000 por año fiscal las concesiones de cancelación con ajuste de estatus (el tipo para personas que no son residentes permanentes). El ajuste de estatus puede ser posible ante la corte si hay una visa de inmigrante disponible de inmediato.",
+            "La salida voluntaria permite salir del país por cuenta propia en lugar de recibir una orden de remoción. Puede concederse antes de que termine el proceso (hasta 120 días) o al final del proceso (hasta 60 días, con requisitos adicionales). Quien por su propia voluntad no sale a tiempo, en general, recibe una multa civil de 1,000 a 5,000 dólares y no puede recibir ciertos alivios durante 10 años.",
+            "Consecuencias de una orden de remoción: la ley hace inadmisibles por un tiempo a las personas removidas; en general 5 años para quien fue removido al llegar y 10 años para los demás, 20 años después de una segunda remoción y en cualquier momento si hubo condena por un delito grave agravado, salvo que el gobierno autorice volver a solicitar. Hay otras prohibiciones aparte por presencia ilegal y por volver a entrar sin admisión después de una remoción o de una larga presencia ilegal."
+          ]
+        },
+        "detailed": {
+          "en": [
+            "EOIR's Explore Relief Options page groups relief available in removal proceedings into voluntary departure; asylum, withholding of removal, and Convention Against Torture protection; cancellation of removal for permanent residents; cancellation of removal for nonpermanent residents; special rule cancellation for battered spouses and children; and adjustment of status where an immigrant visa is immediately available.",
+            "USCIS describes asylum (INA § 208, 8 U.S.C. § 1158) as protection for people who have suffered persecution or fear persecution because of race, religion, nationality, membership in a particular social group, or political opinion. USCIS explains that a defensive application is made as a defense against removal by a person in removal proceedings in immigration court, where an ICE attorney represents the government, and that applicants generally must file Form I-589 within one year of their last arrival. Statutory withholding of removal (INA § 241(b)(3), 8 U.S.C. § 1231(b)(3)) bars removal to a country where the person's life or freedom would be threatened on a protected ground; under 8 C.F.R. § 1208.16(b) the applicant must show it is more likely than not that they would be persecuted, although past persecution creates a presumption of future threat (§ 1208.16(b)(1)). Under 8 C.F.R. § 1208.16(c)(2), CAT protection requires showing it is more likely than not that the person would be tortured if removed to the proposed country, and § 1208.16(c)(4) provides that it is granted either as withholding of removal or as deferral of removal.",
+            "Cancellation of removal (INA § 240A, 8 U.S.C. § 1229b): under § 1229b(a), a permanent resident must have been lawfully admitted for permanent residence for at least 5 years, have resided continuously in the United States for 7 years after admission in any status, and have no aggravated felony conviction. Under § 1229b(b)(1), a nonpermanent resident must show continuous physical presence of at least 10 years before applying, good moral character during that period, no conviction of specified offenses, and that removal would result in exceptional and extremely unusual hardship to a spouse, parent, or child who is a U.S. citizen or lawful permanent resident. Section 1229b(e)(1) limits grants of cancellation and adjustment under this provision (together with former suspension of deportation) to 4,000 per fiscal year, with listed exceptions. Under § 1229b(d)(1), except for special rule cancellation, continuous residence or physical presence is deemed to end when a Notice to Appear is served or certain offenses are committed, and under § 1229b(a) and (b) the Attorney General \"may\" cancel removal, so relief is discretionary.",
+            "Voluntary departure (INA § 240B, 8 U.S.C. § 1229c): before the completion of proceedings, permission may be granted at the person's own expense for no more than 120 days, except for people deportable on certain specified grounds and for arriving noncitizens whose proceedings began at arrival, who may instead be allowed to withdraw their application for admission (§ 1229c(a)(1), (a)(4); § 1225(a)(4)). At the conclusion of proceedings, an immigration judge may grant up to 60 days if the person was physically present for at least one year before the NTA was served, had good moral character for the preceding five years, is not barred on specified grounds, and shows by clear and convincing evidence the means and intent to depart, and the person must post a voluntary departure bond (§ 1229c(b)(1), (b)(3)). Voluntarily failing to depart in time brings, with a limited exception for certain abuse survivors, a civil penalty of $1,000 to $5,000 and 10 years of ineligibility for voluntary departure and relief under §§ 1229b, 1255, 1258, and 1259 (§ 1229c(d)(1)). A related rule, § 1229a(b)(7), imposes a 10-year bar on certain relief after an in absentia order in some circumstances.",
+            "Bars to returning (INA § 212(a)(9), 8 U.S.C. § 1182(a)(9)): under (A)(i), a person ordered removed under § 1225(b)(1) or § 1229a upon arrival is inadmissible for 5 years; under (A)(ii), other people ordered removed, or who departed while an order was outstanding, are inadmissible for 10 years; in both cases the period is 20 years after a second or subsequent removal and indefinite after an aggravated felony conviction, unless the government consented to reapplication under (A)(iii). Under (B), unlawful presence of more than 180 days but less than one year, followed by voluntary departure before proceedings, triggers a 3-year bar, and unlawful presence of one year or more triggers a 10-year bar, with listed exceptions and a waiver for certain relatives. Under (C), a person with more than one year of aggregate unlawful presence, or who was ordered removed, and who enters or tries to reenter without being admitted is inadmissible, with a narrow exception after 10 years outside the country with consent.",
+            "These provisions interact: for example, the 10-year penalty for failing to depart under § 1229c(d) can foreclose cancellation or adjustment, and a removal order triggers § 1182(a)(9)(A). Each provision also contains exceptions and bars not covered here. People in this situation often speak with an immigration attorney or a DOJ-accredited representative."
+          ],
+          "es": [
+            "La página Explore Relief Options de la EOIR agrupa los alivios disponibles en el proceso de remoción así: salida voluntaria; asilo, suspensión de remoción y protección según la Convención contra la Tortura; cancelación de remoción para residentes permanentes; cancelación para no residentes permanentes; cancelación por regla especial para cónyuges e hijos maltratados; y ajuste de estatus cuando hay una visa de inmigrante disponible de inmediato.",
+            "USCIS describe el asilo (INA § 208, 8 U.S.C. § 1158) como protección para personas que han sufrido persecución o temen sufrirla por raza, religión, nacionalidad, pertenencia a un grupo social en particular u opinión política. USCIS explica que la solicitud defensiva se hace como defensa contra la remoción, por una persona en proceso ante la corte, donde un abogado de ICE representa al gobierno, y que en general hay que presentar el Formulario I-589 dentro de un año desde la última llegada. La suspensión de remoción (INA § 241(b)(3), 8 U.S.C. § 1231(b)(3)) prohíbe remover a alguien a un país donde su vida o libertad estarían amenazadas por un motivo protegido; según 8 C.F.R. § 1208.16(b), hay que demostrar que es más probable que no que la persona sería perseguida, aunque la persecución en el pasado crea una presunción de amenaza futura (§ 1208.16(b)(1)). Según 8 C.F.R. § 1208.16(c)(2), la protección CAT exige demostrar que es más probable que no que la persona sería torturada si se la remueve al país propuesto, y § 1208.16(c)(4) dispone que se concede como suspensión de remoción o como aplazamiento (deferral) de remoción.",
+            "Cancelación de remoción (INA § 240A, 8 U.S.C. § 1229b): según § 1229b(a), un residente permanente debe tener al menos 5 años con residencia permanente legal, 7 años de residencia continua en Estados Unidos después de haber sido admitido en cualquier estatus y ninguna condena por delito grave agravado. Según § 1229b(b)(1), quien no es residente permanente debe demostrar al menos 10 años de presencia física continua antes de solicitar, buena conducta moral durante ese tiempo, no tener condenas por ciertos delitos y que la remoción causaría un perjuicio excepcional y sumamente inusual a su cónyuge, padre, madre o hijo que sea ciudadano estadounidense o residente permanente legal. La sección 1229b(e)(1) limita estas concesiones (junto con la antigua suspensión de deportación) a 4,000 por año fiscal, con excepciones indicadas. Según § 1229b(d)(1), salvo en la cancelación por regla especial, la residencia continua o la presencia física continua se considera terminada cuando se entrega una Notificación de Comparecencia (NTA) o se cometen ciertos delitos, y según § 1229b(a) y (b) el Fiscal General puede (may) cancelar la remoción, por lo que este alivio es discrecional.",
+            "Salida voluntaria (INA § 240B, 8 U.S.C. § 1229c): antes de terminar el proceso, puede concederse a costa de la persona por no más de 120 días, salvo para quienes son deportables por ciertos motivos y para personas extranjeras que llegan al país cuyo proceso empezó a su llegada, a quienes en cambio se les puede permitir retirar su solicitud de admisión (§ 1229c(a)(1), (a)(4); § 1225(a)(4)). Al final del proceso, el juez puede conceder hasta 60 días si la persona estuvo físicamente presente al menos un año antes de recibir el NTA, tuvo buena conducta moral durante los cinco años anteriores, no tiene ciertos impedimentos y demuestra con pruebas claras y convincentes que tiene los medios y la intención de salir, y la persona debe depositar una fianza de salida voluntaria (§ 1229c(b)(1), (b)(3)). Si por su propia voluntad no sale a tiempo, salvo una excepción limitada para ciertas víctimas de abuso, recibe una multa civil de 1,000 a 5,000 dólares y durante 10 años no puede recibir salida voluntaria ni los alivios de §§ 1229b, 1255, 1258 y 1259 (§ 1229c(d)(1)). Una regla relacionada, § 1229a(b)(7), impide ciertos alivios durante 10 años después de una orden en ausencia en algunas circunstancias.",
+            "Impedimentos para regresar (INA § 212(a)(9), 8 U.S.C. § 1182(a)(9)): según (A)(i), quien fue removido al llegar, por § 1225(b)(1) o § 1229a, es inadmisible por 5 años; según (A)(ii), otras personas removidas, o que salieron con una orden pendiente, son inadmisibles por 10 años; en ambos casos son 20 años después de una segunda remoción y sin límite si hubo condena por delito grave agravado, salvo que el gobierno haya autorizado volver a solicitar según (A)(iii). Según (B), más de 180 días pero menos de un año de presencia ilegal, seguidos de salida voluntaria antes del proceso, causan una prohibición de 3 años, y un año o más causa una de 10 años, con excepciones y una exención (waiver) para ciertos familiares. Según (C), quien acumuló más de un año de presencia ilegal, o fue removido, y entra o intenta entrar sin ser admitido es inadmisible, con una excepción limitada después de 10 años fuera del país y con autorización.",
+            "Estas disposiciones se relacionan entre sí: por ejemplo, la sanción de 10 años por no salir a tiempo según § 1229c(d) puede impedir la cancelación o el ajuste, y una orden de remoción activa § 1182(a)(9)(A). Cada disposición tiene además excepciones e impedimentos que no se cubren aquí. Las personas en esta situación suelen consultar con un abogado de inmigración o con un representante acreditado por el DOJ."
+          ]
+        }
+      },
+      "definitions": [
+        {
+          "term": {
+            "en": "Relief from removal",
+            "es": "Alivio contra la remoción"
+          },
+          "definition": {
+            "en": "A legal form of permission or protection that lets a person in removal proceedings stay in the U.S. or avoid being sent to a particular country.",
+            "es": "Una forma legal de permiso o protección que permite a una persona en proceso de remoción quedarse en EE. UU. o no ser enviada a cierto país."
+          }
+        },
+        {
+          "term": {
+            "en": "Withholding of removal",
+            "es": "Suspensión de remoción (withholding of removal)"
+          },
+          "definition": {
+            "en": "Protection that bars removal to a specific country where it is more likely than not the person's life or freedom would be threatened on a protected ground.",
+            "es": "Una protección que impide la remoción a un país específico donde es más probable que no que la vida o la libertad de la persona estarían amenazadas por un motivo protegido."
+          }
+        },
+        {
+          "term": {
+            "en": "Cancellation of removal",
+            "es": "Cancelación de remoción"
+          },
+          "definition": {
+            "en": "Relief an immigration judge may grant to certain long-term residents who meet strict requirements in INA § 240A.",
+            "es": "Un alivio que el juez puede conceder a ciertos residentes de largo plazo que cumplen requisitos estrictos de la sección 240A de la INA."
+          }
+        },
+        {
+          "term": {
+            "en": "Voluntary departure",
+            "es": "Salida voluntaria"
+          },
+          "definition": {
+            "en": "Permission to leave the U.S. at one's own expense by a deadline instead of being ordered removed, with penalties for not leaving on time.",
+            "es": "Permiso para salir de EE. UU. por cuenta propia antes de una fecha límite en lugar de recibir una orden de remoción, con sanciones si no se sale a tiempo."
+          }
+        }
+      ],
+      "example": {
+        "en": "Illustrative example (invented): At the end of his case, Luis is granted voluntary departure with a deadline to leave. He learns that if he misses the deadline, the law sets a fine and makes him ineligible for certain relief for 10 years. Because the rules are technical, he asks an accredited representative to explain what the deadline means for him.",
+        "es": "Ejemplo ilustrativo (inventado): Al final de su caso, a Luis le conceden salida voluntaria con una fecha límite para salir. Se entera de que, si no cumple la fecha, la ley fija una multa y le impide recibir ciertos alivios durante 10 años. Como las reglas son técnicas, le pide a un representante acreditado que le explique qué significa ese plazo en su caso."
+      },
+      "why_it_matters": {
+        "en": "The choice between applying for relief, accepting voluntary departure, or receiving a removal order can affect whether and when a person may return to the United States for many years.",
+        "es": "La diferencia entre pedir un alivio, aceptar la salida voluntaria o recibir una orden de remoción puede afectar durante muchos años si una persona puede volver a Estados Unidos y cuándo."
+      },
+      "time_sensitive": false,
+      "time_sensitive_note": null,
+      "sources": [
+        {
+          "title": "Explore Relief Options",
+          "publisher": "Executive Office for Immigration Review (EOIR), U.S. Department of Justice",
+          "url": "https://www.justice.gov/eoir/explore-relief-options",
+          "published": "2026-07-13",
+          "accessed": "2026-11-12",
+          "supports": "List of relief options in immigration court, including adjustment when a visa is immediately available"
+        },
+        {
+          "title": "Asylum",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/humanitarian/refugees-and-asylum/asylum",
+          "published": "2026-11-03",
+          "accessed": "2026-11-12",
+          "supports": "Five protected grounds; Form I-589 (asylum and withholding); one-year filing instruction"
+        },
+        {
+          "title": "Obtaining Asylum in the United States",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/humanitarian/refugees-and-asylum/asylum/obtaining-asylum-in-the-united-states",
+          "published": "2026-10-27",
+          "accessed": "2026-11-12",
+          "supports": "Defensive asylum in removal proceedings; ICE attorney represents the government; one-year rule"
+        },
+        {
+          "title": "8 CFR § 1208.16 - Withholding of removal and Convention Against Torture",
+          "publisher": "Legal Information Institute, Cornell Law School",
+          "url": "https://www.law.cornell.edu/cfr/text/8/1208.16",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "More-likely-than-not standards for withholding and CAT; CAT granted as withholding or deferral"
+        },
+        {
+          "title": "8 U.S. Code § 1231 - Detention and removal of aliens ordered removed (INA § 241)",
+          "publisher": "Legal Information Institute, Cornell Law School",
+          "url": "https://www.law.cornell.edu/uscode/text/8/1231",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "Statutory withholding of removal under § 1231(b)(3)"
+        },
+        {
+          "title": "8 U.S. Code § 1229b - Cancellation of removal (INA § 240A)",
+          "publisher": "Legal Information Institute, Cornell Law School",
+          "url": "https://www.law.cornell.edu/uscode/text/8/1229b",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "Requirements for permanent resident and nonpermanent resident cancellation; discretionary \"may cancel\"; stop-time rule in § 1229b(d)(1); 4,000 annual cap and its exceptions"
+        },
+        {
+          "title": "8 U.S. Code § 1229c - Voluntary departure (INA § 240B)",
+          "publisher": "Legal Information Institute, Cornell Law School",
+          "url": "https://www.law.cornell.edu/uscode/text/8/1229c",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "120-day and 60-day periods, requirements, mandatory bond at the conclusion of proceedings, limit for arriving noncitizens, and penalties for voluntarily failing to depart with the abuse-related exception"
+        },
+        {
+          "title": "8 U.S. Code § 1182 - Inadmissible aliens (INA § 212)",
+          "publisher": "Legal Information Institute, Cornell Law School",
+          "url": "https://www.law.cornell.edu/uscode/text/8/1182",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "Bars to returning after removal and unlawful presence under § 1182(a)(9)"
+        },
+        {
+          "title": "8 U.S. Code § 1229a - Removal proceedings (INA § 240)",
+          "publisher": "Legal Information Institute, Cornell Law School",
+          "url": "https://www.law.cornell.edu/uscode/text/8/1229a",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "10-year bar on certain relief after an in absentia order"
+        },
+        {
+          "title": "8 U.S. Code § 1225 - Inspection by immigration officers (INA § 235)",
+          "publisher": "Legal Information Institute, Cornell Law School",
+          "url": "https://www.law.cornell.edu/uscode/text/8/1225",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "Withdrawal of an application for admission under § 1225(a)(4)"
+        }
+      ],
+      "last_verified": "2026-11-12",
+      "reading_minutes": 6
+    }
+  ]
+}

@@ -1,0 +1,549 @@
+{
+  "id": "immigration-legislation",
+  "topic": "legislation",
+  "order": 8,
+  "title": {
+    "en": "How Immigration Law Is Made",
+    "es": "Cómo se hacen las leyes de inmigración"
+  },
+  "subtitle": {
+    "en": "Where immigration rules come from, how a bill becomes law, and how to read a bill page.",
+    "es": "De dónde vienen las reglas de inmigración, cómo un proyecto se convierte en ley y cómo leer la página de un proyecto de ley."
+  },
+  "chapters": [
+    {
+      "id": "where-immigration-law-comes-from",
+      "title": {
+        "en": "Where Immigration Law Comes From",
+        "es": "De dónde viene la ley de inmigración"
+      },
+      "summary": {
+        "en": "Immigration rules come from laws passed by Congress, agency regulations, presidential actions, and court decisions, and each works differently.",
+        "es": "Las reglas de inmigración vienen de leyes aprobadas por el Congreso, reglamentos de agencias, acciones del Presidente y decisiones de cortes, y cada una funciona de forma distinta."
+      },
+      "levels": {
+        "simple": {
+          "en": [
+            "Immigration rules come from several places. Congress writes the main laws. All laws must follow the U.S. Constitution. The main immigration law is called the Immigration and Nationality Act, or INA.",
+            "Government agencies make more detailed rules. These are called regulations. They explain how to follow the laws. Agencies usually ask the public for comments first.",
+            "The President can give orders to government agencies. These are called executive orders. Courts decide what laws mean. Courts can also say if a law or action is allowed.",
+            "These sources are not equal. A regulation must follow the law that Congress passed. A new President or a court can change things quickly. That is why rules can change."
+          ],
+          "es": [
+            "Las reglas de inmigración vienen de varios lugares. El Congreso escribe las leyes principales. Todas las leyes deben respetar la Constitución de EE. UU. La ley principal de inmigración se llama Ley de Inmigración y Nacionalidad (INA).",
+            "Las agencias del gobierno hacen reglas más detalladas. Se llaman reglamentos. Explican cómo cumplir las leyes. Normalmente las agencias primero piden comentarios al público.",
+            "El Presidente puede dar órdenes a las agencias del gobierno. Se llaman órdenes ejecutivas. Las cortes deciden qué significan las leyes. También pueden decir si una ley o acción está permitida.",
+            "Estas fuentes no tienen el mismo peso. Un reglamento debe seguir la ley que aprobó el Congreso. Un nuevo Presidente o una corte pueden cambiar las cosas rápido. Por eso las reglas pueden cambiar."
+          ]
+        },
+        "standard": {
+          "en": [
+            "The foundation of U.S. immigration law is the Immigration and Nationality Act (INA). USCIS explains that the INA was enacted in 1952, collected many provisions and reorganized immigration law, and has been amended many times. The INA is part of the United States Code, mostly in Title 8, 'Aliens and Nationality.' Only a new law passed by Congress and signed by the President (or passed over a veto) can change these statutes.",
+            "Agencies such as the Department of Homeland Security and the Department of Justice write regulations that interpret and carry out those laws. Agencies have this power because Congress delegated it. Regulations are generally proposed first in the Federal Register, the government's daily publication, so the public can comment; the agency must consider those comments before issuing a final rule. Final rules are collected in the Code of Federal Regulations (CFR); immigration rules are in Title 8 of the CFR. Agencies also issue policy manuals and guidance, such as the USCIS Policy Manual.",
+            "The President directs how the federal government operates through executive orders, proclamations, and other presidential documents. Executive orders and proclamations are numbered and must be published in the Federal Register; publishing other documents, such as memoranda, is optional. Executive actions can shape how agencies work, but they are not passed by Congress and do not change the text of the statutes Congress has enacted.",
+            "Courts interpret laws and regulations and decide whether they are constitutional. In immigration, this includes decisions of the Board of Immigration Appeals, which bind immigration judges and DHS officers unless changed by the Attorney General or a federal court, and decisions of the federal courts. A court ruling can pause or block a policy, which is one reason immigration rules can change quickly."
+          ],
+          "es": [
+            "La base de la ley de inmigración de EE. UU. es la Ley de Inmigración y Nacionalidad (INA). USCIS explica que la INA se aprobó en 1952, reunió muchas disposiciones, reorganizó la ley de inmigración y ha sido modificada muchas veces. La INA forma parte del Código de los Estados Unidos (U.S. Code), sobre todo en el Título 8, 'Extranjeros y Nacionalidad'. Solo una nueva ley aprobada por el Congreso y firmada por el Presidente (o aprobada a pesar de un veto) puede cambiar estas leyes.",
+            "Agencias como el Departamento de Seguridad Nacional y el Departamento de Justicia escriben reglamentos que interpretan y aplican esas leyes. Tienen este poder porque el Congreso se lo delegó. En general, los reglamentos se proponen primero en el Federal Register (Registro Federal), la publicación diaria del gobierno, para que el público comente; la agencia debe considerar esos comentarios antes de publicar una regla final. Las reglas finales se reúnen en el Código de Regulaciones Federales (CFR); las de inmigración están en el Título 8 del CFR. Las agencias también publican manuales y guías, como el Manual de Políticas de USCIS.",
+            "El Presidente dirige cómo funciona el gobierno federal mediante órdenes ejecutivas, proclamaciones y otros documentos presidenciales. Las órdenes ejecutivas y las proclamaciones se numeran y deben publicarse en el Federal Register; publicar otros documentos, como los memorandos, es opcional. Las acciones ejecutivas pueden influir en cómo trabajan las agencias, pero no las aprueba el Congreso y no cambian el texto de las leyes que el Congreso ha aprobado.",
+            "Las cortes interpretan las leyes y los reglamentos y deciden si son constitucionales. En inmigración, esto incluye las decisiones de la Junta de Apelaciones de Inmigración (BIA), que obligan a los jueces de inmigración y a los funcionarios del DHS salvo que el Fiscal General o una corte federal las cambie, y las decisiones de las cortes federales. Una decisión judicial puede pausar o bloquear una política; esa es una razón por la que las reglas de inmigración pueden cambiar rápido."
+          ]
+        },
+        "detailed": {
+          "en": [
+            "Statutes: The Immigration and Nationality Act of 1952 is the core immigration statute. USCIS describes it as having collected many provisions and reorganized the structure of immigration law, and notes that it has been amended many times. The INA is codified in the United States Code, principally in Title 8 ('Aliens and Nationality'); for example, INA § 240 appears at 8 U.S.C. § 1229a. Other public laws also affect immigration. Changing a statute requires a new law passed by Congress and signed by the President, or passed over a veto.",
+            "Regulations: USCIS explains that the general provisions of laws enacted by Congress are interpreted and implemented by regulations issued by executive branch agencies. Regulations are published in the Federal Register and then compiled in the Code of Federal Regulations, which is organized by subject and generally follows the structure of the U.S. Code. Immigration regulations are in Title 8 of the CFR. USCIS notes that some Title 8 provisions have been preliminarily enjoined by courts and are not currently in effect, so the published text is not always the operative rule.",
+            "Rulemaking: The National Archives' Federal Register tutorial describes agency power as delegated by Congress. Under the Administrative Procedure Act's notice-and-comment process, a proposed rule announces possible changes to the CFR and solicits public comment; the agency must consider comments and justify its decision to finalize, change, or withdraw the proposal; and a final rule responds to comments, amends the CFR, and sets an effective date, generally at least 30 days after publication (60 days for major rules). The tutorial notes a good-cause exception when notice and comment would be impracticable, unnecessary, or contrary to the public interest.",
+            "Executive actions: Executive orders are official, consecutively numbered documents through which the President manages the operations of the federal government. They are published in the daily Federal Register and compiled in Title 3 of the CFR. Later orders often amend or affect earlier ones. Unlike statutes, executive orders are not passed by Congress, and they do not change the text of the laws Congress has enacted.",
+            "Court decisions: The federal judiciary has authority to decide the constitutionality of federal laws and resolves cases involving them; the 13 courts of appeals review whether trial courts or federal agencies applied the law correctly, and the Supreme Court is the highest court. Within the immigration system, BIA decisions bind DHS officers and immigration judges unless modified or overruled by the Attorney General or a federal court, and some are published as precedent.",
+            "How they fit together: a statute sets the framework; regulations must be consistent with the statute that authorizes them; executive actions direct how agencies use their authority; and courts can interpret, uphold, or block any of these. A change at any level can alter how the law works in practice, which is why NewsLens dates time-sensitive information."
+          ],
+          "es": [
+            "Leyes (estatutos): la Ley de Inmigración y Nacionalidad de 1952 es la ley central de inmigración. USCIS la describe como una ley que reunió muchas disposiciones y reorganizó la estructura de la ley de inmigración, y señala que ha sido modificada muchas veces. La INA está codificada en el Código de los Estados Unidos, principalmente en el Título 8 ('Extranjeros y Nacionalidad'); por ejemplo, la sección 240 de la INA está en 8 U.S.C. § 1229a. Otras leyes públicas también afectan la inmigración. Para cambiar una ley se necesita una nueva ley aprobada por el Congreso y firmada por el Presidente, o aprobada a pesar de un veto.",
+            "Reglamentos: USCIS explica que las disposiciones generales de las leyes del Congreso se interpretan y se aplican mediante reglamentos que emiten las agencias del poder ejecutivo. Los reglamentos se publican en el Federal Register y luego se reúnen en el Código de Regulaciones Federales (CFR), organizado por tema y que en general sigue la estructura del U.S. Code. Los reglamentos de inmigración están en el Título 8 del CFR. USCIS advierte que algunas disposiciones del Título 8 han sido bloqueadas por órdenes judiciales preliminares y no están vigentes, así que el texto publicado no siempre es la regla que se aplica.",
+            "Elaboración de reglamentos: el tutorial del Federal Register de los Archivos Nacionales describe el poder de las agencias como delegado por el Congreso. En el proceso de aviso y comentario de la Ley de Procedimiento Administrativo (APA), una regla propuesta anuncia posibles cambios al CFR y pide comentarios del público; la agencia debe considerar los comentarios y justificar si finaliza, cambia o retira la propuesta; y la regla final responde a los comentarios, modifica el CFR y fija una fecha de vigencia, en general al menos 30 días después de publicarse (60 días para las reglas mayores o major rules). El tutorial menciona una excepción por causa justificada cuando el aviso y comentario sería impracticable, innecesario o contrario al interés público.",
+            "Acciones ejecutivas: las órdenes ejecutivas son documentos oficiales, numerados de forma consecutiva, con los que el Presidente administra el funcionamiento del gobierno federal. Se publican en el Federal Register diario y se reúnen en el Título 3 del CFR. Las órdenes posteriores muchas veces modifican o afectan a las anteriores. A diferencia de las leyes, no las aprueba el Congreso y no cambian el texto de las leyes que el Congreso ha aprobado.",
+            "Decisiones judiciales: el poder judicial federal tiene autoridad para decidir si las leyes federales son constitucionales y resuelve casos sobre ellas; las 13 cortes de apelaciones revisan si las cortes de primera instancia o las agencias federales aplicaron bien la ley, y la Corte Suprema es la corte más alta. Dentro del sistema de inmigración, las decisiones de la BIA obligan a los funcionarios del DHS y a los jueces de inmigración salvo que el Fiscal General o una corte federal las modifique o anule, y algunas se publican como precedente.",
+            "Cómo se relacionan: la ley fija el marco; los reglamentos deben ser coherentes con la ley que los autoriza; las acciones ejecutivas dirigen cómo usan su autoridad las agencias; y las cortes pueden interpretar, confirmar o bloquear cualquiera de ellos. Un cambio en cualquier nivel puede cambiar cómo funciona la ley en la práctica; por eso NewsLens pone fecha a la información sujeta a cambios."
+          ]
+        }
+      },
+      "definitions": [
+        {
+          "term": {
+            "en": "Immigration and Nationality Act (INA)",
+            "es": "Ley de Inmigración y Nacionalidad (INA)"
+          },
+          "definition": {
+            "en": "The main federal immigration law, enacted in 1952 and amended many times, found mostly in Title 8 of the U.S. Code.",
+            "es": "La principal ley federal de inmigración, aprobada en 1952 y modificada muchas veces, que está sobre todo en el Título 8 del U.S. Code."
+          }
+        },
+        {
+          "term": {
+            "en": "Regulation",
+            "es": "Reglamento"
+          },
+          "definition": {
+            "en": "A detailed rule written by a government agency to carry out a law, published in the Federal Register and collected in the Code of Federal Regulations.",
+            "es": "Una regla detallada que escribe una agencia del gobierno para aplicar una ley; se publica en el Federal Register y se reúne en el Código de Regulaciones Federales."
+          }
+        },
+        {
+          "term": {
+            "en": "Executive order",
+            "es": "Orden ejecutiva"
+          },
+          "definition": {
+            "en": "A numbered official document through which the President manages the operations of the federal government.",
+            "es": "Un documento oficial numerado con el que el Presidente administra el funcionamiento del gobierno federal."
+          }
+        },
+        {
+          "term": {
+            "en": "Precedent",
+            "es": "Precedente"
+          },
+          "definition": {
+            "en": "A published decision that later cases on the same issue are expected to follow. For example, BIA decisions chosen for publication serve as precedents in all immigration cases involving the same issue unless they are modified or overruled.",
+            "es": "Una decisión publicada que se espera que sigan los casos posteriores sobre el mismo tema. Por ejemplo, las decisiones de la BIA que se eligen para publicarse sirven de precedente en todos los casos de inmigración sobre el mismo tema, salvo que se modifiquen o anulen."
+          }
+        }
+      ],
+      "example": {
+        "en": "Illustrative example (invented): Karla reads that a new immigration policy was announced. To understand it, she checks which kind of source it is. If it is a bill, it is not law yet. If it is a final rule, it appears in the Federal Register with an effective date. If it is an executive order, it is numbered and published by the Federal Register. And she checks whether a court has paused it.",
+        "es": "Ejemplo ilustrativo (inventado): Karla lee que se anunció una nueva política de inmigración. Para entenderla, revisa qué tipo de fuente es. Si es un proyecto de ley, todavía no es ley. Si es una regla final, aparece en el Federal Register con una fecha de vigencia. Si es una orden ejecutiva, está numerada y publicada en el Federal Register. Y revisa si alguna corte la ha pausado."
+      },
+      "why_it_matters": {
+        "en": "News stories often mix up bills, rules, executive orders, and court rulings. Knowing which is which helps readers tell whether something is already in effect, only proposed, or on hold.",
+        "es": "Las noticias muchas veces mezclan proyectos de ley, reglamentos, órdenes ejecutivas y decisiones judiciales. Saber distinguirlos ayuda a entender si algo ya está vigente, si solo es una propuesta o si está en pausa."
+      },
+      "time_sensitive": false,
+      "time_sensitive_note": null,
+      "sources": [
+        {
+          "title": "Immigration and Nationality Act",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/laws-and-policy/legislation/immigration-and-nationality-act",
+          "published": "2019-07-10",
+          "accessed": "2026-11-12",
+          "supports": "INA enacted in 1952, reorganized immigration law, amended many times, contained in Title 8 of the U.S. Code"
+        },
+        {
+          "title": "Laws and Policy",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/laws-and-policy",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "Categories of immigration law sources: legislation, regulations, and the USCIS Policy Manual"
+        },
+        {
+          "title": "Regulations",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/laws-and-policy/regulations",
+          "published": "2021-09-07",
+          "accessed": "2026-11-12",
+          "supports": "Regulations implement statutes; Federal Register and CFR; Title 8 CFR; some provisions enjoined"
+        },
+        {
+          "title": "Federal Register Tutorial",
+          "publisher": "National Archives, Office of the Federal Register",
+          "url": "https://www.archives.gov/federal-register/tutorial/text",
+          "published": "2023-08-17",
+          "accessed": "2026-11-12",
+          "supports": "Delegated agency power; proposed rule, public comment, final rule, effective dates, good-cause exception; executive orders and proclamations must be published in the Federal Register, other presidential documents optional; Congress's power comes from the Constitution"
+        },
+        {
+          "title": "Executive Orders: Frequently Asked Questions",
+          "publisher": "National Archives, Office of the Federal Register",
+          "url": "https://www.archives.gov/federal-register/executive-orders/about.html",
+          "published": "2016-08-15",
+          "accessed": "2026-11-12",
+          "supports": "Executive orders are numbered, published in the Federal Register, compiled in 3 CFR, and often amended by later orders"
+        },
+        {
+          "title": "Court Role and Structure",
+          "publisher": "Administrative Office of the U.S. Courts",
+          "url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "Courts decide constitutionality of federal laws; 13 courts of appeals review agencies; Supreme Court is highest"
+        },
+        {
+          "title": "Board of Immigration Appeals",
+          "publisher": "Executive Office for Immigration Review (EOIR), U.S. Department of Justice",
+          "url": "https://www.justice.gov/eoir/board-of-immigration-appeals",
+          "published": "2026-10-05",
+          "accessed": "2026-11-12",
+          "supports": "BIA decisions bind DHS officers and immigration judges unless modified by the Attorney General or a federal court"
+        },
+        {
+          "title": "Article I, U.S. Constitution",
+          "publisher": "Legal Information Institute, Cornell Law School",
+          "url": "https://www.law.cornell.edu/constitution/articlei",
+          "published": null,
+          "accessed": "2026-11-13",
+          "supports": "A bill passed by Congress must be presented to the President and becomes law if signed or repassed by two-thirds of each chamber"
+        },
+        {
+          "title": "8 CFR § 1003.1 - Organization, jurisdiction, and powers of the Board of Immigration Appeals",
+          "publisher": "Legal Information Institute, Cornell Law School",
+          "url": "https://www.law.cornell.edu/cfr/text/8/1003.1",
+          "published": null,
+          "accessed": "2026-11-13",
+          "supports": "Selected BIA decisions are published and serve as precedents in all proceedings involving the same issue or issues"
+        }
+      ],
+      "last_verified": "2026-11-12",
+      "reading_minutes": 5
+    },
+    {
+      "id": "how-a-bill-becomes-law",
+      "title": {
+        "en": "How a Bill Becomes Law",
+        "es": "Cómo un proyecto se convierte en ley"
+      },
+      "summary": {
+        "en": "A bill must pass both the House and the Senate in the same form and then be signed by the President, survive a veto, or (unless Congress's adjournment prevents its return) go unsigned and unreturned for ten days, Sundays excepted, to become law.",
+        "es": "Un proyecto debe aprobarse en la Cámara de Representantes y en el Senado con el mismo texto y luego ser firmado por el Presidente, superar un veto o (salvo que el levantamiento de sesiones del Congreso impida devolverlo) quedar sin firmar ni devolver durante diez días, sin contar domingos, para ser ley."
+      },
+      "levels": {
+        "simple": {
+          "en": [
+            "A bill is an idea for a new law. A member of Congress introduces it. Then a committee studies it. A committee is a small group of members.",
+            "Next, the whole House votes. The Senate votes too. Both must pass the exact same words. Passing in only one is not enough. It is still not a law.",
+            "Then the bill goes to the President. The President can sign it. Then it becomes law. Or the President can say no. This is called a veto. Congress can still pass it with a two-thirds vote in each part.",
+            "Each Congress lasts two years. If a bill does not become law by then, it ends. Someone must introduce it again."
+          ],
+          "es": [
+            "Un proyecto de ley es una idea para una nueva ley. Un miembro del Congreso lo presenta. Después, un comité lo estudia. Un comité es un grupo pequeño de miembros.",
+            "Luego vota toda la Cámara de Representantes. El Senado también vota. Las dos deben aprobar exactamente el mismo texto. No basta con que lo apruebe una sola. Todavía no es ley.",
+            "Después el proyecto va al Presidente. El Presidente puede firmarlo. Entonces se convierte en ley. O puede rechazarlo. Esto se llama veto. El Congreso todavía puede aprobarlo con dos tercios de los votos en cada cámara.",
+            "Cada Congreso dura dos años. Si un proyecto no se vuelve ley en ese tiempo, se termina. Alguien tiene que presentarlo otra vez."
+          ]
+        },
+        "standard": {
+          "en": [
+            "A bill starts when a member of Congress introduces it; that member is the sponsor. The bill is assigned to a committee for study. If the committee releases it, the bill can be placed on the calendar for debate, amendments, and a vote by the full chamber.",
+            "In the House, a bill passes with a simple majority. It then goes to the Senate, which usually sends it to its own committee before debating and voting. In the Senate, ending debate on most legislation takes 60 votes. Bills can also start in the Senate and then go to the House. A bill that has passed only one chamber is not law.",
+            "Both chambers must pass the bill in identical form. If their versions differ, the differences must be resolved, for example by a conference committee of House and Senate members, and both chambers then approve the final version. The final official copy, called the enrolled bill, is sent to the President.",
+            "Under the Constitution, the President can sign the bill, making it law, or veto it by returning it to Congress with objections. Congress can override a veto with a two-thirds vote in each chamber. If the President neither signs nor returns the bill within ten days (Sundays excepted), it becomes law without a signature, unless Congress's adjournment prevents the bill's return; in that case it does not become law.",
+            "A Congress lasts two years. When a new Congress begins, bills that were not enacted have expired and must be reintroduced to be considered again."
+          ],
+          "es": [
+            "Un proyecto empieza cuando un miembro del Congreso lo presenta; esa persona es el patrocinador (sponsor). El proyecto se asigna a un comité para su estudio. Si el comité lo libera, puede pasar al calendario para debate, enmiendas y votación del pleno.",
+            "En la Cámara de Representantes, un proyecto se aprueba por mayoría simple. Luego pasa al Senado, que normalmente lo envía a su propio comité antes de debatirlo y votarlo. En el Senado, terminar el debate de la mayoría de la legislación requiere 60 votos. Los proyectos también pueden empezar en el Senado y después pasar a la Cámara de Representantes. Un proyecto aprobado por una sola cámara no es ley.",
+            "Las dos cámaras deben aprobar el proyecto con el mismo texto. Si sus versiones son distintas, hay que resolver las diferencias, por ejemplo con un comité de conferencia formado por miembros de ambas cámaras, y después las dos aprueban la versión final. La copia oficial final, llamada proyecto inscrito (enrolled bill), se envía al Presidente.",
+            "Según la Constitución, el Presidente puede firmar el proyecto, y así se vuelve ley, o vetarlo devolviéndolo al Congreso con sus objeciones. El Congreso puede anular el veto con dos tercios de los votos en cada cámara. Si el Presidente no firma ni devuelve el proyecto en diez días (sin contar domingos), se vuelve ley sin firma, salvo que el levantamiento de sesiones del Congreso impida devolverlo; en ese caso no se vuelve ley.",
+            "Cada Congreso dura dos años. Cuando empieza un nuevo Congreso, los proyectos que no se aprobaron han vencido y deben presentarse de nuevo para volver a considerarse."
+          ]
+        },
+        "detailed": {
+          "en": [
+            "Introduction and committee: A representative or senator introduces a bill and becomes its sponsor; other members may sign on as cosponsors. The House describes the bill as then assigned to a committee for study. If released by the committee, it is put on a calendar to be voted on, debated, or amended.",
+            "Floor action: The House explains that a bill passes the House by simple majority (the House gives the figure 218 of 435) and then moves to the Senate, where it is assigned to another committee and, if released, debated and voted on, with a simple majority (51 of 100) passing it. The Senate operates under the principle of unlimited debate. Cloture is the only procedure by which the Senate can vote to place a time limit on consideration of a measure, and for legislation it requires three-fifths of a fully seated Senate (60 votes). So a bill with majority support can still be stopped if 60 senators do not vote to end debate. Some measures are \"privileged\" and can skip some routine Senate procedures; examples include budget resolutions and reconciliation bills. For a budget resolution, for example, the motion to proceed cannot be filibustered and debate time is limited. The Congressional Research Service has explained, in its official summary of S. 2 (119th Congress), that reconciliation bills \"are considered by Congress using expedited legislative procedures that prevent a filibuster and restrict amendments in the Senate.\" The version of a bill as passed by one chamber is called the engrossed bill. Passage by one chamber does not make a bill law.",
+            "Resolving differences: The two chambers must pass identical text. A conference committee of House and Senate members is one approach to resolving differences between the versions; the revised bill then returns to both chambers for approval. The enrolled bill, the final copy passed in identical form by both chambers, is prepared for presentment.",
+            "Presentment, signature, and veto: Article I, Section 7, Clause 2 of the Constitution requires that every bill passed by both chambers be presented to the President. If the President approves, he signs it. If not, he returns it with objections to the chamber where it originated; it becomes law only if two-thirds of each chamber then vote to pass it. If the President neither signs nor returns it within ten days (Sundays excepted), it becomes law as if signed, unless Congress by its adjournment prevents its return, in which case it does not become law (often called a pocket veto).",
+            "End of a Congress: A Congress lasts two years, typically divided into two annual sessions, and bills are numbered anew in each Congress. The Senate explains that when a new Congress convenes, all the legislation of the past two years has expired and must be reintroduced, with the exception of treaties. A bill that dies at the end of a Congress may be reintroduced later with a new number.",
+            "Other measures: Joint resolutions (H.J.Res., S.J.Res.) require approval by both chambers and the President's signature, like bills, except joint resolutions proposing constitutional amendments, which go to the states instead of the President. Concurrent resolutions (H.Con.Res., S.Con.Res.) do not go to the President and do not have the force of law, and simple resolutions (H.Res., S.Res.) need neither the other chamber nor the President."
+          ],
+          "es": [
+            "Presentación y comité: un representante o senador presenta el proyecto y se convierte en su patrocinador (sponsor); otros miembros pueden sumarse como copatrocinadores (cosponsors). La Cámara de Representantes explica que luego el proyecto se asigna a un comité para su estudio. Si el comité lo libera, se coloca en un calendario para votarse, debatirse o enmendarse.",
+            "Votación en el pleno: la Cámara explica que un proyecto se aprueba por mayoría simple (la Cámara da la cifra de 218 de 435) y luego pasa al Senado, donde se asigna a otro comité y, si lo libera, se debate y se vota; se aprueba con mayoría simple (51 de 100). En el Senado el debate en principio no tiene límite. La clausura del debate (cloture) es el único procedimiento con el que el Senado puede votar para poner un límite de tiempo a la consideración de una medida, y para la legislación requiere tres quintos del Senado completo (60 votos). Por eso, un proyecto con apoyo de la mayoría puede quedar detenido si 60 senadores no votan para terminar el debate. Algunas medidas son \"privilegiadas\" (privileged) y pueden saltarse algunos procedimientos habituales del Senado; por ejemplo, las resoluciones de presupuesto y los proyectos de conciliación presupuestaria (reconciliation bills). En una resolución de presupuesto, por ejemplo, la moción para considerarla no se puede bloquear con obstruccionismo (filibuster) y el tiempo de debate es limitado. El Servicio de Investigación del Congreso (CRS) explicó, en su resumen oficial del proyecto S. 2 (119.º Congreso), que los proyectos de conciliación presupuestaria se consideran con procedimientos legislativos acelerados que impiden el obstruccionismo y limitan las enmiendas en el Senado (traducción de NewsLens). La versión aprobada por una cámara se llama engrossed bill. La aprobación en una sola cámara no convierte el proyecto en ley.",
+            "Resolver diferencias: las dos cámaras deben aprobar el mismo texto. Un comité de conferencia con miembros de ambas cámaras es una forma de resolver diferencias entre las versiones; el texto revisado vuelve a las dos cámaras para su aprobación. El proyecto inscrito (enrolled bill), la copia final aprobada con texto idéntico por ambas cámaras, se prepara para enviarse al Presidente.",
+            "Envío, firma y veto: el Artículo I, Sección 7, Cláusula 2 de la Constitución exige que todo proyecto aprobado por ambas cámaras se presente al Presidente. Si lo aprueba, lo firma. Si no, lo devuelve con sus objeciones a la cámara donde se originó; solo se vuelve ley si después dos tercios de cada cámara votan a favor. Si el Presidente no lo firma ni lo devuelve en diez días (sin contar domingos), se vuelve ley como si lo hubiera firmado, salvo que el Congreso, al levantar sus sesiones, impida devolverlo; en ese caso no se vuelve ley (lo que se suele llamar veto de bolsillo o pocket veto).",
+            "Fin de un Congreso: cada Congreso dura dos años y normalmente se divide en dos sesiones anuales; la numeración de los proyectos vuelve a empezar en cada Congreso. El Senado explica que, cuando se reúne un nuevo Congreso, toda la legislación de los dos años anteriores ha vencido y debe presentarse de nuevo, excepto los tratados. Un proyecto que muere al final de un Congreso puede presentarse después con un número nuevo.",
+            "Otras medidas: las resoluciones conjuntas (H.J.Res., S.J.Res.) necesitan la aprobación de ambas cámaras y la firma del Presidente, igual que los proyectos de ley, excepto las que proponen enmiendas a la Constitución, que van a los estados en lugar de al Presidente. Las resoluciones concurrentes (H.Con.Res., S.Con.Res.) no van al Presidente y no tienen fuerza de ley, y las resoluciones simples (H.Res., S.Res.) no necesitan ni a la otra cámara ni al Presidente."
+          ]
+        }
+      },
+      "definitions": [
+        {
+          "term": {
+            "en": "Committee",
+            "es": "Comité"
+          },
+          "definition": {
+            "en": "A smaller group of members of the House or Senate that studies bills before the full chamber considers them.",
+            "es": "Un grupo más pequeño de miembros de la Cámara o del Senado que estudia los proyectos antes de que los considere el pleno."
+          }
+        },
+        {
+          "term": {
+            "en": "Enrolled bill",
+            "es": "Proyecto inscrito (enrolled bill)"
+          },
+          "definition": {
+            "en": "The final official copy of a bill passed in identical form by both chambers and sent to the President.",
+            "es": "La copia oficial final de un proyecto aprobado con texto idéntico por ambas cámaras y enviado al Presidente."
+          }
+        },
+        {
+          "term": {
+            "en": "Veto",
+            "es": "Veto"
+          },
+          "definition": {
+            "en": "The President's rejection of a bill. When the President returns the bill with objections, Congress can override the veto with a two-thirds vote in each chamber. If Congress's adjournment prevents the bill's return, it does not become law.",
+            "es": "El rechazo de un proyecto por parte del Presidente. Cuando el Presidente devuelve el proyecto con sus objeciones, el Congreso puede anular el veto con dos tercios de los votos en cada cámara. Si el levantamiento de sesiones del Congreso impide devolver el proyecto, no se vuelve ley."
+          }
+        },
+        {
+          "term": {
+            "en": "Conference committee",
+            "es": "Comité de conferencia"
+          },
+          "definition": {
+            "en": "A group of House and Senate members that works out differences between the two chambers' versions of a bill.",
+            "es": "Un grupo de miembros de la Cámara y del Senado que resuelve diferencias entre las versiones de un proyecto aprobadas por cada cámara."
+          }
+        }
+      ],
+      "example": {
+        "en": "Illustrative example (invented): Tomás sees a headline saying an immigration bill passed the House. He is excited, but his teacher explains that the bill still needs to pass the Senate in the same form and be signed by the President, survive a veto, or (unless Congress's adjournment prevents its return) go unsigned and unreturned for ten days, Sundays excepted. If that does not happen before the two-year Congress ends, the bill expires.",
+        "es": "Ejemplo ilustrativo (inventado): Tomás ve un titular que dice que un proyecto de ley de inmigración se aprobó en la Cámara de Representantes. Se emociona, pero su maestra le explica que todavía debe aprobarse en el Senado con el mismo texto y ser firmado por el Presidente, superar un veto o (salvo que el levantamiento de sesiones del Congreso impida devolverlo) quedar sin firmar ni devolver durante diez días, sin contar domingos. Si eso no pasa antes de que termine el Congreso de dos años, el proyecto vence."
+      },
+      "why_it_matters": {
+        "en": "A bill has to clear every step, in both chambers and with the President, before it becomes law. Understanding the steps helps readers avoid acting on a bill as if it were already law.",
+        "es": "Un proyecto tiene que superar cada paso, en ambas cámaras y con el Presidente, antes de convertirse en ley. Entender los pasos ayuda a no actuar como si un proyecto ya fuera ley."
+      },
+      "time_sensitive": false,
+      "time_sensitive_note": null,
+      "sources": [
+        {
+          "title": "The Legislative Process",
+          "publisher": "U.S. House of Representatives",
+          "url": "https://www.house.gov/the-house-explained/the-legislative-process",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "Sponsor, committee, House and Senate majority votes, conference committee, enrolling, 10 days to sign or veto"
+        },
+        {
+          "title": "Article I, U.S. Constitution",
+          "publisher": "Legal Information Institute, Cornell Law School",
+          "url": "https://www.law.cornell.edu/constitution/articlei",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "Presentment, signature, veto, two-thirds override, ten-day rule and adjournment exception"
+        },
+        {
+          "title": "Frequently Asked Questions about a New Congress",
+          "publisher": "U.S. Senate",
+          "url": "https://www.senate.gov/general/common/generic/NewCongress_faq.htm",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "Legislation of the past two years expires and must be reintroduced, except treaties; Congress convenes at noon January 3 of odd years unless a law sets a different day or time"
+        },
+        {
+          "title": "About Congressional Bills",
+          "publisher": "U.S. Government Publishing Office (GovInfo)",
+          "url": "https://www.govinfo.gov/help/bills",
+          "published": "2024-11-08",
+          "accessed": "2026-11-12",
+          "supports": "Congresses last two years in two sessions; bill numbering per Congress; bill and resolution types; engrossed and enrolled versions"
+        },
+        {
+          "title": "Glossary of Senate Terms",
+          "publisher": "U.S. Senate Republican Policy Committee",
+          "url": "https://www.rpc.senate.gov/glossary",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "Definitions of sponsor, conference committee, cloture, engrossed and enrolled bill; privileged measures such as budget resolutions and reconciliation bills"
+        },
+        {
+          "title": "S. 2 (119th Congress), Bill Status record with CRS summary",
+          "publisher": "U.S. Government Publishing Office (GovInfo), Congressional Research Service summary",
+          "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2.xml",
+          "published": null,
+          "accessed": "2026-11-13",
+          "supports": "CRS: reconciliation bills 'are considered by Congress using expedited legislative procedures that prevent a filibuster and restrict amendments in the Senate'"
+        }
+      ],
+      "last_verified": "2026-11-12",
+      "reading_minutes": 5
+    },
+    {
+      "id": "reading-a-bill-page",
+      "title": {
+        "en": "Reading a Bill Page on Congress.gov",
+        "es": "Cómo leer la página de un proyecto en Congress.gov"
+      },
+      "summary": {
+        "en": "Congress.gov bill pages show a bill's number, sponsor, cosponsors, actions, and nonpartisan summaries.",
+        "es": "Las páginas de proyectos en Congress.gov muestran el número del proyecto, su patrocinador, copatrocinadores, acciones y resúmenes no partidistas."
+      },
+      "levels": {
+        "simple": {
+          "en": [
+            "Congress.gov is a free government website about bills in Congress. Each bill has its own page. The page has a number like H.R. 100 or S. 50. H.R. means it started in the House. S. means it started in the Senate.",
+            "The sponsor is the member who introduced the bill. Cosponsors are members who support it. Many cosponsors does not mean it will pass.",
+            "Actions show every step so far. The latest action is the newest step. It might say the bill went to a committee. That usually means it is still early.",
+            "Many pages have a summary. Experts at the Library of Congress write it in plain English. A Library expert says these summaries do not take sides."
+          ],
+          "es": [
+            "Congress.gov es un sitio web gratuito del gobierno sobre los proyectos de ley del Congreso. Cada proyecto tiene su propia página. La página tiene un número como H.R. 100 o S. 50. H.R. quiere decir que empezó en la Cámara de Representantes. S. quiere decir que empezó en el Senado.",
+            "El patrocinador (sponsor) es el miembro que presentó el proyecto. Los copatrocinadores (cosponsors) son miembros que lo apoyan. Tener muchos copatrocinadores no quiere decir que se vaya a aprobar.",
+            "Las acciones (actions) muestran cada paso hasta ahora. La acción más reciente (latest action) es el último paso. Puede decir que el proyecto se envió a un comité. Eso suele significar que todavía está al principio.",
+            "Muchas páginas tienen un resumen. Lo escriben expertos de la Biblioteca del Congreso en inglés sencillo. Una experta de la Biblioteca dice que estos resúmenes no toman partido."
+          ]
+        },
+        "standard": {
+          "en": [
+            "Every bill has an identifier made of its type and number. H.R. marks a House bill and S. marks a Senate bill; joint resolutions are H.J.Res. or S.J.Res. Bills are numbered in the order they are introduced, and numbering starts over in each two-year Congress, so the Congress number matters. H.R. 100 in one Congress is a different bill from H.R. 100 in the next. When you look up a bill, check which Congress it belongs to; for example, the 119th Congress covers 2025-2026.",
+            "The sponsor is the member who introduced the bill. Cosponsors sign onto the bill to show their support, either when it is introduced (original cosponsors) or later. The Cosponsors tab lists them. Cosponsor counts show support but do not tell you whether a bill will pass.",
+            "The Actions tab lists the steps the bill has gone through, such as introduction, referral to committee, votes, and, if it gets that far, presentation to the President and becoming law. The most recent step, called the latest action, shows where the bill stands now. A latest action of 'referred to committee' means the bill has only started the process.",
+            "Many bill pages include summaries written by legislative analysts at the Congressional Research Service (CRS), part of the Library of Congress. In a Library of Congress blog interview, a CRS official described these summaries as authoritative and nonpartisan. The page also links to the bill's full text. The text can change as the bill moves forward; only the final version passed in identical form by both chambers (the enrolled bill) can become law. The pages are in English; NewsLens explains them but does not replace them."
+          ],
+          "es": [
+            "Cada proyecto tiene un identificador con su tipo y su número. H.R. indica un proyecto de la Cámara de Representantes y S. uno del Senado; las resoluciones conjuntas son H.J.Res. o S.J.Res. Los proyectos se numeran en el orden en que se presentan, y la numeración empieza de nuevo en cada Congreso de dos años; por eso importa el número del Congreso. El H.R. 100 de un Congreso es distinto del H.R. 100 del siguiente. Al buscar un proyecto, fíjese a qué Congreso pertenece; por ejemplo, el 119th Congress abarca 2025-2026.",
+            "El patrocinador (sponsor) es el miembro que presentó el proyecto. Los copatrocinadores (cosponsors) se suman al proyecto para mostrar su apoyo, ya sea al presentarse (copatrocinadores originales) o después. La pestaña Cosponsors los enumera. El número de copatrocinadores muestra apoyo, pero no indica si el proyecto se aprobará.",
+            "La pestaña Actions enumera los pasos por los que ha pasado el proyecto, como su presentación, envío a comité, votaciones y, si llega tan lejos, su envío al Presidente y su conversión en ley. El paso más reciente, llamado acción más reciente (latest action), muestra en qué punto está el proyecto. Si la acción más reciente dice que fue enviado a un comité ('referred to committee'), el proyecto apenas comenzó el proceso.",
+            "Muchas páginas incluyen resúmenes escritos por analistas legislativos del Servicio de Investigación del Congreso (CRS), que forma parte de la Biblioteca del Congreso. En una entrevista del blog de la Biblioteca del Congreso, una funcionaria del CRS describió estos resúmenes como autorizados y no partidistas. La página también enlaza al texto completo del proyecto. El texto puede cambiar a medida que avanza el proyecto; solo la versión final aprobada con texto idéntico por ambas cámaras (el proyecto inscrito o enrolled bill) puede convertirse en ley. Las páginas están en inglés; NewsLens explica su contenido, pero no las reemplaza."
+          ]
+        },
+        "detailed": {
+          "en": [
+            "Identifiers: GovInfo explains that bills from each chamber are numbered in the order introduced, starting at the beginning of each Congress, and are numbered per Congress and bill type. Types include H.R. and S. (bills), H.J.Res. and S.J.Res. (joint resolutions, which require both chambers and, except when proposing a constitutional amendment, the President's signature), H.Con.Res. and S.Con.Res. (concurrent resolutions, which do not have the force of law), and H.Res. and S.Res. (simple resolutions). A complete citation therefore includes the Congress, as in '119th Congress, H.R. 100.' Congresses last two years.",
+            "Sponsors and cosponsors: The Senate Republican Policy Committee's glossary defines the sponsor as the senator who introduces a measure (also called the chief sponsor), and the House describes a representative as sponsoring a bill. The Law Library of Congress explains that cosponsors sign onto a bill to demonstrate their support. The Law Library of Congress notes that the sponsor and cosponsors can be found on a bill's Cosponsors tab on Congress.gov, which distinguishes original cosponsors, and that they also appear on the first page of the bill text.",
+            "Actions: According to the Law Library of Congress, clicking a bill's Actions tab on Congress.gov opens All Actions by default, and users can switch to an Actions Overview or to all actions except amendments. The most recent step in the list (the latest action) shows the bill's current stage. Reading the full action list shows which committee has the bill, whether either chamber has voted, and whether the bill was presented to the President or became law.",
+            "Summaries: CRS legislative analysts determine what a bill does and describe its major points in plain English. In a Law Library of Congress blog interview, the head of CRS's Legislative Analysis and Services Section described CRS bill summaries as authoritative, nonpartisan, and available to everyone through Congress.gov. Bill text versions include introduced, engrossed (as passed by one chamber), and enrolled (as passed in identical form by both chambers).",
+            "Reading status carefully: A bill's stage is shown by its actions, not by the number of cosponsors or by news coverage. Passage by one chamber, recorded in the actions, does not make it law. If a bill is not enacted before its Congress ends, it expires and would have to be reintroduced with a new number.",
+            "NewsLens takes status, dates, sponsors, and actions directly from the official record rather than writing them by hand, and its plain-language explanations of specific bills are based on CRS summaries. The official pages are in English; NewsLens's explanations do not replace them."
+          ],
+          "es": [
+            "Identificadores: GovInfo explica que los proyectos de cada cámara se numeran en el orden en que se presentan, desde el inicio de cada Congreso, y por Congreso y tipo de medida. Los tipos incluyen H.R. y S. (proyectos de ley), H.J.Res. y S.J.Res. (resoluciones conjuntas, que necesitan ambas cámaras y, salvo cuando proponen una enmienda a la Constitución, la firma del Presidente), H.Con.Res. y S.Con.Res. (resoluciones concurrentes, que no tienen fuerza de ley) y H.Res. y S.Res. (resoluciones simples). Por eso una cita completa incluye el Congreso, como '119th Congress, H.R. 100'. Cada Congreso dura dos años.",
+            "Patrocinadores y copatrocinadores: el glosario del Comité de Políticas Republicano del Senado define al patrocinador (sponsor) como el senador que presenta una medida (también llamado patrocinador principal), y la Cámara de Representantes describe al representante como quien patrocina el proyecto. La Biblioteca Jurídica del Congreso explica que los copatrocinadores (cosponsors) se suman a un proyecto para mostrar su apoyo. La Biblioteca Jurídica del Congreso indica que el patrocinador y los copatrocinadores aparecen en la pestaña Cosponsors de Congress.gov, que distingue a los copatrocinadores originales, y también en la primera página del texto del proyecto.",
+            "Acciones: según la Biblioteca Jurídica del Congreso, al hacer clic en la pestaña Actions de un proyecto en Congress.gov se abre por defecto All Actions (todas las acciones), y se puede cambiar a Actions Overview (resumen de acciones) o a todas las acciones excepto enmiendas. El paso más reciente de la lista (la acción más reciente o latest action) muestra la etapa actual del proyecto. La lista completa muestra qué comité tiene el proyecto, si alguna cámara ha votado y si se envió al Presidente o se convirtió en ley.",
+            "Resúmenes: los analistas legislativos del CRS determinan qué hace un proyecto y describen sus puntos principales en inglés sencillo. En una entrevista del blog de la Biblioteca Jurídica del Congreso, la jefa de la Sección de Análisis Legislativo y Servicios del CRS describió los resúmenes del CRS como autorizados, no partidistas y disponibles para todos en Congress.gov. Las versiones del texto incluyen la presentada (introduced), la aprobada por una cámara (engrossed) y la aprobada con texto idéntico por ambas cámaras (enrolled).",
+            "Leer la situación con cuidado: la etapa de un proyecto se ve en sus acciones, no en el número de copatrocinadores ni en las noticias. La aprobación en una sola cámara, registrada en las acciones, no lo convierte en ley. Si un proyecto no se aprueba antes de que termine su Congreso, vence y tendría que presentarse de nuevo con otro número.",
+            "NewsLens toma la situación, las fechas, los patrocinadores y las acciones directamente del registro oficial en lugar de escribirlos a mano, y sus explicaciones en lenguaje sencillo sobre proyectos específicos se basan en los resúmenes del CRS. Las páginas oficiales están en inglés; las explicaciones en español no las reemplazan."
+          ]
+        }
+      },
+      "definitions": [
+        {
+          "term": {
+            "en": "Sponsor",
+            "es": "Patrocinador (sponsor)"
+          },
+          "definition": {
+            "en": "The member of Congress who introduces a bill.",
+            "es": "El miembro del Congreso que presenta un proyecto de ley."
+          }
+        },
+        {
+          "term": {
+            "en": "Cosponsor",
+            "es": "Copatrocinador (cosponsor)"
+          },
+          "definition": {
+            "en": "A member who signs onto a bill to show support, at introduction or later.",
+            "es": "Un miembro que se suma a un proyecto para mostrar su apoyo, al presentarse o después."
+          }
+        },
+        {
+          "term": {
+            "en": "Latest action",
+            "es": "Acción más reciente (latest action)"
+          },
+          "definition": {
+            "en": "The most recent recorded step in a bill's list of actions.",
+            "es": "El último paso registrado en la lista de acciones de un proyecto."
+          }
+        },
+        {
+          "term": {
+            "en": "CRS summary",
+            "es": "Resumen del CRS"
+          },
+          "definition": {
+            "en": "A plain-English, nonpartisan description of a bill version written by the Congressional Research Service.",
+            "es": "Una descripción no partidista, en inglés sencillo, de una versión del proyecto, escrita por el Servicio de Investigación del Congreso."
+          }
+        }
+      ],
+      "example": {
+        "en": "Illustrative example (invented): Sofía opens a Congress.gov page for an immigration bill labeled H.R. with a 119th Congress date. The latest action says it was referred to a committee months ago, and it has many cosponsors. She reads the CRS summary to learn what the bill would do, and understands from the actions that it has not passed either chamber.",
+        "es": "Ejemplo ilustrativo (inventado): Sofía abre en Congress.gov la página de un proyecto de inmigración marcado como H.R., del 119th Congress. La acción más reciente dice que se envió a un comité hace meses, y tiene muchos copatrocinadores. Ella lee el resumen del CRS para saber qué haría el proyecto y, por las acciones, entiende que no ha sido aprobado por ninguna de las dos cámaras."
+      },
+      "why_it_matters": {
+        "en": "Being able to read a bill page helps people check claims they hear about immigration bills against the official record.",
+        "es": "Saber leer la página de un proyecto ayuda a comparar lo que se dice sobre los proyectos de inmigración con el registro oficial."
+      },
+      "time_sensitive": true,
+      "time_sensitive_note": {
+        "en": "As of November 12, 2026, the current Congress is the 119th Congress (2025-2026). According to the Senate, legislation not enacted expires when a new Congress convenes; under the 20th Amendment, terms of members of Congress begin at noon on January 3 (Section 1), and Congress meets each year on January 3 unless it sets a different day by law (Section 2), so a new Congress begins in each odd-numbered year. Bills of the 119th Congress that are not enacted will expire when the 120th Congress convenes, expected in January 2027. Website tabs and layout can change; the descriptions here are based on Library of Congress guidance (the Actions tab description dates from February 2024), GovInfo, and the Senate.",
+        "es": "Al 12 de noviembre de 2026, el Congreso actual es el 119th Congress (2025-2026). Según el Senado, la legislación que no se aprobó vence cuando se reúne un nuevo Congreso; según la Enmienda 20, los mandatos de los miembros del Congreso empiezan al mediodía del 3 de enero (Sección 1), y el Congreso se reúne cada año el 3 de enero salvo que fije otro día por ley (Sección 2); por eso un nuevo Congreso empieza en cada año impar. Los proyectos del 119th Congress que no se aprueben vencerán cuando se reúna el 120th Congress, previsto para enero de 2027. Las pestañas y el diseño del sitio pueden cambiar; las descripciones aquí se basan en guías de la Biblioteca del Congreso (la descripción de la pestaña Actions es de febrero de 2024), de GovInfo y del Senado."
+      },
+      "sources": [
+        {
+          "title": "About Congressional Bills",
+          "publisher": "U.S. Government Publishing Office (GovInfo)",
+          "url": "https://www.govinfo.gov/help/bills",
+          "published": "2024-11-08",
+          "accessed": "2026-11-12",
+          "supports": "Bill types (H.R., S., resolutions), numbering per Congress, two-year Congresses, bill versions"
+        },
+        {
+          "title": "Glossary of Senate Terms",
+          "publisher": "U.S. Senate Republican Policy Committee",
+          "url": "https://www.rpc.senate.gov/glossary",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "Definition of sponsor (the senator who introduces a measure; also called the chief sponsor); H.R. and S. designate the chamber of origin"
+        },
+        {
+          "title": "How do I find legislation that a member of Congress sponsored or cosponsored?",
+          "publisher": "Law Library of Congress (Ask a Librarian)",
+          "url": "https://ask.loc.gov/law/faq/335348",
+          "published": "2026-05-28",
+          "accessed": "2026-11-12",
+          "supports": "Cosponsors sign onto a bill to demonstrate their support; sponsor and cosponsors on the Congress.gov Cosponsors tab and on the first page of bill text; original cosponsors"
+        },
+        {
+          "title": "Congress.gov New, Tip, and Top: February 2024, Part 2",
+          "publisher": "Law Library of Congress (In Custodia Legis blog)",
+          "url": "https://blogs.loc.gov/law/2024/02/congress-gov-new-tip-and-top-february-2024-part-2/",
+          "published": "2024-02-26",
+          "accessed": "2026-11-12",
+          "supports": "Actions tab opens All Actions by default; Actions Overview option"
+        },
+        {
+          "title": "A Congress.gov Interview with Barbara Perkins, Head, Legislative Analysis and Services Section",
+          "publisher": "Law Library of Congress (In Custodia Legis blog)",
+          "url": "https://blogs.loc.gov/law/2024/05/a-congress-gov-interview-with-barbara-perkins-head-legislative-analysis-and-services-section/",
+          "published": "2024-05-28",
+          "accessed": "2026-11-12",
+          "supports": "CRS legislative analysts write plain-English bill summaries; a CRS section head describes summaries as authoritative and nonpartisan"
+        },
+        {
+          "title": "Frequently Asked Questions about a New Congress",
+          "publisher": "U.S. Senate",
+          "url": "https://www.senate.gov/general/common/generic/NewCongress_faq.htm",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "Unenacted legislation expires when a new Congress convenes; Congress convenes at noon January 3 of odd years unless a law sets a different day or time (20th Amendment, Section 2)"
+        },
+        {
+          "title": "The Legislative Process",
+          "publisher": "U.S. House of Representatives",
+          "url": "https://www.house.gov/the-house-explained/the-legislative-process",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "In the House, a representative sponsors a bill"
+        },
+        {
+          "title": "Twentieth Amendment, U.S. Constitution",
+          "publisher": "Legal Information Institute, Cornell Law School",
+          "url": "https://www.law.cornell.edu/constitution/amendmentxx",
+          "published": null,
+          "accessed": "2026-11-13",
+          "supports": "Terms of Senators and Representatives begin at noon on January 3 (Section 1); Congress assembles at least once a year, meeting at noon January 3 unless a law sets a different day (Section 2)"
+        }
+      ],
+      "last_verified": "2026-11-12",
+      "reading_minutes": 5
+    }
+  ]
+}

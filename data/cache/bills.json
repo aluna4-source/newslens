@@ -1,0 +1,1047 @@
+{
+ "fetched_at": "2026-11-15T05:55:19+00:00",
+ "source": "GovInfo Bill Status (Library of Congress / U.S. Government Publishing Office)",
+ "discovery": "watchlist only",
+ "bills": [
+  {
+   "key": "119-hr-1312",
+   "congress": 119,
+   "type": "hr",
+   "number": "1312",
+   "label": "H.R. 1312",
+   "title": "No Asylum for Criminals Act of 2025",
+   "origin_chamber": "House",
+   "introduced": "2025-02-13",
+   "policy_area": "Immigration",
+   "sponsors": [
+    {
+     "name": "Rep. Harris, Mark [R-NC-8]",
+     "party": "R",
+     "state": "NC"
+    }
+   ],
+   "cosponsor_count": 10,
+   "cosponsor_parties": {
+    "R": 10
+   },
+   "committees": [
+    "Judiciary Committee"
+   ],
+   "latest_action": {
+    "date": "2025-02-13",
+    "text": "Referred to the House Committee on the Judiciary."
+   },
+   "laws": [],
+   "status": {
+    "status": "in_committee",
+    "furthest_stage": "in_committee",
+    "congress_ended": false,
+    "congress_end_date": "2027-01-03",
+    "steps": [
+     {
+      "id": "introduced",
+      "done": true
+     },
+     {
+      "id": "in_committee",
+      "done": true
+     },
+     {
+      "id": "passed_house",
+      "done": false
+     },
+     {
+      "id": "passed_senate",
+      "done": false
+     },
+     {
+      "id": "to_president",
+      "done": false
+     },
+     {
+      "id": "law",
+      "done": false
+     }
+    ],
+    "vetoed": false
+   },
+   "timeline": [
+    {
+     "date": "2025-02-13",
+     "text": "Introduced in House"
+    }
+   ],
+   "crs_summary": {
+    "version": "Introduced in House",
+    "date": "2025-02-13",
+    "updated": "2026-03-04",
+    "text": "No Asylum for Criminals Act of 2025 \n\nThis bill bars an individual who has been convicted of a felony or misdemeanor from receiving asylum, with limited exceptions. Specifically, the Department of Homeland Security may designate political offenses committed outside of the United States that shall not be considered a crime for this purpose.\n\nCurrently, an individual shall be barred from receiving asylum for only certain types of criminal convictions, such as if the individual is convicted for (1) an aggravated felony, or (2) a particularly serious crime and as a result deemed a danger to the United States."
+   },
+   "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/1312",
+   "record_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1312.xml",
+   "record_updated": "2026-03-04",
+   "curated": true
+  },
+  {
+   "key": "119-hr-1589",
+   "congress": 119,
+   "type": "hr",
+   "number": "1589",
+   "label": "H.R. 1589",
+   "title": "American Dream and Promise Act of 2025",
+   "origin_chamber": "House",
+   "introduced": "2025-02-26",
+   "policy_area": "Immigration",
+   "sponsors": [
+    {
+     "name": "Rep. Garcia, Sylvia R. [D-TX-29]",
+     "party": "D",
+     "state": "TX"
+    }
+   ],
+   "cosponsor_count": 221,
+   "cosponsor_parties": {
+    "D": 219,
+    "R": 2
+   },
+   "committees": [
+    "Education and Workforce Committee",
+    "Judiciary Committee"
+   ],
+   "latest_action": {
+    "date": "2025-02-27",
+    "text": "Sponsor introductory remarks on measure. (CR H884)"
+   },
+   "laws": [],
+   "status": {
+    "status": "in_committee",
+    "furthest_stage": "in_committee",
+    "congress_ended": false,
+    "congress_end_date": "2027-01-03",
+    "steps": [
+     {
+      "id": "introduced",
+      "done": true
+     },
+     {
+      "id": "in_committee",
+      "done": true
+     },
+     {
+      "id": "passed_house",
+      "done": false
+     },
+     {
+      "id": "passed_senate",
+      "done": false
+     },
+     {
+      "id": "to_president",
+      "done": false
+     },
+     {
+      "id": "law",
+      "done": false
+     }
+    ],
+    "vetoed": false
+   },
+   "timeline": [
+    {
+     "date": "2025-02-27",
+     "text": "Sponsor introductory remarks on measure. (CR H884)"
+    },
+    {
+     "date": "2025-02-26",
+     "text": "Introduced in House"
+    }
+   ],
+   "crs_summary": {
+    "version": "Introduced in House",
+    "date": "2025-02-26",
+    "updated": "2026-08-03",
+    "text": "American Dream and Promise Act of 2025 \n\nThis bill provides certain non-U.S. nationals (aliens under federal law) with a path to receive permanent resident status and contains other immigration-related provisions.\n\nThe Department of Homeland Security (DHS) or the Department of Justice (DOJ) shall provide conditional permanent resident status for 10 years to a qualifying individual who entered the United States as a minor and (1) is deportable or inadmissible, (2) has deferred enforced departure (DED) status or temporary protected status (TPS), or (3) is the child of certain classes of nonimmigrants. The bill imposes various qualifying requirements, such as the individual being continuously physically present in the United States since January 1, 2021, passing a background check, and being enrolled in or having completed certain educational programs.\n\nDHS shall remove the conditions placed on permanent resident status granted under this bill if the individual applies and meets certain requirements, such as completing certain programs at an educational institution, serving in the military, or being employed.\n\nFurthermore, DHS or DOJ shall provide lawful permanent resident status to certain individuals who had TPS, were eligible for TPS, or were eligible for DED status on certain dates. Such individuals must meet certain requirements and apply for such status within three years of this bill's enactment.\n\nThis bill also repeals a restriction that bars a state from providing higher education benefits to undocumented individuals unless those benefits are available to all U.S. nationals without regard to residency in the state."
+   },
+   "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/1589",
+   "record_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1589.xml",
+   "record_updated": "2026-11-03",
+   "curated": true
+  },
+  {
+   "key": "119-hr-1689",
+   "congress": 119,
+   "type": "hr",
+   "number": "1689",
+   "label": "H.R. 1689",
+   "title": "To require the Secretary of Homeland Security to designate Haiti for temporary protected status.",
+   "origin_chamber": "House",
+   "introduced": "2025-02-27",
+   "policy_area": "International Affairs",
+   "sponsors": [
+    {
+     "name": "Rep. Gillen, Laura [D-NY-4]",
+     "party": "D",
+     "state": "NY"
+    }
+   ],
+   "cosponsor_count": 8,
+   "cosponsor_parties": {
+    "R": 1,
+    "D": 7
+   },
+   "committees": [
+    "Judiciary Committee"
+   ],
+   "latest_action": {
+    "date": "2026-04-21",
+    "text": "Read the second time. Placed on Senate Legislative Calendar under General Orders. Calendar No. 374."
+   },
+   "laws": [],
+   "status": {
+    "status": "passed_house",
+    "furthest_stage": "passed_house",
+    "congress_ended": false,
+    "congress_end_date": "2027-01-03",
+    "steps": [
+     {
+      "id": "introduced",
+      "done": true
+     },
+     {
+      "id": "in_committee",
+      "done": true
+     },
+     {
+      "id": "passed_house",
+      "done": true
+     },
+     {
+      "id": "passed_senate",
+      "done": false
+     },
+     {
+      "id": "to_president",
+      "done": false
+     },
+     {
+      "id": "law",
+      "done": false
+     }
+    ],
+    "vetoed": false
+   },
+   "timeline": [
+    {
+     "date": "2026-04-16",
+     "text": "Passed/agreed to in House: On passage Passed by the Yeas and Nays: 224 - 204 (Roll no. 120). (text of amendment in the nature of a substitute: CR H2940)"
+    },
+    {
+     "date": "2025-02-27",
+     "text": "Introduced in House"
+    }
+   ],
+   "crs_summary": {
+    "version": "Introduced in House",
+    "date": "2025-02-27",
+    "updated": "2025-07-10",
+    "text": "This bill directs the Department of Homeland Security to designate Haiti for temporary protected status (TPS) for 18 months beginning August 3, 2025. (Eligible nationals of a TPS-designated country may obtain employment authorization, may not be detained on the basis of their immigration status, and are not subject to removal while they retain TPS.)"
+   },
+   "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/1689",
+   "record_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1689.xml",
+   "record_updated": "2026-09-19",
+   "curated": true
+  },
+  {
+   "key": "119-hr-30",
+   "congress": 119,
+   "type": "hr",
+   "number": "30",
+   "label": "H.R. 30",
+   "title": "Preventing Violence Against Women by Illegal Aliens Act",
+   "origin_chamber": "House",
+   "introduced": "2025-01-03",
+   "policy_area": "Immigration",
+   "sponsors": [
+    {
+     "name": "Rep. Mace, Nancy [R-SC-1]",
+     "party": "R",
+     "state": "SC"
+    }
+   ],
+   "cosponsor_count": 60,
+   "cosponsor_parties": {
+    "R": 60
+   },
+   "committees": [
+    "Judiciary Committee"
+   ],
+   "latest_action": {
+    "date": "2025-01-17",
+    "text": "Received in the Senate and Read twice and referred to the Committee on the Judiciary."
+   },
+   "laws": [],
+   "status": {
+    "status": "passed_house",
+    "furthest_stage": "passed_house",
+    "congress_ended": false,
+    "congress_end_date": "2027-01-03",
+    "steps": [
+     {
+      "id": "introduced",
+      "done": true
+     },
+     {
+      "id": "in_committee",
+      "done": true
+     },
+     {
+      "id": "passed_house",
+      "done": true
+     },
+     {
+      "id": "passed_senate",
+      "done": false
+     },
+     {
+      "id": "to_president",
+      "done": false
+     },
+     {
+      "id": "law",
+      "done": false
+     }
+    ],
+    "vetoed": false
+   },
+   "timeline": [
+    {
+     "date": "2025-01-16",
+     "text": "Passed/agreed to in House: On passage Passed by the Yeas and Nays: 274 - 145 (Roll no. 17). (text: CR H191)"
+    },
+    {
+     "date": "2025-01-03",
+     "text": "Introduced in House"
+    }
+   ],
+   "crs_summary": {
+    "version": "Introduced in House",
+    "date": "2025-01-03",
+    "updated": "2025-01-15",
+    "text": "Preventing Violence Against Women by Illegal Aliens Act\n\nThis bill establishes certain criminal grounds for making non-U.S. nationals (aliens under federal law) inadmissible and expands the crimes for which a non-U.S. national is deportable.\n\nFirst, the bill establishes that a non-U.S. national is inadmissible if the individual has admitted to or is convicted of acts constituting the essential elements of stalking, child abuse, child neglect, child abandonment, a sex offense, conspiracy to commit a sex offense, a violation of certain protection orders, or domestic violence (including physical or sexual abuse or a pattern of coercive behavior when it occurs within certain close relationships).  \n\nNext, the bill establishes additional grounds for deportation. Under current law, a non-U.S. national is deportable for certain criminal convictions, including domestic violence, stalking, and child abuse. The bill makes any sex offense (including crimes against minors) or conspiracy to commit a sex offense a basis for deportation. The bill also expands the domestic violence crimes that make a non-U.S. national deportable to include physical or sexual abuse or a pattern of coercive behavior when it occurs within certain close relationships."
+   },
+   "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/30",
+   "record_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr30.xml",
+   "record_updated": "2026-09-19",
+   "curated": true
+  },
+  {
+   "key": "119-hr-3227",
+   "congress": 119,
+   "type": "hr",
+   "number": "3227",
+   "label": "H.R. 3227",
+   "title": "Farm Workforce Modernization Act of 2025",
+   "origin_chamber": "House",
+   "introduced": "2025-05-07",
+   "policy_area": "Immigration",
+   "sponsors": [
+    {
+     "name": "Rep. Lofgren, Zoe [D-CA-18]",
+     "party": "D",
+     "state": "CA"
+    }
+   ],
+   "cosponsor_count": 11,
+   "cosponsor_parties": {
+    "R": 4,
+    "D": 7
+   },
+   "committees": [
+    "Education and Workforce Committee",
+    "Financial Services Committee",
+    "Judiciary Committee",
+    "Ways and Means Committee"
+   ],
+   "latest_action": {
+    "date": "2025-05-07",
+    "text": "Referred to the Committee on the Judiciary, and in addition to the Committees on Ways and Means, Education and Workforce, and Financial Services, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned."
+   },
+   "laws": [],
+   "status": {
+    "status": "in_committee",
+    "furthest_stage": "in_committee",
+    "congress_ended": false,
+    "congress_end_date": "2027-01-03",
+    "steps": [
+     {
+      "id": "introduced",
+      "done": true
+     },
+     {
+      "id": "in_committee",
+      "done": true
+     },
+     {
+      "id": "passed_house",
+      "done": false
+     },
+     {
+      "id": "passed_senate",
+      "done": false
+     },
+     {
+      "id": "to_president",
+      "done": false
+     },
+     {
+      "id": "law",
+      "done": false
+     }
+    ],
+    "vetoed": false
+   },
+   "timeline": [
+    {
+     "date": "2025-05-07",
+     "text": "Introduced in House"
+    }
+   ],
+   "crs_summary": {
+    "version": "Introduced in House",
+    "date": "2025-05-07",
+    "updated": "2026-04-22",
+    "text": "Farm Workforce Modernization Act of 2025\n\nThis bill establishes a new certified agricultural worker (CAW) visa status for foreign farmworkers, heightens requirements under the current H-2A temporary worker program, and provides for mandatory employment eligibility verification for the agricultural workforce.\n\nThe Department of Homeland Security (DHS) may grant CAW status to an applying non-U.S. national (alien under federal law) who meets certain requirements, such as hours worked in agricultural labor during a specified time period and having a continuous presence in the United States.\n\nThe bill establishes a path to lawful permanent resident status for those with CAW status. \n\nCAW status shall be valid for 5.5 years and may be extended. The applicant's spouse or children may receive CAW dependent status.\n\nA CAW applicant may not be detained or removed by DHS and shall be authorized for employment until DHS makes a final decision on the application.\n\nThe bill also modifies the H-2A visa program, which allows employers to hire foreign workers for temporary or seasonal agricultural work. The changes include (1) requiring H-2A employers to guarantee certain minimum work hours, and (2) making the program available for agricultural work that is not temporary or seasonal.\n\nDHS must also establish an electronic system patterned on the E-Verify Program for employers to verify an individual's identity and employment authorization. Employers hiring individuals for agricultural employment must use the system.\n\nThe bill extends through FY2030 and codifies the Multifamily Housing Preservation and Revitalization program for rural and farmworker housing."
+   },
+   "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/3227",
+   "record_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3227.xml",
+   "record_updated": "2026-09-19",
+   "curated": true
+  },
+  {
+   "key": "119-hr-3486",
+   "congress": 119,
+   "type": "hr",
+   "number": "3486",
+   "label": "H.R. 3486",
+   "title": "Stop Illegal Entry Act of 2025",
+   "origin_chamber": "House",
+   "introduced": "2025-05-19",
+   "policy_area": "Immigration",
+   "sponsors": [
+    {
+     "name": "Rep. Bice, Stephanie I. [R-OK-5]",
+     "party": "R",
+     "state": "OK"
+    }
+   ],
+   "cosponsor_count": 5,
+   "cosponsor_parties": {
+    "R": 5
+   },
+   "committees": [
+    "Judiciary Committee"
+   ],
+   "latest_action": {
+    "date": "2025-09-15",
+    "text": "Received in the Senate."
+   },
+   "laws": [],
+   "status": {
+    "status": "passed_house",
+    "furthest_stage": "passed_house",
+    "congress_ended": false,
+    "congress_end_date": "2027-01-03",
+    "steps": [
+     {
+      "id": "introduced",
+      "done": true
+     },
+     {
+      "id": "in_committee",
+      "done": true
+     },
+     {
+      "id": "passed_house",
+      "done": true
+     },
+     {
+      "id": "passed_senate",
+      "done": false
+     },
+     {
+      "id": "to_president",
+      "done": false
+     },
+     {
+      "id": "law",
+      "done": false
+     }
+    ],
+    "vetoed": false
+   },
+   "timeline": [
+    {
+     "date": "2025-09-11",
+     "text": "Passed/agreed to in House: On passage Passed by the Yeas and Nays: 226 - 197 (Roll no. 264). (text of amendment in the nature of a substitute: CR H4242: 4)"
+    },
+    {
+     "date": "2025-07-15",
+     "text": "Reported (Amended) by the Committee on Judiciary. H. Rept. 119-200."
+    },
+    {
+     "date": "2025-05-19",
+     "text": "Introduced in House"
+    }
+   ],
+   "crs_summary": {
+    "version": "Introduced in House",
+    "date": "2025-05-19",
+    "updated": "2025-07-21",
+    "text": "Stop Illegal Reentry Act\n\nThis bill establishes or increases criminal penalties for certain non-U.S. nationals (aliens under federal law) who illegally enter the United States and then commit a felony or illegally reenter the United States.\n\nThe bill establishes a mandatory minimum prison term of 5 years and allows a life sentence for an individual who (1) improperly enters, or attempts to improperly enter, the United States; and (2) is subsequently convicted of a felony.\n\nThe bill increases the maximum term of imprisonment from 2 years to 5 years for repeated improper entry. \n\nThe bill also increases from 2 years to 10 years the maximum term of imprisonment for an individual who had been denied entry into or removed from the United States and who later enters or attempts to enter without prior approval. The bill increases the maximum term of imprisonment from 10 to 15 years if such an individual was convicted of three or more specified types of misdemeanors before removal.\n\nAn individual who had been denied entry or removed three or more times and who later enters or attempts to enter the United States shall be fined, imprisoned for up to 10 years, or both.\n\nThe bill establishes a mandatory minimum term of imprisonment of 10 years and allows a life sentence for an individual who was convicted of a felony before removal, or convicted of illegal reentry at least two times before removal, and who subsequently enters or tries to enter the United States."
+   },
+   "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/3486",
+   "record_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3486.xml",
+   "record_updated": "2026-07-11",
+   "curated": true
+  },
+  {
+   "key": "119-hr-4393",
+   "congress": 119,
+   "type": "hr",
+   "number": "4393",
+   "label": "H.R. 4393",
+   "title": "DIGNIDAD (Dignity) Act of 2025",
+   "origin_chamber": "House",
+   "introduced": "2025-07-15",
+   "policy_area": "Immigration",
+   "sponsors": [
+    {
+     "name": "Rep. Salazar, Maria Elvira [R-FL-27]",
+     "party": "R",
+     "state": "FL"
+    }
+   ],
+   "cosponsor_count": 55,
+   "cosponsor_parties": {
+    "D": 35,
+    "R": 20
+   },
+   "committees": [
+    "Armed Services Committee",
+    "Education and Workforce Committee",
+    "Homeland Security Committee",
+    "Judiciary Committee",
+    "Oversight and Government Reform Committee",
+    "Transportation and Infrastructure Committee",
+    "Ways and Means Committee"
+   ],
+   "latest_action": {
+    "date": "2025-07-16",
+    "text": "Referred to the Subcommittee on Border Security and Enforcement."
+   },
+   "laws": [],
+   "status": {
+    "status": "in_committee",
+    "furthest_stage": "in_committee",
+    "congress_ended": false,
+    "congress_end_date": "2027-01-03",
+    "steps": [
+     {
+      "id": "introduced",
+      "done": true
+     },
+     {
+      "id": "in_committee",
+      "done": true
+     },
+     {
+      "id": "passed_house",
+      "done": false
+     },
+     {
+      "id": "passed_senate",
+      "done": false
+     },
+     {
+      "id": "to_president",
+      "done": false
+     },
+     {
+      "id": "law",
+      "done": false
+     }
+    ],
+    "vetoed": false
+   },
+   "timeline": [
+    {
+     "date": "2025-07-15",
+     "text": "Introduced in House"
+    }
+   ],
+   "crs_summary": {
+    "version": "Introduced in House",
+    "date": "2025-07-15",
+    "updated": "2026-04-24",
+    "text": "Dignity for Immigrants while Guarding our Nation to Ignite and Deliver the American Dream Act of 2025 or as the DIGNIDAD (Dignity) Act of 2025\n\nThis bill addresses various immigration-related issues, including by requiring higher pay for U.S. Border Patrol agents, deferring the removal of eligible individuals without lawful immigration status, and implementing a mandatory electronic employment eligibility verification system patterned off the E-Verify system. \n\nThe bill establishes several programs for individuals present in the United States without lawful status, including a path to lawful permanent resident status for qualified individuals, including those with deferred action for childhood arrival (DACA) status. In addition, the bill establishes the Dignity Program, which defers the removal of eligible individuals without lawful immigration status on a seven-year, renewable basis, provided individuals meet employment or education requirements, pay restitution, and satisfy other conditions. \n\nThe bill also makes various changes to penalties and processes applicable to individuals entering the United States, for example by\n• increasing the maximum criminal penalty for individuals previously removed or denied admission to the United States who attempt to reenter,\n• authorizing the use of DNA testing to verify family relationships of immigrants, and\n• establishing campuses at the border to process asylees.The Department of Homeland Security (DHS) must create, and U.S. employers must use, a nationwide electronic employment eligibility verification system.\n\nFurthermore, DHS may grant relatives of U.S. citizens relief from removal.\n\nThe bill also increases the per country percentage ceiling for family-sponsored and employment-based visas."
+   },
+   "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/4393",
+   "record_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr4393.xml",
+   "record_updated": "2026-11-10",
+   "curated": true
+  },
+  {
+   "key": "119-hr-7640",
+   "congress": 119,
+   "type": "hr",
+   "number": "7640",
+   "label": "H.R. 7640",
+   "title": "Shut Down Sanctuary Policies Act of 2026",
+   "origin_chamber": "House",
+   "introduced": "2026-02-23",
+   "policy_area": "Immigration",
+   "sponsors": [
+    {
+     "name": "Rep. McClintock, Tom [R-CA-5]",
+     "party": "R",
+     "state": "CA"
+    }
+   ],
+   "cosponsor_count": 5,
+   "cosponsor_parties": {
+    "R": 5
+   },
+   "committees": [
+    "Judiciary Committee"
+   ],
+   "latest_action": {
+    "date": "2026-03-12",
+    "text": "Placed on the Union Calendar, Calendar No. 465."
+   },
+   "laws": [],
+   "status": {
+    "status": "in_committee",
+    "furthest_stage": "in_committee",
+    "congress_ended": false,
+    "congress_end_date": "2027-01-03",
+    "steps": [
+     {
+      "id": "introduced",
+      "done": true
+     },
+     {
+      "id": "in_committee",
+      "done": true
+     },
+     {
+      "id": "passed_house",
+      "done": false
+     },
+     {
+      "id": "passed_senate",
+      "done": false
+     },
+     {
+      "id": "to_president",
+      "done": false
+     },
+     {
+      "id": "law",
+      "done": false
+     }
+    ],
+    "vetoed": false
+   },
+   "timeline": [
+    {
+     "date": "2026-03-12",
+     "text": "Reported (Amended) by the Committee on Judiciary. H. Rept. 119-541."
+    },
+    {
+     "date": "2026-02-23",
+     "text": "Introduced in House"
+    }
+   ],
+   "crs_summary": {
+    "version": "Reported to House",
+    "date": "2026-03-12",
+    "updated": "2026-04-17",
+    "text": "Shut Down Sanctuary Policies Act of 2026\n\nThis bill addresses issues related to state and local government cooperation with federal immigration enforcement efforts, including by prohibiting limitations on cooperation, revising detainer authority, and restricting funding for certain jurisdictions.\n\nFederal, state, and local government entities, including personnel, must be allowed to (1) comply with or enforce immigration laws or cooperate with immigration enforcement efforts, or (2) inquire about an individual's immigration status. Currently, such government entities must be allowed to share immigration-related information with the Department of Homeland Security (DHS).\n\nDHS must issue a detainer for individuals arrested for any criminal or motor vehicle offense if DHS has probable cause that they are inadmissible or deportable.\n\nJurisdictions not in compliance with this bill, as determined by DHS, are ineligible for certain funding for law enforcement or immigration. This funding must be reallocated to jurisdictions that are in compliance.\n\nThe bill also creates a private right of action for victims of certain crimes to bring against a state or local government that, for example, released the individual who was convicted of the crime despite a detainer.\n\nThe bill provides federal immunity for officials and entities in compliance with the bill and removal to federal court for related prosecutions.\n\nDHS may decline transfer of an individual in its custody if the requesting jurisdiction is not in compliance with this bill. DHS is prohibited from transferring an individual with a final order of removal."
+   },
+   "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/7640",
+   "record_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7640.xml",
+   "record_updated": "2026-06-11",
+   "curated": true
+  },
+  {
+   "key": "119-hr-993",
+   "congress": 119,
+   "type": "hr",
+   "number": "993",
+   "label": "H.R. 993",
+   "title": "Emerging Innovative Border Technologies Act",
+   "origin_chamber": "House",
+   "introduced": "2025-02-05",
+   "policy_area": "Immigration",
+   "sponsors": [
+    {
+     "name": "Rep. Correa, J. Luis [D-CA-46]",
+     "party": "D",
+     "state": "CA"
+    }
+   ],
+   "cosponsor_count": 2,
+   "cosponsor_parties": {
+    "R": 1,
+    "D": 1
+   },
+   "committees": [
+    "Homeland Security Committee",
+    "Homeland Security and Governmental Affairs Committee"
+   ],
+   "latest_action": {
+    "date": "2025-03-11",
+    "text": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs."
+   },
+   "laws": [],
+   "status": {
+    "status": "passed_house",
+    "furthest_stage": "passed_house",
+    "congress_ended": false,
+    "congress_end_date": "2027-01-03",
+    "steps": [
+     {
+      "id": "introduced",
+      "done": true
+     },
+     {
+      "id": "in_committee",
+      "done": true
+     },
+     {
+      "id": "passed_house",
+      "done": true
+     },
+     {
+      "id": "passed_senate",
+      "done": false
+     },
+     {
+      "id": "to_president",
+      "done": false
+     },
+     {
+      "id": "law",
+      "done": false
+     }
+    ],
+    "vetoed": false
+   },
+   "timeline": [
+    {
+     "date": "2025-03-10",
+     "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 406 - 9 (Roll no. 65). (text: CR H1052-1053)"
+    },
+    {
+     "date": "2025-02-05",
+     "text": "Introduced in House"
+    }
+   ],
+   "crs_summary": {
+    "version": "Introduced in House",
+    "date": "2025-02-05",
+    "updated": "2025-03-14",
+    "text": "Emerging Innovative Border Technologies Act\n\nThis bill requires U.S. Customs and Border Protection (CBP) and the Science and Technology Directorate of the Department of Homeland Security to develop a plan to identify, integrate, and deploy emerging and innovative technologies to improve border security operations. Such technologies may incorporate artificial intelligence, machine-learning, automation, fiber-optic sensing technology, nanotechnology, optical and cognitive radar, modeling and simulation technology, hyperspectral and LIDAR sensors, and imaging, identification, and categorization systems. \n\nThe bill authorizes CBP to establish one or more Innovation Teams to research and adapt commercial technologies that may be used by CBP.\n\nThe plan must describe how the Innovation Teams have been implemented and also detail\n• goals and timelines for adoption of qualifying technologies,\n• metrics and key performance parameters for determining the plan's effectiveness,\n• which technologies used by other federal agencies CBP may also utilize,\n• which existing authorities CBP may use to procure technologies,\n• how CBP legacy border technology programs may be replaced,\n• the expected privacy and security impact of security-related technology on border communities, and\n• recent technological advancements in specified technologies.CBP must provide the plan to Congress within 180 days of the bill’s enactment. The bill also requires CBP to annually report to Congress regarding the activities of the Innovation Teams."
+   },
+   "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/993",
+   "record_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr993.xml",
+   "record_updated": "2026-07-11",
+   "curated": true
+  },
+  {
+   "key": "119-s-2",
+   "congress": 119,
+   "type": "s",
+   "number": "2",
+   "label": "S. 2",
+   "title": "Secure America Act",
+   "origin_chamber": "Senate",
+   "introduced": "2026-05-20",
+   "policy_area": "Immigration",
+   "sponsors": [
+    {
+     "name": "Sen. Graham, Lindsey [R-SC]",
+     "party": "R",
+     "state": "SC"
+    }
+   ],
+   "cosponsor_count": 0,
+   "cosponsor_parties": {},
+   "committees": [
+    "Budget Committee"
+   ],
+   "latest_action": {
+    "date": "2026-06-10",
+    "text": "Became Public Law No: 119-98."
+   },
+   "laws": [
+    {
+     "type": "Public Law",
+     "number": "119-98"
+    }
+   ],
+   "status": {
+    "status": "signed_into_law",
+    "furthest_stage": "signed_into_law",
+    "congress_ended": false,
+    "congress_end_date": "2027-01-03",
+    "steps": [
+     {
+      "id": "introduced",
+      "done": true
+     },
+     {
+      "id": "in_committee",
+      "done": true
+     },
+     {
+      "id": "passed_senate",
+      "done": true
+     },
+     {
+      "id": "passed_house",
+      "done": true
+     },
+     {
+      "id": "to_president",
+      "done": true
+     },
+     {
+      "id": "law",
+      "done": true
+     }
+    ],
+    "vetoed": false
+   },
+   "timeline": [
+    {
+     "date": "2026-06-10",
+     "text": "Became Public Law No: 119-98."
+    },
+    {
+     "date": "2026-06-10",
+     "text": "Signed by President."
+    },
+    {
+     "date": "2026-06-09",
+     "text": "Presented to President."
+    },
+    {
+     "date": "2026-06-09",
+     "text": "Passed/agreed to in House: On passage Passed by recorded vote: 214 - 212 (Roll no. 214). (text: CR H4017-4018)"
+    },
+    {
+     "date": "2026-06-05",
+     "text": "Passed/agreed to in Senate: Passed Senate with an amendment by Yea-Nay Vote. 52 - 47. Record Vote Number: 163."
+    },
+    {
+     "date": "2026-05-20",
+     "text": "Committee on the Budget. Original measure reported to Senate by Senator Graham. Without written report."
+    }
+   ],
+   "crs_summary": {
+    "version": "Public Law",
+    "date": "2026-06-10",
+    "updated": "2026-11-13",
+    "text": "Secure America Act\n\nThis act provides $70 billion in funding to the Department of Homeland Security (DHS), U.S. Customs and Border Protection (CBP), and U.S. Immigration and Customs Enforcement (ICE) through FY2029 for immigration enforcement, border security, and related activities.\n\nIt is known as a reconciliation bill and includes legislation submitted by certain congressional committees pursuant to provisions in the FY2026 congressional budget resolution (S. Con. Res. 33) that directed the committees to submit legislation to the House or Senate Budget Committee that will increase the deficit. (Reconciliation bills are considered by Congress using expedited legislative procedures that prevent a filibuster and restrict amendments in the Senate.)\n\nTITLE I--COMMITTEE ON HOMELAND SECURITY AND GOVERNMENTAL AFFAIRS\n\n(Sec. 101) This section provides funding for CBP to hire, pay, train, and equip Border Patrol agents and Border Patrol support personnel to conduct functions other than immigration enforcement and customs functions.\n\nThe funds provided by this section may not be used to recruit, hire, or train personnel for the duties of processing coordinators after October 31, 2028.\n\n(Sec. 102) This section provides funding to ICE for (1) hiring, paying, training, and equipping Homeland Security Investigations (HSI) agents and support personnel; and (2) other necessary expenses for HSI’s mission support and operations and maintenance.\n\nIt also requires specified funds to be used to hire, pay, and equip additional child exploitation investigators and forensics analysts for certain HSI offices to (1) support the identification and rescue of victims of child sexual exploitation and abuse, and (2) train such personnel and state and local law enforcement regarding identifying victims of child sexual exploitation and abuse.\n\nThe funds provided by this section must be used for functions other than those related to HSI’s immigration enforcement and customs enforcement missions.\n\n(Sec. 103) This section provides funding to CBP for border security, technology, and screening, including\n• procurement and integration of new nonintrusive inspection equipment and associated civil works (e.g., artificial intelligence, machine learning, and other innovative technologies) and other mission support to combat the entry or exit of illicit narcotics at ports of entry and along the southwest, northern, and maritime borders;\n• upgrading and procurement of platforms for rapid air and marine response capabilities;\n• upgrading and procurement of border surveillance technologies along the southwest, northern, and maritime borders;\n• necessary expenses, including the deployment of technology, relating to the biometric entry and exit system under the Intelligence Reform and Terrorism Prevention Act of 2004;\n• enhancing border security by combating drug trafficking, including fentanyl and its precursor chemicals, at the southwest, northern, and maritime borders; and\n• necessary expenses for CBP's mission support and operations and maintenance for functions other than those related to its immigration enforcement and customs missions.None of the funds provided by this section may be used for the procurement or deployment of surveillance towers along the southwest border and the northern border that have not been tested and accepted by CBP to deliver autonomous capabilities.\n\nUnder this section the term autonomous means a system designed to apply artificial intelligence, machine learning, computer vision, or other algorithms to accurately detect, identify, classify, and track items of interest in real time such that the system can make operational adjustments without the active engagement of personnel or continuous human command or control.\n\n(Sec. 104) This section provides additional funding to DHS for the purposes for which funding is provided in this title.\n\nTITLE II--COMMITTEE ON THE JUDICIARY\n\n(Sec. 201) This section provides funding to CBP for hiring, paying, training, and equipping CBP agents and the necessary support staff, and other necessary expenses for mission support and operations and maintenance, in order to carry out immigration enforcement activities.\n\n(Sec. 202) This section provides funding to ICE for immigration enforcement and related activities, including\n• hiring, paying, and training personnel;\n• transportation;\n• information technology;\n• facility and fleet maintenance and sustainment;\n• 287(g) agreements (i.e., agreements that allow state and local law enforcement agencies to perform certain immigration enforcement functions);\n• the Office of the Principal Legal Advisor;\n• operation and maintenance; and\n• operations by ICE to arrest certain unlawful aliens.(Sec. 203) This section provides additional funding to DHS for (1) the purposes for which funding is provided in this title, (2) the assignment of certain DHS employees and state officers to carry out immigration enforcement activities, or (3) the participation of state and local agencies in certain homeland security efforts."
+   },
+   "congress_gov_url": "https://www.congress.gov/bill/119th-congress/senate-bill/2",
+   "record_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2.xml",
+   "record_updated": "2026-11-13",
+   "curated": true
+  },
+  {
+   "key": "119-s-304",
+   "congress": 119,
+   "type": "s",
+   "number": "304",
+   "label": "S. 304",
+   "title": "Birthright Citizenship Act of 2025",
+   "origin_chamber": "Senate",
+   "introduced": "2025-01-29",
+   "policy_area": "Immigration",
+   "sponsors": [
+    {
+     "name": "Sen. Graham, Lindsey [R-SC]",
+     "party": "R",
+     "state": "SC"
+    }
+   ],
+   "cosponsor_count": 11,
+   "cosponsor_parties": {
+    "R": 11
+   },
+   "committees": [
+    "Judiciary Committee"
+   ],
+   "latest_action": {
+    "date": "2025-01-29",
+    "text": "Read twice and referred to the Committee on the Judiciary."
+   },
+   "laws": [],
+   "status": {
+    "status": "in_committee",
+    "furthest_stage": "in_committee",
+    "congress_ended": false,
+    "congress_end_date": "2027-01-03",
+    "steps": [
+     {
+      "id": "introduced",
+      "done": true
+     },
+     {
+      "id": "in_committee",
+      "done": true
+     },
+     {
+      "id": "passed_senate",
+      "done": false
+     },
+     {
+      "id": "passed_house",
+      "done": false
+     },
+     {
+      "id": "to_president",
+      "done": false
+     },
+     {
+      "id": "law",
+      "done": false
+     }
+    ],
+    "vetoed": false
+   },
+   "timeline": [
+    {
+     "date": "2025-01-29",
+     "text": "Introduced in Senate"
+    }
+   ],
+   "crs_summary": {
+    "version": "Introduced in Senate",
+    "date": "2025-01-29",
+    "updated": "2025-05-23",
+    "text": "Birthright Citizenship Act of 2025 \n\nThis bill limits birthright citizenship by redefining what it means to be subject to the jurisdiction of the United States.\n\nCurrently, a person born in the United States and subject to U.S. jurisdiction is entitled to citizenship. Under the bill, a person is subject to U.S. jurisdiction if he or she is born to a parent who is (1) a U.S. citizen or national, (2) a lawful permanent resident residing in the United States, or (3) a non-U.S. national (alien under federal law) in lawful status who is performing active service in the Armed Forces.\n\nThe bill does not affect the citizenship or nationality status of any person born before the bill's enactment date."
+   },
+   "congress_gov_url": "https://www.congress.gov/bill/119th-congress/senate-bill/304",
+   "record_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s304.xml",
+   "record_updated": "2026-08-10",
+   "curated": true
+  },
+  {
+   "key": "119-s-5",
+   "congress": 119,
+   "type": "s",
+   "number": "5",
+   "label": "S. 5",
+   "title": "Laken Riley Act",
+   "origin_chamber": "Senate",
+   "introduced": "2025-01-06",
+   "policy_area": "Immigration",
+   "sponsors": [
+    {
+     "name": "Sen. Britt, Katie Boyd [R-AL]",
+     "party": "R",
+     "state": "AL"
+    }
+   ],
+   "cosponsor_count": 53,
+   "cosponsor_parties": {
+    "R": 51,
+    "D": 2
+   },
+   "committees": [],
+   "latest_action": {
+    "date": "2025-01-29",
+    "text": "Became Public Law No: 119-1."
+   },
+   "laws": [
+    {
+     "type": "Public Law",
+     "number": "119-1"
+    }
+   ],
+   "status": {
+    "status": "signed_into_law",
+    "furthest_stage": "signed_into_law",
+    "congress_ended": false,
+    "congress_end_date": "2027-01-03",
+    "steps": [
+     {
+      "id": "introduced",
+      "done": true
+     },
+     {
+      "id": "in_committee",
+      "done": true
+     },
+     {
+      "id": "passed_senate",
+      "done": true
+     },
+     {
+      "id": "passed_house",
+      "done": true
+     },
+     {
+      "id": "to_president",
+      "done": true
+     },
+     {
+      "id": "law",
+      "done": true
+     }
+    ],
+    "vetoed": false
+   },
+   "timeline": [
+    {
+     "date": "2025-01-29",
+     "text": "Became Public Law No: 119-1."
+    },
+    {
+     "date": "2025-01-29",
+     "text": "Signed by President."
+    },
+    {
+     "date": "2025-01-23",
+     "text": "Presented to President."
+    },
+    {
+     "date": "2025-01-22",
+     "text": "Passed/agreed to in House: On passage Passed by the Yeas and Nays: 263 - 156 (Roll no. 23). (text: CR H277-278)"
+    },
+    {
+     "date": "2025-01-20",
+     "text": "Passed/agreed to in Senate: Passed Senate with an amendment by Yea-Nay Vote. 64 - 35. Record Vote Number: 7."
+    },
+    {
+     "date": "2025-01-06",
+     "text": "Introduced in Senate"
+    }
+   ],
+   "crs_summary": {
+    "version": "Public Law",
+    "date": "2025-01-29",
+    "updated": "2026-06-22",
+    "text": "Laken Riley Act\n\nThis act requires the Department of Homeland Security (DHS) to detain certain non-U.S. nationals (aliens under federal law) who have been arrested for burglary, theft, larceny, shoplifting, assault of a law enforcement officer, or any crime that results in death or serious bodily injury to another person. The act also authorizes states to sue the federal government for decisions or alleged failures related to immigration enforcement.\n\nUnder this act, DHS must detain an individual who (1) is unlawfully present in the United States or did not possess the necessary documents when applying for admission; and (2) has been charged with, arrested for, convicted of, or admits to having committed acts that constitute the essential elements of the above crimes.\n\nThe act also authorizes state governments to sue for injunctive relief over certain immigration-related decisions or alleged failures by the federal government if the decision or failure caused the state or its residents harm, including financial harm of more than $100. Specifically, the state government may sue the federal government over a\n• decision to release a non-U.S. national from custody;\n• failure to fulfill requirements relating to inspecting individuals seeking admission into the United States, including requirements related to asylum interviews;\n• failure to fulfill a requirement to stop issuing visas to nationals of a country that unreasonably denies or delays acceptance of nationals of that country;\n• violation of limitations on immigration parole, such as the requirement that parole be granted only on a case-by-case basis; or\n• failure to detain an individual who has been ordered removed from the United States."
+   },
+   "congress_gov_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5",
+   "record_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5.xml",
+   "record_updated": "2026-10-22",
+   "curated": true
+  }
+ ],
+ "errors": []
+}

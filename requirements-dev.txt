@@ -1,0 +1,5 @@
+# Extra tools for development on your own computer (not needed by the website).
+-r requirements.txt
+pytest==9.2.0
+# Only used by the retired Version 1 article summarizer, kept for reference.
+anthropic==2.8.0

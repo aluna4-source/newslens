@@ -1,0 +1,81 @@
+{
+  "id": "2026-11285",
+  "kind": "policy",
+  "legal_kind": "proposed_rule",
+  "headline": {
+    "en": "Proposal would tighten work permits for parolees, deferred action recipients, and people under supervision orders",
+    "es": "Propuesta endurecería los permisos de trabajo para personas con parole, acción diferida u órdenes de supervisión"
+  },
+  "what_happened": {
+    "en": "DHS proposed narrowing discretionary work permits for three groups: people paroled into the United States for urgent humanitarian reasons or significant public benefit (category (c)(11)), people granted deferred action (category (c)(14)), and people with a final removal order who are released on an order of supervision (category (c)(18)). It would also say that, in general, USCIS will not grant a work permit in most 8 CFR 274a.12(c) categories (DHS lists (c)(8), (c)(19), (c)(20), (c)(22) and (c)(24) as exceptions) to people who have been arrested for, charged with, indicted for, or convicted of any criminal act (DHS says regardless of the outcome), who admit a violent or dangerous crime, or where there is evidence of gang or terrorist membership, unless DHS finds significant countervailing public interests. It is a proposal and is not in effect.",
+    "es": "El DHS propuso restringir los permisos de trabajo discrecionales para tres grupos: personas con parole en Estados Unidos por razones humanitarias urgentes o beneficio público significativo (categoría (c)(11)), personas con acción diferida (categoría (c)(14)) y personas con una orden final de remoción liberadas bajo una orden de supervisión (categoría (c)(18)). También establecería que, en general, USCIS no otorgará permisos de trabajo en la mayoría de las categorías de 8 CFR 274a.12(c) (el DHS menciona como excepciones (c)(8), (c)(19), (c)(20), (c)(22) y (c)(24)) a personas que hayan sido arrestadas, acusadas, procesadas o condenadas por cualquier acto delictivo (el DHS dice que sin importar el resultado), que admitan un delito violento o peligroso, o cuando haya pruebas de pertenencia a una pandilla u organización terrorista, salvo que el DHS determine que existen intereses públicos importantes en sentido contrario. Es una propuesta y no está en vigor."
+  },
+  "simple_terms": {
+    "en": "Some people who are allowed to stay in the U.S. for now, but do not have a permanent status, can ask for a work permit. This proposal would make three of those groups show an economic need to work and that they deserve a permit, and to renew it they would need to work for, or be seeking work with, an employer that uses E-Verify. Any past arrest, even without a conviction, would generally lead to a denial in most work permit categories that require an application, including DACA work permits, unless DHS finds significant public interests on the other side. Applicants in these categories would have to submit biometrics.",
+    "es": "Algunas personas a quienes se les permite quedarse en EE. UU. por ahora, pero sin un estatus permanente, pueden pedir un permiso de trabajo. Esta propuesta haría que tres de esos grupos demuestren una necesidad económica de trabajar y que merecen el permiso, y para renovarlo tendrían que trabajar, o buscar trabajo, con un empleador que use E-Verify. Cualquier arresto previo, aun sin condena, en general llevaría a una negación en la mayoría de las categorías de permiso de trabajo que requieren solicitud, incluidos los permisos de DACA, salvo que el DHS determine que hay intereses públicos importantes en sentido contrario. Quienes soliciten en estas categorías tendrían que dar sus datos biométricos."
+  },
+  "before": {
+    "en": "According to the proposal, parolees can currently get a work permit under (c)(11), and people with deferred action under (c)(14) if they show economic necessity. People with final removal orders released on supervision can get one under (c)(18) and must also show economic necessity. DHS says USCIS has historically granted (c)(18) work permits to anyone released on an order of supervision without an individual assessment of whether their removal is impracticable. Only the (c)(14) and (c)(18) categories currently require economic necessity.",
+    "es": "Según la propuesta, actualmente las personas con parole pueden obtener permiso de trabajo bajo (c)(11), y las personas con acción diferida bajo (c)(14) si demuestran necesidad económica. Las personas con órdenes finales de remoción liberadas bajo supervisión pueden obtenerlo bajo (c)(18) y también deben demostrar necesidad económica. El DHS dice que USCIS históricamente ha otorgado permisos (c)(18) a cualquier persona liberada bajo orden de supervisión sin evaluar individualmente si su remoción es impracticable. Solo las categorías (c)(14) y (c)(18) exigen hoy necesidad económica."
+  },
+  "what_changes": {
+    "en": [
+      "Parolees ((c)(11)), deferred action recipients ((c)(14)), and people on orders of supervision ((c)(18)) would all have to show economic necessity and that they merit a favorable exercise of discretion.",
+      "To renew in those three categories, applicants would have to show they work for, or are seeking work with, an employer in good standing in E-Verify; (c)(14) and (c)(18) permits would last no more than 1 year.",
+      "(c)(18) permits would require proof that DHS has determined removal is impracticable because every country asked failed to issue travel documents, plus compliance with supervision conditions. People granted deferral of removal under the Convention Against Torture could apply under (c)(18), but approval would not be automatic.",
+      "For most (c) categories (DHS lists (c)(8), (c)(19), (c)(20), (c)(22) and (c)(24) as exceptions), an arrest, charge, indictment, or conviction for any criminal act regardless of outcome, an admitted violent or dangerous crime, or evidence of gang or terrorist membership would generally lead to denial, unless DHS finds significant countervailing public interests, which may include helping law enforcement.",
+      "All (c) category applicants would have to submit biometrics, and identity would have to be validated before any work permit is issued.",
+      "The list of events that automatically end a (c) work permit would be revised to include an administratively final removal order, a grant of voluntary departure, and the end or denial of the underlying basis for the permit, plus (c)(18)-specific events such as DHS obtaining travel documents."
+    ],
+    "es": [
+      "Las personas con parole ((c)(11)), con acción diferida ((c)(14)) y bajo órdenes de supervisión ((c)(18)) tendrían que demostrar necesidad económica y que merecen una decisión discrecional favorable.",
+      "Para renovar en esas tres categorías, tendrían que demostrar que trabajan, o buscan trabajo, con un empleador en regla en E-Verify; los permisos (c)(14) y (c)(18) durarían como máximo 1 año.",
+      "Los permisos (c)(18) exigirían prueba de que el DHS determinó que la remoción es impracticable porque ningún país al que se pidió emitió documentos de viaje, además de cumplir las condiciones de supervisión. Las personas con aplazamiento de remoción bajo la Convención contra la Tortura podrían solicitar bajo (c)(18), pero la aprobación no sería automática.",
+      "En la mayoría de las categorías (c) (el DHS menciona como excepciones (c)(8), (c)(19), (c)(20), (c)(22) y (c)(24)), un arresto, acusación, procesamiento o condena por cualquier acto delictivo, sin importar el resultado, un delito violento o peligroso admitido, o pruebas de pertenencia a una pandilla u organización terrorista llevarían en general a la negación, salvo que el DHS determine que existen intereses públicos importantes en sentido contrario, que pueden incluir ayudar a las autoridades.",
+      "Todas las personas que soliciten en categorías (c) tendrían que dar datos biométricos, y su identidad tendría que validarse antes de emitir cualquier permiso de trabajo.",
+      "Se revisaría la lista de hechos que terminan automáticamente un permiso (c) para incluir una orden de remoción administrativamente final, la concesión de salida voluntaria y el fin o la negación de la base del permiso, además de causas propias de (c)(18), como que el DHS obtenga documentos de viaje."
+    ]
+  },
+  "who_affected": {
+    "en": "People seeking work permits as parolees ((c)(11)), deferred action recipients ((c)(14)), and people with final removal orders released on orders of supervision ((c)(18)), including people granted deferral of removal under the Convention Against Torture. The proposal says its (c)(14) changes do not apply to DACA recipients (category (c)(33)) or to deferred action for T visa applicants with bona fide applications (category (c)(40)). However, it says the criminal-history and biometrics provisions, which generally apply to discretionary (c) work permits unless specifically exempted, do apply to DACA work permits and to bona fide T applicants. DHS reports that USCIS received 978,308 initial and renewal applications in the three main categories in fiscal year 2024.",
+    "es": "Personas que piden permiso de trabajo con parole ((c)(11)), con acción diferida ((c)(14)) y personas con órdenes finales de remoción liberadas bajo órdenes de supervisión ((c)(18)), incluidas las que tienen aplazamiento de remoción bajo la Convención contra la Tortura. La propuesta dice que sus cambios a (c)(14) no se aplican a beneficiarios de DACA (categoría (c)(33)) ni a la acción diferida de solicitantes de visa T con solicitudes de buena fe (categoría (c)(40)). Sin embargo, dice que las disposiciones sobre antecedentes penales y datos biométricos, que en general se aplican a los permisos de trabajo discrecionales (c) salvo exención específica, sí se aplican a los permisos de DACA y a los solicitantes de visa T de buena fe. El DHS informa que USCIS recibió 978,308 solicitudes iniciales y de renovación en las tres categorías principales en el año fiscal 2024."
+  },
+  "status": {
+    "en": "Proposed rule (notice of proposed rulemaking) published June 5, 2026. It is not in effect. Public comments were due by August 4, 2026. As of November 15, 2026, no final rule was found in the Federal Register.",
+    "es": "Regla propuesta (aviso de reglamentación propuesta) publicada el 5 de junio de 2026. No está en vigor. Los comentarios públicos debían presentarse a más tardar el 4 de agosto de 2026. Al 15 de noviembre de 2026 no se encontró una regla final en el Federal Register."
+  },
+  "why_it_matters": {
+    "en": "USCIS received 978,308 work permit applications in these three categories in fiscal year 2024. DHS says the changes respond to Executive Order 14159, aim to reduce incentives for people with final removal orders to stay, deter crime, and protect American workers. Under the proposal, an arrest alone, regardless of outcome, would generally weigh against approval, and this part would reach DACA work permits too.",
+    "es": "USCIS recibió 978,308 solicitudes de permiso de trabajo en estas tres categorías en el año fiscal 2024. El DHS dice que los cambios responden a la Orden Ejecutiva 14159 y buscan reducir los incentivos para que las personas con órdenes finales de remoción permanezcan, disuadir el delito y proteger a los trabajadores estadounidenses. Según la propuesta, un arresto por sí solo, sin importar el resultado, en general pesaría en contra de la aprobación, y esta parte también alcanzaría a los permisos de trabajo de DACA."
+  },
+  "sources": [
+    {
+      "title": "Clarification of Discretionary Employment Authorization for Certain Aliens (Notice of proposed rulemaking, FR Doc. 2026-11285)",
+      "publisher": "Federal Register / U.S. Department of Homeland Security, USCIS",
+      "url": "https://www.federalregister.gov/documents/2026/06/05/2026-11285/clarification-of-discretionary-employment-authorization-for-certain-aliens",
+      "published": "2026-06-05",
+      "accessed": "2026-11-15",
+      "supports": "All statements: summary, comment deadline, current rules for (c)(11), (c)(14), (c)(18), each proposed change, proposed regulatory text (8 CFR 274a.12, 274a.13, 274a.14), DACA and T applicant scope (preamble and proposed 274a.13(a)(1)(iv)), FY 2024 application counts, DHS's stated reasons."
+    },
+    {
+      "title": "Federal Register document search for later related documents",
+      "publisher": "Federal Register API",
+      "url": "https://www.federalregister.gov/api/v1/documents.json?conditions[term]=%22Discretionary%20Employment%20Authorization%22",
+      "published": null,
+      "accessed": "2026-11-15",
+      "supports": "No final rule found as of November 15, 2026."
+    }
+  ],
+  "time_sensitive_note": {
+    "en": "This is only a proposal. A final rule could differ from it and would set its own effective date. Status checked as of November 15, 2026.",
+    "es": "Esto es solo una propuesta. Una regla final podría ser distinta y fijaría su propia fecha de entrada en vigor. Estado revisado al 15 de noviembre de 2026."
+  },
+  "review": {
+    "status": "verified",
+    "written_by": "NewsLens writer agent (Claude)",
+    "written_on": "2026-11-13",
+    "checked_by": "independent checker (Claude subagent)",
+    "checked_on": "2026-11-15",
+    "notes": "DACA scope verified against the preamble (section on 8 CFR 274a.12 changes) and proposed 8 CFR 274a.12(c)(14) and 274a.13(a)(1)(iii)-(iv): (c)(14) changes exclude DACA ((c)(33)) and bona fide T applicants ((c)(40)); criminal-history and biometrics provisions apply to them. Nothing left out for lack of verification. CHECKER (2026-11-15): Checked against the NPRM preamble and proposed 8 CFR 274a.12-274a.14, plus a Federal Register search (no final rule as of Nov 15, 2026). DACA ((c)(33)) and bona fide T ((c)(40)) wording now tracks the preamble exactly: excluded from the (c)(14) changes, but subject to the criminal-history and biometrics provisions. Corrected the overstatement that the criminal-history rule covers 'all' (c) categories: the preamble lists (c)(8), (c)(19), (c)(20), (c)(22) and (c)(24) as exceptions. Added DHS's 'regardless of disposition' definition of arrest/charge; replaced 'fingerprints and photos' with 'biometrics'; replaced 'hundreds of thousands a year' with the FY 2024 figure."
+  }
+}

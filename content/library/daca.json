@@ -1,0 +1,327 @@
+{
+  "id": "daca",
+  "topic": "daca",
+  "order": 2,
+  "title": {
+    "en": "DACA Explained",
+    "es": "DACA explicado"
+  },
+  "subtitle": {
+    "en": "What Deferred Action for Childhood Arrivals is, what it does not do, and where things stand today.",
+    "es": "Qué es la Acción Diferida para los Llegados en la Infancia, qué no hace y cuál es su situación hoy."
+  },
+  "chapters": [
+    {
+      "id": "what-is-daca",
+      "title": {
+        "en": "What Is DACA?",
+        "es": "¿Qué es DACA?"
+      },
+      "summary": {
+        "en": "DACA is a temporary pause on deportation for certain people brought to the U.S. as children. It is not a legal immigration status.",
+        "es": "DACA es una pausa temporal de la deportación para ciertas personas que llegaron a EE. UU. de niños. No es un estatus migratorio legal."
+      },
+      "levels": {
+        "simple": {
+          "en": [
+            "DACA stands for Deferred Action for Childhood Arrivals. It is a program for some young people who came to the U.S. as children. The government started it in 2012.",
+            "\"Deferred action\" means the government decides to wait. It chooses not to try to deport (send away) a person for a set time. With DACA, that time is usually two years. A person can ask to renew it. If more than one year has passed since it ended, it counts as a first-time request. Because of a court case, USCIS (the immigration benefits agency) is accepting first-time DACA requests but is not processing (deciding) them right now. It is still processing renewals.",
+            "DACA is not a green card. A green card means you can live here for good. DACA does not give legal immigration status. It also does not lead to a green card or citizenship by itself. The government can also end a person's DACA.",
+            "People with DACA may ask for permission to work. In 2022, the government wrote the DACA rules into official regulations (written government rules)."
+          ],
+          "es": [
+            "DACA significa Acción Diferida para los Llegados en la Infancia. Es un programa para algunos jóvenes que llegaron a EE. UU. de niños. El gobierno lo creó en 2012.",
+            "\"Acción diferida\" quiere decir que el gobierno decide esperar. Decide no intentar deportar (expulsar del país) a una persona por un tiempo. Con DACA, ese tiempo suele ser de dos años. La persona puede pedir renovarlo. Si pasó más de un año desde que venció, cuenta como una solicitud por primera vez. Por un caso judicial, USCIS (la agencia de beneficios de inmigración) acepta las solicitudes de DACA por primera vez, pero por ahora no las procesa (no las decide). Sigue procesando las renovaciones.",
+            "DACA no es una green card (tarjeta de residencia). La green card permite vivir aquí de forma permanente. DACA no da un estatus migratorio legal. Por sí solo, tampoco lleva a la residencia ni a la ciudadanía. El gobierno también puede quitarle DACA a una persona.",
+            "Las personas con DACA pueden pedir permiso para trabajar. En 2022, el gobierno puso las reglas de DACA en reglamentos oficiales (normas escritas del gobierno)."
+          ]
+        },
+        "standard": {
+          "en": [
+            "Deferred Action for Childhood Arrivals (DACA) was announced on June 15, 2012. It lets certain people who came to the United States as children ask the government to defer (put off) removal, which is the legal term for deportation. USCIS says DACA is granted for a period of two years, subject to renewal.",
+            "Deferred action is a form of prosecutorial discretion: the government decides, case by case, not to pursue removal for a limited time. USCIS explains that deferred action does not give a person lawful immigration status and does not excuse past periods of unlawful presence. USCIS also says it may end a grant of DACA at any time, at its discretion. A person with DACA may separately ask for an Employment Authorization Document (a work permit).",
+            "DACA is not a path to a green card or citizenship by itself. USCIS states that deferred action does not confer lawful permanent resident status or a path to citizenship, and that only Congress can create those rights. Some DACA recipients may have other ways to immigrate, depending on their own facts; people in this situation often speak with an immigration attorney or a DOJ-accredited representative.",
+            "The guidelines, in general terms, cover people who were under 31 on June 15, 2012; came to the U.S. before turning 16; have lived here continuously since June 15, 2007; were present on June 15, 2012; are in school, have finished high school or a GED, or are honorably discharged veterans; and do not have certain criminal history. Meeting the guidelines does not guarantee approval, because each request is decided case by case.",
+            "On August 30, 2022, the Department of Homeland Security (DHS) published the DACA Final Rule. It turned the 2012 policy into formal regulations, with the stated aim to \"preserve and fortify\" DACA. In 2023 a federal court in Texas found the rule unlawful. Under court orders, USCIS keeps accepting and processing renewals; it accepts first-time requests but does not process them. USCIS treats a request as a first-time (initial) request if the person's last DACA grant expired more than one year earlier or was terminated. The next chapter explains the current situation."
+          ],
+          "es": [
+            "La Acción Diferida para los Llegados en la Infancia (DACA, por sus siglas en inglés) se anunció el 15 de junio de 2012. Permite que ciertas personas que llegaron a Estados Unidos de niños pidan al gobierno que aplace su remoción, que es el término legal para la deportación. USCIS (la agencia de servicios de inmigración) dice que DACA se otorga por dos años y se puede renovar.",
+            "La acción diferida es una forma de discreción procesal del gobierno: decide, caso por caso, no buscar la remoción de alguien por un tiempo limitado. USCIS explica que la acción diferida no da un estatus migratorio legal y no borra los periodos anteriores de presencia ilegal. USCIS también dice que puede terminar el DACA de una persona en cualquier momento, a su discreción. Por separado, una persona con DACA puede pedir un Documento de Autorización de Empleo (permiso de trabajo).",
+            "DACA, por sí solo, no es un camino a la green card ni a la ciudadanía. USCIS afirma que la acción diferida no otorga la residencia permanente ni un camino a la ciudadanía, y que solo el Congreso puede crear esos derechos. Algunas personas con DACA podrían tener otras vías para inmigrar según su situación; quienes están en ese caso suelen consultar con un abogado de inmigración o un representante acreditado por el Departamento de Justicia (DOJ).",
+            "En términos generales, las pautas cubren a personas que tenían menos de 31 años el 15 de junio de 2012; llegaron a EE. UU. antes de cumplir 16 años; han vivido aquí de forma continua desde el 15 de junio de 2007; estaban presentes el 15 de junio de 2012; estudian, terminaron la secundaria o un GED, o son veteranos con licenciamiento honorable; y no tienen ciertos antecedentes penales. Cumplir las pautas no garantiza la aprobación, porque cada solicitud se decide caso por caso.",
+            "El 30 de agosto de 2022, el Departamento de Seguridad Nacional (DHS) publicó la Regla Final de DACA. Esta convirtió la política de 2012 en reglamentos formales, con la intención declarada de \"preservar y fortalecer\" DACA. En 2023, un tribunal federal de Texas determinó que la regla era ilegal. Por órdenes judiciales, USCIS sigue aceptando y procesando las renovaciones; acepta las solicitudes por primera vez, pero no las procesa. USCIS considera una solicitud como inicial (por primera vez) si el último DACA de la persona venció hace más de un año o fue terminado. El siguiente capítulo explica la situación actual."
+          ]
+        },
+        "detailed": {
+          "en": [
+            "DACA began with a June 15, 2012 memorandum from the Secretary of Homeland Security. It directed that certain people who came to the U.S. as children could be considered for deferred action for a period of two years, subject to renewal. The 2022 Final Rule, codified at 8 CFR 236.21 through 236.25, replaced the 2012 memorandum. In 2023, however, the U.S. District Court for the Southern District of Texas found the rule unlawful. Under the resulting court orders and a January 17, 2025 Fifth Circuit decision, USCIS accepts and processes renewals under the rule; it accepts initial requests but does not process them. Under 8 CFR 236.21(d), grants made under the earlier policy stay valid until they expire.",
+            "8 CFR 236.21(c)(1) describes deferred action as a form of enforcement discretion not to pursue the removal of certain noncitizens for a limited period. It \"does not confer any right or entitlement to remain in or reenter the United States\" and does not stop DHS from beginning removal proceedings or other enforcement at any time. USCIS's DACA FAQs add that deferred action does not confer lawful immigration status and that USCIS may terminate a grant at its discretion.",
+            "The regulation attaches some limited consequences to a grant. Under 8 CFR 236.21(c)(2), USCIS may grant employment authorization to recipients who show economic need. Under 236.21(c)(3), a recipient is considered \"lawfully present\" for certain purposes defined in 8 CFR 1.3. Under 236.21(c)(4), a recipient is not considered unlawfully present during the period of deferred action for purposes of the unlawful-presence inadmissibility bars in INA § 212(a)(9), 8 U.S.C. § 1182(a)(9). \"Lawfully present\" in this narrow sense is not the same as having lawful immigration status. USCIS's FAQs also state that deferred action does not excuse previous periods of unlawful presence.",
+            "DACA is not, by itself, a path to permanent residence or citizenship. USCIS's FAQs say deferred action does not confer lawful permanent resident status or a path to citizenship and that only Congress can confer those rights. Whether a particular recipient has a separate basis to immigrate depends on individual facts and is a question for an immigration attorney or DOJ-accredited representative.",
+            "The threshold guidelines, as summarized on the USCIS DACA page, are: under 31 on June 15, 2012 (born on or after June 16, 1981); arrival before age 16; continuous residence since June 15, 2007; physical presence on June 15, 2012 and at the time of the request; no lawful status on June 15, 2012 and at the time of the request; current school enrollment, a high school diploma or GED, or honorable discharge from the Coast Guard or Armed Forces; and no disqualifying criminal history or threat to national security or public safety. The rule places the criteria at 8 CFR 236.22 and procedures at 236.23. Approval remains discretionary.",
+            "Travel matters for continuous residence. USCIS says brief, casual, and innocent travel before August 15, 2012 does not break continuous residence. It also says that a person who travels outside the U.S. on or after that date and before USCIS decides their DACA request will not be considered for DACA. For recipients, leaving the country without advance parole (advance permission to travel and return) carries a significant risk of not being able to reenter, and USCIS may terminate the DACA of a recipient who travels without advance parole and then reenters without inspection. The Final Rule has been the subject of litigation in the U.S. District Court for the Southern District of Texas and the Fifth Circuit; its current effect is covered in the next chapter."
+          ],
+          "es": [
+            "DACA comenzó con un memorando del 15 de junio de 2012 de la secretaria de Seguridad Nacional. Indicaba que ciertas personas que llegaron a EE. UU. de niños podían ser consideradas para acción diferida por dos años, con posibilidad de renovación. La Regla Final de 2022, codificada en 8 CFR 236.21 a 236.25 (el Código de Reglamentos Federales), reemplazó el memorando de 2012. Sin embargo, en 2023 el Tribunal Federal de Distrito para el Distrito Sur de Texas determinó que la regla era ilegal. Por las órdenes judiciales resultantes y una decisión del Quinto Circuito del 17 de enero de 2025, USCIS acepta y procesa las renovaciones bajo la regla; acepta las solicitudes iniciales, pero no las procesa. Según 8 CFR 236.21(d), las concesiones de acción diferida otorgadas bajo la política anterior siguen vigentes hasta que vencen.",
+            "8 CFR 236.21(c)(1) describe la acción diferida como una forma de discreción en la aplicación de la ley para no buscar la remoción de ciertas personas extranjeras por un periodo limitado. No otorga ningún derecho a permanecer en EE. UU. ni a volver a entrar, y no impide que el DHS inicie un proceso de remoción u otras medidas en cualquier momento. Las preguntas frecuentes de USCIS sobre DACA añaden que la acción diferida no otorga estatus migratorio legal y que USCIS puede terminarla a su discreción.",
+            "El reglamento le da a DACA algunos efectos limitados. Según 8 CFR 236.21(c)(2), USCIS puede otorgar permiso de trabajo a quienes demuestren necesidad económica. Según 236.21(c)(3), la persona se considera \"legalmente presente\" (lawfully present) para ciertos fines definidos en 8 CFR 1.3. Según 236.21(c)(4), durante la acción diferida la persona no se considera en presencia ilegal para efectos de las prohibiciones de admisibilidad de la sección 212(a)(9) de la Ley de Inmigración y Nacionalidad (INA), 8 U.S.C. § 1182(a)(9). Estar \"legalmente presente\" en este sentido limitado no es lo mismo que tener un estatus migratorio legal. Las preguntas frecuentes de USCIS también dicen que la acción diferida no borra los periodos anteriores de presencia ilegal.",
+            "DACA, por sí solo, no es un camino a la residencia permanente ni a la ciudadanía. Las preguntas frecuentes de USCIS dicen que la acción diferida no otorga la residencia permanente ni un camino a la ciudadanía, y que solo el Congreso puede otorgar esos derechos. Si una persona en particular tiene otra base para inmigrar depende de sus circunstancias y es una pregunta para un abogado de inmigración o un representante acreditado por el DOJ.",
+            "Las pautas básicas, según el resumen de la página de DACA de USCIS, son: tener menos de 31 años el 15 de junio de 2012 (haber nacido el 16 de junio de 1981 o después); haber llegado antes de los 16 años; residencia continua desde el 15 de junio de 2007; presencia física el 15 de junio de 2012 y al presentar la solicitud; no tener estatus legal el 15 de junio de 2012 ni al presentar la solicitud; estar estudiando, tener diploma de secundaria o GED, o ser veterano con licenciamiento honorable de la Guardia Costera o las Fuerzas Armadas; y no tener antecedentes penales descalificantes ni representar una amenaza para la seguridad nacional o pública. La regla ubica los criterios en 8 CFR 236.22 y los procedimientos en 236.23. La aprobación sigue siendo discrecional.",
+            "Los viajes afectan la residencia continua. USCIS dice que un viaje breve, casual e inocente antes del 15 de agosto de 2012 no interrumpe la residencia continua. También dice que quien viaja fuera de EE. UU. en esa fecha o después, y antes de que USCIS decida su solicitud de DACA, no será considerado para DACA. Para quienes ya tienen DACA, salir del país sin permiso adelantado de viaje (advance parole) implica un riesgo importante de no poder volver a entrar, y USCIS puede terminar el DACA de quien viaja sin permiso adelantado y luego vuelve a entrar sin inspección. La Regla Final ha sido objeto de litigio en el Tribunal Federal de Distrito del Sur de Texas y en el Quinto Circuito; su efecto actual se explica en el siguiente capítulo."
+          ]
+        }
+      },
+      "definitions": [
+        {
+          "term": {
+            "en": "Deferred action",
+            "es": "Acción diferida"
+          },
+          "definition": {
+            "en": "A decision by the government, made case by case, not to pursue someone's removal (deportation) for a limited time. It is not a lawful immigration status and can be ended.",
+            "es": "Una decisión del gobierno, tomada caso por caso, de no buscar la remoción (deportación) de una persona por un tiempo limitado. No es un estatus migratorio legal y se puede terminar."
+          }
+        },
+        {
+          "term": {
+            "en": "Lawful immigration status",
+            "es": "Estatus migratorio legal"
+          },
+          "definition": {
+            "en": "A legal category the immigration laws give a person, such as a student visa holder or a permanent resident. USCIS says DACA does not give this.",
+            "es": "Una categoría legal que las leyes de inmigración le dan a una persona, como la de estudiante con visa o residente permanente. USCIS dice que DACA no la otorga."
+          }
+        },
+        {
+          "term": {
+            "en": "Employment Authorization Document (EAD)",
+            "es": "Documento de Autorización de Empleo (EAD)"
+          },
+          "definition": {
+            "en": "A card from USCIS that shows a person is allowed to work in the U.S. for a set period. DACA recipients can request one separately.",
+            "es": "Una tarjeta de USCIS que muestra que una persona puede trabajar en EE. UU. por un periodo determinado. Las personas con DACA pueden pedirla por separado."
+          }
+        },
+        {
+          "term": {
+            "en": "Advance parole",
+            "es": "Permiso adelantado de viaje (advance parole)"
+          },
+          "definition": {
+            "en": "Permission requested before leaving the U.S. that allows a person to try to return. USCIS warns that leaving without it carries a significant risk of not being able to reenter.",
+            "es": "Un permiso que se pide antes de salir de EE. UU. para poder intentar regresar. USCIS advierte que salir sin él implica un riesgo importante de no poder volver a entrar."
+          }
+        }
+      ],
+      "example": {
+        "en": "Illustrative example (invented): Marisol came to the U.S. at age 6 and received DACA. Her DACA lets the government pause removal for two years at a time, and she has a work permit. Her DACA does not make her a permanent resident, so when she wonders whether she has any way to get a green card, she plans to ask a DOJ-accredited representative to look at her full history.",
+        "es": "Ejemplo ilustrativo (inventado): Marisol llegó a EE. UU. a los 6 años y recibió DACA. Su DACA hace que el gobierno pause su remoción por periodos de dos años, y tiene permiso de trabajo. DACA no la convierte en residente permanente, así que, para saber si tiene alguna vía a la green card, piensa pedirle a un representante acreditado por el DOJ que revise toda su historia."
+      },
+      "why_it_matters": {
+        "en": "Many families mix up DACA with legal status or a green card. Knowing what DACA does and does not do helps people understand their protections, their limits, and why getting individual legal advice matters.",
+        "es": "Muchas familias confunden DACA con un estatus legal o con la green card. Saber qué hace y qué no hace DACA ayuda a entender sus protecciones, sus límites y por qué es importante recibir asesoría legal individual."
+      },
+      "time_sensitive": true,
+      "time_sensitive_note": {
+        "en": "As of November 12, 2026: the USCIS DACA page says that, under a federal court order in Texas, DHS is prohibited from granting first-time (initial) DACA requests. USCIS continues to accept initial requests but does not process them at this time. It continues to accept and process renewal requests, and current DACA grants and related work permits remain valid until they expire unless individually terminated. Court cases are ongoing (see the next chapter); check https://www.uscis.gov/DACA for updates.",
+        "es": "Al 12 de noviembre de 2026: la página de DACA de USCIS dice que, por una orden de un tribunal federal de Texas, el DHS tiene prohibido aprobar solicitudes de DACA por primera vez (iniciales). USCIS sigue aceptando las solicitudes iniciales, pero por el momento no las procesa. Sigue aceptando y procesando las solicitudes de renovación, y el DACA y los permisos de trabajo relacionados que están vigentes siguen siendo válidos hasta que vencen, salvo que se terminen de forma individual. Los casos judiciales continúan (ver el siguiente capítulo); revisa https://www.uscis.gov/DACA para ver novedades."
+      },
+      "sources": [
+        {
+          "title": "Consideration of Deferred Action for Childhood Arrivals (DACA)",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/DACA",
+          "published": "2025-01-24",
+          "accessed": "2026-11-12",
+          "supports": "2012 announcement and two-year renewable period; guidelines summary; Aug. 30, 2022 Final Rule at 8 CFR 236.21-236.25 replacing the 2012 memorandum; Sept. 13, 2023 S.D. Tex. decision finding the Final Rule unlawful; renewals accepted and processed, initial requests accepted but not processed; current grants valid until expiration; travel rules (before and on or after Aug. 15, 2012), advance parole warning, and possible termination after reentry without inspection"
+        },
+        {
+          "title": "8 CFR § 236.21 - Applicability (Deferred Action for Childhood Arrivals)",
+          "publisher": "Legal Information Institute, Cornell Law School (text of the Code of Federal Regulations)",
+          "url": "https://www.law.cornell.edu/cfr/text/8/236.21",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "Deferred action as enforcement discretion with no right to remain; employment authorization on economic need; lawful presence for limited purposes; not unlawfully present for INA 212(a)(9); replacement of the 2012 memorandum and validity of prior grants"
+        },
+        {
+          "title": "Frequently Asked Questions (DACA)",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/humanitarian/consideration-of-deferred-action-for-childhood-arrivals-daca/frequently-asked-questions",
+          "published": "2025-10-30",
+          "accessed": "2026-11-12",
+          "supports": "Deferred action does not confer lawful status or excuse unlawful presence; USCIS may terminate DACA at its discretion; DACA does not confer permanent residence or a path to citizenship (only Congress can)"
+        },
+        {
+          "title": "DACA Litigation Information and Frequently Asked Questions",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/humanitarian/consideration-of-deferred-action-for-childhood-arrivals-daca/daca-litigation-information-and-frequently-asked-questions",
+          "published": "2024-12-31",
+          "accessed": "2026-11-12",
+          "supports": "Definition of initial vs. renewal DACA requests: a request filed more than one year after the last grant expired, or after the most recent grant was terminated, is an initial request"
+        }
+      ],
+      "last_verified": "2026-11-12",
+      "reading_minutes": 5
+    },
+    {
+      "id": "daca-today",
+      "title": {
+        "en": "DACA Today: Renewals, New Requests, and the Courts",
+        "es": "DACA hoy: renovaciones, solicitudes nuevas y los tribunales"
+      },
+      "summary": {
+        "en": "USCIS says it is processing DACA renewals and accepting, but not processing, first-time requests. Court cases are still shaping what comes next.",
+        "es": "USCIS dice que procesa renovaciones de DACA y acepta, pero no procesa, solicitudes por primera vez. Los casos en los tribunales siguen definiendo lo que viene."
+      },
+      "levels": {
+        "simple": {
+          "en": [
+            "Right now, people who already have DACA can still renew it. USCIS, the immigration benefits agency, says it is accepting and processing renewals.",
+            "People asking for DACA for the first time can send a request. But USCIS says it will not process (decide) first-time requests at this time. So new requests are on hold.",
+            "Current DACA and work permits stay valid until they expire. The government can still end a person's DACA on an individual basis.",
+            "This is because of a long court case that started in Texas. The courts have not finished. In 2026, the government also proposed a rule that would add some new conditions for DACA work permits, but it is only a proposal for now. Rules could change, so check the official USCIS DACA page for news."
+          ],
+          "es": [
+            "Por ahora, las personas que ya tienen DACA pueden renovarlo. USCIS, la agencia de beneficios de inmigración, dice que acepta y procesa las renovaciones.",
+            "Quienes piden DACA por primera vez pueden enviar su solicitud. Pero USCIS dice que por ahora no procesará (no decidirá) esas solicitudes. Así que las solicitudes nuevas están en espera.",
+            "El DACA y los permisos de trabajo actuales siguen válidos hasta que vencen. El gobierno todavía puede dar por terminado el DACA de una persona de forma individual.",
+            "Esto se debe a un largo caso judicial que empezó en Texas. Los tribunales no han terminado. En 2026, el gobierno también propuso una regla que agregaría algunas condiciones nuevas para los permisos de trabajo de DACA, pero por ahora es solo una propuesta. Las reglas pueden cambiar, así que revisa la página oficial de DACA de USCIS para ver novedades."
+          ]
+        },
+        "standard": {
+          "en": [
+            "As of November 12, 2026, the USCIS DACA page says three main things. (The \"last reviewed\" date shown at the bottom of the page, January 24, 2025 when NewsLens checked, may not reflect every update.) Renewals: \"Pursuant to the court's order, USCIS will continue to accept and process DACA renewal requests.\" First-time requests: \"USCIS will continue to accept initial requests but will not process initial DACA requests at this time.\" Existing grants: current DACA grants and related work permits \"remain valid until they expire\" unless individually terminated.",
+            "For renewals, USCIS recommends filing between 120 and 150 days before the expiration date on the current approval notice (Form I-797). It says filing earlier than 150 days before expiration will not lead to a faster decision.",
+            "The reason for the hold on first-time requests is a lawsuit in the U.S. District Court for the Southern District of Texas. According to USCIS, that court issued an injunction (a court order stopping something) on July 16, 2021, extended it to the 2022 Final Rule on October 14, 2022, and on September 13, 2023 found the Final Rule unlawful. The court left a partial stay in place so DHS could keep serving people who received DACA before July 16, 2021, but it barred DHS from granting initial DACA requests and related work permits under the rule.",
+            "On January 17, 2025, the U.S. Court of Appeals for the Fifth Circuit issued its decision. The Congressional Research Service (CRS), which writes reports for Congress, explains that the Fifth Circuit limited the injunction to the State of Texas and found that the deferred action part of DACA could be separated from the work authorization part. CRS reported that, as of September 2025, the district court had not yet issued a new order putting that narrower ruling into effect.",
+            "The USCIS page says USCIS \"will not process initial DACA requests at this time\" and does not mention any exception by state. In the district court, the parties filed the briefs the judge asked for between September and November 2025, and in January 2026 the court allowed an outside (amicus) memorandum. As of the latest docket entry NewsLens checked (September 17, 2026), the court had not issued a new order changing the injunction. Separately, on June 5, 2026, DHS published a proposed rule about discretionary work permits. It says some of its proposed changes, about criminal history and biometrics, would apply to work permits based on DACA. A proposed rule is not in effect; it can change or be withdrawn before any final rule. If you are deciding whether to file a renewal or an initial request, an immigration attorney or DOJ-accredited representative can explain how the latest rules apply to you."
+          ],
+          "es": [
+            "Al 12 de noviembre de 2026, la página de DACA de USCIS dice tres cosas principales. (La fecha de \"última revisión\" que aparece al pie de la página, el 24 de enero de 2025 cuando NewsLens la consultó, puede no reflejar todas las actualizaciones.) Renovaciones: de acuerdo con la orden del tribunal, USCIS seguirá aceptando y procesando las solicitudes de renovación de DACA. Solicitudes por primera vez: USCIS seguirá aceptando solicitudes iniciales, pero no procesará solicitudes iniciales de DACA por el momento (traducción de NewsLens; en inglés: \"at this time\"). DACA vigente: el DACA vigente y los permisos de trabajo relacionados siguen válidos hasta que vencen, salvo que se terminen de forma individual.",
+            "Para las renovaciones, USCIS recomienda presentar la solicitud entre 120 y 150 días antes de la fecha de vencimiento que aparece en el aviso de aprobación actual (Formulario I-797). Dice que presentarla más de 150 días antes no hará que la decisión llegue más rápido.",
+            "La pausa en las solicitudes nuevas se debe a una demanda en el Tribunal Federal de Distrito para el Distrito Sur de Texas. Según USCIS, ese tribunal emitió una orden judicial que prohíbe hacer algo (injunction) el 16 de julio de 2021, la extendió a la Regla Final de 2022 el 14 de octubre de 2022 y, el 13 de septiembre de 2023, declaró ilegal la Regla Final. El tribunal mantuvo una suspensión parcial para que el DHS siguiera atendiendo a quienes recibieron DACA antes del 16 de julio de 2021, pero le prohibió aprobar solicitudes iniciales de DACA y los permisos de trabajo relacionados bajo la regla.",
+            "El 17 de enero de 2025, la Corte de Apelaciones del Quinto Circuito emitió su decisión. El Servicio de Investigación del Congreso (CRS), que prepara informes para el Congreso, explica que el Quinto Circuito limitó la orden judicial al estado de Texas y concluyó que la parte de acción diferida de DACA se puede separar de la parte del permiso de trabajo. El CRS informó que, a septiembre de 2025, el tribunal de distrito todavía no había emitido una nueva orden para aplicar esa decisión más limitada.",
+            "La página de USCIS dice que USCIS no procesará solicitudes iniciales de DACA por el momento (traducción de NewsLens; en inglés: \"will not process initial DACA requests at this time\") y no menciona ninguna excepción por estado. En el tribunal de distrito, las partes presentaron entre septiembre y noviembre de 2025 los escritos que pidió el juez, y en enero de 2026 el tribunal permitió un memorando de terceros (amicus curiae). Según la anotación más reciente del expediente que revisó NewsLens (17 de septiembre de 2026), el tribunal no había emitido una nueva orden que cambiara la orden judicial. Por otro lado, el 5 de junio de 2026 el DHS publicó una propuesta de regla sobre permisos de trabajo discrecionales. Dice que algunos de sus cambios propuestos, sobre antecedentes penales y datos biométricos, se aplicarían a los permisos de trabajo basados en DACA. Una regla propuesta no está vigente; puede cambiar o retirarse antes de cualquier regla final. Si estás decidiendo si presentar una renovación o una solicitud inicial, un abogado de inmigración o un representante acreditado por el Departamento de Justicia (DOJ) puede explicarte cómo se aplican las reglas más recientes a tu caso."
+          ]
+        },
+        "detailed": {
+          "en": [
+            "Current USCIS position. As of November 12, 2026, the USCIS DACA page carries an alert titled \"Important Update on Deferred Action for Childhood Arrivals\" and, when NewsLens checked, a footer date of January 24, 2025 (a CRS report from September 2025 saw a different footer date on the same page, so this date may not reflect every update). It states: \"On Jan. 17, 2025, the U.S. Court of Appeals for the Fifth Circuit issued a decision regarding the DACA Final Rule.\" It continues: \"Pursuant to the court's order, USCIS will continue to accept and process DACA renewal requests\" and related employment authorization applications under 8 CFR 236.22 and 236.23, and \"USCIS will continue to accept initial requests but will not process initial DACA requests at this time.\" Current grants of DACA and related Employment Authorization Documents \"remain valid until they expire\" unless individually terminated.",
+            "Renewal timing. USCIS says it processes most renewals within 120 days, recommends filing between 120 and 150 days before the expiration date on the current Form I-797 approval notice, and states that filing earlier than 150 days before expiration \"will not result in a faster decision.\"",
+            "District court history, as described by USCIS. In Texas v. United States in the U.S. District Court for the Southern District of Texas, the court issued an injunction on July 16, 2021, which the Fifth Circuit affirmed; on October 14, 2022 the court extended the injunction to the Final Rule; and on September 13, 2023 it found the Final Rule unlawful and expanded the injunction. The court kept a partial stay in place for \"all DACA recipients who received their initial DACA status prior to July 16, 2021.\" Under the injunction, DHS \"is prohibited from granting initial DACA requests and related employment authorization under the final rule.\"",
+            "Fifth Circuit decision (No. 23-40653, Jan. 17, 2025), as summarized by CRS. The Congressional Research Service (Legal Sidebar LSB11369, Sept. 16, 2025) reports that the Fifth Circuit held the Final Rule was substantially the same as the 2012 memorandum and unlawful under the INA; found the deferred action (forbearance) provisions severable from the work authorization provisions; limited the injunction to Texas; and kept the stay in place for current recipients. CRS reports the mandate issued on March 11, 2025, and that the case was remanded for further proceedings. On July 22, 2025, the district court requested briefing on issues including the effect of Trump v. CASA, Inc. and differential treatment of Texas and non-Texas recipients; as of CRS's publication, the matter remained pending and no modified order had issued.",
+            "What remains unclear. The USCIS page does not say whether or how processing will differ for Texas residents, and it does not give a date for resuming processing of initial requests. The CRS report notes that some members of Congress argued in June 2025 that the mandate allowed processing outside Texas, but USCIS's published position remains that initial requests are accepted and not processed. Since the CRS report, the court docket (Texas v. United States, No. 1:18-cv-00068, S.D. Tex.) shows that the United States, New Jersey, the plaintiff states led by Texas (which attached a proposed order modifying the injunction), and the DACA-recipient intervenors filed responses to the July 22, 2025 order on September 29, 2025, with further responses and replies in November 2025 and an amicus memorandum allowed on January 20, 2026. Through docket entry 828 (September 17, 2026; the CourtListener copy NewsLens checked was last updated that day), the court's orders were procedural; NewsLens found no order modifying the injunction. Separately, DHS published a proposed rule on June 5, 2026 (Federal Register document 2026-11285, \"Clarification of Discretionary Employment Authorization for Certain Aliens\"); it states that its specific changes to 8 CFR 274a.12(c)(14) do not apply to DACA-based work authorization under (c)(33), but that its proposed changes \"relating to criminal aliens and biometrics\" do apply to employment authorization based on a grant of DACA. The comment period closed August 4, 2026; it is a proposal, not a final rule. Readers should treat the current situation as unsettled and check https://www.uscis.gov/DACA directly.",
+            "Practical framing. Because the status of initial requests, possible Texas-specific limits on work authorization, and the timing of any new order all depend on pending litigation, these points can change quickly. People weighing whether to file a renewal or an initial request often speak with an immigration attorney or a DOJ-accredited representative, who can review both the person's history and the latest court filings."
+          ],
+          "es": [
+            "Posición actual de USCIS. Al 12 de noviembre de 2026, la página de DACA de USCIS muestra una alerta titulada \"Important Update on Deferred Action for Childhood Arrivals\" (Actualización importante sobre DACA) y, cuando NewsLens la consultó, una fecha al pie del 24 de enero de 2025 (un informe del CRS de septiembre de 2025 vio otra fecha al pie en la misma página, así que esta fecha puede no reflejar todas las actualizaciones). Dice que el 17 de enero de 2025 la Corte de Apelaciones del Quinto Circuito emitió una decisión sobre la Regla Final de DACA. Añade que, de acuerdo con la orden del tribunal, USCIS seguirá aceptando y procesando las renovaciones de DACA y las solicitudes de permiso de trabajo relacionadas bajo 8 CFR 236.22 y 236.23, y que seguirá aceptando solicitudes iniciales, pero no procesará solicitudes iniciales de DACA por el momento (traducción de NewsLens; el texto oficial está en inglés: \"USCIS will continue to accept initial requests but will not process initial DACA requests at this time\"). El DACA vigente y los Documentos de Autorización de Empleo relacionados siguen válidos hasta su vencimiento, salvo que se terminen de forma individual.",
+            "Plazos de renovación. USCIS dice que procesa la mayoría de las renovaciones en 120 días, recomienda presentar entre 120 y 150 días antes de la fecha de vencimiento del aviso de aprobación actual (Formulario I-797) y afirma que presentar más de 150 días antes no dará una decisión más rápida.",
+            "Historia en el tribunal de distrito, según USCIS. En el caso Texas v. United States, en el Tribunal Federal de Distrito para el Distrito Sur de Texas, el tribunal emitió una orden judicial el 16 de julio de 2021, que el Quinto Circuito confirmó; el 14 de octubre de 2022 la extendió a la Regla Final; y el 13 de septiembre de 2023 declaró ilegal la Regla Final y amplió la orden. El tribunal mantuvo una suspensión parcial para todas las personas que recibieron DACA por primera vez antes del 16 de julio de 2021. Bajo esa orden, el DHS tiene prohibido aprobar solicitudes iniciales de DACA y los permisos de trabajo relacionados bajo la regla final.",
+            "Decisión del Quinto Circuito (n.º 23-40653, 17 de enero de 2025), según el CRS. El Servicio de Investigación del Congreso (Legal Sidebar LSB11369, 16 de septiembre de 2025) informa que el Quinto Circuito concluyó que la Regla Final era prácticamente igual al memorando de 2012 e ilegal bajo la INA; que las disposiciones de acción diferida (forbearance) se pueden separar de las de permiso de trabajo; limitó la orden judicial a Texas; y mantuvo la suspensión para quienes ya tienen DACA. El CRS indica que el mandato se emitió el 11 de marzo de 2025 y que el caso volvió al tribunal de distrito. El 22 de julio de 2025, ese tribunal pidió escritos sobre temas como el efecto del caso Trump v. CASA, Inc. y el trato distinto a personas con DACA dentro y fuera de Texas; a la fecha del informe del CRS, el asunto seguía pendiente y no se había emitido una orden modificada.",
+            "Lo que no está claro. La página de USCIS no dice si el procesamiento será distinto para residentes de Texas ni da una fecha para reanudar el procesamiento de solicitudes iniciales. El informe del CRS señala que algunos miembros del Congreso argumentaron en junio de 2025 que el mandato permitía procesar solicitudes fuera de Texas, pero la posición publicada de USCIS sigue siendo que las solicitudes iniciales se aceptan y no se procesan. Después del informe del CRS, el expediente judicial (Texas v. United States, n.º 1:18-cv-00068, S.D. Tex.) muestra que Estados Unidos, Nueva Jersey, los estados demandantes encabezados por Texas (que adjuntaron una propuesta de orden para modificar la orden judicial) y las personas con DACA que intervienen en el caso respondieron a la orden del 22 de julio de 2025 el 29 de septiembre de 2025, con más respuestas y réplicas en noviembre de 2025 y un memorando de amicus curiae permitido el 20 de enero de 2026. Hasta la anotación 828 del expediente (17 de septiembre de 2026; la copia de CourtListener que revisó NewsLens se actualizó por última vez ese día), las órdenes del tribunal fueron de trámite; NewsLens no encontró una orden que modifique la orden judicial. Por otro lado, el DHS publicó el 5 de junio de 2026 una propuesta de regla (documento 2026-11285 del Registro Federal, \"Clarification of Discretionary Employment Authorization for Certain Aliens\"); dice que sus cambios específicos al 8 CFR 274a.12(c)(14) no se aplican a los permisos de trabajo basados en DACA bajo (c)(33), pero que sus cambios propuestos sobre antecedentes penales y datos biométricos sí se aplican a los permisos de trabajo basados en DACA. El periodo de comentarios cerró el 4 de agosto de 2026; es una propuesta, no una regla final. Conviene considerar la situación como no resuelta y revisar directamente https://www.uscis.gov/DACA.",
+            "En la práctica. Como el estado de las solicitudes iniciales, los posibles límites al permiso de trabajo solo en Texas y el momento de una nueva orden dependen de un litigio pendiente, estos puntos pueden cambiar rápido. Quienes evalúan si presentar una renovación o una solicitud inicial suelen consultar con un abogado de inmigración o un representante acreditado por el Departamento de Justicia (DOJ), que puede revisar sus antecedentes y los documentos judiciales más recientes."
+          ]
+        }
+      },
+      "definitions": [
+        {
+          "term": {
+            "en": "Initial request",
+            "es": "Solicitud inicial"
+          },
+          "definition": {
+            "en": "A request from someone who has never had DACA before. USCIS says it accepts these but is not processing them at this time.",
+            "es": "La solicitud de una persona que nunca ha tenido DACA. USCIS dice que las acepta, pero que por el momento no las procesa."
+          }
+        },
+        {
+          "term": {
+            "en": "Renewal request",
+            "es": "Solicitud de renovación"
+          },
+          "definition": {
+            "en": "A request to renew an existing period of DACA that is expiring. USCIS says it is accepting and processing these.",
+            "es": "Una solicitud para renovar un periodo de DACA que está por vencer. USCIS dice que las acepta y las procesa."
+          }
+        },
+        {
+          "term": {
+            "en": "Injunction",
+            "es": "Orden judicial (injunction)"
+          },
+          "definition": {
+            "en": "A court order that stops someone, such as a government agency, from doing something (or, less often, requires them to do something).",
+            "es": "Una orden de un tribunal que prohíbe a alguien, como una agencia del gobierno, hacer algo (o, con menos frecuencia, le exige hacer algo)."
+          }
+        },
+        {
+          "term": {
+            "en": "Remand",
+            "es": "Devolución del caso (remand)"
+          },
+          "definition": {
+            "en": "When an appeals court sends a case back to the lower court to take further steps, such as writing a new order.",
+            "es": "Cuando una corte de apelaciones devuelve un caso al tribunal inferior para que tome más pasos, como redactar una nueva orden."
+          }
+        }
+      ],
+      "example": {
+        "en": "Illustrative example (invented): Diego has had DACA since 2015, and his DACA expires in about four and a half months. Because USCIS says it is processing renewals and suggests filing 120 to 150 days before expiration, he checks the USCIS page before sending his renewal. His cousin Ana has never had DACA; she learns that USCIS accepts first-time requests but is not processing them right now, and she asks a legal aid clinic what that means for her.",
+        "es": "Ejemplo ilustrativo (inventado): Diego tiene DACA desde 2015 y le vence en unos cuatro meses y medio. Como USCIS dice que procesa renovaciones y sugiere presentarlas entre 120 y 150 días antes del vencimiento, revisa la página de USCIS antes de enviar su renovación. Su prima Ana nunca ha tenido DACA; se entera de que USCIS acepta solicitudes por primera vez, pero no las está procesando por ahora, y le pregunta a una clínica de ayuda legal qué significa eso para ella."
+      },
+      "why_it_matters": {
+        "en": "Many people depend on DACA for protection from removal and permission to work. Knowing exactly what USCIS says today, and what is still undecided in court, helps people avoid rumors and plan renewals on time.",
+        "es": "Muchas personas dependen de DACA para protegerse de la deportación y tener permiso de trabajo. Saber exactamente qué dice USCIS hoy, y qué sigue sin decidirse en los tribunales, ayuda a evitar rumores y a planear las renovaciones a tiempo."
+      },
+      "time_sensitive": true,
+      "time_sensitive_note": {
+        "en": "As of November 12, 2026: the USCIS DACA page says USCIS will continue to accept and process renewal requests, will continue to accept initial requests but will not process them at this time, and that current DACA grants and work permits remain valid until they expire unless individually terminated. The Fifth Circuit's January 17, 2025 decision limited the injunction to Texas (per the Congressional Research Service, September 16, 2025), but the USCIS page does not describe any state-specific differences. The district court docket shows the parties filed their last responses and replies in November 2025 (an amicus memorandum was added in January 2026) and no order modifying the injunction through September 17, 2026, the latest entry available to NewsLens. A June 5, 2026 proposed DHS rule (not final) would apply some new conditions to DACA-based work permits. This may change at any time; check https://www.uscis.gov/DACA.",
+        "es": "Al 12 de noviembre de 2026: la página de DACA de USCIS dice que USCIS seguirá aceptando y procesando renovaciones, que seguirá aceptando solicitudes iniciales pero no las procesará por el momento, y que el DACA y los permisos de trabajo actuales siguen válidos hasta su vencimiento salvo que se terminen de forma individual. La decisión del Quinto Circuito del 17 de enero de 2025 limitó la orden judicial a Texas (según el Servicio de Investigación del Congreso, 16 de septiembre de 2025), pero la página de USCIS no describe diferencias por estado. El expediente del tribunal de distrito muestra que las partes presentaron sus últimas respuestas y réplicas en noviembre de 2025 (en enero de 2026 se agregó un memorando de amicus curiae) y que no hubo una orden que modificara la orden judicial hasta el 17 de septiembre de 2026, la anotación más reciente disponible para NewsLens. Una propuesta de regla del DHS del 5 de junio de 2026 (no final) aplicaría algunas condiciones nuevas a los permisos de trabajo basados en DACA. Esto puede cambiar en cualquier momento; revisa https://www.uscis.gov/DACA."
+      },
+      "sources": [
+        {
+          "title": "Consideration of Deferred Action for Childhood Arrivals (DACA)",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/DACA",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "Current alert: renewals accepted and processed; initial requests accepted but not processed at this time; current grants valid until expiration; renewal filing window; district court history (July 16, 2021; Oct. 14, 2022; Sept. 13, 2023) and partial stay (footer date shown when accessed: January 24, 2025)"
+        },
+        {
+          "title": "Deferred Action for Childhood Arrivals (DACA): Litigation Status Update (Legal Sidebar LSB11369)",
+          "publisher": "Congressional Research Service (CRS), Library of Congress (official page blocks automated reading; text verified through the copy below)",
+          "url": "https://www.congress.gov/crs-product/LSB11369",
+          "published": "2025-09-16",
+          "accessed": "2026-11-12",
+          "supports": "Fifth Circuit's Jan. 17, 2025 holding (severability, injunction limited to Texas, stay kept for current recipients); mandate issued March 11, 2025; remand and July 22, 2025 briefing order; no modified order as of publication; June 2025 letter from senators"
+        },
+        {
+          "title": "Deferred Action for Childhood Arrivals (DACA): Litigation Status Update (LSB11369), copy of the CRS text",
+          "publisher": "EveryCRSReport.com (unofficial copy, used because congress.gov blocks automated reading)",
+          "url": "https://www.everycrsreport.com/reports/LSB11369.html",
+          "published": "2025-09-16",
+          "accessed": "2026-11-12",
+          "supports": "Same report text; links to the official congress.gov page"
+        },
+        {
+          "title": "State of Texas v. United States of America, No. 1:18-cv-00068 (S.D. Tex.), court docket",
+          "publisher": "CourtListener RECAP archive (Free Law Project), copy of the federal court's PACER docket",
+          "url": "https://www.courtlistener.com/docket/6382288/state-of-texas-v-united-states-of-america/",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "Responses to the July 22, 2025 order filed Sept. 29, 2025 (including Texas's proposed order modifying the injunction); parties' responses and replies through Nov. 24, 2025; amicus memorandum (non-party) Jan. 20, 2026; only procedural orders through entry 828 (Sept. 17, 2026)"
+        },
+        {
+          "title": "Clarification of Discretionary Employment Authorization for Certain Aliens (Proposed Rule, FR Doc. 2026-11285)",
+          "publisher": "Department of Homeland Security, Federal Register",
+          "url": "https://www.federalregister.gov/documents/2026/06/05/2026-11285/clarification-of-discretionary-employment-authorization-for-certain-aliens",
+          "published": "2026-06-05",
+          "accessed": "2026-11-12",
+          "supports": "Proposed rule; changes to (c)(14) do not apply to DACA, but proposed changes on criminal history and biometrics do apply to DACA-based work authorization; comments closed Aug. 4, 2026"
+        }
+      ],
+      "last_verified": "2026-11-12",
+      "reading_minutes": 6
+    }
+  ]
+}

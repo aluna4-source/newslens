@@ -1,0 +1,81 @@
+{
+  "id": "2026-16231",
+  "kind": "policy",
+  "legal_kind": "final_rule",
+  "headline": {
+    "en": "Employers that rely heavily on H-1B and L-1 workers now owe the 9-11 biometric fee on all extensions",
+    "es": "Los empleadores que dependen mucho de trabajadores H-1B y L-1 ahora pagan el cargo biométrico 9-11 en todas las extensiones"
+  },
+  "what_happened": {
+    "en": "A final rule from the Department of Homeland Security (DHS), effective September 9, 2026, changes when the 9-11 Response and Biometric Entry-Exit Fee must be paid. The fee applies to employers with 50 or more U.S. employees when more than half of them are in H-1B, L-1A, or L-1B status. Under the rule, these employers must pay it on every extension of status petition, including extensions for the same worker with the same employer, not only on initial petitions and change-of-employer petitions. The fee amounts stated in the rule are $4,000 for H-1B petitions and $4,500 for L-1 petitions.",
+    "es": "Una regla final del Departamento de Seguridad Nacional (DHS), vigente desde el 9 de septiembre de 2026, cambia cuándo debe pagarse el cargo biométrico 9-11 (9-11 Response and Biometric Entry-Exit Fee). El cargo se aplica a empleadores con 50 o más empleados en EE. UU. cuando más de la mitad están en estatus H-1B, L-1A o L-1B. Con esta regla, esos empleadores deben pagarlo en toda petición de extensión de estatus, incluso las extensiones para el mismo trabajador con el mismo empleador, y no solo en peticiones iniciales y de cambio de empleador. Los montos que indica la regla son $4,000 para peticiones H-1B y $4,500 para peticiones L-1."
+  },
+  "simple_terms": {
+    "en": "Some companies have a workforce made up mostly of H-1B and L-1 workers. They already paid an extra fee when hiring such workers or taking them over from another employer. Now they also pay it when they simply extend a current worker's stay. Companies that do not meet the 50-employee, more-than-half test are not covered.",
+    "es": "Algunas empresas tienen una plantilla compuesta mayormente por trabajadores H-1B y L-1. Ya pagaban un cargo adicional al contratar a esos trabajadores o al recibirlos de otro empleador. Ahora también lo pagan cuando solo extienden la estadía de un trabajador actual. Las empresas que no cumplen la condición de 50 empleados y más de la mitad no están incluidas."
+  },
+  "before": {
+    "en": "When the 9-11 Biometric Fee was created in 2015, DHS read the law to require it only when the separate fraud prevention and detection fee also applied, and the 2016 USCIS fee rule reflected that reading: petitions for an initial grant of H-1B or L-1 status and petitions involving a change of employer. Extension petitions filed by the same employer for the same worker did not owe the fee. A 2020 DHS fee rule adopted the broader reading, but according to DHS it was blocked by courts in its entirety before taking effect, in litigation unrelated to this fee, so DHS never changed its collection practice.",
+    "es": "Cuando se creó el cargo biométrico 9-11 en 2015, DHS interpretó que la ley lo exigía solo cuando también se aplicaba el cargo aparte de prevención y detección de fraude, y la regla de cargos de USCIS de 2016 reflejó esa interpretación: peticiones para conceder por primera vez el estatus H-1B o L-1 y peticiones con cambio de empleador. Las peticiones de extensión del mismo empleador para el mismo trabajador no pagaban el cargo. Una regla de cargos de DHS de 2020 adoptó la interpretación más amplia, pero según DHS los tribunales la bloquearon por completo antes de que entrara en vigor, en un litigio no relacionado con este cargo, por lo que DHS nunca cambió su forma de cobro."
+  },
+  "what_changes": {
+    "en": [
+      "Covered employers must pay the 9-11 Biometric Fee on all H-1B and L-1 extension of status petitions, even when the worker stays with the same employer.",
+      "The fee still applies, unchanged, to petitions seeking an initial grant of status.",
+      "Amounts stated in the rule (published August 10, 2026): $4,000 per H-1B petition and $4,500 per L-1 petition.",
+      "Amended petitions that do not seek an extension of the worker's current status are exempt.",
+      "The rule states the fee applies to petitions filed on or before September 30, 2027, the date Congress set for it to expire.",
+      "DHS says the rule applies only to petitions as of its implementation date, not to past or pending petitions."
+    ],
+    "es": [
+      "Los empleadores incluidos deben pagar el cargo biométrico 9-11 en todas las peticiones de extensión de estatus H-1B y L-1, aunque el trabajador siga con el mismo empleador.",
+      "El cargo sigue aplicándose, sin cambios, a las peticiones para conceder el estatus por primera vez.",
+      "Montos indicados en la regla (publicada el 10 de agosto de 2026): $4,000 por petición H-1B y $4,500 por petición L-1.",
+      "Las peticiones enmendadas que no piden extender el estatus actual del trabajador están exentas.",
+      "La regla indica que el cargo se aplica a peticiones presentadas hasta el 30 de septiembre de 2027, la fecha que fijó el Congreso para su vencimiento.",
+      "DHS dice que la regla se aplica solo a peticiones desde su fecha de implementación, no a peticiones pasadas o pendientes."
+    ]
+  },
+  "who_affected": {
+    "en": "Employers that petition for H-1B or L-1 workers and have 50 or more employees in the United States, with more than 50 percent of those employees in H-1B, L-1A, or L-1B status (the rule calls them covered employers). U.S. Customs and Border Protection (CBP) uses part of the fee money for the biometric entry-exit system.",
+    "es": "Empleadores que presentan peticiones para trabajadores H-1B o L-1 y tienen 50 o más empleados en Estados Unidos, con más del 50 por ciento de ellos en estatus H-1B, L-1A o L-1B (la regla los llama empleadores cubiertos). La Oficina de Aduanas y Protección Fronteriza (CBP) usa parte del dinero del cargo para el sistema biométrico de entrada y salida."
+  },
+  "status": {
+    "en": "Final rule, published August 10, 2026 (91 FR 51360), effective September 9, 2026. It finalizes a proposal published June 6, 2024 (89 FR 48339). NewsLens has not verified any court action on this rule.",
+    "es": "Regla final, publicada el 10 de agosto de 2026 (91 FR 51360), vigente desde el 9 de septiembre de 2026. Finaliza una propuesta publicada el 6 de junio de 2024 (89 FR 48339). NewsLens no ha verificado ninguna acción judicial sobre esta regla."
+  },
+  "why_it_matters": {
+    "en": "DHS says its 2016 reading of the law was not the best one and that Congress, in the 2015 law, added the phrase \"including an application for an extension of such status\" so the fee would apply to all extension petitions. DHS reports that from fiscal year 2018 to 2025, 27 percent of H-1B petitions from covered employers were subject to the fee, and that 75 percent would have been under the new reading. DHS says actual fee collections have fallen short of estimates and of what is needed to maintain and expand CBP's biometric operations.",
+    "es": "DHS dice que su interpretación de 2016 no era la mejor y que el Congreso, en la ley de 2015, añadió la frase \"including an application for an extension of such status\" (\"incluida una solicitud de extensión de dicho estatus\", traducción de NewsLens) para que el cargo se aplicara a todas las peticiones de extensión. DHS informa que, de los años fiscales 2018 a 2025, el 27 por ciento de las peticiones H-1B de empleadores cubiertos estuvieron sujetas al cargo, y que el 75 por ciento lo habría estado con la nueva interpretación. DHS dice que lo recaudado ha quedado por debajo de lo previsto y de lo necesario para mantener y ampliar las operaciones biométricas de CBP."
+  },
+  "sources": [
+    {
+      "title": "9-11 Response and Biometric Entry-Exit Fee for H-1B and L-1 Visas (final rule, 91 FR 51360)",
+      "publisher": "Federal Register / U.S. Department of Homeland Security (CBP)",
+      "url": "https://www.federalregister.gov/documents/2026/08/10/2026-16231/9-11-response-and-biometric-entry-exit-fee-for-h-1b-and-l-1-visas",
+      "published": "2026-08-10",
+      "accessed": "2026-11-13",
+      "supports": "All statements: covered employer test, fee amounts, extension change, exemptions, expiration date, effective date, prior interpretation and 2020 rule history, non-retroactivity, and DHS's reasons and data."
+    },
+    {
+      "title": "Fee Schedule (Form G-1055)",
+      "publisher": "U.S. Citizenship and Immigration Services",
+      "url": "https://www.uscis.gov/g-1055",
+      "published": null,
+      "accessed": "2026-11-13",
+      "supports": "Where readers can check current USCIS fees; not used as the source for any amount in this explanation."
+    }
+  ],
+  "time_sensitive_note": {
+    "en": "The amounts above are as stated in the rule published August 10, 2026. The rule says the fee applies to petitions filed on or before September 30, 2027, and fees can change later. Check the USCIS fee schedule (uscis.gov/g-1055) for current amounts.",
+    "es": "Los montos anteriores son los que indica la regla publicada el 10 de agosto de 2026. La regla dice que el cargo se aplica a peticiones presentadas hasta el 30 de septiembre de 2027, y los cargos pueden cambiar más adelante. Consulte la lista de tarifas de USCIS (uscis.gov/g-1055) para ver los montos vigentes."
+  },
+  "review": {
+    "status": "verified",
+    "written_by": "Claude (AI writer)",
+    "written_on": "2026-11-13",
+    "checked_by": "independent checker (Claude subagent)",
+    "checked_on": "2026-11-15",
+    "notes": "No court action or later amendment was found; court dockets were not searched. Checker note: the background section paraphrases the 2015 and 2010 statutes with the H-1B and L-1 amounts in an inconsistent order in places; the amounts here ($4,000 H-1B, $4,500 L-1) come from the regulatory text at 8 CFR 106.2(c)(8) and (c)(9). Checker (2026-11-15): verified every sentence against the final rule full text, including regulatory text at 8 CFR 106.2(c)(8)-(9); Federal Register search for RIN 1651-AB48 found no later rule. Changes: corrected the history (interpretation adopted in 2015, reflected in the 2016 fee rule); attributed the 2020 injunction history to DHS; quoted the statutory phrase exactly with a NewsLens translation in Spanish; '27 percent paid' corrected to 'were subject to'; status now says NewsLens has not verified court action; kept the official fee name in English in Spanish."
+  }
+}

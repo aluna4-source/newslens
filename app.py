@@ -1,0 +1,138 @@
+"""
+NewsLens web server (Version 2: immigration education and policy tracker).
+
+Run it with:   .venv/bin/python app.py
+Then open:     http://127.0.0.1:5050
+
+It only listens on your own computer (127.0.0.1), so nobody else on your
+network can reach it. Everything is free:
+  - Library chapters are stored in content/library/ (written from official sources).
+  - Bills come from GovInfo / Congress.gov official records (free).
+  - Policy updates come from the Federal Register API (free).
+No AI service is called by this website.
+"""
+
+import os
+from pathlib import Path
+
+from dotenv import load_dotenv
+from flask import Flask, jsonify, render_template, request
+
+from content import TOPICS, ContentStore
+from explanations import load_all as load_explanations, public_view
+from sources import DataStore, current_congress
+
+PROJECT_DIR = Path(__file__).resolve().parent
+
+# Optional settings (for example a free CONGRESS_API_KEY) can go in .env.
+load_dotenv(PROJECT_DIR / ".env")
+
+app = Flask(__name__)
+app.config["MAX_CONTENT_LENGTH"] = 1_000_000
+
+content_store = ContentStore(PROJECT_DIR / "content")
+data_store = DataStore(
+    Path(os.environ.get("NEWSLENS_CACHE_DIR") or PROJECT_DIR / "data" / "cache"),
+    PROJECT_DIR / "content" / "bills" / "watchlist.json",
+)
+AUTO_REFRESH = os.environ.get("NEWSLENS_OFFLINE", "").strip() != "1"
+STALE_AFTER_HOURS = 24
+EXPLANATIONS_DIR = PROJECT_DIR / "content" / "explanations"
+
+
+@app.get("/")
+def index():
+    return render_template("index.html")
+
+
+@app.get("/api/content")
+def get_content():
+    books, problems = content_store.books()
+    return jsonify(topics=TOPICS, books=books, problem_count=len(problems))
+
+
+def _freshness(name: str, data: dict | None) -> dict:
+    if AUTO_REFRESH and data_store.is_stale(name):
+        data_store.refresh_in_background(name)
+    data = data or {}
+    age = data_store.age_hours(name)
+    return {
+        "fetched_at": data.get("fetched_at"),
+        "age_hours": age,
+        # More than a day old means the last automatic check didn't succeed.
+        "stale": age is not None and age > STALE_AFTER_HOURS,
+        "refreshing": data_store.is_refreshing(name),
+        "last_error": data.get("last_error"),
+        "last_error_at": data.get("last_error_at"),
+        "source": data.get("source"),
+    }
+
+
+@app.get("/api/bills")
+def get_bills():
+    data = data_store.read("bills")
+    explanations = content_store.bill_explanations()
+    explained, _ = load_explanations(EXPLANATIONS_DIR)
+    bills = []
+    for bill in (data or {}).get("bills", []):
+        extra = explanations.get(bill["key"], {})
+        bills.append({**bill, **public_view(explained.get(bill["key"])),
+                      "topics": extra.get("topics", ["legislation"]),
+                      "explain": extra.get("explain"),
+                      "impacts": extra.get("impacts"),
+                      "explained_from": extra.get("explained_from"),
+                      "explain_sources": extra.get("sources", [])})
+    return jsonify(
+        bills=bills,
+        current_congress=current_congress(),
+        discovery=(data or {}).get("discovery"),
+        congress_key_configured=bool(os.environ.get("CONGRESS_API_KEY", "").strip()),
+        **_freshness("bills", data),
+    )
+
+
+@app.get("/api/policy")
+def get_policy():
+    data = data_store.read("policy")
+    explained, _ = load_explanations(EXPLANATIONS_DIR)
+    documents = [{**doc, **public_view(explained.get(doc["id"]))} for doc in (data or {}).get("documents", [])]
+    return jsonify(documents=documents, **_freshness("policy", data))
+
+
+@app.get("/api/explanations/status")
+def explanations_status():
+    """Counts of verified and awaiting-review explanations (for the README and tests)."""
+    explained, problems = load_explanations(EXPLANATIONS_DIR)
+    verified = sorted(k for k, v in explained.items() if v["review"]["status"] == "verified")
+    return jsonify(verified=verified, not_verified=sorted(set(explained) - set(verified)), problems=problems)
+
+
+@app.get("/api/news")
+def get_news():
+    """Official agency news releases (USCIS RSS feed), stored with fetch time."""
+    data = data_store.read("news")
+    return jsonify(items=(data or {}).get("items", []), **_freshness("news", data))
+
+
+@app.post("/api/refresh/<name>")
+def refresh(name):
+    if name not in ("bills", "policy", "news"):
+        return jsonify(error="Unknown data set."), 404
+    started = data_store.refresh_in_background(name, force=True)
+    message = ("Checking the official sources now…" if started else
+               "Already checked in the last minute, or a check is still running.")
+    return jsonify(started=started, message=message)
+
+
+@app.errorhandler(404)
+def not_found(error):
+    if request.path.startswith("/api/"):
+        return jsonify(error="Not found."), 404
+    return render_template("index.html"), 200
+
+
+if __name__ == "__main__":
+    port = int(os.environ.get("PORT", "5050"))
+    print(f"\nNewsLens is running. Open http://127.0.0.1:{port} in your browser.")
+    print("Press Control-C in this window to stop it.\n")
+    app.run(host="127.0.0.1", port=port, debug=False)

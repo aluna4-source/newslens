@@ -1,0 +1,85 @@
+{
+  "id": "119-hr-1312",
+  "kind": "bill",
+  "legal_kind": "bill",
+  "headline": {
+    "en": "House bill would bar asylum for people convicted of a felony or misdemeanor, with limited exceptions",
+    "es": "Proyecto de la Cámara impediría el asilo a personas condenadas por un delito grave o menor, con pocas excepciones"
+  },
+  "what_happened": {
+    "en": "H.R. 1312 would bar anyone convicted of a felony or a misdemeanor from receiving asylum, with limited exceptions. The Department of Homeland Security could designate political offenses committed outside the United States that would not count as crimes for this purpose.",
+    "es": "El H.R. 1312 impediría que cualquier persona condenada por un delito grave (felony) o un delito menor (misdemeanor) reciba asilo, con pocas excepciones. El Departamento de Seguridad Nacional (DHS) podría designar delitos políticos cometidos fuera de Estados Unidos que no contarían como delitos para este fin."
+  },
+  "simple_terms": {
+    "en": "Currently, only certain types of criminal convictions, such as for an aggravated felony, bar a person from receiving asylum. Under this bill, a conviction for any felony or misdemeanor would bar a person from receiving asylum, with limited exceptions. DHS could name certain political offenses committed outside the U.S. that would not count. It is only a proposal.",
+    "es": "Actualmente, solo ciertos tipos de condenas penales, como las de un delito grave con agravantes (aggravated felony), impiden que una persona reciba asilo. Con este proyecto, una condena por cualquier delito grave o menor impediría que una persona reciba asilo, con pocas excepciones. El DHS podría señalar ciertos delitos políticos cometidos fuera de EE. UU. que no contarían. Es solo una propuesta."
+  },
+  "before": {
+    "en": "According to the Congressional Research Service summary, under current law only certain criminal convictions bar a person from receiving asylum, such as a conviction for an aggravated felony, or for a particularly serious crime that leads to the person being deemed a danger to the United States.",
+    "es": "Según el resumen del Servicio de Investigación del Congreso (CRS), según la ley actual solo ciertas condenas penales impiden que una persona reciba asilo, como una condena por un delito grave con agravantes (aggravated felony) o por un delito particularmente grave por el cual se considera que la persona es un peligro para Estados Unidos."
+  },
+  "what_changes": {
+    "en": [
+      "Any felony or misdemeanor conviction would bar a person from receiving asylum, with limited exceptions.",
+      "DHS could designate political offenses committed outside the U.S. that would not count as crimes for this bar."
+    ],
+    "es": [
+      "Cualquier condena por delito grave o menor impediría que una persona reciba asilo, con pocas excepciones.",
+      "El DHS podría designar delitos políticos cometidos fuera de EE. UU. que no contarían como delitos para este impedimento."
+    ]
+  },
+  "who_affected": {
+    "en": "People seeking asylum who have been convicted of a felony or misdemeanor.",
+    "es": "Personas que buscan asilo y que han sido condenadas por un delito grave o menor."
+  },
+  "status": {
+    "en": "This is a bill, a proposal in Congress, not law. Rep. Mark Harris introduced it on February 13, 2025, and it was referred to the House Judiciary Committee the same day. That is the latest official action; no committee or floor vote is recorded.",
+    "es": "Es un proyecto de ley, una propuesta en el Congreso, no una ley. El representante Mark Harris lo presentó el 13 de febrero de 2025 y ese mismo día fue remitido al Comité Judicial de la Cámara. Esa es la acción oficial más reciente; no consta ninguna votación en comité ni en el pleno."
+  },
+  "why_it_matters": {
+    "en": "If enacted, the bill would expand the criminal bar to asylum from certain types of convictions to any felony or misdemeanor conviction, with limited exceptions. The official record shows it has not moved beyond committee referral.",
+    "es": "Si se aprobara, el proyecto ampliaría el impedimento penal para el asilo, de ciertos tipos de condenas a cualquier condena por delito grave o menor, con pocas excepciones. El registro oficial muestra que no ha avanzado más allá de su remisión a un comité."
+  },
+  "why_introduced": {
+    "en": "In a February 13, 2025 press release, Rep. Harris said he introduced the bill \"to end the abuse of our asylum laws and restore integrity of our immigration system.\"",
+    "es": "En un comunicado del 13 de febrero de 2025, el representante Harris dijo que presentó el proyecto para poner fin al abuso de las leyes de asilo y restaurar la integridad del sistema migratorio."
+  },
+  "sources": [
+    {
+      "title": "Bill status XML, H.R.1312 - No Asylum for Criminals Act of 2025 (119th Congress), including the CRS summary and actions",
+      "publisher": "GovInfo (U.S. Government Publishing Office)",
+      "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1312.xml",
+      "published": null,
+      "accessed": "2026-11-13",
+      "supports": "CRS summary (Introduced in House version, 2025-02-13) supports what_happened, simple_terms, before, what_changes, who_affected; actions list supports status and dates."
+    },
+    {
+      "title": "H.R.1312 - No Asylum for Criminals Act of 2025 (bill page)",
+      "publisher": "Congress.gov (Library of Congress)",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1312",
+      "published": null,
+      "accessed": "2026-11-13",
+      "supports": "Public page for the same official record; listed for readers. Not separately relied on."
+    },
+    {
+      "title": "Rep. Mark Harris fights to stop criminals from gaining asylum",
+      "publisher": "Office of Rep. Mark Harris (house.gov)",
+      "url": "https://markharris.house.gov/media/press-releases/rep-mark-harris-fights-stop-criminals-gaining-asylum",
+      "published": "2025-02-13",
+      "accessed": "2026-11-13",
+      "supports": "why_introduced (sponsor's stated reasons)."
+    }
+  ],
+  "time_sensitive_note": {
+    "en": "Status reflects the latest official action in the GovInfo record as checked on 2026-11-13 (latest action dated 2025-02-13). It may change if Congress acts on the bill.",
+    "es": "El estado refleja la acción oficial más reciente en el registro de GovInfo consultado el 2026-11-13 (última acción con fecha 2025-02-13). Puede cambiar si el Congreso actúa sobre el proyecto."
+  },
+  "review": {
+    "status": "verified",
+    "written_by": "NewsLens writer agent (Claude)",
+    "written_on": "2026-11-13",
+    "checked_by": "independent checker (Claude subagent)",
+    "checked_on": "2026-11-13",
+    "notes": "Written from the only CRS summary (Introduced in House, 2025-02-13). The summary does not say whether the bar would apply to pending cases or to convictions before enactment, so that is left out. Checker (2026-11-13): every sentence checked against the GovInfo BILLSTATUS XML (CRS summary and actions) and the listed sponsor statement; quotations match word for word. Changes: removed the unsourced definition of asylum ('protection for people who fear persecution'); replaced 'almost any conviction, even a minor one' with the summary's 'any felony or misdemeanor, with limited exceptions' and added the exceptions to the headline and what_changes; why_it_matters said 'certain serious convictions' but the summary says 'certain types', so it was corrected."
+  }
+}

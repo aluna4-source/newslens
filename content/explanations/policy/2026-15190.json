@@ -1,0 +1,81 @@
+{
+  "id": "2026-15190",
+  "kind": "policy",
+  "legal_kind": "interim_final_rule",
+  "headline": {
+    "en": "USCIS can now send some asylum cases to immigration court without an interview",
+    "es": "USCIS ahora puede enviar algunos casos de asilo a la corte de inmigración sin entrevista"
+  },
+  "what_happened": {
+    "en": "DHS changed its asylum regulations so that a USCIS asylum officer can refer certain affirmative asylum applications to an immigration judge at the Justice Department's Executive Office for Immigration Review (EOIR) without first interviewing the applicant. The officer decides based on the written record and other evidence, including background checks. DHS also removed the requirement that a referral letter include an assessment of the applicant's credibility, and changed its process so an officer may decide an applicant does not merit asylum as a matter of discretion without first deciding eligibility.",
+    "es": "El DHS cambió sus reglamentos de asilo para que un oficial de asilo de USCIS pueda remitir ciertas solicitudes de asilo afirmativo a un juez de inmigración de la Oficina Ejecutiva de Revisión de Casos de Inmigración (EOIR) del Departamento de Justicia sin entrevistar antes al solicitante. El oficial decide con base en el expediente escrito y otras pruebas, incluidas las verificaciones de antecedentes. El DHS también eliminó el requisito de que la carta de remisión incluya una evaluación de la credibilidad del solicitante, y cambió su proceso para que un oficial pueda decidir que el solicitante no merece asilo de forma discrecional sin decidir primero si cumple los requisitos."
+  },
+  "simple_terms": {
+    "en": "People who apply for asylum on their own with USCIS have long been offered an interview. Under this rule, if an officer reviews the file and finds the person is barred or not eligible, or does not merit asylum, and the person has no other lawful basis to stay, the officer can send the case to immigration court without an interview. USCIS still offers an interview before it grants or denies asylum. DHS says the application and documents may be the person's only chance to prove the claim before USCIS.",
+    "es": "Durante mucho tiempo, a las personas que solicitan asilo por su cuenta ante USCIS se les ofrecía una entrevista. Con esta regla, si un oficial revisa el expediente y determina que la persona tiene un impedimento, no cumple los requisitos o no merece el asilo, y no tiene otra base legal para permanecer, puede enviar el caso a la corte de inmigración sin entrevista. USCIS sigue ofreciendo una entrevista antes de aprobar o negar el asilo. El DHS dice que la solicitud y los documentos pueden ser la única oportunidad de la persona para probar su caso ante USCIS."
+  },
+  "before": {
+    "en": "According to the rule, the USCIS Asylum Division had a long-standing practice of offering an interview to everyone who filed a Form I-589 within its jurisdiction before deciding the case, even though DHS says no law required it. Regulations referred to an applicant's \"right to an interview\" and said an officer would review bars to filing \"in an interview.\" A letter referring a case to immigration court had to include an assessment of the applicant's credibility.",
+    "es": "Según la regla, la División de Asilo de USCIS tenía la práctica de larga data de ofrecer una entrevista a todas las personas que presentaban el Formulario I-589 dentro de su jurisdicción antes de decidir el caso, aunque el DHS dice que ninguna ley lo exigía. Los reglamentos mencionaban el \"derecho a una entrevista\" del solicitante (traducción de NewsLens) y decían que el oficial revisaría los impedimentos para solicitar durante la entrevista. La carta que remitía un caso a la corte de inmigración debía incluir una evaluación de la credibilidad del solicitante."
+  },
+  "what_changes": {
+    "en": [
+      "An asylum officer may refer an affirmative asylum application to an immigration judge without an interview, based on the record and other relevant evidence (new 8 CFR 208.9(a)(2)).",
+      "DHS says referral cases may include people barred from applying (for example, by the one-year filing deadline), barred from a grant of asylum (for example, terrorism or serious crime), who do not merit asylum as a matter of discretion, or who are not eligible on the merits.",
+      "References to a \"right\" to an interview are removed from the regulations, and referral letters no longer must include a credibility assessment.",
+      "The rule applies to future applications and to pending applications not yet scheduled for a first interview. USCIS may send a Request for Evidence or use other notices, but says it is not required to do so in every case.",
+      "DHS says the rule does not affect USCIS interviews for applicants who are not barred, not ineligible, and may merit asylum, or for people who keep a lawful basis to remain in the United States; USCIS still offers an interview before granting or denying asylum.",
+      "Unaccompanied children are not subject to the one-year deadline and will not be referred without interview on that basis, but may still be referred if found ineligible on other grounds."
+    ],
+    "es": [
+      "Un oficial de asilo puede remitir una solicitud de asilo afirmativo a un juez de inmigración sin entrevista, con base en el expediente y otras pruebas pertinentes (nuevo 8 CFR 208.9(a)(2)).",
+      "El DHS dice que los casos remitidos pueden incluir a personas impedidas de solicitar (por ejemplo, por el plazo de un año para presentar la solicitud), impedidas de recibir asilo (por ejemplo, por terrorismo o delitos graves), que no merecen asilo de forma discrecional o que no cumplen los requisitos en el fondo del caso.",
+      "Se eliminan de los reglamentos las referencias a un \"derecho\" a la entrevista, y las cartas de remisión ya no tienen que incluir una evaluación de credibilidad.",
+      "La regla se aplica a solicitudes futuras y a solicitudes pendientes que aún no tienen programada una primera entrevista. USCIS puede enviar una Solicitud de Evidencia o usar otros avisos, pero dice que no está obligado a hacerlo en todos los casos.",
+      "El DHS dice que la regla no afecta las entrevistas de USCIS para solicitantes que no tienen impedimentos, cumplen los requisitos y pueden merecer el asilo, ni para personas que mantienen una base legal para permanecer en Estados Unidos; USCIS sigue ofreciendo una entrevista antes de aprobar o negar el asilo.",
+      "Los menores no acompañados no están sujetos al plazo de un año y no serán remitidos sin entrevista por esa razón, pero sí pueden ser remitidos si se determina que no cumplen los requisitos por otros motivos."
+    ]
+  },
+  "who_affected": {
+    "en": "People with affirmative asylum applications (Form I-589) filed with USCIS, both future and pending, who do not maintain a lawful basis to remain in the United States. DHS estimates about 132,167 future applicants a year could be referred without interview, and that up to 444,724 (31 percent) of the 1,434,145 cases in the affirmative asylum backlog could be affected; it has no estimate for cases referred because they are not eligible on the merits. The rule also affects the Justice Department's immigration courts, which would receive more referred cases.",
+    "es": "Personas con solicitudes de asilo afirmativo (Formulario I-589) presentadas ante USCIS, tanto futuras como pendientes, que no mantienen una base legal para permanecer en Estados Unidos. El DHS calcula que unos 132,167 solicitantes al año podrían ser remitidos sin entrevista, y que hasta 444,724 (31 %) de los 1,434,145 casos atrasados de asilo afirmativo podrían verse afectados; no tiene un cálculo de los casos remitidos por no cumplir los requisitos en el fondo. La regla también afecta a las cortes de inmigración del Departamento de Justicia, que recibirían más casos remitidos."
+  },
+  "status": {
+    "en": "Interim final rule, published July 28, 2026 and in effect since that day. Public comments were accepted until September 28, 2026. A correction published August 31, 2026 replaced a cost-and-benefit table in the rule; it did not change the regulatory text. No Federal Register document changing or suspending the rule was found as of November 15, 2026; court records were not reviewed.",
+    "es": "Regla final provisional (interim final rule), publicada el 28 de julio de 2026 y vigente desde ese día. Se aceptaron comentarios públicos hasta el 28 de septiembre de 2026. Una corrección publicada el 31 de agosto de 2026 reemplazó una tabla de costos y beneficios de la regla; no cambió el texto reglamentario. Al 15 de noviembre de 2026 no se encontró en el Federal Register ningún documento que cambie o suspenda la regla; no se revisaron expedientes judiciales."
+  },
+  "why_it_matters": {
+    "en": "For applicants who are referred, the asylum claim is heard by an immigration judge in removal proceedings instead of in a non-adversarial USCIS interview. DHS says the change will reduce the USCIS backlog and move cases headed to immigration court there sooner; DHS also acknowledges it could add to the immigration courts' caseload and could mean longer waits and slower decisions for some applicants whom USCIS would have granted asylum under the previous process.",
+    "es": "Para los solicitantes cuyo caso es remitido, su solicitud de asilo la decide un juez de inmigración en un proceso de remoción, en lugar de una entrevista no confrontativa en USCIS. El DHS dice que el cambio reducirá el atraso de USCIS y llevará antes a la corte de inmigración los casos que de todos modos terminarían allí; el DHS también reconoce que podría aumentar la carga de las cortes de inmigración y significar esperas más largas y decisiones más lentas para algunos solicitantes a quienes USCIS les habría concedido el asilo con el proceso anterior."
+  },
+  "sources": [
+    {
+      "title": "Affirmative Asylum Referrals Without Interview (Interim final rule, FR Doc. 2026-15190)",
+      "publisher": "Federal Register / U.S. Department of Homeland Security, USCIS",
+      "url": "https://www.federalregister.gov/documents/2026/07/28/2026-15190/affirmative-asylum-referrals-without-interview",
+      "published": "2026-07-28",
+      "accessed": "2026-11-15",
+      "supports": "All statements: summary, effective date, comment deadline, regulatory changes, prior practice and regulatory history, who is and is not referred, pending cases, unaccompanied children, DHS estimates and stated reasons."
+    },
+    {
+      "title": "Affirmative Asylum Referrals Without Interview; Correction (FR Doc. C3-2026-15190)",
+      "publisher": "Federal Register / U.S. Department of Homeland Security",
+      "url": "https://www.federalregister.gov/documents/full_text/xml/2026/08/31/C3-2026-15190.xml",
+      "published": "2026-08-31",
+      "accessed": "2026-11-15",
+      "supports": "The correction replacing Table 3 (summary of costs and benefits)."
+    }
+  ],
+  "time_sensitive_note": {
+    "en": "This is an interim final rule. DHS may issue a final rule after reviewing comments, which could change these provisions. Status checked as of November 15, 2026.",
+    "es": "Esta es una regla final provisional. El DHS puede publicar una regla final después de revisar los comentarios, lo que podría cambiar estas disposiciones. Estado revisado al 15 de noviembre de 2026."
+  },
+  "review": {
+    "status": "verified",
+    "written_by": "NewsLens writer agent (Claude)",
+    "written_on": "2026-11-13",
+    "checked_by": "independent checker (Claude subagent)",
+    "checked_on": "2026-11-15",
+    "notes": "Non-official news and advocacy websites report a lawsuit (Immigration Equality et al. v. Mullin, filed August 19, 2026) challenging this rule. It was not verified from an official or court source, and no court ruling was found, so it is left out. CHECKER (2026-11-15): Checked against the IFR full text and the C3 correction. Fixed simple_terms (referral also requires no lawful basis to remain; DHS says the application may be the 'only', not 'main', chance before USCIS); replaced the writer's 'decided sooner' gloss with DHS's 'enter the appropriate forum sooner' reasoning; added DHS's exact backlog figures and that it has no estimate for merits-based referrals; narrowed the interview-preserved statement to DHS's wording; reworded the court-status sentence to what was actually checked (Federal Register only)."
+  }
+}

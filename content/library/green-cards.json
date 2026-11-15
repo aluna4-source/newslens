@@ -1,0 +1,582 @@
+{
+  "id": "green-cards",
+  "topic": "green-cards",
+  "order": 4,
+  "title": {
+    "en": "Green Cards (Lawful Permanent Residence)",
+    "es": "La green card (residencia permanente legal)"
+  },
+  "subtitle": {
+    "en": "What a green card is, the main ways people get one, and the two main application paths.",
+    "es": "Qué es la green card, las principales formas de obtenerla y los dos caminos principales para solicitarla."
+  },
+  "chapters": [
+    {
+      "id": "what-is-a-green-card",
+      "title": {
+        "en": "What Is a Green Card?",
+        "es": "¿Qué es la green card?"
+      },
+      "summary": {
+        "en": "A green card shows that a person is a lawful permanent resident, with rights and responsibilities that come with that status.",
+        "es": "La green card demuestra que una persona es residente permanente legal, con derechos y responsabilidades propios de ese estatus."
+      },
+      "levels": {
+        "simple": {
+          "en": [
+            "A green card is an official card from the U.S. government. Its official name is Permanent Resident Card.",
+            "It shows that a person can live and work in the United States permanently. People with this card are called permanent residents. A permanent resident is not a citizen, but can stay in the country long term.",
+            "Permanent residents have rights. They can work at most legal jobs. They are protected by the laws of the country. They also have duties. They must follow the law and file tax returns. Young men ages 18 through 25 must sign up with the Selective Service, a list the government keeps for a possible military draft.",
+            "A green card can be lost. This can happen if a judge orders the person removed, which means sent out of the country. It can also happen if the person moves to live in another country for good."
+          ],
+          "es": [
+            "La green card es una tarjeta oficial del gobierno de Estados Unidos. Su nombre oficial es Permanent Resident Card (Tarjeta de Residente Permanente).",
+            "Muestra que una persona puede vivir y trabajar en Estados Unidos de forma permanente. A quien la tiene se le llama residente permanente. Un residente permanente no es ciudadano, pero puede quedarse en el país a largo plazo.",
+            "Los residentes permanentes tienen derechos. Pueden trabajar en la mayoría de los empleos legales. Están protegidos por las leyes del país. También tienen deberes. Deben cumplir la ley y presentar su declaración de impuestos. Los hombres de 18 a 25 años deben inscribirse en el Servicio Selectivo, una lista que el gobierno mantiene por si hay un reclutamiento militar.",
+            "La green card se puede perder. Esto puede pasar si un juez ordena la remoción (deportación) de la persona, es decir, que salga del país. También puede pasar si la persona se muda a vivir a otro país de forma definitiva."
+          ]
+        },
+        "standard": {
+          "en": [
+            "A green card, officially called a Permanent Resident Card, is the document that proves a person has lawful permanent resident (LPR) status. U.S. Citizenship and Immigration Services (USCIS) describes it as allowing the holder to live and work in the United States on a permanent basis.",
+            "According to USCIS, permanent residents have the right to live permanently in the United States as long as they do not commit actions that would make them removable under immigration law. They may work at any legal job they qualify for, although some jobs are limited to U.S. citizens for security reasons. They are protected by federal, state, and local laws.",
+            "Permanent residents also have responsibilities. USCIS lists obeying all laws, filing income tax returns and reporting income to the IRS and state tax authorities, and supporting the democratic form of government. USCIS notes that this does not include voting: permanent residents may not vote in federal, state, or local elections. Men ages 18 through 25 must register with the Selective Service.",
+            "Permanent residence is not the same as citizenship, and it can be lost. USCIS explains that status ends if an immigration judge issues a final removal order. A person may also be found to have abandoned their status, for example by moving abroad intending to live there permanently, by declaring themselves a nonimmigrant on U.S. tax returns, or by staying outside the country for an extended period that is not a temporary trip.",
+            "People with questions about their own status or travel plans often speak with an immigration attorney or a DOJ-accredited representative."
+          ],
+          "es": [
+            "La green card, cuyo nombre oficial es Permanent Resident Card (Tarjeta de Residente Permanente), es el documento que prueba que una persona tiene el estatus de residente permanente legal (LPR, por sus siglas en inglés). El Servicio de Ciudadanía e Inmigración de Estados Unidos (USCIS) explica que permite a su titular vivir y trabajar en Estados Unidos de manera permanente.",
+            "Según USCIS, los residentes permanentes tienen derecho a vivir en Estados Unidos de forma permanente, siempre que no cometan actos que los hagan deportables según la ley de inmigración. Pueden trabajar en cualquier empleo legal para el que estén calificados, aunque algunos empleos están reservados a ciudadanos por razones de seguridad. Además, están protegidos por las leyes federales, estatales y locales.",
+            "Los residentes permanentes también tienen responsabilidades. USCIS menciona cumplir todas las leyes, presentar declaraciones de impuestos y reportar sus ingresos al IRS (la agencia federal de impuestos) y a las autoridades estatales, y apoyar la forma democrática de gobierno. USCIS aclara que esto no incluye votar: los residentes permanentes no pueden votar en elecciones federales, estatales ni locales. Los hombres de 18 a 25 años deben inscribirse en el Servicio Selectivo.",
+            "La residencia permanente no es lo mismo que la ciudadanía, y se puede perder. USCIS explica que el estatus termina si un juez de inmigración dicta una orden final de remoción (deportación). También se puede considerar que una persona abandonó su estatus, por ejemplo, si se muda al extranjero con la intención de vivir allí permanentemente, si se declara no inmigrante en sus declaraciones de impuestos de EE. UU., o si permanece fuera del país por un período largo que no es un viaje temporal.",
+            "Las personas con preguntas sobre su propio estatus o sus planes de viaje suelen consultar con un abogado de inmigración o con un representante acreditado por el Departamento de Justicia (DOJ)."
+          ]
+        },
+        "detailed": {
+          "en": [
+            "Lawful permanent resident (LPR) status allows a noncitizen to reside permanently in the United States. The Permanent Resident Card, commonly called a green card, is the evidence of that status. USCIS describes it as allowing the holder to live and work in the United States on a permanent basis. USCIS policy guidance on obtaining the status through adjustment is collected in Volume 7 of the USCIS Policy Manual.",
+            "USCIS lists three core rights: to live permanently in the United States provided the person does not commit actions that would make them removable under immigration law; to work at any legal work of their qualification and choosing, subject to certain jobs being limited to U.S. citizens for security reasons; and to be protected by all laws of the United States, its states, and local jurisdictions.",
+            "USCIS lists corresponding responsibilities: obeying all laws of the United States, the states, and localities; filing income tax returns and reporting income to the IRS and state taxing authorities; supporting the democratic form of government, which USCIS says does not include voting (permanent residents cannot vote in federal, state, or local elections); and, for male residents ages 18 through 25, registering with the Selective Service.",
+            "LPR status can end in several ways that USCIS identifies. It is lost when an immigration judge issues a final removal order; USCIS points to the grounds of inadmissibility and deportability in INA §§ 212 and 237 (8 U.S.C. §§ 1182 and 1227). USCIS may also place a person in rescission proceedings during the first five years if it determines the person was not eligible when USCIS approved their adjustment of status application and would not have been eligible under any other provision of law. Conditional permanent residence can be terminated, for example for fraud.",
+            "Status can also be lost through abandonment. USCIS gives examples such as moving to another country intending to live there permanently, declaring oneself a nonimmigrant on U.S. tax returns, and remaining outside the United States for an extended period that is not a temporary visit. USCIS notes that getting a re-entry permit from USCIS before leaving, or a returning resident (SB-1) visa from a U.S. consulate while abroad, may help show that a trip abroad was temporary.",
+            "LPR status is also the usual starting point for naturalization: most applicants for U.S. citizenship must first have been lawfully admitted for permanent residence (see the Becoming a U.S. Citizen book). Because removal and abandonment questions depend heavily on individual facts, people in this situation often speak with an immigration attorney or a DOJ-accredited representative."
+          ],
+          "es": [
+            "El estatus de residente permanente legal (LPR) permite a una persona que no es ciudadana residir de forma permanente en Estados Unidos. La Permanent Resident Card, conocida como green card, es la prueba de ese estatus. USCIS explica que permite a su titular vivir y trabajar en Estados Unidos de manera permanente. Las pautas de USCIS sobre cómo obtener este estatus mediante ajuste se encuentran en el Volumen 7 del Manual de Políticas de USCIS (USCIS Policy Manual).",
+            "USCIS señala tres derechos principales: vivir de forma permanente en Estados Unidos, siempre que la persona no cometa actos que la hagan deportable según la ley de inmigración; trabajar en cualquier empleo legal de su elección para el que esté calificada, aunque algunos empleos están limitados a ciudadanos por razones de seguridad; y estar protegida por todas las leyes de Estados Unidos, de los estados y de las jurisdicciones locales.",
+            "USCIS también menciona las responsabilidades correspondientes: cumplir las leyes federales, estatales y locales; presentar declaraciones de impuestos y reportar ingresos al IRS y a las autoridades fiscales estatales; apoyar la forma democrática de gobierno, lo cual, según USCIS, no incluye votar (los residentes permanentes no pueden votar en elecciones federales, estatales ni locales); y, en el caso de los hombres de 18 a 25 años, inscribirse en el Servicio Selectivo.",
+            "El estatus de LPR puede terminar de varias formas que USCIS identifica. Se pierde cuando un juez de inmigración dicta una orden final de remoción (deportación); USCIS remite a las causales de inadmisibilidad y deportabilidad de las secciones 212 y 237 de la Ley de Inmigración y Nacionalidad (INA) (8 U.S.C. §§ 1182 y 1227). USCIS también puede iniciar un procedimiento de anulación (rescisión) durante los primeros cinco años si determina que la persona no era elegible cuando se aprobó su solicitud de ajuste de estatus y que tampoco lo habría sido bajo ninguna otra disposición de ley. La residencia permanente condicional puede terminarse, por ejemplo, en casos de fraude.",
+            "El estatus también puede perderse por abandono. USCIS da ejemplos como mudarse a otro país con la intención de vivir allí permanentemente, declararse no inmigrante en las declaraciones de impuestos de EE. UU., o permanecer fuera de Estados Unidos por un período prolongado que no sea una visita temporal. USCIS indica que obtener un permiso de reingreso (re-entry permit) de USCIS antes de salir, o una visa de residente que retorna (SB-1) de un consulado de EE. UU. mientras se está en el extranjero, puede ayudar a demostrar que un viaje al extranjero fue temporal.",
+            "El estatus de LPR es además el punto de partida habitual para la naturalización: la mayoría de quienes solicitan la ciudadanía estadounidense primero deben haber sido admitidos legalmente como residentes permanentes (vea el libro Hacerse ciudadano de EE. UU.). Como las cuestiones de deportación y abandono dependen mucho de los hechos de cada caso, las personas en esta situación suelen consultar con un abogado de inmigración o con un representante acreditado por el DOJ."
+          ]
+        }
+      },
+      "definitions": [
+        {
+          "term": {
+            "en": "Lawful permanent resident (LPR)",
+            "es": "Residente permanente legal (LPR)"
+          },
+          "definition": {
+            "en": "A person who is not a U.S. citizen but has been allowed to live and work in the United States permanently. A green card is the proof of this status.",
+            "es": "Persona que no es ciudadana de EE. UU., pero tiene permiso para vivir y trabajar en Estados Unidos de forma permanente. La green card es la prueba de este estatus."
+          }
+        },
+        {
+          "term": {
+            "en": "Abandonment of residence",
+            "es": "Abandono de la residencia"
+          },
+          "definition": {
+            "en": "Losing permanent resident status by showing an intention to no longer live in the United States, for example by moving abroad permanently.",
+            "es": "Pérdida del estatus de residente permanente al mostrar la intención de ya no vivir en Estados Unidos, por ejemplo, al mudarse al extranjero de forma permanente."
+          }
+        },
+        {
+          "term": {
+            "en": "Removal",
+            "es": "Remoción (removal)"
+          },
+          "definition": {
+            "en": "The legal process of sending a noncitizen out of the United States. A final removal order from an immigration judge ends permanent resident status.",
+            "es": "El proceso legal para expulsar de Estados Unidos a una persona que no es ciudadana. Una orden final de remoción dictada por un juez de inmigración pone fin al estatus de residente permanente."
+          }
+        }
+      ],
+      "example": {
+        "en": "Illustrative example: Marta (an invented person) has had a green card for several years. She works as a nurse, files her taxes every year, and keeps her home in Texas. She plans a long visit to care for a parent abroad. Because USCIS says long absences can raise questions about abandonment, she reads the official guidance about re-entry permits and decides to talk with an accredited representative before she travels. This example is for learning only and is not legal advice.",
+        "es": "Ejemplo ilustrativo: Marta (una persona inventada) tiene green card desde hace varios años. Trabaja como enfermera, presenta sus impuestos cada año y mantiene su casa en Texas. Planea una visita larga al extranjero para cuidar a uno de sus padres. Como USCIS explica que las ausencias largas pueden generar dudas sobre el abandono de la residencia, ella lee la información oficial sobre los permisos de reingreso y decide hablar con un representante acreditado antes de viajar. Este ejemplo es solo educativo y no es asesoría legal."
+      },
+      "why_it_matters": {
+        "en": "Knowing what permanent residence allows, and how it can be lost, helps green card holders and their families protect a status that many worked years to obtain.",
+        "es": "Saber qué permite la residencia permanente y cómo se puede perder ayuda a los titulares de green card y a sus familias a proteger un estatus que a muchos les tomó años obtener."
+      },
+      "time_sensitive": false,
+      "time_sensitive_note": null,
+      "sources": [
+        {
+          "title": "Green Card",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/green-card",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "Official name of the green card (Permanent Resident Card) and that it lets holders live and work permanently in the U.S.; Policy Manual Volume 7 covers adjustment"
+        },
+        {
+          "title": "Rights and Responsibilities of a Green Card Holder (Permanent Resident)",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/green-card/after-we-grant-your-green-card/rights-and-responsibilities-of-a-green-card-holder-permanent-resident",
+          "published": "2025-09-12",
+          "accessed": "2026-11-12",
+          "supports": "Rights (live permanently, work, legal protection) and responsibilities (obey laws, file taxes, no voting, Selective Service for men 18 through 25)"
+        },
+        {
+          "title": "Maintaining Permanent Residence",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/green-card/after-we-grant-your-green-card/maintaining-permanent-residence",
+          "published": "2025-09-12",
+          "accessed": "2026-11-12",
+          "supports": "Ways status can be lost: final removal order, rescission in first five years, abandonment examples, re-entry permit or SB-1 visa, termination of conditional status"
+        },
+        {
+          "title": "8 U.S. Code § 1427 (INA § 316) - Requirements of naturalization",
+          "publisher": "Legal Information Institute, Cornell Law School",
+          "url": "https://www.law.cornell.edu/uscode/text/8/1427",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "Naturalization generally requires prior lawful admission for permanent residence"
+        },
+        {
+          "title": "About Selective Service",
+          "publisher": "Selective Service System",
+          "url": "https://www.sss.gov/about/",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "Selective Service registers men ages 18 through 25 who may be called upon in a national emergency"
+        }
+      ],
+      "last_verified": "2026-11-12",
+      "reading_minutes": 4
+    },
+    {
+      "id": "ways-to-get-a-green-card",
+      "title": {
+        "en": "Main Ways to Get a Green Card",
+        "es": "Principales formas de obtener la green card"
+      },
+      "summary": {
+        "en": "Most people get a green card through family, a job, refugee or asylee status, or another special category, and many must wait for a visa to become available.",
+        "es": "La mayoría obtiene la green card por medio de un familiar, un empleo, el estatus de refugiado o asilado, u otra categoría especial, y muchos deben esperar a que haya una visa disponible."
+      },
+      "levels": {
+        "simple": {
+          "en": [
+            "There are several main ways to get a green card. The government calls them categories. A person must fit one category to apply.",
+            "Family is a common way. A U.S. citizen or permanent resident can ask for certain relatives. A job is another way. A U.S. employer can ask for a worker. People who came as refugees, or who won asylum, can apply too. Asylum is protection for people who fear harm in their home country. There are other special categories as well.",
+            "Some people do not have to wait in line. The spouse of a U.S. citizen is one example. Many other people must wait for a visa number, which is like a place in line. The government shares a list every month that shows how the line is moving. It is called the Visa Bulletin."
+          ],
+          "es": [
+            "Hay varias formas principales de obtener la green card. El gobierno las llama categorías. Para solicitarla, la persona debe encajar en una categoría.",
+            "La familia es una forma común. Un ciudadano o residente permanente puede pedir a ciertos familiares. Un empleo es otra forma. Un empleador de EE. UU. puede pedir a un trabajador. Las personas que llegaron como refugiados, o que recibieron asilo, también pueden solicitarla. El asilo es protección para personas que temen sufrir daño en su país. También hay otras categorías especiales.",
+            "Algunas personas no tienen que esperar turno. El cónyuge (esposo o esposa) de un ciudadano es un ejemplo. Muchas otras deben esperar un número de visa, que es como un lugar en la fila. Cada mes, el gobierno publica una lista que muestra cómo avanza la fila. Se llama Boletín de Visas (Visa Bulletin)."
+          ]
+        },
+        "standard": {
+          "en": [
+            "USCIS groups green card eligibility into categories, including family, employment, special immigrants, refugee or asylee status, victims of human trafficking and crime, victims of abuse, registry, and other categories. A person generally needs to fit at least one category, and each has its own requirements.",
+            "Family-based green cards start with a relative's petition, usually Form I-130 filed by a U.S. citizen or permanent resident. Immediate relatives of U.S. citizens are the spouse, unmarried children under 21, and parents (if the citizen is at least 21). USCIS says visas for immediate relatives are unlimited, so they are always available. Other relatives fall into family preference categories, such as adult sons and daughters of citizens, spouses and children of permanent residents, and brothers and sisters of adult citizens. These categories have yearly limits.",
+            "Employment-based green cards usually start with a petition from a U.S. employer, often Form I-140. Some investors file Form I-526 or, for regional center investments, Form I-526E, and certain special immigrants file Form I-360. USCIS notes that most humanitarian programs do not require a petition. Refugees must apply for a green card after one year of physical presence in the United States, and asylees must have at least one year of physical presence after their grant of asylum, counted as of the date USCIS decides the application (they may file before the year is up), and must meet the other requirements.",
+            "Because family preference and employment categories have annual and per-country limits, many applicants wait in line. Their place in line is their priority date, which is usually the date their petition was filed. The Department of State publishes the Visa Bulletin every month, showing which priority dates can move forward in each category and country. Cut-off dates can move forward, stay the same, or even move backward.",
+            "Choosing a category depends on personal facts and can have serious consequences. People in this situation often speak with an immigration attorney or a DOJ-accredited representative."
+          ],
+          "es": [
+            "USCIS agrupa la elegibilidad para la green card en categorías, entre ellas: familia, empleo, inmigrantes especiales, estatus de refugiado o asilado, víctimas de trata de personas y de delitos, víctimas de abuso, registro (registry) y otras categorías. En general, la persona debe encajar en al menos una categoría, y cada una tiene sus propios requisitos.",
+            "La green card por familia comienza con una petición de un familiar, normalmente el Formulario I-130, presentado por un ciudadano o residente permanente. Los familiares inmediatos de un ciudadano son el cónyuge, los hijos solteros menores de 21 años y los padres (si el ciudadano tiene al menos 21 años). USCIS dice que las visas para familiares inmediatos son ilimitadas, por lo que siempre están disponibles. Otros familiares entran en categorías de preferencia familiar, como hijos adultos de ciudadanos, cónyuges e hijos de residentes permanentes, y hermanos de ciudadanos adultos. Estas categorías tienen límites anuales.",
+            "La green card por empleo suele comenzar con una petición de un empleador de EE. UU., a menudo el Formulario I-140. Algunos inversionistas presentan el Formulario I-526 o, si invierten a través de un centro regional, el Formulario I-526E, y ciertos inmigrantes especiales presentan el Formulario I-360. USCIS indica que la mayoría de los programas humanitarios no requieren petición. Los refugiados deben solicitar la green card después de un año de presencia física en Estados Unidos, y los asilados deben tener al menos un año de presencia física desde que se les concedió el asilo, contado a la fecha en que USCIS decide la solicitud (pueden presentarla antes de cumplir el año), y cumplir los demás requisitos.",
+            "Como las categorías de preferencia familiar y de empleo tienen límites anuales y por país, muchas personas esperan turno. Su lugar en la fila es su fecha de prioridad (priority date), que normalmente es la fecha en que se presentó su petición. El Departamento de Estado publica cada mes el Boletín de Visas (Visa Bulletin), que muestra qué fechas de prioridad pueden avanzar en cada categoría y país. Las fechas de corte pueden avanzar, quedarse igual o incluso retroceder.",
+            "Elegir una categoría depende de los datos personales de cada caso y puede tener consecuencias importantes. Las personas en esta situación suelen consultar con un abogado de inmigración o con un representante acreditado por el DOJ."
+          ]
+        },
+        "detailed": {
+          "en": [
+            "USCIS lists the following eligibility categories: family; employment; special immigrants; refugee or asylee status; human trafficking and crime victims; victims of abuse; registry; and other categories. Each category has its own statutory basis and evidence requirements, and some allow family members to be included as derivatives.",
+            "Family-based immigration divides into two tracks. Immediate relatives of U.S. citizens are defined in INA § 201(b)(2)(A)(i), 8 U.S.C. § 1151(b)(2)(A)(i), as the children, spouses, and parents of a citizen, with parents qualifying only if the citizen is at least 21; certain widows and widowers of citizens can also remain immediate relatives. In this context a child is unmarried and under 21. Immediate relatives are exempt from the worldwide numerical limits, so USCIS says their visas are always available. The family preference categories are numerically limited: F1 (unmarried sons and daughters 21 or older of citizens), F2A (spouses and unmarried children under 21 of permanent residents), F2B (unmarried sons and daughters 21 or older of permanent residents), F3 (married sons and daughters of citizens), and F4 (brothers and sisters of citizens who are at least 21).",
+            "Employment-based cases generally begin with a petition: Form I-140 filed by a U.S. employer, Form I-526 or I-526E for certain investors, or Form I-360 for certain special immigrant categories. Humanitarian routes differ. Refugees admitted under INA § 207 are required to apply for permanent residence after at least one year of physical presence. Asylees must have at least one year of physical presence following the grant of asylum (USCIS says they may file before the year is up), and must still meet the refugee definition (or be a qualifying spouse or child), not have firmly resettled elsewhere, not have had asylum terminated, be admissible or eligible for a waiver, and merit a favorable exercise of discretion. Under a Policy Manual update announced February 2, 2023, USCIS measures the one-year period as of the date it adjudicates the application.",
+            "Registry is a separate provision that lets certain people who entered before January 1, 1972, and have resided continuously since then apply for permanent residence even if they are currently in the United States unlawfully, provided they have good moral character and meet other conditions. USCIS also lists categories for victims of trafficking and crime, victims of abuse, and various other groups.",
+            "Visa availability links the categories together. Under the numerical limits of the INA (see INA § 201, 8 U.S.C. § 1151), preference categories are capped each year, and under INA § 202 (8 U.S.C. § 1152) they are also subject to per-country limits, generally based on country of birth (chargeability). A person's priority date, usually the filing date of the I-130 or, for employment cases, the labor certification or I-140 filing date, fixes their place in line. The Department of State's monthly Visa Bulletin has two charts: Final Action Dates and Dates for Filing. For filing Form I-485 with USCIS, USCIS says applicants generally must use the Final Action Dates chart unless its Adjustment of Status Filing Charts page says the Dates for Filing chart may be used that month. A 'C' means current (visas immediately available), and 'U' means unavailable. Retrogression, when a cut-off date moves backward, can occur when a category or country's annual limit is used up.",
+            "Because eligibility depends on precise facts, such as a child's age and marital status, a petitioner's citizenship, or the date of an asylum grant, people in this situation often speak with an immigration attorney or a DOJ-accredited representative."
+          ],
+          "es": [
+            "USCIS enumera las siguientes categorías de elegibilidad: familia; empleo; inmigrantes especiales; estatus de refugiado o asilado; víctimas de trata de personas y de delitos; víctimas de abuso; registro (registry); y otras categorías. Cada categoría tiene su propia base legal y requisitos de prueba, y algunas permiten incluir a familiares como derivados (beneficiarios que dependen del solicitante principal).",
+            "La inmigración por familia se divide en dos vías. Los familiares inmediatos de ciudadanos estadounidenses se definen en la sección 201(b)(2)(A)(i) de la INA, 8 U.S.C. § 1151(b)(2)(A)(i), como los hijos, cónyuges y padres de un ciudadano; los padres solo califican si el ciudadano tiene al menos 21 años; ciertos viudos y viudas de ciudadanos también pueden seguir siendo familiares inmediatos. En este contexto, hijo significa soltero y menor de 21 años. Los familiares inmediatos están exentos de los límites numéricos mundiales, por lo que USCIS afirma que sus visas siempre están disponibles. Las categorías de preferencia familiar sí tienen límites: F1 (hijos e hijas solteros de 21 años o más de ciudadanos), F2A (cónyuges e hijos solteros menores de 21 años de residentes permanentes), F2B (hijos e hijas solteros de 21 años o más de residentes permanentes), F3 (hijos e hijas casados de ciudadanos) y F4 (hermanos y hermanas de ciudadanos que tengan al menos 21 años).",
+            "Los casos por empleo generalmente comienzan con una petición: el Formulario I-140, presentado por un empleador de EE. UU.; el Formulario I-526 o I-526E, para ciertos inversionistas; o el Formulario I-360, para ciertas categorías de inmigrantes especiales. Las vías humanitarias son diferentes. Los refugiados admitidos bajo la sección 207 de la INA deben solicitar la residencia permanente después de al menos un año de presencia física. Los asilados deben tener al menos un año de presencia física desde que se les concedió el asilo (USCIS indica que pueden presentar la solicitud antes de cumplir el año), y deben seguir cumpliendo la definición de refugiado (o ser cónyuge o hijo que califique), no haberse reasentado de forma firme en otro país, no tener el asilo terminado, ser admisibles o elegibles para una exención (waiver) y merecer el ejercicio favorable de la discreción. Según una actualización del Manual de Políticas anunciada el 2 de febrero de 2023, USCIS cuenta el año a partir de la fecha en que decide la solicitud.",
+            "El registro (registry) es una disposición distinta que permite a ciertas personas que entraron antes del 1 de enero de 1972 y han residido de forma continua desde entonces solicitar la residencia permanente, aunque actualmente estén en Estados Unidos sin estatus legal, siempre que tengan buen carácter moral y cumplan otras condiciones. USCIS también incluye categorías para víctimas de trata y de delitos, víctimas de abuso y otros grupos.",
+            "La disponibilidad de visas une todas las categorías. Según los límites numéricos de la INA (vea la sección 201 de la INA, 8 U.S.C. § 1151), las categorías de preferencia tienen un tope anual y, según la sección 202 de la INA (8 U.S.C. § 1152), además límites por país, que generalmente dependen del país de nacimiento (chargeability). La fecha de prioridad de la persona, normalmente la fecha de presentación del I-130 o, en casos de empleo, la fecha de la certificación laboral o del I-140, fija su lugar en la fila. El Boletín de Visas mensual del Departamento de Estado tiene dos tablas: Final Action Dates (fechas de acción final) y Dates for Filing (fechas para presentar). Para presentar el Formulario I-485 ante USCIS, USCIS explica que, en general, se debe usar la tabla de Final Action Dates, salvo que su página de tablas para presentar el ajuste de estatus (Adjustment of Status Filing Charts) indique que ese mes se puede usar la de Dates for Filing. Una 'C' significa que la categoría está al día (visas disponibles de inmediato) y una 'U' significa que no hay visas disponibles. La retrogresión, cuando una fecha de corte retrocede, puede ocurrir cuando se agota el límite anual de una categoría o país.",
+            "Como la elegibilidad depende de datos precisos, como la edad y el estado civil de un hijo, la ciudadanía del peticionario o la fecha en que se concedió el asilo, las personas en esta situación suelen consultar con un abogado de inmigración o con un representante acreditado por el DOJ."
+          ]
+        }
+      },
+      "definitions": [
+        {
+          "term": {
+            "en": "Immediate relative",
+            "es": "Familiar inmediato"
+          },
+          "definition": {
+            "en": "The spouse, unmarried child under 21, or parent of a U.S. citizen (parents qualify only if the citizen is at least 21). Visas for this group are not limited by yearly caps.",
+            "es": "El cónyuge, el hijo soltero menor de 21 años o el padre o la madre de un ciudadano estadounidense (los padres solo califican si el ciudadano tiene al menos 21 años). Las visas para este grupo no tienen límites anuales."
+          }
+        },
+        {
+          "term": {
+            "en": "Priority date",
+            "es": "Fecha de prioridad (priority date)"
+          },
+          "definition": {
+            "en": "The date that marks a person's place in line for a limited immigrant visa, usually the date the petition was filed.",
+            "es": "La fecha que marca el lugar de una persona en la fila para una visa de inmigrante con límite, normalmente la fecha en que se presentó la petición."
+          }
+        },
+        {
+          "term": {
+            "en": "Visa Bulletin",
+            "es": "Boletín de Visas (Visa Bulletin)"
+          },
+          "definition": {
+            "en": "A monthly Department of State publication showing which priority dates can move forward in each limited visa category and country.",
+            "es": "Publicación mensual del Departamento de Estado que muestra qué fechas de prioridad pueden avanzar en cada categoría de visa con límite y en cada país."
+          }
+        },
+        {
+          "term": {
+            "en": "Petition",
+            "es": "Petición"
+          },
+          "definition": {
+            "en": "A request filed by a relative or employer (for example Form I-130 or I-140) asking the government to recognize a qualifying relationship or job offer.",
+            "es": "Solicitud que presenta un familiar o empleador (por ejemplo, el Formulario I-130 o I-140) para que el gobierno reconozca un parentesco o una oferta de empleo que califica."
+          }
+        }
+      ],
+      "example": {
+        "en": "Illustrative example: Luis (an invented person) is a U.S. citizen. He files a petition for his wife and another for his adult married daughter. USCIS describes spouses of citizens as immediate relatives, so a visa is always available for his wife. His married daughter falls in a family preference category, so she must wait until the Visa Bulletin shows her priority date is current. This example is for learning only and is not legal advice.",
+        "es": "Ejemplo ilustrativo: Luis (una persona inventada) es ciudadano estadounidense. Presenta una petición para su esposa y otra para su hija adulta casada. USCIS considera a los cónyuges de ciudadanos como familiares inmediatos, así que siempre hay una visa disponible para su esposa. Su hija casada entra en una categoría de preferencia familiar, por lo que debe esperar hasta que el Boletín de Visas muestre que su fecha de prioridad está al día. Este ejemplo es solo educativo y no es asesoría legal."
+      },
+      "why_it_matters": {
+        "en": "The category a person fits and the Visa Bulletin together often decide whether a green card is possible soon or only after a long wait.",
+        "es": "La categoría en la que encaja una persona y el Boletín de Visas, juntos, suelen determinar si la green card es posible pronto o solo después de una larga espera."
+      },
+      "time_sensitive": true,
+      "time_sensitive_note": {
+        "en": "As of November 2026: The Visa Bulletin is updated every month and cut-off dates can change, so always check the current bulletin. USCIS reported that on August 24, 2026, a federal court in Red Eagle Law, L.C. v. Edlow (N.D. Cal.) blocked USCIS hold policies PM-602-0192 and PM-602-0194, which had paused certain pending applications for people from listed countries; USCIS said it disagrees but will follow the order pending possible further review. USCIS also says a September 2026 rule on green cards for certain U.S.-born children of foreign government employees will not be applied to members of a class protected by an injunction in Casa Inc. v. Trump unless the government obtains relief from that injunction. These matters may change.",
+        "es": "A noviembre de 2026: el Boletín de Visas se actualiza cada mes y las fechas de corte pueden cambiar, así que siempre conviene revisar el boletín vigente. USCIS informó que el 24 de agosto de 2026 un tribunal federal, en el caso Red Eagle Law, L.C. v. Edlow (Distrito Norte de California), bloqueó las políticas de suspensión PM-602-0192 y PM-602-0194 de USCIS, que habían detenido ciertas solicitudes pendientes de personas de países incluidos en una lista; USCIS dijo que no está de acuerdo, pero cumplirá la orden mientras haya una posible revisión judicial. USCIS también indica que una regla de septiembre de 2026 sobre la green card para ciertos hijos nacidos en EE. UU. de empleados de gobiernos extranjeros no se aplicará a los miembros de un grupo protegido por una orden judicial en el caso Casa Inc. v. Trump, salvo que el gobierno obtenga alivio de esa orden. Estos asuntos pueden cambiar."
+      },
+      "sources": [
+        {
+          "title": "Green Card Eligibility Categories",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/green-card/green-card-eligibility-categories",
+          "published": "2026-09-04",
+          "accessed": "2026-11-12",
+          "supports": "List of green card eligibility categories; alert about the foreign government employee rule and the Casa Inc. v. Trump injunction"
+        },
+        {
+          "title": "Green Card for Immediate Relatives of U.S. Citizen",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/green-card/green-card-eligibility/green-card-for-immediate-relatives-of-us-citizen",
+          "published": "2026-01-30",
+          "accessed": "2026-11-12",
+          "supports": "Who counts as an immediate relative and that their visas are always available"
+        },
+        {
+          "title": "Green Card for Family Preference Immigrants",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/green-card/green-card-eligibility/green-card-for-family-preference-immigrants",
+          "published": "2025-07-08",
+          "accessed": "2026-11-12",
+          "supports": "Family preference categories F1, F2A, F2B, F3, F4"
+        },
+        {
+          "title": "Consular Processing",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/green-card/green-card-processes-and-procedures/consular-processing",
+          "published": "2023-07-20",
+          "accessed": "2026-11-12",
+          "supports": "Petition types (I-130, I-140, I-526, I-360) and that most humanitarian programs do not require a petition"
+        },
+        {
+          "title": "Green Card for Refugees",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/green-card/green-card-eligibility/green-card-for-refugees",
+          "published": "2025-07-08",
+          "accessed": "2026-11-12",
+          "supports": "Refugees admitted under INA 207 must apply after one year of physical presence"
+        },
+        {
+          "title": "Green Card for Asylees",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/green-card/green-card-eligibility/green-card-for-asylees",
+          "published": "2025-07-08",
+          "accessed": "2026-11-12",
+          "supports": "Asylee requirements (including favorable exercise of discretion), one year of physical presence measured at adjudication (Feb. 2, 2023 update), and that asylees may file before one year"
+        },
+        {
+          "title": "Green Card Through Registry",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/green-card/green-card-eligibility/green-card-through-registry",
+          "published": "2025-01-24",
+          "accessed": "2026-11-12",
+          "supports": "Registry for people present since before January 1, 1972"
+        },
+        {
+          "title": "Visa Availability and Priority Dates",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/green-card/green-card-processes-and-procedures/visa-availability-priority-dates",
+          "published": "2025-01-24",
+          "accessed": "2026-11-12",
+          "supports": "Numerical and per-country limits, priority dates, monthly Visa Bulletin charts, C and U symbols, retrogression"
+        },
+        {
+          "title": "8 U.S. Code § 1151 (INA § 201) - Worldwide level of immigration",
+          "publisher": "Legal Information Institute, Cornell Law School",
+          "url": "https://www.law.cornell.edu/uscode/text/8/1151",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "Statutory definition of immediate relatives (including certain widows and widowers) and their exemption from numerical limits"
+        },
+        {
+          "title": "Recent Court Order on Hold Policies",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/newsroom/alerts/recent-court-order-on-hold-policies",
+          "published": "2026-08-28",
+          "accessed": "2026-11-12",
+          "supports": "Red Eagle Law v. Edlow order of Aug. 24, 2026 blocking PM-602-0192 and PM-602-0194, and USCIS response"
+        },
+        {
+          "title": "DHS Announces Rule for Certain Children Born in the United States to Foreign Government Employees",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/newsroom/alerts/dhs-announces-rule-for-certain-children-born-in-the-united-states-to-foreign-government-employees",
+          "published": "2026-09-04",
+          "accessed": "2026-11-12",
+          "supports": "September 2026 interim final rule and non-implementation for the Casa Inc. v. Trump certified class"
+        },
+        {
+          "title": "8 U.S. Code § 1152 (INA § 202) - Numerical limitations on individual foreign states",
+          "publisher": "Legal Information Institute, Cornell Law School",
+          "url": "https://www.law.cornell.edu/uscode/text/8/1152",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "Per-country limits on preference immigrant visas (7 percent for a single foreign state)"
+        },
+        {
+          "title": "Immigrant Petition by Regional Center Investor (Form I-526E)",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/i-526e",
+          "published": "2026-06-01",
+          "accessed": "2026-11-12",
+          "supports": "Regional center investors file Form I-526E instead of Form I-526"
+        }
+      ],
+      "last_verified": "2026-11-12",
+      "reading_minutes": 6
+    },
+    {
+      "id": "adjustment-vs-consular-processing",
+      "title": {
+        "en": "Adjustment of Status vs. Consular Processing",
+        "es": "Ajuste de estatus vs. trámite consular"
+      },
+      "summary": {
+        "en": "People in the United States may apply with Form I-485, while people abroad usually apply for an immigrant visa at a U.S. consulate.",
+        "es": "Las personas que están en Estados Unidos pueden solicitar con el Formulario I-485, mientras que quienes están en el extranjero normalmente solicitan una visa de inmigrante en un consulado de EE. UU."
+      },
+      "levels": {
+        "simple": {
+          "en": [
+            "There are two main paths to a green card. The right path depends on where the person is.",
+            "If the person is inside the United States, they may be able to use adjustment of status. This means changing to permanent resident without leaving. Being in the country is not enough. How the person entered and other rules matter too. They fill out a form called Form I-485. They go to an appointment for fingerprints and a photo. Some people also have an interview.",
+            "If the person is outside the United States, they usually use consular processing. A consulate is a U.S. government office in another country. The person has an interview there. If approved, they get an immigrant visa. They then travel to the United States, and the card comes later by mail.",
+            "Both paths usually need an approved petition first. Both also need a visa to be available."
+          ],
+          "es": [
+            "Hay dos caminos principales para obtener la green card. El camino correcto depende de dónde está la persona.",
+            "Si la persona está dentro de Estados Unidos, puede que pueda usar el ajuste de estatus. Esto significa cambiar a residente permanente sin salir del país. Estar en el país no es suficiente. También importa cómo entró la persona y otras reglas. Llena un formulario llamado Formulario I-485. Va a una cita para tomar huellas y foto. Algunas personas también tienen una entrevista.",
+            "Si la persona está fuera de Estados Unidos, normalmente usa el trámite consular. Un consulado es una oficina del gobierno de EE. UU. en otro país. La persona tiene una entrevista allí. Si la aprueban, recibe una visa de inmigrante. Luego viaja a Estados Unidos y la tarjeta llega después por correo.",
+            "En los dos caminos normalmente se necesita primero una petición aprobada. En ambos también debe haber una visa disponible."
+          ]
+        },
+        "standard": {
+          "en": [
+            "Adjustment of status is the process for getting permanent residence while staying in the United States. USCIS says a person who is present in the U.S. and eligible may file Form I-485, Application to Register Permanent Residence or Adjust Status, without returning to their home country for consular processing. In general, the form cannot be filed until an immigrant visa is available in the person's category. In some categories, Form I-485 may be filed at the same time as the immigrant petition (called concurrent filing).",
+            "After filing, USCIS schedules a biometrics appointment at an Application Support Center to take fingerprints, a photo, and a signature for identity and background checks. USCIS decides whether an interview is needed. It may send a request for evidence if something is missing. USCIS says Form I-485 can be filed by mail or, for certain applicants, online. Most applicants also submit a medical exam record, Form I-693, completed by a USCIS-designated doctor called a civil surgeon.",
+            "Consular processing is mainly for people outside the United States, though some people in the United States choose to apply abroad. After USCIS approves the petition, it sends the case to the Department of State's National Visa Center (NVC), which collects fees and documents. When a visa is available, a U.S. consulate interviews the applicant. If approved, the person receives a sealed visa packet, which they should not open, and presents it to a Customs and Border Protection (CBP) officer on arrival. The CBP officer decides whether to admit the person as a permanent resident. The green card is mailed after the USCIS Immigrant Fee is paid.",
+            "Filing fees change. Check the official USCIS Fee Schedule (Form G-1055) for current amounts. Because choosing a path can affect eligibility and travel, people in this situation often speak with an immigration attorney or a DOJ-accredited representative."
+          ],
+          "es": [
+            "El ajuste de estatus es el proceso para obtener la residencia permanente sin salir de Estados Unidos. USCIS explica que una persona que está en EE. UU. y es elegible puede presentar el Formulario I-485, Application to Register Permanent Residence or Adjust Status (Solicitud de registro de residencia permanente o ajuste de estatus), sin regresar a su país para hacer el trámite consular. Por lo general, el formulario no se puede presentar hasta que haya una visa de inmigrante disponible en la categoría de la persona. En algunas categorías, el I-485 se puede presentar al mismo tiempo que la petición de inmigrante (lo que se llama presentación conjunta o concurrent filing).",
+            "Después de presentar la solicitud, USCIS programa una cita de datos biométricos en un Centro de Asistencia en Solicitudes (Application Support Center, ASC), donde se toman huellas, foto y firma para verificar la identidad y revisar antecedentes. USCIS decide si hace falta una entrevista. Puede enviar una solicitud de evidencia (request for evidence) si falta algo. USCIS indica que el I-485 se puede presentar por correo o, para ciertos solicitantes, en línea. La mayoría de los solicitantes también entregan un examen médico, el Formulario I-693, hecho por un médico autorizado por USCIS llamado médico civil (civil surgeon).",
+            "El trámite consular es principalmente para personas que están fuera de Estados Unidos, aunque algunas personas que están en Estados Unidos eligen solicitar desde el extranjero. Después de que USCIS aprueba la petición, envía el caso al Centro Nacional de Visas (NVC) del Departamento de Estado, que cobra tarifas y recibe documentos. Cuando hay una visa disponible, un consulado de EE. UU. entrevista al solicitante. Si lo aprueban, recibe un paquete de visa sellado, que no debe abrir, y lo entrega a un oficial de Aduanas y Protección Fronteriza (CBP) al llegar. El oficial de CBP decide si admite a la persona como residente permanente. La green card se envía por correo después de pagar la tarifa de inmigrante de USCIS (USCIS Immigrant Fee).",
+            "Las tarifas cambian. Consulte el Fee Schedule oficial de USCIS (Formulario G-1055) para ver los montos actuales. Como elegir un camino puede afectar la elegibilidad y los viajes, las personas en esta situación suelen consultar con un abogado de inmigración o con un representante acreditado por el DOJ."
+          ]
+        },
+        "detailed": {
+          "en": [
+            "Adjustment of status is governed mainly by INA § 245, 8 U.S.C. § 1255. Under § 245(a), a person who was inspected and admitted or paroled into the United States (or who has an approved VAWA self-petition) may have their status adjusted to that of a lawful permanent resident, in the government's discretion, if they apply, are eligible to receive an immigrant visa and are admissible for permanent residence, and an immigrant visa is immediately available when the application is filed. INA § 245(c) lists bars that make some people ineligible to adjust under § 245(a), depending for example on how they entered or past immigration violations. Other provisions, such as those for refugees, asylees, and registry, have their own rules, and USCIS lists separate instructions for INA § 245(i) (Supplement A), which may allow some people subject to those bars to adjust if they are beneficiaries of a qualifying petition or labor certification filed on or before April 30, 2001, and meet other requirements, and for certain other groups.",
+            "The USCIS adjustment process generally runs: determine the immigrant category; file the underlying petition (such as Form I-130 or I-140) unless the category does not need one; confirm visa availability using the Visa Bulletin; and file Form I-485. Some categories allow concurrent filing of the petition and Form I-485. USCIS then schedules biometrics at an Application Support Center for identity verification and background and security checks; missing the appointment without rescheduling may lead to denial. USCIS decides case by case whether to interview. Applicants submit Form I-693 from a civil surgeon (USCIS says online filers must open the civil surgeon's sealed envelope, upload the form, and keep the original form and envelope until a final decision). USCIS says denials generally cannot be appealed, though a motion to reopen or reconsider may be possible. USCIS also says that, generally, if an applicant leaves the United States while Form I-485 is pending without an advance parole document (requested on Form I-131), it will consider the application abandoned.",
+            "Consular processing runs through the Department of State. Once USCIS approves a petition for a beneficiary abroad, it forwards the case to the National Visa Center, which holds it until a visa number is available, collects visa application fees and documents, and should be told about changes such as turning 21 or marriage. A consular officer then interviews the applicant once the priority date is earlier than the applicable cut-off date in the Visa Bulletin. The approved immigrant receives a sealed packet to give to a CBP officer at the port of entry, who inspects the person and decides whether to admit them as a lawful permanent resident. The card is mailed after the USCIS Immigrant Fee is paid.",
+            "Both paths share core requirements: a qualifying basis (usually an approved petition), an available visa number, and admissibility under INA § 212 (8 U.S.C. § 1182), which includes grounds such as public charge. The main differences are location, the agency deciding the case (USCIS versus a Department of State consular officer, with CBP making the final admission decision at the border), and what the person must do while the case is pending.",
+            "Fees change; USCIS posts current amounts on its Fee Schedule (Form G-1055) page. USCIS also notes that Form I-485 applicants filing after April 1, 2024 must pay separate fees if they also request work authorization (Form I-765) or travel permission (Form I-131).",
+            "Because adjustment is discretionary and admissibility rules are complex, people in this situation often speak with an immigration attorney or a DOJ-accredited representative before choosing a path or traveling."
+          ],
+          "es": [
+            "El ajuste de estatus se rige principalmente por la sección 245 de la INA, 8 U.S.C. § 1255. Según la sección 245(a), una persona que fue inspeccionada y admitida o recibió un permiso de permanencia temporal (parole) en Estados Unidos (o que tiene una autopetición VAWA aprobada) puede ajustar su estatus al de residente permanente legal, a discreción del gobierno, si presenta la solicitud, es elegible para recibir una visa de inmigrante y es admisible para la residencia permanente, y hay una visa de inmigrante disponible de inmediato al presentar la solicitud. La sección 245(c) de la INA enumera impedimentos que hacen que algunas personas no puedan ajustar su estatus bajo la sección 245(a), dependiendo, por ejemplo, de cómo entraron o de violaciones migratorias anteriores. Otras disposiciones, como las de refugiados, asilados y registro, tienen sus propias reglas, y USCIS ofrece instrucciones separadas para la sección 245(i) de la INA (Suplemento A), que puede permitir que algunas personas sujetas a esos impedimentos ajusten su estatus si son beneficiarias de una petición o certificación laboral que califique presentada a más tardar el 30 de abril de 2001 y cumplen otros requisitos, y para ciertos otros grupos.",
+            "En general, el proceso de ajuste ante USCIS sigue estos pasos: identificar la categoría de inmigrante; presentar la petición correspondiente (como el Formulario I-130 o I-140), salvo que la categoría no la requiera; confirmar la disponibilidad de visa con el Boletín de Visas; y presentar el Formulario I-485. Algunas categorías permiten presentar la petición y el I-485 al mismo tiempo. Luego USCIS programa la cita de biométricos en un Application Support Center para verificar la identidad y hacer revisiones de antecedentes y seguridad; faltar a la cita sin reprogramarla puede llevar a una denegación. USCIS decide caso por caso si hace una entrevista. Los solicitantes entregan el Formulario I-693 de un médico civil (civil surgeon) (USCIS indica que quienes presentan en línea deben abrir el sobre sellado del médico civil, subir el formulario y guardar el formulario original y el sobre hasta la decisión final). USCIS señala que, por lo general, no se puede apelar una denegación, aunque puede ser posible presentar una moción para reabrir o reconsiderar. USCIS también indica que, por lo general, si el solicitante sale de Estados Unidos mientras el I-485 está pendiente sin un documento de permiso adelantado (advance parole), que se pide con el Formulario I-131, considerará abandonada la solicitud.",
+            "El trámite consular se hace a través del Departamento de Estado. Cuando USCIS aprueba una petición para un beneficiario en el extranjero, envía el caso al Centro Nacional de Visas (NVC), que lo guarda hasta que haya un número de visa disponible, cobra las tarifas de solicitud de visa, recibe documentos y debe ser informado de cambios como cumplir 21 años o casarse. Después, un funcionario consular entrevista al solicitante cuando su fecha de prioridad es anterior a la fecha límite correspondiente del Boletín de Visas. El inmigrante aprobado recibe un paquete sellado que entrega a un oficial de CBP en el puerto de entrada, quien lo inspecciona y decide si lo admite como residente permanente legal. La tarjeta se envía por correo después de pagar la tarifa de inmigrante de USCIS.",
+            "Los dos caminos comparten requisitos básicos: una base que califique (normalmente una petición aprobada), un número de visa disponible y ser admisible según la sección 212 de la INA (8 U.S.C. § 1182), que incluye causales como la de carga pública (public charge). Las diferencias principales son el lugar, la agencia que decide el caso (USCIS o un funcionario consular del Departamento de Estado, con CBP tomando la decisión final de admisión en la frontera) y lo que la persona debe hacer mientras el caso está pendiente.",
+            "Las tarifas cambian; USCIS publica los montos vigentes en su página Fee Schedule (Formulario G-1055). USCIS también indica que quienes presentan el I-485 después del 1 de abril de 2024 deben pagar tarifas separadas si además piden permiso de trabajo (Formulario I-765) o permiso de viaje (Formulario I-131).",
+            "Como el ajuste es discrecional y las reglas de admisibilidad son complejas, las personas en esta situación suelen consultar con un abogado de inmigración o con un representante acreditado por el DOJ antes de elegir un camino o viajar."
+          ]
+        }
+      },
+      "definitions": [
+        {
+          "term": {
+            "en": "Adjustment of status",
+            "es": "Ajuste de estatus"
+          },
+          "definition": {
+            "en": "Applying for a green card from inside the United States, usually with Form I-485, without leaving the country.",
+            "es": "Solicitar la green card desde dentro de Estados Unidos, normalmente con el Formulario I-485, sin salir del país."
+          }
+        },
+        {
+          "term": {
+            "en": "Consular processing",
+            "es": "Trámite consular"
+          },
+          "definition": {
+            "en": "Applying for an immigrant visa at a U.S. consulate abroad, then entering the United States as a permanent resident.",
+            "es": "Solicitar una visa de inmigrante en un consulado de EE. UU. en el extranjero y luego entrar a Estados Unidos como residente permanente."
+          }
+        },
+        {
+          "term": {
+            "en": "Biometrics",
+            "es": "Datos biométricos"
+          },
+          "definition": {
+            "en": "Fingerprints, a photo, and a signature collected at an appointment so the government can confirm identity and run background checks.",
+            "es": "Huellas, foto y firma que se toman en una cita para que el gobierno confirme la identidad y revise antecedentes."
+          }
+        },
+        {
+          "term": {
+            "en": "National Visa Center (NVC)",
+            "es": "Centro Nacional de Visas (NVC)"
+          },
+          "definition": {
+            "en": "A Department of State office that holds approved petitions for people abroad, collects fees and documents, and prepares cases for consular interviews.",
+            "es": "Oficina del Departamento de Estado que guarda las peticiones aprobadas de personas en el extranjero, cobra tarifas, recibe documentos y prepara los casos para la entrevista consular."
+          }
+        }
+      ],
+      "example": {
+        "en": "Illustrative example: Ana and Jorge (invented people) are siblings whose U.S. citizen mother filed petitions for them. Ana lives abroad, so after approval her case goes to the National Visa Center and she later has an interview at a U.S. consulate. Jorge lives in the United States, so he reads the USCIS guidance on Form I-485 and talks with an accredited representative about whether adjustment of status is available to him. This example is for learning only and is not legal advice.",
+        "es": "Ejemplo ilustrativo: Ana y Jorge (personas inventadas) son hermanos y su madre, que es ciudadana estadounidense, presentó peticiones para ellos. Ana vive en el extranjero, así que, después de la aprobación, su caso pasa al Centro Nacional de Visas y luego tiene una entrevista en un consulado de EE. UU. Jorge vive en Estados Unidos, por lo que lee la información de USCIS sobre el Formulario I-485 y habla con un representante acreditado sobre si el ajuste de estatus está disponible para él. Este ejemplo es solo educativo y no es asesoría legal."
+      },
+      "why_it_matters": {
+        "en": "The path a person uses affects where they must be, which agency decides, and whether they need to travel, so understanding both helps families plan and ask the right questions.",
+        "es": "El camino que use una persona afecta dónde debe estar, qué agencia decide y si necesita viajar, así que entender ambos ayuda a las familias a planificar y a hacer las preguntas correctas."
+      },
+      "time_sensitive": true,
+      "time_sensitive_note": {
+        "en": "As of November 12, 2026: In a May 22, 2026 news release, USCIS announced a policy memo (PM-602-0199) on adjustment of status and discretion, directing officers to consider all relevant factors case by case. The memo (dated May 21, 2026) describes adjustment as extraordinary, discretionary relief and treats a nonimmigrant's or parolee's failure to depart as expected as a highly relevant negative factor. It also acknowledges exceptions, such as dual-intent categories and categories where adjustment is the only path, and notes that some adjustment provisions are not discretionary. The memo says it is guidance for USCIS staff and does not create enforceable rights. In the release, a USCIS spokesperson said that a person who is in the U.S. temporarily and wants a green card must return to their home country to apply, except in extraordinary circumstances. USCIS also announced a final public charge rule with an effective date of September 18, 2026, and said older editions of Form I-485 submitted on or after that date will not be accepted. Lawsuits challenging that rule have been reported; NewsLens has not yet confirmed its current status from court records, so check the official USCIS website for the latest. USCIS says it now offers online filing of Form I-485 for certain applicants. Check uscis.gov/i-485 for the current edition and instructions before filing.",
+        "es": "Al 12 de noviembre de 2026: En un comunicado del 22 de mayo de 2026, USCIS anunció un memorando de política (PM-602-0199) sobre el ajuste de estatus y la discreción, que indica a los oficiales considerar todos los factores pertinentes caso por caso. El memorando (fechado el 21 de mayo de 2026) describe el ajuste como un beneficio extraordinario y discrecional, y considera muy relevante, como factor negativo, que un no inmigrante o una persona con permiso de permanencia temporal (parole) no salga del país cuando se esperaba. También reconoce excepciones, como las categorías de doble intención y las categorías en las que el ajuste es la única vía, e indica que algunas disposiciones de ajuste no son discrecionales. El memorando dice que es una guía para el personal de USCIS y que no crea derechos exigibles. En el comunicado, un portavoz de USCIS dijo que una persona que está en EE. UU. de forma temporal y quiere una green card debe regresar a su país para solicitarla, salvo en circunstancias extraordinarias. USCIS también anunció una regla final sobre carga pública (public charge) con fecha de entrada en vigor el 18 de septiembre de 2026, y dijo que no aceptará ediciones anteriores del Formulario I-485 presentadas en esa fecha o después. Se han reportado demandas contra esa regla; NewsLens aún no ha confirmado su situación actual con registros judiciales, así que consulte el sitio oficial de USCIS para ver lo más reciente. USCIS indica que ahora ofrece la presentación en línea del I-485 para ciertos solicitantes. Revise uscis.gov/i-485 para ver la edición e instrucciones vigentes antes de presentar."
+      },
+      "sources": [
+        {
+          "title": "Adjustment of Status",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/green-card/green-card-processes-and-procedures/adjustment-of-status",
+          "published": "2026-07-24",
+          "accessed": "2026-11-12",
+          "supports": "Definition of adjustment, filing only when a visa is available, concurrent filing, biometrics, interview, requests for evidence, no appeal of denials"
+        },
+        {
+          "title": "Application to Register Permanent Residence or Adjust Status (Form I-485)",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/i-485",
+          "published": "2026-11-10",
+          "accessed": "2026-11-12",
+          "supports": "Who uses Form I-485, mail and online filing, Form I-693 handling (when required), separate I-765 and I-131 fees after April 1, 2024, Supplement A for INA 245(i)"
+        },
+        {
+          "title": "Consular Processing",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/green-card/green-card-processes-and-procedures/consular-processing",
+          "published": "2023-07-20",
+          "accessed": "2026-11-12",
+          "supports": "Consular processing steps: petition, National Visa Center, interview, sealed packet, CBP inspection, USCIS Immigrant Fee and card delivery"
+        },
+        {
+          "title": "8 U.S. Code § 1255 (INA § 245) - Adjustment of status of nonimmigrant to that of person admitted for permanent residence",
+          "publisher": "Legal Information Institute, Cornell Law School",
+          "url": "https://www.law.cornell.edu/uscode/text/8/1255",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "Statutory conditions for adjustment under INA 245(a) and its discretionary nature"
+        },
+        {
+          "title": "Visa Availability and Priority Dates",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/green-card/green-card-processes-and-procedures/visa-availability-priority-dates",
+          "published": "2025-01-24",
+          "accessed": "2026-11-12",
+          "supports": "Using the Visa Bulletin to check visa availability before filing"
+        },
+        {
+          "title": "U.S. Citizenship and Immigration Services Will Grant Adjustment of Status Only in Extraordinary Circumstances",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/newsroom/news-releases/us-citizenship-and-immigration-services-will-grant-adjustment-of-status-only-in-extraordinary",
+          "published": "2026-05-22",
+          "accessed": "2026-11-12",
+          "supports": "May 2026 policy memo PM-602-0199 on adjustment and discretion (case-by-case review) and a USCIS spokesperson's statement that people in the U.S. temporarily must return home to apply except in extraordinary circumstances"
+        },
+        {
+          "title": "U.S. Citizenship and Immigration Services Rescinds 2022 Public Charge Regulation",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/newsroom/news-releases/us-citizenship-and-immigration-services-rescinds-2022-public-charge-regulation",
+          "published": "2026-07-16",
+          "accessed": "2026-11-12",
+          "supports": "Public charge final rule effective September 18, 2026 and non-acceptance of older Form I-485 editions"
+        },
+        {
+          "title": "G-1055, Fee Schedule",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/g-1055",
+          "published": "2026-10-28",
+          "accessed": "2026-11-12",
+          "supports": "Official page for current filing fees"
+        },
+        {
+          "title": "Green Card for Family Preference Immigrants",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/green-card/green-card-eligibility/green-card-for-family-preference-immigrants",
+          "published": "2025-07-08",
+          "accessed": "2026-11-12",
+          "supports": "Adjustment generally requires inspection and admission or parole; INA 245(c) bars to adjustment depending on how a person entered or past violations; INA 245(i) may allow some barred applicants to adjust"
+        },
+        {
+          "title": "PM-602-0199, Adjustment of Status is a Matter of Discretion and Administrative Grace, and an Extraordinary Relief that Permits Applicants to Dispense with the Ordinary Consular Visa Process",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/sites/default/files/document/memos/PM-602-0199-AdjustmentOfStatusAndDiscretion-20260521.pdf",
+          "published": "2026-05-21",
+          "accessed": "2026-11-12",
+          "supports": "Memo text: adjustment as extraordinary discretionary relief, failure to depart as a highly relevant factor, acknowledged exceptions (dual intent, adjustment-only categories), some non-discretionary provisions, and that it is internal guidance creating no enforceable rights"
+        }
+      ],
+      "last_verified": "2026-11-12",
+      "reading_minutes": 6
+    }
+  ]
+}

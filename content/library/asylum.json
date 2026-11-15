@@ -1,0 +1,1037 @@
+{
+  "id": "asylum",
+  "topic": "asylum",
+  "order": 1,
+  "title": {
+    "en": "Understanding Asylum",
+    "es": "Entender el asilo"
+  },
+  "subtitle": {
+    "en": "A plain-language guide to what asylum is, who may qualify, how the process works, and where to check the current rules.",
+    "es": "Una guía en lenguaje sencillo sobre qué es el asilo, quién puede calificar, cómo funciona el proceso y dónde consultar las reglas actuales."
+  },
+  "chapters": [
+    {
+      "id": "what-is-asylum",
+      "title": {
+        "en": "What Is Asylum?",
+        "es": "¿Qué es el asilo?"
+      },
+      "summary": {
+        "en": "Asylum is a form of protection for people in the United States who fear persecution for one of five reasons.",
+        "es": "El asilo es una forma de protección para personas en Estados Unidos que temen persecución por una de cinco razones."
+      },
+      "levels": {
+        "simple": {
+          "en": [
+            "Asylum is a kind of protection in the United States. It is for people who fear serious harm in their home country. The law uses the word persecution for this kind of harm, but it does not define the word.",
+            "The harm must be connected to one of five reasons. The first three reasons are race, religion, and nationality. The other two are political opinion and membership in a particular social group. That last one is a legal term with its own detailed rules.",
+            "Refugee status is similar, but it works in a different place. Refugee status is usually for people who are outside the United States and also outside their home country. Right now, refugee admissions are mostly on hold (see the note above). Asylum is for people already here or arriving at the border.",
+            "Asylum is not automatic for everyone who asks for it. The person asking must explain and prove their case. There is also a time limit. In general, a person must apply within one year of arriving in the United States. There are some exceptions. Many people get help from a lawyer or an accredited representative."
+          ],
+          "es": [
+            "El asilo es un tipo de protección en Estados Unidos. Es para personas que temen un daño grave en su país. La ley usa la palabra persecución para ese tipo de daño, pero no la define.",
+            "El daño debe estar conectado con una de cinco razones. Las tres primeras son raza, religión y nacionalidad. Las otras dos son opinión política y pertenecer a un grupo social en particular. Esta última es un término legal con reglas propias y detalladas.",
+            "La condición de refugiado es parecida, pero funciona en otro lugar. Suele ser para personas que están fuera de Estados Unidos y también fuera de su país. En este momento, la admisión de refugiados está casi toda en pausa (vea la nota de arriba). El asilo es para personas que ya están aquí o que llegan a la frontera.",
+            "El asilo no es automático para todas las personas que lo piden. Quien lo pide debe explicar y probar su caso. También hay un plazo. En general, la persona debe pedir asilo dentro del año siguiente a su llegada a Estados Unidos. Hay algunas excepciones. Muchas personas buscan ayuda de un abogado o de un representante acreditado."
+          ]
+        },
+        "standard": {
+          "en": [
+            "Asylum is a form of protection that allows certain people who are in the United States, or who arrive at its border, to stay because they have been persecuted or fear persecution in their home country. U.S. law ties asylum to the legal definition of a refugee found in the Immigration and Nationality Act (INA).",
+            "Under that definition, the persecution or fear of persecution must be on account of one of five protected grounds: race, religion, nationality, membership in a particular social group, or political opinion. Harm that has no connection to one of these grounds does not meet the definition, even if it is serious. The law requires that a protected ground be at least one central reason for the persecution.",
+            "Asylum and refugee status rest on the same definition but differ in where the person is. According to USCIS, refugee applicants must be located outside the United States and must receive a referral to the U.S. Refugee Admissions Program. Under the main legal definition, a refugee must also be outside their own country. USCIS also says that entry of refugees through this program has been suspended since January 27, 2025, with limited exceptions (see the note above). Asylum applicants, by contrast, must be physically present in the United States. The law allows a person to apply for asylum regardless of their immigration status, but with limits. One key limit is a general deadline: USCIS says to file Form I-589 within one year of arriving in the United States. The law allows some exceptions, such as changed circumstances or extraordinary circumstances that explain the delay, and it also lists bars that make some people ineligible.",
+            "The person asking for asylum has the burden of proof, which means they must show that they meet the refugee definition. The statute says asylum may be granted to someone who meets the definition and the other requirements, so a grant is a decision by the government, not an automatic result.",
+            "According to USCIS, people granted asylum (called asylees) are authorized to work, may ask to bring or keep a spouse and unmarried children under 21 with them (USCIS says the family petition must generally be filed within 2 years of the asylum grant), and may be approved for a green card one year after the grant. People in this situation often speak with an immigration attorney or a DOJ-accredited representative about their own case."
+          ],
+          "es": [
+            "El asilo es una forma de protección que permite a ciertas personas que están en Estados Unidos, o que llegan a su frontera, quedarse porque han sido perseguidas o temen persecución en su país. La ley estadounidense vincula el asilo con la definición legal de refugiado que aparece en la Ley de Inmigración y Nacionalidad (INA, por sus siglas en inglés).",
+            "Según esa definición, la persecución o el temor de persecución debe deberse a uno de cinco motivos protegidos: raza, religión, nacionalidad, pertenencia a un grupo social en particular u opinión política. Un daño sin conexión con alguno de estos motivos no cumple la definición, aunque sea grave. La ley exige que un motivo protegido sea al menos una razón central de la persecución.",
+            "El asilo y la condición de refugiado se basan en la misma definición, pero cambian según dónde está la persona. Según USCIS (Servicio de Ciudadanía e Inmigración de EE. UU.), quienes piden la condición de refugiado deben estar fuera de Estados Unidos y deben recibir un referido al Programa de Admisiones de Refugiados de Estados Unidos (USRAP). Según la definición legal principal, una persona refugiada también debe estar fuera de su propio país. USCIS indica además que la entrada de refugiados por este programa está suspendida desde el 27 de enero de 2025, con excepciones limitadas (vea la nota de arriba). En cambio, quienes piden asilo deben estar físicamente presentes en Estados Unidos. La ley permite pedir asilo sin importar el estatus migratorio, pero con límites. Uno de los principales es un plazo general: USCIS indica que se debe presentar el Formulario I-589 dentro del año siguiente a la llegada a Estados Unidos. La ley permite algunas excepciones, como cambios de circunstancias o circunstancias extraordinarias que expliquen el retraso, y también enumera impedimentos que hacen que algunas personas no sean elegibles.",
+            "La persona que pide asilo tiene la carga de la prueba, es decir, debe demostrar que cumple la definición de refugiado. La ley dice que el asilo puede concederse a quien cumple la definición y los demás requisitos; por eso, otorgarlo es una decisión del gobierno y no un resultado automático.",
+            "Según USCIS, las personas que reciben asilo (llamadas asilados) tienen autorización para trabajar, pueden pedir que su cónyuge e hijos solteros menores de 21 años vengan a Estados Unidos o se queden con ellas (USCIS indica que la petición familiar en general debe presentarse dentro de los 2 años siguientes a la concesión del asilo), y pueden ser aprobadas para la residencia permanente (green card) un año después de recibir el asilo. Las personas en esta situación suelen consultar su caso con un abogado de inmigración o un representante acreditado por el Departamento de Justicia (DOJ)."
+          ]
+        },
+        "detailed": {
+          "en": [
+            "Asylum is governed mainly by INA § 208, 8 U.S.C. § 1158. Under INA § 208(a)(1), any noncitizen who is physically present in the United States or who arrives in the United States may apply for asylum, irrespective of immigration status, in accordance with § 208 or, where applicable, the expedited removal provisions of INA § 235(b), 8 U.S.C. § 1225(b). Section 208 also sets limits: § 208(a)(2)(B) generally requires the applicant to show by clear and convincing evidence that the application was filed within one year after arrival. Section 208(a)(2)(D) allows late applications to be considered for changed circumstances that materially affect eligibility or extraordinary circumstances relating to the delay, and § 208(a)(2)(E) says the one-year rule (and the safe-third-country rule in (a)(2)(A)) does not apply to unaccompanied children. Section 208(b)(2) lists bars to eligibility, for example for people who persecuted others or who firmly resettled in another country before arriving.",
+            "Eligibility is tied to the refugee definition in INA § 101(a)(42)(A), 8 U.S.C. § 1101(a)(42)(A): a person outside their country of nationality (or, if stateless, their country of last habitual residence) who is unable or unwilling to return, and unable or unwilling to accept that country's protection, because of persecution or a well-founded fear of persecution on account of race, religion, nationality, membership in a particular social group, or political opinion. INA § 208(b)(1)(A) provides that asylum may be granted to an applicant who applied in accordance with the required procedures and whom the government determines to be a refugee under this definition.",
+            "The nexus requirement is set out in INA § 208(b)(1)(B)(i): the applicant must establish that a protected ground was or will be at least one central reason for the persecution. The same provision places the burden of proof on the applicant.",
+            "Section 101(a)(42) also contains two features worth knowing. First, the definition excludes any person who ordered, incited, assisted, or otherwise participated in persecution of others on account of a protected ground. Second, a person who was forced to abort a pregnancy or undergo involuntary sterilization, or who was persecuted for resisting a coercive population control program, is deemed to have been persecuted on account of political opinion, and a person with a well-founded fear of such treatment is deemed to have a well-founded fear of persecution on account of political opinion.",
+            "Refugee status and asylum share the definition but differ procedurally. Subparagraph (B) of § 101(a)(42) allows the President, in special circumstances and after consultation, to designate people still inside their own country as refugees. According to USCIS, a person \"must receive a referral\" to the U.S. Refugee Admissions Program (USRAP) to be considered for resettlement as a refugee, while asylum is for people physically present in the United States. USCIS also states that Executive Order 14163 (January 20, 2025) suspended entry of refugees through USRAP as of January 27, 2025, unless an exception applies.",
+            "The same form used to request asylum, Form I-589, is also used to request withholding of removal, a separate form of protection with its own standards. USCIS materials on credible fear screening also refer to protection under the Convention Against Torture (CAT). Those protections are related to asylum but are not the same thing, and their specific requirements are outside the scope of this chapter."
+          ],
+          "es": [
+            "El asilo se rige principalmente por la sección 208 de la INA (8 U.S.C. § 1158). Según la INA § 208(a)(1), cualquier persona no ciudadana que esté físicamente presente en Estados Unidos o que llegue al país puede pedir asilo, sin importar su estatus migratorio, de acuerdo con la sección 208 o, cuando corresponda, con las disposiciones de remoción expedita de la INA § 235(b) (8 U.S.C. § 1225(b)). La sección 208 también fija límites: la § 208(a)(2)(B) exige en general demostrar con pruebas claras y convincentes que la solicitud se presentó dentro del año siguiente a la llegada. La § 208(a)(2)(D) permite considerar solicitudes tardías por cambios de circunstancias que afecten de manera importante la elegibilidad o por circunstancias extraordinarias relacionadas con el retraso, y la § 208(a)(2)(E) dice que el plazo de un año (y la regla de tercer país seguro de la (a)(2)(A)) no se aplica a menores no acompañados. La § 208(b)(2) enumera impedimentos para la elegibilidad, por ejemplo para quienes persiguieron a otras personas o se reasentaron firmemente en otro país antes de llegar.",
+            "La elegibilidad depende de la definición de refugiado de la INA § 101(a)(42)(A) (8 U.S.C. § 1101(a)(42)(A)): una persona que está fuera de su país de nacionalidad (o, si es apátrida, de su país de última residencia habitual) y que no puede o no quiere regresar ni acogerse a la protección de ese país, debido a persecución o a un temor fundado de persecución por motivos de raza, religión, nacionalidad, pertenencia a un grupo social en particular u opinión política. La INA § 208(b)(1)(A) dispone que el asilo puede concederse a quien presentó su solicitud según los procedimientos requeridos y a quien, además, el gobierno determina que es refugiado según esta definición.",
+            "El requisito de conexión (nexo) está en la INA § 208(b)(1)(B)(i): el solicitante debe demostrar que un motivo protegido fue o será al menos una razón central de la persecución. Esa misma disposición pone la carga de la prueba sobre el solicitante.",
+            "La sección 101(a)(42) contiene además dos puntos importantes. Primero, la definición excluye a quien ordenó, incitó, ayudó o participó de otro modo en la persecución de otras personas por un motivo protegido. Segundo, se considera perseguida por opinión política a la persona que fue obligada a abortar o a someterse a una esterilización involuntaria, o que fue perseguida por resistirse a un programa coercitivo de control de población, ; y se considera que quien tiene un temor fundado de sufrir ese trato tiene un temor fundado de persecución por opinión política.",
+            "La condición de refugiado y el asilo comparten la definición, pero el procedimiento es distinto. El inciso (B) de la sección 101(a)(42) permite al Presidente, en circunstancias especiales y tras consultas, designar como refugiadas a personas que siguen dentro de su propio país. Según USCIS, una persona debe recibir un referido al Programa de Admisiones de Refugiados de Estados Unidos (USRAP) para ser considerada para el reasentamiento como refugiada, mientras que el asilo es para personas físicamente presentes en Estados Unidos. USCIS indica además que la Orden Ejecutiva 14163 (20 de enero de 2025) suspendió la entrada de refugiados por medio del USRAP a partir del 27 de enero de 2025, salvo que se aplique una excepción.",
+            "El mismo formulario que se usa para pedir asilo, el Formulario I-589, sirve también para pedir la suspensión de remoción (withholding of removal; USCIS indica que antes se llamaba \"suspensión de deportación\"), una protección distinta con sus propios requisitos. Los materiales de USCIS sobre la evaluación de temor creíble también mencionan la protección bajo la Convención contra la Tortura (CAT). Estas protecciones se relacionan con el asilo, pero no son lo mismo, y sus requisitos específicos quedan fuera de este capítulo."
+          ]
+        }
+      },
+      "definitions": [
+        {
+          "term": {
+            "en": "Persecution",
+            "es": "Persecución"
+          },
+          "definition": {
+            "en": "The kind of harm the refugee definition in U.S. law is meant to protect against. The INA uses the word but its definitions section does not define it.",
+            "es": "El tipo de daño contra el que busca proteger la definición de refugiado de la ley estadounidense. La INA usa la palabra, pero su sección de definiciones no la define."
+          }
+        },
+        {
+          "term": {
+            "en": "Protected grounds",
+            "es": "Motivos protegidos"
+          },
+          "definition": {
+            "en": "The five reasons listed in the refugee definition: race, religion, nationality, membership in a particular social group, and political opinion.",
+            "es": "Las cinco razones de la definición de refugiado: raza, religión, nacionalidad, pertenencia a un grupo social en particular y opinión política."
+          }
+        },
+        {
+          "term": {
+            "en": "Asylee",
+            "es": "Asilado"
+          },
+          "definition": {
+            "en": "A person who has been granted asylum in the United States.",
+            "es": "Persona a quien se le ha concedido asilo en Estados Unidos."
+          }
+        },
+        {
+          "term": {
+            "en": "Refugee status",
+            "es": "Condición de refugiado"
+          },
+          "definition": {
+            "en": "Protection given through the U.S. Refugee Admissions Program to people who meet the refugee definition while they are outside the United States (and, under the main definition, outside their own country). A referral to the program is required.",
+            "es": "Protección que se da por medio del Programa de Admisiones de Refugiados de Estados Unidos a personas que cumplen la definición de refugiado mientras están fuera de Estados Unidos (y, según la definición principal, fuera de su propio país). Se necesita un referido al programa."
+          }
+        }
+      ],
+      "example": {
+        "en": "Illustrative example (invented): Marta and her cousin Luis both fear harm because of their religious activities. Marta is already in the United States, so the path the law describes for her is asylum. Luis has fled to a neighboring country, so the path the law describes for people where he is would be the refugee program, although refugee admissions are currently suspended with limited exceptions. This example only shows the difference in location; it does not say whether either person would qualify.",
+        "es": "Ejemplo ilustrativo (inventado): Marta y su primo Luis temen sufrir daño por sus actividades religiosas. Marta ya está en Estados Unidos, así que la vía que la ley describe para ella es el asilo. Luis huyó a un país vecino, así que la vía que la ley describe para personas donde él está sería el programa de refugiados, aunque la admisión de refugiados está suspendida por ahora, con excepciones limitadas. Este ejemplo solo muestra la diferencia de ubicación; no dice si alguno de los dos calificaría."
+      },
+      "why_it_matters": {
+        "en": "Knowing what asylum is, and how it differs from refugee status, helps families understand news stories, official notices, and conversations with legal helpers.",
+        "es": "Saber qué es el asilo, y en qué se diferencia de la condición de refugiado, ayuda a las familias a entender noticias, avisos oficiales y conversaciones con quienes les dan ayuda legal."
+      },
+      "time_sensitive": true,
+      "time_sensitive_note": {
+        "en": "As of November 12, 2026, the USCIS Refugees page says Executive Order 14163 (January 20, 2025) suspended entry of refugees through the U.S. Refugee Admissions Program as of January 27, 2025, unless an exception applies. Asylum, for people already in the United States or arriving at the border, is a separate process with its own rules, which have also changed through new rules and court decisions. Check the USCIS Refugees and Asylum pages for the latest. The USCIS I-589 page also says there is a filing fee and, under Public Law 119-21, a non-waivable Annual Asylum Fee for each year an application is pending; if an AAF notice is issued and the fee remains unpaid, USCIS \"cannot approve your asylum application.\" Fee amounts are adjusted each year; see the USCIS fee pages.",
+        "es": "Al 12 de noviembre de 2026, la página de Refugiados de USCIS indica que la Orden Ejecutiva 14163 (20 de enero de 2025) suspendió la entrada de refugiados por medio del Programa de Admisión de Refugiados de EE. UU. a partir del 27 de enero de 2025, salvo que se aplique una excepción. El asilo, para personas que ya están en Estados Unidos o que llegan a la frontera, es un proceso distinto con sus propias reglas, que también han cambiado por nuevas reglas y decisiones judiciales. Consulte las páginas de Refugiados y Asilo de USCIS para ver lo más reciente. La página del I-589 de USCIS también indica que hay una tarifa de presentación y, según la Ley Pública 119-21, una Tarifa Anual de Asilo (Annual Asylum Fee) que no se puede eximir por cada año que la solicitud esté pendiente; si USCIS envía un aviso de esa tarifa y no se paga, USCIS no puede aprobar la solicitud de asilo. Los montos se ajustan cada año; consulte las páginas de tarifas de USCIS."
+      },
+      "sources": [
+        {
+          "title": "Asylum",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/humanitarian/refugees-and-asylum/asylum",
+          "published": "2026-11-03",
+          "accessed": "2026-11-12",
+          "supports": "Five protected grounds; physical presence requirement; file Form I-589 within 1 year of arrival; spouse and unmarried children under 21 as dependents; asylees authorized to work; may be approved for a green card 1 year after grant; family petition (Form I-730) generally within 2 years of the grant"
+        },
+        {
+          "title": "Refugees",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/humanitarian/refugees-and-asylum/refugees",
+          "published": "2026-07-06",
+          "accessed": "2026-11-12",
+          "supports": "Refugee applicants must receive a USRAP referral; Executive Order 14163 suspended refugee entry through USRAP as of January 27, 2025, unless an exception applies"
+        },
+        {
+          "title": "8 U.S.C. § 1101 (INA § 101), definition of refugee at (a)(42)",
+          "publisher": "Legal Information Institute, Cornell Law School",
+          "url": "https://www.law.cornell.edu/uscode/text/8/1101",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "Refugee definition, persecutor exclusion, coercive population control provision (persecuted, or well-founded fear of persecution, on account of political opinion), subparagraph (B); the definitions section contains no definition of persecution"
+        },
+        {
+          "title": "8 U.S.C. § 1158 (INA § 208), Asylum",
+          "publisher": "Legal Information Institute, Cornell Law School",
+          "url": "https://www.law.cornell.edu/uscode/text/8/1158",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "Who may apply; one-year deadline (a)(2)(B) and exceptions (a)(2)(D)-(E); grant requires proper procedures and a refugee determination (b)(1)(A); one central reason and burden of proof (b)(1)(B)(i); bars (b)(2)"
+        },
+        {
+          "title": "I-589, Application for Asylum and for Withholding of Removal",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/i-589",
+          "published": "2026-10-26",
+          "accessed": "2026-11-12",
+          "supports": "Form I-589 is used for both asylum and withholding of removal; filing fee and non-waivable Annual Asylum Fee under Public Law 119-21 (USCIS cannot approve while an issued AAF remains unpaid)"
+        },
+        {
+          "title": "Credible Fear Screenings",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/humanitarian/refugees-and-asylum/asylum/credible-fear-screenings",
+          "published": "2026-10-27",
+          "accessed": "2026-11-12",
+          "supports": "Mention of protection under the Convention Against Torture"
+        }
+      ],
+      "last_verified": "2026-11-12",
+      "reading_minutes": 5
+    },
+    {
+      "id": "who-may-qualify",
+      "title": {
+        "en": "Who May Qualify for Asylum?",
+        "es": "¿Quién puede calificar para el asilo?"
+      },
+      "summary": {
+        "en": "The general requirements for asylum, what a well-founded fear means, and the main bars that can block it.",
+        "es": "Los requisitos generales del asilo, qué significa un temor fundado y los principales impedimentos que pueden bloquearlo."
+      },
+      "levels": {
+        "simple": {
+          "en": [
+            "To ask for asylum, a person must be in the United States. They can also ask when they arrive in the United States, at an official entry point or somewhere else. Their immigration status does not decide whether they can ask.",
+            "The person must show they were persecuted in the past or fear persecution in the future. The harm must be connected to one of five reasons: race, religion, nationality, membership in a particular social group, or political opinion. The law calls a fear of future persecution a well-founded fear. Officials and courts decide what that means in each case.",
+            "Some rules can stop a person from getting asylum. These are called bars. For example, people who took part in persecuting others for these reasons are barred. Some serious crimes and safety risks can also be bars.",
+            "Every case is different, so general rules cannot decide one person's case. Many people talk with an immigration lawyer about their situation."
+          ],
+          "es": [
+            "Para pedir asilo, la persona debe estar en Estados Unidos. También puede pedirlo al llegar a Estados Unidos, por un puerto de entrada oficial o por otro lugar. Su estatus migratorio no decide si puede pedirlo.",
+            "La persona debe mostrar que sufrió persecución o que teme persecución en el futuro. El daño debe estar conectado con una de cinco razones: raza, religión, nacionalidad, pertenencia a un grupo social en particular u opinión política. La ley llama temor fundado al miedo de sufrir persecución en el futuro. Las autoridades y los tribunales deciden qué significa en cada caso.",
+            "Algunas reglas pueden impedir que una persona reciba asilo. Se llaman impedimentos. Por ejemplo, quienes participaron en perseguir a otros por esas razones quedan excluidos. Algunos delitos graves y riesgos de seguridad también pueden serlo.",
+            "Cada caso es diferente, y las reglas generales no deciden un caso concreto. Muchas personas hablan de su situación con un abogado de inmigración."
+          ]
+        },
+        "standard": {
+          "en": [
+            "The law allows any noncitizen who is physically present in the United States, or who arrives in the United States, to apply for asylum, whatever their immigration status. To be granted asylum, the applicant must show that they meet the legal definition of a refugee. Even then, the law says officials \"may grant\" asylum, so a grant is not automatic.",
+            "Among other things, that means being outside one's home country and unable or unwilling to return because of past persecution or a well-founded fear of future persecution, on account of race, religion, nationality, membership in a particular social group, or political opinion. A protected ground must be at least one central reason for the harm. The applicant carries the burden of proof. The law says the applicant's own testimony can be enough without other evidence, but only if it is credible, persuasive, and specific; a decision-maker may require supporting evidence the applicant could reasonably get.",
+            "Some limits affect whether a person may apply at all. These include the one-year filing deadline, a previous asylum denial, and cases where an agreement allows the person to be sent to a safe third country. There are exceptions, covered in the chapter on deadlines.",
+            "Other limits, often called bars, can prevent a grant even when the refugee definition is met. In general terms, the statute bars people who took part in persecuting others, people convicted of a particularly serious crime who are a danger to the community, people believed to have committed a serious nonpolitical crime outside the United States, people considered a danger to U.S. security, people covered by certain terrorism-related grounds, and people who were firmly resettled in another country before arriving.",
+            "Each of these terms has a detailed legal meaning, and rules about eligibility can change through new regulations or court decisions. People in this situation often speak with an immigration attorney or a DOJ-accredited representative."
+          ],
+          "es": [
+            "La ley permite que cualquier persona no ciudadana que esté físicamente presente en Estados Unidos, o que llegue al país, pida asilo, sin importar su estatus migratorio. Para recibir asilo, el solicitante debe demostrar que cumple la definición legal de refugiado. Aun así, la ley dice que las autoridades pueden conceder el asilo (\"may grant\"), así que no es automático.",
+            "Entre otras cosas, eso significa estar fuera de su país y no poder o no querer regresar a causa de persecución en el pasado o de un temor fundado de persecución en el futuro, por motivos de raza, religión, nacionalidad, pertenencia a un grupo social en particular u opinión política. Un motivo protegido debe ser al menos una razón central del daño. El solicitante tiene la carga de la prueba. La ley dice que su propio testimonio puede bastar sin otras pruebas, pero solo si es creíble, convincente y específico; quien decide puede exigir pruebas adicionales que el solicitante razonablemente pueda conseguir.",
+            "Algunos límites afectan si la persona puede siquiera presentar la solicitud. Entre ellos están el plazo de un año, una negación anterior de asilo y los casos en que un acuerdo permite enviar a la persona a un tercer país seguro. Hay excepciones, que se explican en el capítulo sobre plazos.",
+            "Otros límites, llamados impedimentos, pueden impedir que se conceda el asilo aunque se cumpla la definición de refugiado. En términos generales, la ley excluye a quienes participaron en la persecución de otros, a quienes fueron condenados por un delito particularmente grave y son un peligro para la comunidad, a quienes se cree que cometieron un delito grave no político fuera de Estados Unidos, a quienes se consideran un peligro para la seguridad del país, a quienes caen bajo ciertos motivos relacionados con terrorismo y a quienes se reasentaron de forma firme en otro país antes de llegar.",
+            "Cada uno de estos términos tiene un significado legal detallado, y las reglas de elegibilidad pueden cambiar con nuevos reglamentos o decisiones judiciales. Las personas en esta situación suelen consultar con un abogado de inmigración o un representante acreditado por el DOJ."
+          ]
+        },
+        "detailed": {
+          "en": [
+            "INA § 208(a)(1), 8 U.S.C. § 1158(a)(1), authorizes any noncitizen physically present in or arriving in the United States to apply for asylum, irrespective of status. Under INA § 208(b)(1)(A), the Secretary of Homeland Security or the Attorney General may grant asylum to an applicant determined to be a refugee within the meaning of INA § 101(a)(42)(A); refugee status is required, but the grant itself is discretionary.",
+            "The refugee definition can be satisfied by past persecution or by a well-founded fear of future persecution on account of a protected ground. Under INA § 208(b)(1)(B)(i), the burden of proof is on the applicant, who must show that race, religion, nationality, membership in a particular social group, or political opinion was or will be at least one central reason for persecuting the applicant.",
+            "INA § 208(b)(1)(B)(ii) addresses evidence: the applicant's testimony may be sufficient without corroboration, but only if the trier of fact is satisfied that it is credible, persuasive, and refers to specific facts. Where the trier of fact determines that corroborating evidence should be provided, it must be provided unless the applicant does not have it and cannot reasonably obtain it.",
+            "INA § 208(a)(2) sets limits on the ability to apply: (A) removal to a safe third country under a bilateral or multilateral agreement, where the person's life or freedom would not be threatened and they would have access to a full and fair procedure, unless the government finds asylum in the United States is in the public interest; (B) the one-year filing deadline; and (C) a prior asylum denial. Under § 208(a)(2)(D), an application may be considered notwithstanding (B) and (C) if the applicant demonstrates, to the government's satisfaction, either changed circumstances that materially affect eligibility or extraordinary circumstances relating to the delay in filing, and under § 208(a)(2)(E), subparagraphs (A) and (B) do not apply to an unaccompanied alien child.",
+            "INA § 208(b)(2)(A) lists mandatory bars to a grant. Asylum is unavailable if the applicant ordered, incited, assisted, or otherwise participated in persecution on account of a protected ground; was convicted by a final judgment of a particularly serious crime and is a danger to the community; is believed, for serious reasons, to have committed a serious nonpolitical crime outside the United States before arriving; is reasonably regarded as a danger to U.S. security; falls within specified terrorism-related inadmissibility or deportability grounds, subject to limited exceptions; or was firmly resettled in another country before arriving. Under § 208(b)(2)(B)(i), a conviction for an aggravated felony is treated as a particularly serious crime, and under § 208(b)(2)(C) the Attorney General may set additional limitations by regulation.",
+            "Beyond the statute, eligibility is shaped by regulations, agency guidance, and court decisions, which can change. A recent example of litigation affecting eligibility is described in this chapter's time-sensitive note. Individual eligibility questions are typically discussed with an immigration attorney or a DOJ-accredited representative."
+          ],
+          "es": [
+            "La INA § 208(a)(1) (8 U.S.C. § 1158(a)(1)) autoriza a cualquier persona no ciudadana físicamente presente en Estados Unidos, o que llegue al país, a pedir asilo, sin importar su estatus. Según la INA § 208(b)(1)(A), el Secretario de Seguridad Nacional o el Fiscal General pueden conceder asilo a un solicitante que sea refugiado según la INA § 101(a)(42)(A); ser refugiado es necesario, pero la concesión es discrecional.",
+            "La definición de refugiado puede cumplirse con persecución pasada o con un temor fundado de persecución futura por un motivo protegido. Según la INA § 208(b)(1)(B)(i), la carga de la prueba recae en el solicitante, quien debe demostrar que la raza, religión, nacionalidad, pertenencia a un grupo social en particular u opinión política fue o será al menos una razón central de la persecución.",
+            "La INA § 208(b)(1)(B)(ii) trata la prueba: el testimonio del solicitante puede bastar sin corroboración, pero solo si quien decide considera que es creíble, convincente y se refiere a hechos específicos. Si quien decide determina que deben presentarse pruebas de corroboración, el solicitante debe presentarlas, salvo que no las tenga ni pueda obtenerlas razonablemente.",
+            "La INA § 208(a)(2) limita la posibilidad de solicitar: (A) traslado a un tercer país seguro en virtud de un acuerdo bilateral o multilateral, donde la vida o libertad de la persona no estaría amenazada y tendría acceso a un procedimiento completo y justo, salvo que el gobierno determine que el asilo en Estados Unidos es de interés público; (B) el plazo de un año; y (C) una negación previa de asilo. Según la § 208(a)(2)(D), la solicitud puede considerarse a pesar de (B) y (C) si el solicitante demuestra, a satisfacción del gobierno, circunstancias que han cambiado y que afecten materialmente su elegibilidad o circunstancias extraordinarias relacionadas con la demora en presentarla, y según la § 208(a)(2)(E), los incisos (A) y (B) no se aplican a un menor no acompañado.",
+            "La INA § 208(b)(2)(A) enumera los impedimentos obligatorios. El asilo no está disponible si el solicitante ordenó, incitó, ayudó o participó en persecución por un motivo protegido; fue condenado mediante sentencia firme por un delito particularmente grave y es un peligro para la comunidad; existen razones serias para creer que cometió un delito grave no político fuera de Estados Unidos antes de llegar; se le considera razonablemente un peligro para la seguridad del país; cae bajo ciertos motivos de inadmisibilidad o deportabilidad relacionados con terrorismo, con excepciones limitadas; o se reasentó de forma firme en otro país antes de llegar. Según la § 208(b)(2)(B)(i), una condena por un delito grave agravado (aggravated felony) cuenta como delito particularmente grave, y según la § 208(b)(2)(C) el Fiscal General puede fijar limitaciones adicionales por reglamento.",
+            "Además de la ley, la elegibilidad depende de reglamentos, guías de las agencias y decisiones judiciales, que pueden cambiar. Un ejemplo reciente de litigio que afecta la elegibilidad aparece en la nota sobre información que puede cambiar de este capítulo. Las preguntas sobre un caso concreto suelen tratarse con un abogado de inmigración o un representante acreditado por el DOJ."
+          ]
+        }
+      },
+      "definitions": [
+        {
+          "term": {
+            "en": "Well-founded fear",
+            "es": "Temor fundado"
+          },
+          "definition": {
+            "en": "A phrase from the legal definition of refugee describing the fear of future persecution an applicant must show. The statute does not define it further; agencies and courts decide what it requires in each case.",
+            "es": "Una frase de la definición legal de refugiado que describe el temor de persecución futura que el solicitante debe demostrar. La ley no la define más; las agencias y los tribunales deciden qué exige en cada caso."
+          }
+        },
+        {
+          "term": {
+            "en": "Bar to asylum",
+            "es": "Impedimento para el asilo"
+          },
+          "definition": {
+            "en": "A rule in the law that prevents a person from receiving asylum, or from applying, even if they otherwise fit the refugee definition.",
+            "es": "Una regla de la ley que impide que una persona reciba asilo, o que lo solicite, aunque por lo demás cumpla la definición de refugiado."
+          }
+        },
+        {
+          "term": {
+            "en": "Firm resettlement",
+            "es": "Reasentamiento firme"
+          },
+          "definition": {
+            "en": "A bar that applies when a person was firmly resettled in another country before arriving in the United States.",
+            "es": "Un impedimento que se aplica cuando la persona se reasentó de forma firme en otro país antes de llegar a Estados Unidos."
+          }
+        },
+        {
+          "term": {
+            "en": "Burden of proof",
+            "es": "Carga de la prueba"
+          },
+          "definition": {
+            "en": "The duty to prove something. In asylum cases, the law places this duty on the applicant.",
+            "es": "La obligación de probar algo. En los casos de asilo, la ley pone esta obligación en el solicitante."
+          }
+        }
+      ],
+      "example": {
+        "en": "Illustrative example (invented): Daniel says he was threatened after joining a political group in his home country. A decision-maker would look at whether the threats rose to the level of persecution, whether his political opinion was at least one central reason for them, whether his account is credible and specific, and whether any bar applies. This example shows the questions asked; it does not predict any outcome.",
+        "es": "Ejemplo ilustrativo (inventado): Daniel dice que recibió amenazas después de unirse a un grupo político en su país. Quien decide examinaría si las amenazas llegan al nivel de persecución, si su opinión política fue al menos una razón central, si su relato es creíble y específico, y si se aplica algún impedimento. Este ejemplo muestra las preguntas que se hacen; no predice ningún resultado."
+      },
+      "why_it_matters": {
+        "en": "Understanding the basic requirements and bars helps people follow official explanations and ask better questions when they meet with a lawyer or accredited representative.",
+        "es": "Entender los requisitos básicos y los impedimentos ayuda a seguir las explicaciones oficiales y a hacer mejores preguntas al reunirse con un abogado o representante acreditado."
+      },
+      "time_sensitive": true,
+      "time_sensitive_note": {
+        "en": "As of November 12, 2026, USCIS says that on June 3, 2026, a federal court (N.D. Cal., East Bay Sanctuary Covenant v. Trump) entered a final judgment making the vacatur of the Circumvention of Lawful Pathways (CLP) rule final, and that USCIS may no longer find someone ineligible for asylum based on that rule's presumption. USCIS also says the government filed an appeal to the Ninth Circuit on July 31, 2026, so this may change. Separately, a government petition in Mullin v. Refugee and Immigrant Center for Education and Legal Services (No. 26-239), a case about limits on seeking asylum at the southern border, is pending at the U.S. Supreme Court. The Court's docket shows the petition was distributed for its November 6 and November 13, 2026 conferences; as of November 13, 2026, it shows no decision on whether the Court will hear the case. Check the USCIS asylum page for updates.",
+        "es": "Al 12 de noviembre de 2026, USCIS indica que el 3 de junio de 2026 un tribunal federal (Distrito Norte de California, East Bay Sanctuary Covenant v. Trump) dictó una sentencia final que hizo definitiva la anulación de la regla Circumvention of Lawful Pathways (CLP), y que USCIS ya no puede declarar a alguien no elegible para asilo con base en la presunción de esa regla. USCIS también indica que el gobierno apeló ante el Noveno Circuito el 31 de julio de 2026, así que esto puede cambiar. Por separado, está pendiente ante la Corte Suprema una petición del gobierno en el caso Mullin v. Refugee and Immigrant Center for Education and Legal Services (n.º 26-239), sobre límites para pedir asilo en la frontera sur; el expediente de la Corte muestra que la petición se distribuyó para sus conferencias del 6 y del 13 de noviembre de 2026; al 13 de noviembre de 2026, no muestra ninguna decisión sobre si la Corte aceptará el caso. Consulte la página de asilo de USCIS para ver actualizaciones."
+      },
+      "sources": [
+        {
+          "title": "8 U.S.C. § 1158 (INA § 208), Asylum",
+          "publisher": "Legal Information Institute, Cornell Law School",
+          "url": "https://www.law.cornell.edu/uscode/text/8/1158",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "Who may apply; limits on applying (safe third country, one-year deadline, prior denial) and exceptions; unaccompanied child exception; burden of proof; one central reason; testimony and corroboration; mandatory bars; discretionary grant under (b)(1)(A); aggravated felony treated as a particularly serious crime and additional limitations by regulation under (b)(2)(B)-(C)"
+        },
+        {
+          "title": "8 U.S.C. § 1101 (INA § 101), definition of refugee at (a)(42)",
+          "publisher": "Legal Information Institute, Cornell Law School",
+          "url": "https://www.law.cornell.edu/uscode/text/8/1101",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "Refugee: a person outside their country who is unable or unwilling to return because of persecution or a well-founded fear of persecution on account of the five protected grounds"
+        },
+        {
+          "title": "Asylum",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/humanitarian/refugees-and-asylum/asylum",
+          "published": "2026-11-03",
+          "accessed": "2026-11-12",
+          "supports": "Physical presence requirement; June 3, 2026 CLP rule vacatur and July 31, 2026 appeal"
+        },
+        {
+          "title": "Obtaining Asylum in the United States",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/humanitarian/refugees-and-asylum/asylum/obtaining-asylum-in-the-united-states",
+          "published": "2026-10-27",
+          "accessed": "2026-11-12",
+          "supports": "East Bay Sanctuary Covenant v. Trump final judgment (June 3, 2026) and notice of appeal (July 31, 2026)"
+        },
+        {
+          "title": "Docket No. 26-239, Mullin v. Refugee and Immigrant Center for Education and Legal Services",
+          "publisher": "Supreme Court of the United States",
+          "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/26-239.html",
+          "published": null,
+          "accessed": "2026-11-13",
+          "supports": "Government petition for certiorari filed August 24, 2026 from D.C. Circuit No. 25-5243; distributed for the conference of November 13, 2026; no grant or denial entered; distributed for the Nov. 6 and Nov. 13, 2026 conferences, no decision shown as of Nov. 13, 2026"
+        },
+        {
+          "title": "Petition for a Writ of Certiorari, Mullin v. Refugee and Immigrant Center for Education and Legal Services (No. 26-239)",
+          "publisher": "Supreme Court of the United States (filed by the U.S. Solicitor General)",
+          "url": "https://www.supremecourt.gov/DocketPDF/26/26-239/419860/20260824104858426_Mullin_v_RAICES_petition_final.pdf",
+          "published": "2026-08-24",
+          "accessed": "2026-11-13",
+          "supports": "Question presented: whether Proclamation No. 10888, which suspended entry of certain aliens crossing the southern border and precluded their access to asylum, and its implementing guidance are lawful; distributed for the Nov. 6 and Nov. 13, 2026 conferences, no decision shown as of Nov. 13, 2026"
+        }
+      ],
+      "last_verified": "2026-11-12",
+      "reading_minutes": 6
+    },
+    {
+      "id": "application-process",
+      "title": {
+        "en": "How Does the Application Process Work?",
+        "es": "¿Cómo funciona el proceso de solicitud?"
+      },
+      "summary": {
+        "en": "Affirmative and defensive asylum, Form I-589, the general steps, and basic rules on permission to work.",
+        "es": "El asilo afirmativo y el defensivo, el Formulario I-589, los pasos generales y las reglas básicas sobre el permiso de trabajo."
+      },
+      "levels": {
+        "simple": {
+          "en": [
+            "There are two main ways to ask for asylum. In the affirmative way, a person applies on their own to USCIS. USCIS is the government agency that handles many immigration applications. In the defensive way, a person asks for asylum in immigration court. They do this to defend against being removed from the country.",
+            "Both ways use the same form, called Form I-589. The form must be filled out in English. Spouses and unmarried children under 21 can sometimes be included.",
+            "After filing with USCIS, the person goes to a fingerprint and photo appointment. Later, they have an interview with an asylum officer. Then they receive a decision. Missing these appointments can lead to the case being dismissed or sent to immigration court. Evidence sent late may not be considered.",
+            "A person cannot get a work permit right after applying. They must usually wait while the case is pending for some time. USCIS charges a fee to file the form and a yearly fee while the case is pending, with some exceptions. Fees and filing rules change often, so always check the official USCIS page."
+          ],
+          "es": [
+            "Hay dos formas principales de pedir asilo. En la forma afirmativa, la persona lo pide por su cuenta a USCIS. USCIS es la agencia del gobierno que maneja muchas solicitudes migratorias. En la forma defensiva, la persona pide asilo ante una corte de inmigración. Lo hace para defenderse de ser expulsada del país.",
+            "Las dos formas usan el mismo formulario, el Formulario I-589. El formulario debe llenarse en inglés. A veces se puede incluir al cónyuge y a los hijos solteros menores de 21 años.",
+            "Después de presentarlo a USCIS, la persona va a una cita de huellas y foto. Más tarde tiene una entrevista con un oficial de asilo. Después recibe una decisión. Faltar a estas citas puede hacer que se desestime el caso o que se envíe a la corte de inmigración. Las pruebas enviadas tarde pueden no tomarse en cuenta.",
+            "Una persona no recibe permiso de trabajo justo después de solicitar asilo. Normalmente debe esperar un tiempo mientras su caso está pendiente. USCIS cobra una tarifa por presentar el formulario y una tarifa anual mientras el caso está pendiente, con algunas excepciones. Las tarifas y las reglas de presentación cambian a menudo, así que siempre revise la página oficial de USCIS."
+          ]
+        },
+        "standard": {
+          "en": [
+            "USCIS describes two paths. In the affirmative process, a person who is not in removal proceedings files Form I-589, Application for Asylum and for Withholding of Removal, with USCIS. In the defensive process, a person requests asylum as a defense against removal, and the case is heard by an immigration judge in the Executive Office for Immigration Review (EOIR), part of the Department of Justice. According to USCIS, a person who is in proceedings before EOIR generally files the I-589 with the immigration court rather than with USCIS.",
+            "Form I-589 must be completed in English, and USCIS says it accepts only the official English version and that applicants should use the correct form edition. A spouse and unmarried children under 21 who are physically present in the United States may be included as dependents. USCIS offers online filing for some applicants, but certain applicants must file by mail; USCIS provides a filing instructions tool to check which method applies.",
+            "In the affirmative process, USCIS describes these general steps: arrive in and be physically present in the United States; file Form I-589; attend a biometrics appointment (fingerprints and photo) at an Application Support Center, which each included family member must also attend; receive an interview notice; attend the interview with an asylum officer; and receive a decision. USCIS says that starting August 21, 2026, evidence must reach the asylum office 14 calendar days before the interview, an interview is rescheduled only for exceptional circumstances, and missing the interview or a biometrics appointment without a timely rescheduling request showing exceptional circumstances can lead USCIS to dismiss the application or refer the case to an immigration judge. USCIS says the interview-rescheduling change currently does not apply to applications filed by unaccompanied alien children, because of a court order.",
+            "Asylum applicants are not automatically allowed to work. USCIS says an applicant may file Form I-765 for an employment authorization document once 150 days have passed since filing the asylum application, and becomes eligible when the application has been pending 180 days. Delays the applicant requests or causes, such as rescheduling an interview, do not count toward that time. If asylum is granted, USCIS says the person is immediately authorized to work.",
+            "Fees for asylum have changed recently. USCIS lists a fee for filing Form I-589 on its fee schedule (Form G-1055), and USCIS says requests postmarked on or after October 16, 2026 without the proper filing fee will be rejected. USCIS says federal law (Public Law 119-21) requires the principal applicant with a pending I-589 to pay an Annual Asylum Fee, which cannot be waived. Because fees and procedures change, the details are in this chapter's time-sensitive note, and people often confirm them on the USCIS I-589 page or with an immigration attorney or a DOJ-accredited representative."
+          ],
+          "es": [
+            "USCIS describe dos caminos. En el proceso afirmativo, una persona que no está en procedimientos de remoción presenta a USCIS el Formulario I-589, Solicitud de Asilo y de Suspensión de Remoción. En el proceso defensivo, la persona pide asilo como defensa contra la remoción, y el caso lo escucha un juez de inmigración de la Oficina Ejecutiva para la Revisión de Casos de Inmigración (EOIR), que forma parte del Departamento de Justicia. Según USCIS, quien está en un proceso ante la EOIR generalmente presenta el I-589 ante la corte de inmigración y no ante USCIS.",
+            "El Formulario I-589 debe llenarse en inglés, y USCIS indica que solo acepta la versión oficial en inglés y que se debe usar la edición correcta del formulario. El cónyuge y los hijos solteros menores de 21 años que estén físicamente en Estados Unidos pueden incluirse como dependientes. USCIS permite presentar en línea a algunas personas, pero otras deben enviarlo por correo; USCIS tiene una herramienta de instrucciones de presentación para saber qué método corresponde.",
+            "En el proceso afirmativo, USCIS describe estos pasos generales: llegar y estar físicamente en Estados Unidos; presentar el Formulario I-589; asistir a una cita de servicios biométricos (huellas y foto) en un Centro de Asistencia en Solicitudes (ASC), a la que también debe ir cada familiar incluido; recibir el aviso de entrevista; asistir a la entrevista con un oficial de asilo; y recibir una decisión. USCIS indica que desde el 21 de agosto de 2026 las pruebas deben llegar a la oficina de asilo 14 días calendario antes de la entrevista, la entrevista solo se reprograma por circunstancias excepcionales, y faltar a la entrevista o a una cita de servicios biométricos sin pedir a tiempo la reprogramación y demostrar circunstancias excepcionales puede llevar a USCIS a desestimar la solicitud o remitir el caso a un juez de inmigración. USCIS indica que el cambio sobre reprogramación de entrevistas no se aplica por ahora a las solicitudes presentadas por menores extranjeros no acompañados, por una orden judicial.",
+            "Quien pide asilo no tiene permiso automático para trabajar. USCIS indica que el solicitante puede presentar el Formulario I-765 para pedir un permiso de trabajo (EAD) cuando han pasado 150 días desde que presentó la solicitud de asilo, y es elegible cuando la solicitud lleva 180 días pendiente. Los retrasos que el solicitante pide o causa, como reprogramar una entrevista, no cuentan para ese tiempo. Si se concede el asilo, USCIS indica que la persona queda autorizada para trabajar de inmediato.",
+            "Las tarifas del asilo han cambiado recientemente. USCIS incluye una tarifa para presentar el Formulario I-589 en su lista de tarifas (Formulario G-1055), e indica que las solicitudes con matasellos del 16 de octubre de 2026 o posterior sin la tarifa correcta serán rechazadas. USCIS indica que una ley federal (Ley Pública 119-21) exige que el solicitante principal con un I-589 pendiente pague una Tarifa Anual de Asilo, que no se puede eximir. Como las tarifas y los procedimientos cambian, los detalles están en la nota sobre información que puede cambiar de este capítulo, y muchas personas los confirman en la página del I-589 de USCIS o con un abogado de inmigración o un representante acreditado por el DOJ."
+          ]
+        },
+        "detailed": {
+          "en": [
+            "Asylum claims reach a decision-maker through two main channels. In the affirmative channel, a person not in removal proceedings files Form I-589 with USCIS, and an asylum officer conducts a non-adversarial interview. In the defensive channel, a person in removal proceedings before EOIR requests asylum before an immigration judge, and an ICE attorney represents the government. A third route described by USCIS begins with a positive credible fear determination in expedited removal, after which USCIS may retain the case for an Asylum Merits Interview or issue a Notice to Appear (Form I-862) placing the person in immigration court.",
+            "Form I-589 serves as the application for both asylum under INA § 208 and withholding of removal. USCIS states that a person in EOIR proceedings (other than an unaccompanied alien child) files with the immigration court; that certain applicants, including unaccompanied alien children and people whose proceedings were dismissed or terminated, must file by mail; and that a request to add a dependent to a pending application goes to the asylum office rather than through a new I-589. USCIS also instructs applicants not to include a fingerprint card (FD-258) or fingerprint fee.",
+            "The affirmative steps, as USCIS describes them, are filing, biometrics and background checks at an Application Support Center (each derivative must attend), an interview notice, an interview, a determination by the asylum officer on eligibility, the refugee definition in INA § 101(a)(42)(A), and the bars in INA § 208(b)(2), followed by supervisory review and in some cases headquarters review, and then a decision. If USCIS does not approve the case and the applicant lacks lawful status, USCIS issues a Notice to Appear and refers the case to an immigration judge. Under procedures in effect since August 21, 2026, USCIS says evidence is due 14 calendar days before the interview; interviews are rescheduled only for exceptional circumstances; an upcoming biometrics appointment can be rescheduled before it happens, but after a missed biometrics appointment the applicant must ask within 10 calendar days and show exceptional circumstances; a missed interview or biometrics appointment without a timely rescheduling request may lead to dismissal (for applicants with a lawful basis to remain) or referral to an immigration judge (for those without); and late evidence that leads to a rescheduled interview may affect eligibility for an EAD. USCIS says the interview-rescheduling change currently does not apply to interviews for asylum applications filed by unaccompanied alien children because of an October 30, 2026 order in The Door v. Edlow (D. Md.).",
+            "Employment authorization is governed by INA § 208(d)(2), which states that an applicant is not entitled to employment authorization and, if not otherwise eligible, may not receive it before 180 days after filing. USCIS currently explains that applicants may file Form I-765 150 days after filing the I-589 and become eligible after 180 days of pending time, excluding applicant-requested or applicant-caused delays. USCIS says asylees are immediately authorized to work, and that employment authorization based on a pending application is terminated after a denial, with timing that depends on the case path.",
+            "Statutory processing targets appear in INA § 208(d)(5)(A): absent exceptional circumstances, the initial interview or hearing \"shall commence not later than 45 days\" after filing, and final administrative adjudication (not counting administrative appeal) \"shall be completed within 180 days.\" Section 208(d)(7) says these procedures create no legally enforceable right; actual timelines are not stated in the sources used here.",
+            "Fees are a recent and changing area. According to USCIS, Public Law 119-21 requires the principal applicant with a pending I-589 to pay an Annual Asylum Fee; the fee cannot be waived, is charged for each year the application is pending, should be paid within 30 days after USCIS sends a notice, is paid online, is adjusted each year, and USCIS cannot approve the application while the fee remains payable. USCIS says each AAF notice states the amount, and it points to its fee schedule (Form G-1055) for the I-589 filing fee. See the time-sensitive note for dated changes."
+          ],
+          "es": [
+            "Las solicitudes de asilo llegan a quien decide por dos vías principales. En la vía afirmativa, una persona que no está en procedimientos de remoción presenta el Formulario I-589 a USCIS, y un oficial de asilo hace una entrevista no confrontacional. En la vía defensiva, una persona en procedimientos de remoción ante la EOIR pide asilo ante un juez de inmigración, y un abogado de ICE representa al gobierno. USCIS describe una tercera ruta que comienza con una determinación positiva de temor creíble en la remoción expedita; después, USCIS puede quedarse con el caso para una Entrevista de Méritos de Asilo o emitir una Notificación de Comparecencia (Formulario I-862) que lleva a la persona a la corte de inmigración.",
+            "El Formulario I-589 sirve como solicitud tanto de asilo bajo la INA § 208 como de suspensión de remoción. USCIS indica que quien está en un proceso ante la EOIR (salvo un menor no acompañado) lo presenta ante la corte de inmigración; que ciertas personas, como los menores no acompañados y quienes tuvieron un proceso desestimado o terminado, deben presentarlo por correo; y que para agregar un dependiente a una solicitud pendiente se escribe a la oficina de asilo, no se presenta un nuevo I-589. USCIS también indica no incluir tarjeta de huellas (FD-258) ni pago por huellas.",
+            "Según USCIS, los pasos afirmativos son: presentación; datos biométricos y verificación de antecedentes en un Centro de Asistencia en Solicitudes (ASC) (cada dependiente debe asistir); aviso de entrevista; entrevista; determinación del oficial de asilo sobre la elegibilidad, la definición de refugiado de la INA § 101(a)(42)(A) y los impedimentos de la INA § 208(b)(2); revisión de un supervisor y, en algunos casos, de la oficina central; y decisión. Si USCIS no aprueba el caso y el solicitante no tiene estatus legal, USCIS emite una Notificación de Comparecencia y remite el caso a un juez de inmigración. Según los procedimientos vigentes desde el 21 de agosto de 2026, USCIS indica que las pruebas deben entregarse 14 días calendario antes de la entrevista; las entrevistas solo se reprograman por circunstancias excepcionales; una cita de servicios biométricos se puede reprogramar antes de la fecha, pero si la persona falta, debe pedir la reprogramación dentro de 10 días calendario y demostrar circunstancias excepcionales; faltar a la entrevista o a la cita de servicios biométricos sin pedir a tiempo la reprogramación puede llevar a la desestimación (si la persona tiene una base legal para permanecer) o a la remisión a un juez de inmigración (si no la tiene); y las pruebas tardías que hagan reprogramar la entrevista pueden afectar la elegibilidad para el EAD. USCIS indica que el cambio sobre reprogramación de entrevistas no se aplica por ahora a las entrevistas de solicitudes de asilo presentadas por menores extranjeros no acompañados, por una orden del 30 de octubre de 2026 en The Door v. Edlow (D. Md.).",
+            "El permiso de trabajo se rige por la INA § 208(d)(2), que dice que el solicitante no tiene derecho a un permiso de trabajo y, si no es elegible por otra vía, no puede recibirlo antes de 180 días después de presentar la solicitud. USCIS explica actualmente que se puede presentar el Formulario I-765 a los 150 días de presentar el I-589 y que se es elegible a los 180 días de tiempo pendiente, sin contar los retrasos pedidos o causados por el solicitante. USCIS indica que los asilados quedan autorizados para trabajar de inmediato y que el permiso basado en una solicitud pendiente se termina después de una negación, con plazos que dependen del tipo de caso.",
+            "La INA § 208(d)(5)(A) fija metas de tramitación: salvo circunstancias excepcionales, la entrevista o audiencia inicial debe comenzar a más tardar 45 días después de la presentación, y la decisión administrativa final (sin contar la apelación administrativa) debe completarse dentro de 180 días. La § 208(d)(7) dice que estos procedimientos no crean ningún derecho exigible legalmente; las fuentes usadas aquí no indican los tiempos reales.",
+            "Las tarifas son un tema reciente y cambiante. Según USCIS, la Ley Pública 119-21 exige que el solicitante principal con un I-589 pendiente pague una Tarifa Anual de Asilo; no se puede eximir, se cobra por cada año que la solicitud esté pendiente, debe pagarse dentro de 30 días después de que USCIS envíe un aviso, se paga en línea, se ajusta cada año, y USCIS no puede aprobar la solicitud mientras la tarifa siga pendiente. USCIS indica que cada aviso de la AAF incluye el monto, y remite a su lista de tarifas (Formulario G-1055) para la tarifa de presentación del I-589. Vea la nota sobre información que puede cambiar para los cambios con fecha."
+          ]
+        }
+      },
+      "definitions": [
+        {
+          "term": {
+            "en": "Affirmative asylum",
+            "es": "Asilo afirmativo"
+          },
+          "definition": {
+            "en": "Applying for asylum on your own initiative with USCIS when you are not in removal proceedings (unaccompanied children in removal proceedings also file with USCIS).",
+            "es": "Pedir asilo por iniciativa propia ante USCIS cuando la persona no está en procedimientos de remoción (los menores extranjeros no acompañados en procedimientos de remoción también presentan ante USCIS)."
+          }
+        },
+        {
+          "term": {
+            "en": "Defensive asylum",
+            "es": "Asilo defensivo"
+          },
+          "definition": {
+            "en": "Requesting asylum as a defense against removal, in immigration court before an immigration judge.",
+            "es": "Pedir asilo como defensa contra la remoción, en una corte de inmigración ante un juez de inmigración."
+          }
+        },
+        {
+          "term": {
+            "en": "Form I-589",
+            "es": "Formulario I-589"
+          },
+          "definition": {
+            "en": "The official application for asylum and for withholding of removal.",
+            "es": "La solicitud oficial de asilo y de suspensión de remoción (withholding of removal)."
+          }
+        },
+        {
+          "term": {
+            "en": "Employment authorization document (EAD)",
+            "es": "Documento de autorización de empleo (EAD)"
+          },
+          "definition": {
+            "en": "A work permit card. Asylum applicants request it with Form I-765 after a waiting period.",
+            "es": "Una tarjeta de permiso de trabajo. Quienes piden asilo la solicitan con el Formulario I-765 después de un período de espera."
+          }
+        }
+      ],
+      "example": {
+        "en": "Illustrative example (invented): Rosa is not in immigration court and files Form I-589 with USCIS, listing her husband and their 10-year-old son, who are with her in the United States. All three attend the biometrics appointment. Months later, Rosa receives an interview notice. This example describes the general affirmative steps only; it is not advice about what anyone should file.",
+        "es": "Ejemplo ilustrativo (inventado): Rosa no está en la corte de inmigración y presenta el Formulario I-589 a USCIS, incluyendo a su esposo y a su hijo de 10 años, que están con ella en Estados Unidos. Los tres asisten a la cita de servicios biométricos. Meses después, Rosa recibe un aviso de entrevista. Este ejemplo describe solo los pasos generales del proceso afirmativo; no es un consejo sobre qué debe presentar nadie."
+      },
+      "why_it_matters": {
+        "en": "Knowing which path a case is on, and which agency handles it, helps people understand the letters they receive and where to look for official instructions.",
+        "es": "Saber en qué camino está un caso, y qué agencia lo maneja, ayuda a entender las cartas que se reciben y dónde buscar las instrucciones oficiales."
+      },
+      "time_sensitive": true,
+      "time_sensitive_note": {
+        "en": "As of November 12, 2026, the USCIS Form I-589 page (last updated October 26, 2026) lists the form edition dated 07/28/26 and says: fiscal year 2027 inflation-adjusted H.R. 1 fees took effect October 16, 2026, and requests postmarked on or after that date without the proper fee will be rejected; Public Law 119-21 requires an Annual Asylum Fee that cannot be waived; since February 5, 2026, USCIS has paused collection of certain of these fees for Ms. L. Settlement Class members; and since September 15, 2026, people filing because USCIS previously issued a final action on an earlier I-589 should file with the Dallas or Chicago lockbox; after a grace period, such forms sent to the Asylum Intake Unit and postmarked on or after October 15, 2026 are rejected. The USCIS asylum page also notes that some initial EAD applicants may be members of the Rosario class action. Check https://www.uscis.gov/i-589 before filing anything.",
+        "es": "Al 12 de noviembre de 2026, la página del Formulario I-589 de USCIS (actualizada el 26 de octubre de 2026) muestra la edición del formulario con fecha 07/28/26 e indica: las tarifas de H.R. 1 ajustadas por inflación para el año fiscal 2027 entraron en vigor el 16 de octubre de 2026, y las solicitudes con matasellos de esa fecha o posterior sin la tarifa correcta serán rechazadas; la Ley Pública 119-21 exige una Tarifa Anual de Asilo que no se puede eximir; desde el 5 de febrero de 2026, USCIS suspendió el cobro de algunas de estas tarifas para miembros del colectivo de demandantes del acuerdo conciliatorio del caso Ms. L.; y desde el 15 de septiembre de 2026, quienes presentan porque USCIS emitió antes una acción final sobre un I-589 deben presentarlo en la localidad segura (lockbox) de Dallas o Chicago; tras un periodo de gracia, esos formularios enviados a la Unidad de Recepción de Documentos de Asilo de USCIS con matasellos del 15 de octubre de 2026 o posterior se rechazan. La página de asilo de USCIS también indica que algunas personas que piden su primer EAD pueden ser miembros de la demanda colectiva Rosario. Revise https://www.uscis.gov/i-589 antes de presentar cualquier documento."
+      },
+      "sources": [
+        {
+          "title": "Obtaining Asylum in the United States",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/humanitarian/refugees-and-asylum/asylum/obtaining-asylum-in-the-united-states",
+          "published": "2026-10-27",
+          "accessed": "2026-11-12",
+          "supports": "Affirmative vs. defensive asylum; EOIR handles defensive cases; ICE attorney represents the government; credible fear route and Asylum Merits Interview; Notice to Appear referral"
+        },
+        {
+          "title": "The Affirmative Asylum Process",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/humanitarian/refugees-and-asylum/asylum/the-affirmative-asylum-process",
+          "published": "2026-10-27",
+          "accessed": "2026-11-12",
+          "supports": "Step-by-step affirmative process; biometrics for each dependent; no FD-258 fingerprint card; officer determination and supervisory review; rescheduling an upcoming biometrics appointment online or by phone; biometrics failure-to-appear rule (10 calendar days, exceptional circumstances)"
+        },
+        {
+          "title": "I-589, Application for Asylum and for Withholding of Removal",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/i-589",
+          "published": "2026-10-26",
+          "accessed": "2026-11-12",
+          "supports": "Form purpose; edition date; only the official English version accepted; where to file; Annual Asylum Fee under Public Law 119-21 and AAF notices stating the amount; October 2026 fee and filing-location changes; Ms. L. fee pause; I-589 filing fee on the Fee Schedule (G-1055); September 15, 2026 filing-location change for applicants with a prior USCIS final action"
+        },
+        {
+          "title": "Asylum",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/humanitarian/refugees-and-asylum/asylum",
+          "published": "2026-11-03",
+          "accessed": "2026-11-12",
+          "supports": "Dependents; online vs. mail filing; EAD timing (150 and 180 days, delays excluded); asylees authorized to work; EAD termination after denial; Rosario class action; August 21, 2026 evidence, interview and biometrics rescheduling procedures and what may happen after a missed appointment; The Door v. Edlow order (October 30, 2026) and its exclusion of interviews for applications filed by unaccompanied alien children"
+        },
+        {
+          "title": "8 U.S.C. § 1158 (INA § 208), Asylum",
+          "publisher": "Legal Information Institute, Cornell Law School",
+          "url": "https://www.law.cornell.edu/uscode/text/8/1158",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "INA § 208(d)(2) employment authorization rule; § 208(d)(5)(A) 45-day and 180-day processing provisions; § 208(d)(7) no legally enforceable right"
+        }
+      ],
+      "last_verified": "2026-11-12",
+      "reading_minutes": 7
+    },
+    {
+      "id": "deadlines-and-exceptions",
+      "title": {
+        "en": "Important Deadlines and Exceptions",
+        "es": "Plazos importantes y excepciones"
+      },
+      "summary": {
+        "en": "The one-year filing deadline, its exceptions, and other dates that matter during an asylum case.",
+        "es": "El plazo de un año para presentar la solicitud, sus excepciones y otras fechas importantes en un caso de asilo."
+      },
+      "levels": {
+        "simple": {
+          "en": [
+            "There is an important deadline for asking for asylum. In general, a person must apply within one year of arriving. The year counts from the most recent time they arrived.",
+            "Some people can still apply after one year. One reason is that something important changed. For example, conditions in their home country may have changed. Another reason is something serious that made filing on time very hard. Serious illness is one example the rules give.",
+            "Even then, the person must apply within a reasonable time. The one-year rule does not apply to unaccompanied children. The law defines these as children under 18 with no legal status and no parent or guardian in the U.S. able to care for them.",
+            "Other dates matter too, like interview and fee notices. These rules can change, so always check official pages. Many people ask a lawyer about deadlines right away."
+          ],
+          "es": [
+            "Hay un plazo importante para pedir asilo. En general, la persona debe solicitarlo dentro de un año después de llegar. El año se cuenta desde su llegada más reciente.",
+            "Algunas personas pueden solicitarlo después de un año. Una razón es que algo importante cambió. Por ejemplo, la situación en su país pudo haber cambiado. Otra razón es algo grave que hizo muy difícil presentar a tiempo. Una enfermedad grave es un ejemplo que dan las reglas.",
+            "Aun así, la persona debe presentar la solicitud en un tiempo razonable. La regla de un año no se aplica a los menores no acompañados. La ley los define como menores de 18 años sin estatus legal y sin padre, madre o tutor en EE. UU. que pueda cuidarlos.",
+            "Otras fechas también importan, como los avisos de entrevista y de pago. Estas reglas pueden cambiar, así que siempre revise las páginas oficiales. Muchas personas consultan pronto a un abogado sobre los plazos."
+          ]
+        },
+        "standard": {
+          "en": [
+            "Under the immigration law, a person generally must file for asylum within one year after arriving in the United States. Federal regulations say the year is counted from the person's last arrival. The applicant must prove, by clear and convincing evidence, that they filed on time, or show that an exception applies. The deadline does not apply to unaccompanied children.",
+            "An application generally counts as filed on the date USCIS (or the immigration court, if the case is there) receives it, not the date it was mailed. For applications sent to USCIS, the regulations treat the mailing date as the filing date if the applicant has clear and convincing documentary evidence that it was mailed within the year. If the last day falls on a weekend or legal holiday, the deadline moves to the next business day.",
+            "There are two kinds of exceptions. Changed circumstances are developments that materially affect eligibility, such as changed conditions in the home country or changes in the applicant's own situation. Extraordinary circumstances are events directly related to the late filing that the applicant did not create on purpose. Examples in the regulations include serious illness or disability, being an unaccompanied minor, ineffective help from a lawyer, maintaining lawful status, Temporary Protected Status (TPS), or parole until a reasonable time before filing, and the death or serious illness of a close family member or legal representative.",
+            "In either case, the application must still be filed within a reasonable period. Other dates also matter in asylum cases, including the waiting period for a work permit, deadlines to pay the Annual Asylum Fee, and deadlines for interviews, evidence, and rescheduling requests. Some of these were changed in 2026, as described in the time-sensitive notes.",
+            "Whether an exception applies depends on the facts and is decided by an asylum officer, an immigration judge, or the Board of Immigration Appeals. People in this situation often speak with an immigration attorney or a DOJ-accredited representative as early as possible."
+          ],
+          "es": [
+            "Según la ley de inmigración, en general una persona debe pedir asilo dentro de un año después de llegar a Estados Unidos. Los reglamentos federales dicen que el año se cuenta desde la última llegada. El solicitante debe probar, con pruebas claras y convincentes, que presentó a tiempo, o demostrar que se aplica una excepción. El plazo no se aplica a los menores no acompañados.",
+            "En general, la solicitud se considera presentada el día en que USCIS (o la corte de inmigración, si el caso está allí) la recibe, no el día en que se envió por correo. Para las solicitudes enviadas a USCIS, los reglamentos toman como fecha de presentación la fecha de envío si el solicitante tiene pruebas documentales claras y convincentes de que la envió dentro del año. Si el último día cae en fin de semana o día feriado oficial, el plazo pasa al siguiente día hábil.",
+            "Hay dos tipos de excepciones. Las circunstancias que han cambiado son hechos que afectan de forma importante la elegibilidad, como cambios en la situación del país de origen o en la situación personal del solicitante. Las circunstancias extraordinarias son hechos directamente relacionados con la presentación tardía que el solicitante no creó a propósito. Los reglamentos dan ejemplos como enfermedad grave o discapacidad, ser menor no acompañado, la asistencia ineficaz de un abogado, mantener un estatus legal, el Estatus de Protección Temporal (TPS) o un permiso de permanencia temporal (parole) hasta poco antes de presentar, y la muerte o enfermedad grave de un familiar cercano o del representante legal.",
+            "En ambos casos, la solicitud debe presentarse dentro de un período razonable. En los casos de asilo también importan otras fechas, como el tiempo de espera para el permiso de trabajo, los plazos para pagar la Tarifa Anual de Asilo y los plazos para entrevistas, pruebas y solicitudes de reprogramación. Algunos cambiaron en 2026, como se explica en las notas sobre información que puede cambiar.",
+            "Si una excepción se aplica o no depende de los hechos, y lo decide un oficial de asilo, un juez de inmigración o la Junta de Apelaciones de Inmigración. Las personas en esta situación suelen consultar lo antes posible con un abogado de inmigración o un representante acreditado por el DOJ."
+          ]
+        },
+        "detailed": {
+          "en": [
+            "INA § 208(a)(2)(B), 8 U.S.C. § 1158(a)(2)(B), bars an asylum application unless the applicant demonstrates by clear and convincing evidence that it was filed within one year after arrival in the United States. Under INA § 208(a)(2)(E), this deadline (and the safe third country provision) does not apply to an unaccompanied alien child.",
+            "The implementing regulation, 8 C.F.R. § 208.4(a)(2), measures the one-year period from the applicant's last arrival in the United States or April 1, 1997, whichever is later. If the final day falls on a Saturday, Sunday, or legal holiday, the period runs to the next business day. An application is filed on the date it is received by USCIS, the immigration court, or the Board of Immigration Appeals, as applicable; for an application sent to USCIS that arrives after the year, the mailing date is used when the applicant has clear and convincing documentary evidence of mailing within the year. The regulation also contains a separate rule for the Commonwealth of the Northern Mariana Islands.",
+            "INA § 208(a)(2)(D) allows an application to be considered, notwithstanding the one-year deadline or a prior denial, if the applicant shows changed circumstances that materially affect eligibility, or extraordinary circumstances relating to the delay. Under 8 C.F.R. § 208.4(a)(4), changed circumstances may include changes in country conditions, changes in the applicant's circumstances (including changes in applicable U.S. law or activities outside the country of feared persecution), and, for a dependent on another person's pending application, loss of the qualifying relationship through marriage, divorce, death, or turning 21. The application must be filed within a reasonable period given those circumstances, taking into account when the applicant learned of them.",
+            "Under 8 C.F.R. § 208.4(a)(5), extraordinary circumstances must not have been intentionally created by the applicant, must be directly related to the failure to file on time, and the delay must be reasonable. The listed examples are: serious illness, mental or physical disability, or effects of persecution or violent harm during the first year after arrival; legal disability, such as being an unaccompanied minor or having a mental impairment, during the first year; ineffective assistance of counsel, supported by an affidavit, notice to counsel with a chance to respond, and a statement about whether a disciplinary complaint was filed; maintaining TPS, lawful immigrant or nonimmigrant status, or parole until a reasonable period before filing; a timely application rejected as not properly filed and refiled within a reasonable period; and the death, serious illness, or incapacity of the applicant's legal representative or an immediate family member.",
+            "Other time limits appear across the process. INA § 208(d)(2) sets a 180-day minimum before employment authorization; USCIS currently allows Form I-765 to be filed after 150 days. USCIS says an asylee's Form I-730 petition for a spouse or children must generally be filed within two years of the asylum grant, unless humanitarian reasons excuse the deadline, and that an asylee may be approved for a green card 1 year after being granted asylum; USCIS says the 1 year of physical presence is measured when it decides the Form I-485, so the form may be filed earlier. Procedural deadlines for interviews, evidence, biometrics, and fees are set by agency rules and notices and have changed in 2026; see the time-sensitive note.",
+            "Whether a filing was timely or an exception applies is decided by the asylum officer, immigration judge, or Board of Immigration Appeals on the specific facts. Individuals typically discuss these questions with an immigration attorney or a DOJ-accredited representative."
+          ],
+          "es": [
+            "La INA § 208(a)(2)(B) (8 U.S.C. § 1158(a)(2)(B)) impide una solicitud de asilo salvo que el solicitante demuestre con pruebas claras y convincentes que la presentó dentro de un año después de llegar a Estados Unidos. Según la INA § 208(a)(2)(E), este plazo (y la disposición sobre tercer país seguro) no se aplica a un menor no acompañado.",
+            "El reglamento correspondiente, 8 C.F.R. § 208.4(a)(2), cuenta el año desde la última llegada del solicitante a Estados Unidos o desde el 1 de abril de 1997, lo que ocurra después. Si el último día cae en sábado, domingo o feriado oficial, el plazo se extiende al siguiente día hábil. La solicitud se considera presentada en la fecha en que la recibe USCIS, la corte de inmigración o la Junta de Apelaciones de Inmigración (BIA), según el caso; para una solicitud enviada a USCIS que llega después del año, se usa la fecha de envío cuando el solicitante tiene pruebas documentales claras y convincentes de que la envió dentro del año. El reglamento también tiene una regla aparte para el Estado Libre Asociado de las Islas Marianas del Norte.",
+            "La INA § 208(a)(2)(D) permite considerar una solicitud, a pesar del plazo de un año o de una denegación anterior, si el solicitante demuestra circunstancias que han cambiado que afectan de forma importante su elegibilidad, o circunstancias extraordinarias relacionadas con el retraso. Según 8 C.F.R. § 208.4(a)(4), las circunstancias que han cambiado pueden incluir cambios en la situación del país, cambios en la situación del solicitante (incluidos cambios en la ley estadounidense aplicable o actividades fuera del país donde teme persecución) y, para un dependiente en la solicitud pendiente de otra persona, la pérdida de la relación que lo calificaba por matrimonio, divorcio, muerte o al cumplir 21 años. La solicitud debe presentarse dentro de un período razonable según esas circunstancias, teniendo en cuenta cuándo se enteró de ellas el solicitante.",
+            "Según 8 C.F.R. § 208.4(a)(5), las circunstancias extraordinarias no deben haber sido creadas a propósito por el solicitante, deben estar directamente relacionadas con no haber presentado a tiempo, y el retraso debe ser razonable. Los ejemplos que da el reglamento son: enfermedad grave, discapacidad mental o física, o efectos de persecución o violencia durante el primer año después de llegar; incapacidad legal, como ser menor no acompañado o tener un impedimento mental, durante el primer año; asistencia ineficaz de un abogado, con una declaración jurada, aviso al abogado con oportunidad de responder y una declaración sobre si se presentó una queja disciplinaria; mantener TPS, un estatus legal de inmigrante o no inmigrante, o parole hasta un período razonable antes de presentar; una solicitud presentada a tiempo pero rechazada por no estar bien presentada y vuelta a presentar en un tiempo razonable; y la muerte, enfermedad grave o incapacidad del representante legal o de un familiar inmediato.",
+            "Hay otros plazos a lo largo del proceso. La INA § 208(d)(2) fija un mínimo de 180 días antes del permiso de trabajo; USCIS permite actualmente presentar el Formulario I-765 después de 150 días. USCIS indica que la petición I-730 de un asilado para su cónyuge o hijos en general debe presentarse dentro de dos años después de recibir el asilo, salvo razones humanitarias, y que a un asilado se le puede aprobar la residencia permanente (green card) un año después de recibir el asilo; USCIS indica que el año de presencia física se mide cuando decide el Formulario I-485, por lo que se puede presentar antes. Los plazos de procedimiento para entrevistas, pruebas, servicios biométricos y tarifas los fijan reglas y avisos de las agencias y cambiaron en 2026; vea la nota sobre información que puede cambiar.",
+            "Si una solicitud fue presentada a tiempo o si se aplica una excepción lo decide el oficial de asilo, el juez de inmigración o la Junta de Apelaciones de Inmigración según los hechos concretos. Las personas suelen tratar estas preguntas con un abogado de inmigración o un representante acreditado por el DOJ."
+          ]
+        }
+      },
+      "definitions": [
+        {
+          "term": {
+            "en": "One-year filing deadline",
+            "es": "Plazo de un año"
+          },
+          "definition": {
+            "en": "The general rule that an asylum application must be filed within one year after the person's last arrival in the United States.",
+            "es": "La regla general de que la solicitud de asilo debe presentarse dentro de un año después de la última llegada de la persona a Estados Unidos."
+          }
+        },
+        {
+          "term": {
+            "en": "Changed circumstances",
+            "es": "Circunstancias que han cambiado"
+          },
+          "definition": {
+            "en": "New developments, such as changes in the home country or in the person's own situation, that materially affect asylum eligibility and can excuse a late filing.",
+            "es": "Hechos nuevos, como cambios en el país de origen o en la situación de la persona, que afectan de forma importante la elegibilidad para el asilo y pueden justificar una presentación tardía."
+          }
+        },
+        {
+          "term": {
+            "en": "Extraordinary circumstances",
+            "es": "Circunstancias extraordinarias"
+          },
+          "definition": {
+            "en": "Serious events directly related to missing the deadline, which the person did not create on purpose, such as serious illness.",
+            "es": "Hechos graves directamente relacionados con no cumplir el plazo, que la persona no creó a propósito, como una enfermedad grave."
+          }
+        },
+        {
+          "term": {
+            "en": "Clear and convincing evidence",
+            "es": "Pruebas claras y convincentes"
+          },
+          "definition": {
+            "en": "A high standard of proof the law uses for showing that the application was filed within one year.",
+            "es": "Un nivel alto de prueba que la ley usa para demostrar que la solicitud se presentó dentro de un año."
+          }
+        }
+      ],
+      "example": {
+        "en": "Illustrative example (invented): Samuel arrived two years ago. Last month, a new government in his home country began arresting members of his religious group. A decision-maker could consider whether this is a changed circumstance and whether he filed within a reasonable period after learning of it. This example only illustrates how the exception is analyzed; it does not say how his case would be decided.",
+        "es": "Ejemplo ilustrativo (inventado): Samuel llegó hace dos años. El mes pasado, un nuevo gobierno en su país comenzó a arrestar a miembros de su grupo religioso. Quien decide podría analizar si esto es una circunstancia que ha cambiado y si él presentó la solicitud dentro de un período razonable después de enterarse. Este ejemplo solo ilustra cómo se analiza la excepción; no dice cómo se decidiría su caso."
+      },
+      "why_it_matters": {
+        "en": "Missing the one-year deadline can make a person ineligible for asylum unless an exception applies, so many families look for legal help soon after arriving.",
+        "es": "No cumplir el plazo de un año puede hacer que una persona no sea elegible para el asilo, salvo que se aplique una excepción; por eso muchas familias buscan ayuda legal poco después de llegar."
+      },
+      "time_sensitive": true,
+      "time_sensitive_note": {
+        "en": "The one-year deadline is set by statute, but related procedures can change. As of November 12, 2026, USCIS says: starting August 21, 2026, evidence must reach the asylum office 14 calendar days before the interview, and applicants must show exceptional circumstances to reschedule, with requests after a missed interview or biometrics appointment due within 10 calendar days (otherwise USCIS says it may dismiss the application if the person keeps a lawful basis to remain in the U.S., or refer the case to an immigration judge if not); USCIS says the interview rescheduling change currently does not apply to asylum applications filed by unaccompanied children because of an October 30, 2026 court order (The Door v. Edlow, D. Md.); and, on its Form I-589 page, that new inflation-adjusted H.R. 1 fees took effect October 16, 2026, and that requests for benefits requiring one of these fees, postmarked on or after that date without the proper fee, will be rejected. Check the USCIS asylum and I-589 pages for current rules.",
+        "es": "El plazo de un año lo fija la ley, pero los procedimientos relacionados pueden cambiar. Al 12 de noviembre de 2026, USCIS indica que: desde el 21 de agosto de 2026, las pruebas deben llegar a la oficina de asilo 14 días calendario antes de la entrevista, y para reprogramar se deben demostrar circunstancias excepcionales; las solicitudes de reprogramación después de faltar a una entrevista o cita de servicios biométricos deben presentarse dentro de 10 días calendario (si no, USCIS indica que puede desestimar la solicitud de asilo si la persona mantiene una base legal para permanecer en EE. UU., o remitir el caso a un juez de inmigración si no la tiene); USCIS indica que el cambio sobre reprogramación de entrevistas no se aplica por ahora a las solicitudes de asilo presentadas por menores extranjeros no acompañados, por una orden judicial del 30 de octubre de 2026 (The Door v. Edlow, Distrito de Maryland); y, en su página del Formulario I-589, que las nuevas tarifas de H.R. 1 ajustadas por inflación entraron en vigor el 16 de octubre de 2026, y que las solicitudes de beneficios que requieren una de esas tarifas, con matasellos de esa fecha o posterior y sin la tarifa correcta, serán rechazadas. Revise las páginas de asilo y del I-589 de USCIS para conocer las reglas actuales."
+      },
+      "sources": [
+        {
+          "title": "8 U.S.C. § 1158 (INA § 208), Asylum",
+          "publisher": "Legal Information Institute, Cornell Law School",
+          "url": "https://www.law.cornell.edu/uscode/text/8/1158",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "One-year deadline and clear and convincing evidence; changed or extraordinary circumstances exception; unaccompanied child exemption; 180-day employment authorization rule"
+        },
+        {
+          "title": "8 C.F.R. § 208.4, Filing the application",
+          "publisher": "Legal Information Institute, Cornell Law School",
+          "url": "https://www.law.cornell.edu/cfr/text/8/208.4",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "How the one year is counted; filing date rules; weekend and holiday rule; examples of changed and extraordinary circumstances; reasonable period requirement; only an asylum officer, immigration judge, or the BIA decides timeliness and exceptions"
+        },
+        {
+          "title": "Asylum",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/humanitarian/refugees-and-asylum/asylum",
+          "published": "2026-11-03",
+          "accessed": "2026-11-12",
+          "supports": "File within one year of arrival; EAD 150/180 days; I-730 two-year deadline; may be approved for a green card 1 year after grant; August 21, 2026 evidence and rescheduling deadlines; exceptional circumstances required to reschedule; possible dismissal or referral after a missed appointment; The Door v. Edlow order (October 30, 2026)"
+        },
+        {
+          "title": "I-589, Application for Asylum and for Withholding of Removal",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/i-589",
+          "published": "2026-10-26",
+          "accessed": "2026-11-12",
+          "supports": "Inflation-adjusted H.R. 1 fees effective October 16, 2026, and rejection of requests for those benefits postmarked on or after that date without the proper fee"
+        },
+        {
+          "title": "Green Card for Asylees",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/green-card/green-card-eligibility/green-card-for-asylees",
+          "published": "2025-07-08",
+          "accessed": "2026-11-12",
+          "supports": "Asylees need 1 year of physical presence when USCIS adjudicates Form I-485, and may file Form I-485 before that year"
+        },
+        {
+          "title": "6 U.S.C. § 279, definition of unaccompanied alien child at (g)(2)",
+          "publisher": "Legal Information Institute, Cornell Law School",
+          "url": "https://www.law.cornell.edu/uscode/text/6/279",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "Unaccompanied alien child: no lawful immigration status, under 18, and no parent or legal guardian in the United States available to provide care and physical custody"
+        }
+      ],
+      "last_verified": "2026-11-12",
+      "reading_minutes": 7
+    },
+    {
+      "id": "interviews-and-court",
+      "title": {
+        "en": "Asylum Interviews and Immigration Court",
+        "es": "Entrevistas de asilo y corte de inmigración"
+      },
+      "summary": {
+        "en": "What happens at the USCIS asylum interview, how a case can move to immigration court, the role of EOIR, and credible fear screening.",
+        "es": "Qué pasa en la entrevista de asilo de USCIS, cómo un caso puede pasar a la corte de inmigración, el papel de la EOIR y la entrevista de temor creíble."
+      },
+      "levels": {
+        "simple": {
+          "en": [
+            "In the USCIS process, the person has an interview with an asylum officer. The officer asks questions about the person's story. The person may bring a lawyer and witnesses. If they cannot speak English well, they must bring an interpreter.",
+            "Sometimes USCIS does not approve the case. If the person has no legal status, the case goes to immigration court. An immigration judge then looks at the case again from the start.",
+            "Immigration courts are part of a government office called EOIR. EOIR belongs to the Department of Justice. A government lawyer also takes part in court.",
+            "Some people are stopped at or near the border. If they say they are afraid to return, an officer interviews them. This interview is called a credible fear screening."
+          ],
+          "es": [
+            "En el proceso de USCIS, la persona tiene una entrevista con un oficial de asilo. El oficial hace preguntas sobre la historia de la persona. La persona puede llevar un abogado y testigos. Si no habla bien inglés, debe llevar un intérprete.",
+            "A veces USCIS no aprueba el caso. Si la persona no tiene estatus legal, el caso pasa a la corte de inmigración. Allí un juez de inmigración revisa el caso de nuevo desde el principio.",
+            "Las cortes de inmigración son parte de una oficina del gobierno llamada EOIR. La EOIR pertenece al Departamento de Justicia. En la corte también participa un abogado del gobierno.",
+            "A algunas personas las detienen en la frontera o cerca de ella. Si dicen que tienen miedo de regresar, un oficial las entrevista. Esa entrevista se llama entrevista de temor creíble."
+          ]
+        },
+        "standard": {
+          "en": [
+            "In the affirmative process, the asylum interview is held at an asylum office or another location, often a USCIS field office. USCIS describes it as non-adversarial. The applicant may bring an attorney or accredited representative and witnesses, must bring a spouse and children who are seeking benefits as dependents, and must bring an interpreter if they cannot proceed in English. USCIS says the interview generally lasts about an hour.",
+            "The asylum officer decides whether the applicant is eligible to apply, meets the refugee definition, and is subject to any bar. A supervisor reviews the decision. USCIS says applicants usually return to pick up the decision about two weeks after the interview, though in some cases it is mailed instead.",
+            "If USCIS does not approve the case and the applicant does not have lawful status, USCIS generally issues a Notice to Appear and refers the case to an immigration judge. Immigration courts are part of the Executive Office for Immigration Review (EOIR), an office of the Department of Justice that is separate from the Department of Homeland Security agencies that enforce immigration law. In court, an ICE attorney represents the government. The judge holds a new hearing and makes a decision independent of USCIS, may consider other forms of relief, and may order removal. Either side may appeal, and EOIR's Board of Immigration Appeals reviews appeals.",
+            "Credible fear screening happens in expedited removal, a fast-track process. If a person in expedited removal says they want to seek asylum or fear returning, they must be referred to a USCIS asylum officer. The law defines credible fear as a significant possibility that the person could establish eligibility for asylum. After a positive finding, USCIS may keep the case for an Asylum Merits Interview or send it to immigration court. After a negative finding, the person may ask an immigration judge to review it; if the finding is upheld, the person may be removed.",
+            "Interview and court procedures have changed during 2026, as described in the time-sensitive note. People in this situation often speak with an immigration attorney or a DOJ-accredited representative before an interview or hearing."
+          ],
+          "es": [
+            "En el proceso afirmativo, la entrevista de asilo se hace en una oficina de asilo o en otro lugar, muchas veces una oficina local de USCIS. USCIS la describe como no confrontacional. El solicitante puede llevar a un abogado o representante acreditado y testigos, debe llevar al cónyuge y a los hijos que piden beneficios como dependientes, y debe llevar un intérprete si no puede hacer la entrevista en inglés. USCIS indica que la entrevista dura en general alrededor de una hora.",
+            "El oficial de asilo decide si el solicitante puede solicitar, si cumple la definición de refugiado y si se le aplica algún impedimento. Un supervisor revisa la decisión. USCIS indica que normalmente el solicitante regresa a recoger la decisión unas dos semanas después de la entrevista, aunque en algunos casos se envía por correo.",
+            "Si USCIS no aprueba el caso y el solicitante no tiene estatus legal, en general USCIS emite una Notificación de Comparecencia y remite el caso a un juez de inmigración. Las cortes de inmigración forman parte de la Oficina Ejecutiva para la Revisión de Casos de Inmigración (EOIR), una oficina del Departamento de Justicia separada de las agencias del Departamento de Seguridad Nacional que hacen cumplir la ley migratoria. En la corte, un abogado de ICE representa al gobierno. El juez hace una nueva audiencia y decide de forma independiente de USCIS, puede considerar otras formas de alivio y puede ordenar la remoción. Cualquiera de las partes puede apelar, y la Junta de Apelaciones de Inmigración (BIA) de la EOIR revisa las apelaciones.",
+            "La entrevista de temor creíble ocurre en la remoción expedita, un proceso rápido. Si una persona en remoción expedita dice que quiere pedir asilo o que teme regresar, debe ser remitida a un oficial de asilo de USCIS. La ley define el temor creíble como una posibilidad significativa de que la persona pueda demostrar que es elegible para el asilo. Con un resultado positivo, USCIS puede quedarse con el caso para una Entrevista de Méritos de Asilo o enviarlo a la corte de inmigración. Con un resultado negativo, la persona puede pedir que un juez de inmigración lo revise; si se confirma, la persona puede ser removida.",
+            "Los procedimientos de entrevista y de corte cambiaron durante 2026, como se explica en la nota sobre información que puede cambiar. Las personas en esta situación suelen consultar con un abogado de inmigración o un representante acreditado por el DOJ antes de una entrevista o audiencia."
+          ]
+        },
+        "detailed": {
+          "en": [
+            "In the affirmative process, an asylum officer interviews the applicant to determine whether the applicant is eligible to apply, meets the refugee definition at INA § 101(a)(42)(A), and is barred under INA § 208(b)(2). USCIS describes the interview as non-adversarial. The applicant may be represented by an attorney or accredited representative, may present witnesses, must bring derivative family members, and must bring an interpreter if unable to proceed in English. Officer determinations receive supervisory review and, in some cases, headquarters review.",
+            "Where USCIS does not grant asylum and the applicant lacks lawful status, USCIS issues Form I-862, Notice to Appear, and refers the case to EOIR. According to USCIS, the immigration judge conducts a new hearing and issues a decision independent of the USCIS decision; if the judge finds the person ineligible for asylum, the judge considers other relief from removal and may order removal. Either party may appeal. Defensive cases, where the person raises asylum against removal, follow the same court structure, with an ICE attorney representing DHS.",
+            "EOIR is a component of the Department of Justice. Its mission, as stated by EOIR, is to adjudicate immigration cases by fairly, expeditiously, and uniformly interpreting and administering the immigration laws under authority delegated by the Attorney General. EOIR includes the immigration courts, the Board of Immigration Appeals, and the Office of the Chief Administrative Hearing Officer, and is headed by a Director who reports to the Deputy Attorney General. EOIR notes that its 1983 creation made the immigration courts independent of the former INS, whose enforcement functions are now in DHS.",
+            "Credible fear screening arises under INA § 235(b)(1), 8 U.S.C. § 1225(b)(1). When an immigration officer finds a person subject to expedited removal inadmissible under certain document- or fraud-related grounds, the officer orders removal without a hearing unless the person indicates an intention to apply for asylum or a fear of persecution; in that case, the officer must refer them to an asylum officer. INA § 235(b)(1)(B)(v) defines a credible fear as a significant possibility, considering the credibility of the person's statements and other known facts, that the person could establish asylum eligibility under § 208. USCIS's credible fear materials also refer to fear of torture.",
+            "After a positive credible fear determination, USCIS says it may retain the application for an Asylum Merits Interview, in which an asylum officer decides asylum and may assess withholding of removal and Convention Against Torture protection, or it may issue a Notice to Appear so an immigration judge considers those claims. After a negative determination, INA § 235(b)(1)(B)(iii)(III) requires prompt immigration judge review on request, to be concluded as expeditiously as possible, to the maximum extent practicable within 24 hours, and in no case later than 7 days. If review is not requested or the judge agrees with the negative finding, USCIS says the person may be removed.",
+            "Procedural rules for interviews, evidence, and rescheduling are set by agency rules and notices, and some changed in 2026; screening standards have also been affected by litigation. See the time-sensitive note for dated details."
+          ],
+          "es": [
+            "En el proceso afirmativo, un oficial de asilo entrevista al solicitante para determinar si puede solicitar, si cumple la definición de refugiado de la INA § 101(a)(42)(A) y si se le aplica algún impedimento de la INA § 208(b)(2). USCIS describe la entrevista como no confrontacional. El solicitante puede tener un abogado o representante acreditado, puede presentar testigos, debe llevar a sus familiares dependientes y debe llevar un intérprete si no puede hacer la entrevista en inglés. Las decisiones del oficial pasan por la revisión de un supervisor y, en algunos casos, de la oficina central.",
+            "Cuando USCIS no concede el asilo y el solicitante no tiene estatus legal, USCIS emite el Formulario I-862, Notificación de Comparecencia, y remite el caso a la EOIR. Según USCIS, el juez de inmigración hace una nueva audiencia y emite una decisión independiente de la de USCIS; si el juez decide que la persona no es elegible para asilo, considera otras formas de alivio contra la remoción y puede ordenar la remoción. Cualquiera de las partes puede apelar. Los casos defensivos, en los que la persona pide asilo frente a la remoción, siguen la misma estructura judicial, con un abogado de ICE que representa al DHS.",
+            "La EOIR es un componente del Departamento de Justicia. Su misión, según la propia EOIR, es resolver casos de inmigración interpretando y aplicando las leyes de inmigración de forma justa, rápida y uniforme, con autoridad delegada por el Fiscal General. La EOIR incluye las cortes de inmigración, la Junta de Apelaciones de Inmigración y la Oficina del Oficial Jefe de Audiencias Administrativas (OCAHO), y la dirige un Director que responde al Fiscal General Adjunto. La EOIR señala que su creación en 1983 hizo que las cortes de inmigración fueran independientes del antiguo INS, cuyas funciones de control migratorio hoy están en el DHS.",
+            "La entrevista de temor creíble surge de la INA § 235(b)(1) (8 U.S.C. § 1225(b)(1)). Cuando un oficial de inmigración considera inadmisible, por ciertos motivos relacionados con documentos o fraude, a una persona sujeta a remoción expedita, ordena su remoción sin audiencia, salvo que la persona exprese su intención de pedir asilo o su temor de persecución; en ese caso, el oficial debe remitirla a un oficial de asilo. La INA § 235(b)(1)(B)(v) define el temor creíble como una posibilidad significativa, considerando la credibilidad de las declaraciones de la persona y otros hechos conocidos, de que pueda demostrar que es elegible para el asilo bajo la § 208. Los materiales de USCIS sobre temor creíble también mencionan el temor de tortura.",
+            "Después de una determinación positiva de temor creíble, USCIS indica que puede quedarse con la solicitud para una Entrevista de Méritos de Asilo, en la que un oficial de asilo decide sobre el asilo y puede evaluar la suspensión de remoción y la protección bajo la Convención contra la Tortura, o puede emitir una Notificación de Comparecencia para que un juez de inmigración considere esas solicitudes. Después de una determinación negativa, la INA § 235(b)(1)(B)(iii)(III) exige que, si la persona lo pide, un juez de inmigración la revise con rapidez, en lo posible dentro de 24 horas y nunca después de 7 días. Si no se pide la revisión o el juez confirma el resultado negativo, USCIS indica que la persona puede ser removida.",
+            "Las reglas de procedimiento sobre entrevistas, pruebas y reprogramación las fijan reglas y avisos de las agencias, y algunas cambiaron en 2026; los criterios de evaluación también se han visto afectados por litigios. Vea la nota sobre información que puede cambiar para los detalles con fecha."
+          ]
+        }
+      },
+      "definitions": [
+        {
+          "term": {
+            "en": "Asylum officer",
+            "es": "Oficial de asilo"
+          },
+          "definition": {
+            "en": "A USCIS employee who interviews asylum applicants and decides affirmative cases and credible fear screenings.",
+            "es": "Un empleado de USCIS que entrevista a solicitantes de asilo y decide casos afirmativos y entrevistas de temor creíble."
+          }
+        },
+        {
+          "term": {
+            "en": "Notice to Appear (Form I-862)",
+            "es": "Notificación de Comparecencia (Formulario I-862)"
+          },
+          "definition": {
+            "en": "The charging document that, once filed with the immigration court, starts removal proceedings there.",
+            "es": "El documento de cargos que, una vez presentado ante la corte de inmigración, inicia allí los procedimientos de remoción."
+          }
+        },
+        {
+          "term": {
+            "en": "Executive Office for Immigration Review (EOIR)",
+            "es": "Oficina Ejecutiva para la Revisión de Casos de Inmigración (EOIR)"
+          },
+          "definition": {
+            "en": "The Department of Justice office that runs the immigration courts and the Board of Immigration Appeals.",
+            "es": "La oficina del Departamento de Justicia que administra las cortes de inmigración y la Junta de Apelaciones de Inmigración."
+          }
+        },
+        {
+          "term": {
+            "en": "Credible fear screening",
+            "es": "Entrevista de temor creíble"
+          },
+          "definition": {
+            "en": "An interview with an asylum officer for a person in expedited removal who expresses fear, to decide whether there is a significant possibility they could qualify for asylum.",
+            "es": "Una entrevista con un oficial de asilo para una persona en remoción expedita que expresa temor, para decidir si hay una posibilidad significativa de que pueda calificar para el asilo."
+          }
+        }
+      ],
+      "example": {
+        "en": "Illustrative example (invented): Ana had an asylum interview with USCIS. She did not have lawful immigration status, and USCIS did not approve her case, so she received a Notice to Appear. Her case then went to immigration court, where a judge would hear it again from the beginning. This example shows the general path only and is not a prediction about any real case.",
+        "es": "Ejemplo ilustrativo (inventado): Ana tuvo una entrevista de asilo con USCIS. No tenía estatus migratorio legal y USCIS no aprobó su caso, así que recibió una Notificación de Comparecencia. Luego su caso pasó a la corte de inmigración, donde un juez lo escucharía de nuevo desde el principio. Este ejemplo muestra solo el camino general y no es una predicción sobre ningún caso real."
+      },
+      "why_it_matters": {
+        "en": "Knowing the difference between a USCIS interview and an immigration court hearing helps people understand who is deciding their case and why a case might move from one to the other.",
+        "es": "Conocer la diferencia entre una entrevista de USCIS y una audiencia en la corte de inmigración ayuda a entender quién decide el caso y por qué un caso puede pasar de un lugar a otro."
+      },
+      "time_sensitive": true,
+      "time_sensitive_note": {
+        "en": "As of November 12, 2026, USCIS says that starting August 21, 2026, applicants must show exceptional circumstances to have an asylum interview rescheduled, must request rescheduling before the interview or within 10 calendar days after a missed interview (otherwise USCIS says it may dismiss the application if the person has a lawful basis to remain, or refer the case to an immigration judge if not), and must submit evidence to the asylum office 14 calendar days before the interview; USCIS also says it no longer issues Failure to Appear warning notices. USCIS says these interview rescheduling changes currently do not apply to interviews for asylum applications filed by unaccompanied alien children because of an October 30, 2026 court order (The Door v. Edlow, D. Md.), which USCIS says it disagrees with but must follow. USCIS also says it stopped applying the Circumvention of Lawful Pathways rule to credible and reasonable fear screenings after a June 3, 2026 final judgment, and that the government appealed on July 31, 2026. Check the USCIS asylum page and EOIR website for updates.",
+        "es": "Al 12 de noviembre de 2026, USCIS indica que desde el 21 de agosto de 2026 los solicitantes deben demostrar circunstancias excepcionales para reprogramar una entrevista de asilo, deben pedir la reprogramación antes de la entrevista o dentro de 10 días calendario después de faltar a ella (si no, USCIS indica que puede desestimar la solicitud si la persona tiene una base legal para permanecer, o remitir el caso a un juez de inmigración si no la tiene) y deben entregar sus pruebas a la oficina de asilo 14 días calendario antes de la entrevista; USCIS también indica que ya no envía avisos de advertencia por no comparecer. USCIS señala que estos cambios sobre reprogramación de entrevistas por ahora no se aplican a las entrevistas de solicitudes de asilo presentadas por menores extranjeros no acompañados, por una orden judicial del 30 de octubre de 2026 (The Door v. Edlow, Distrito de Maryland), con la que USCIS dice no estar de acuerdo pero que debe cumplir. USCIS también indica que dejó de aplicar la regla final de Elusión de las Vías Legales (Circumvention of Lawful Pathways, CLP) en las evaluaciones de temor creíble y temor razonable tras una sentencia final del 3 de junio de 2026, y que el gobierno apeló el 31 de julio de 2026. Revise la página de asilo de USCIS y el sitio de la EOIR para ver actualizaciones."
+      },
+      "sources": [
+        {
+          "title": "The Affirmative Asylum Process",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/humanitarian/refugees-and-asylum/asylum/the-affirmative-asylum-process",
+          "published": "2026-10-27",
+          "accessed": "2026-11-12",
+          "supports": "Interview location, representation, witnesses, interpreter, length; officer determination and supervisory review; decision pickup"
+        },
+        {
+          "title": "Obtaining Asylum in the United States",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/humanitarian/refugees-and-asylum/asylum/obtaining-asylum-in-the-united-states",
+          "published": "2026-10-27",
+          "accessed": "2026-11-12",
+          "supports": "Non-adversarial interview; Notice to Appear referral; judge holds new hearing with independent decision; ICE attorney; appeals"
+        },
+        {
+          "title": "Credible Fear Screenings",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/humanitarian/refugees-and-asylum/asylum/credible-fear-screenings",
+          "published": "2026-10-27",
+          "accessed": "2026-11-12",
+          "supports": "Referral to asylum officer; outcomes after positive and negative findings; Asylum Merits Interview; CLP rule no longer applied in screenings"
+        },
+        {
+          "title": "8 U.S.C. § 1225 (INA § 235), Inspection by immigration officers; expedited removal",
+          "publisher": "Legal Information Institute, Cornell Law School",
+          "url": "https://www.law.cornell.edu/uscode/text/8/1225",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "Credible fear definition (significant possibility); referral to asylum officer; immigration judge review within 24 hours to 7 days; officer orders removal without hearing unless the person indicates an intention to apply for asylum or a fear of persecution"
+        },
+        {
+          "title": "About the Office",
+          "publisher": "Executive Office for Immigration Review (EOIR), U.S. Department of Justice",
+          "url": "https://www.justice.gov/eoir/about-office",
+          "published": "2025-05-29",
+          "accessed": "2026-11-12",
+          "supports": "EOIR mission, components, place within DOJ, independence from former INS"
+        },
+        {
+          "title": "Asylum",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/humanitarian/refugees-and-asylum/asylum",
+          "published": "2026-11-03",
+          "accessed": "2026-11-12",
+          "supports": "August 21, 2026 interview, evidence, and rescheduling changes; The Door v. Edlow order of October 30, 2026; possible dismissal or referral to an immigration judge after a missed interview; USCIS disagrees with but must follow the order"
+        },
+        {
+          "title": "I-589, Application for Asylum and for Withholding of Removal",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/i-589",
+          "published": "2026-10-26",
+          "accessed": "2026-11-12",
+          "supports": "A person is in EOIR proceedings once the Form I-862 Notice to Appear has been filed and docketed with EOIR"
+        }
+      ],
+      "last_verified": "2026-11-12",
+      "reading_minutes": 8
+    },
+    {
+      "id": "recent-policy-developments",
+      "title": {
+        "en": "Recent Policy Developments",
+        "es": "Novedades recientes en las políticas"
+      },
+      "summary": {
+        "en": "How asylum rules change over time and how to check the current rules on official websites.",
+        "es": "Cómo cambian las reglas del asilo con el tiempo y cómo consultar las reglas actuales en sitios oficiales."
+      },
+      "levels": {
+        "simple": {
+          "en": [
+            "Asylum rules do not stay the same forever. Congress can pass new laws about asylum. Government agencies can write new rules and change their forms or fees. The President can also take actions that affect asylum.",
+            "Courts can change things too. A judge can stop a rule or say it is not allowed. Sometimes a court decision is appealed and changes again later.",
+            "Because of this, news can become old very quickly. Always check the date on any information you read. Official government websites are the best place to check the current rules. Look for the date each page was last updated.",
+            "Good places to check are the USCIS asylum page and the EOIR website. The Federal Register shows new government rules. The NewsLens Congress and Policy page follows bills in Congress."
+          ],
+          "es": [
+            "Las reglas del asilo no se quedan iguales para siempre. El Congreso puede aprobar nuevas leyes sobre el asilo. Las agencias del gobierno pueden escribir reglas nuevas y cambiar formularios o tarifas. El Presidente también puede tomar medidas que afectan el asilo.",
+            "Los tribunales también pueden cambiar las cosas. Un juez puede detener una regla o decir que no está permitida. A veces una decisión se apela y vuelve a cambiar después.",
+            "Por eso, las noticias pueden quedar viejas muy rápido. Siempre revise la fecha de la información que lee. Los sitios oficiales del gobierno son el mejor lugar para revisar las reglas actuales. Busque la fecha en que cada página se actualizó por última vez.",
+            "Buenos lugares para revisar son la página de asilo de USCIS y el sitio de la EOIR. El Federal Register (Registro Federal) publica las nuevas reglas del gobierno. La página Congreso y Políticas de NewsLens sigue los proyectos de ley del Congreso."
+          ]
+        },
+        "standard": {
+          "en": [
+            "Asylum law in the United States comes from several sources, and each one can change. Congress writes the basic rules in the Immigration and Nationality Act and can amend them, or change fees, through new laws. Federal agencies, mainly the Department of Homeland Security (which includes USCIS) and the Department of Justice (which includes EOIR), issue regulations, forms, fee schedules, and policy guidance.",
+            "The President can issue executive orders and proclamations that direct how agencies act. Courts review laws, regulations, and executive actions, and can block or set them aside. Court decisions can also be appealed, so a rule may be in effect, paused, or reinstated at different times, sometimes only for certain groups of people, such as members of a class action.",
+            "New and proposed federal regulations are published in the Federal Register, often with an effective date and, for some rules, a period when the public can submit comments. USCIS and EOIR usually post alerts on their own websites when a change affects applicants, such as new fees, new filing addresses, or court orders.",
+            "To check the current situation, people often look at the date on the page they are reading, then compare it with the USCIS asylum page, the USCIS Form I-589 page, the EOIR website, and the Federal Register. The NewsLens Congress and Policy page tracks bills using official records. Because changes can affect individual cases differently, people in this situation often speak with an immigration attorney or a DOJ-accredited representative."
+          ],
+          "es": [
+            "El derecho de asilo en Estados Unidos viene de varias fuentes, y cada una puede cambiar. El Congreso escribe las reglas básicas en la Ley de Inmigración y Nacionalidad (INA) y puede modificarlas, o cambiar tarifas, mediante nuevas leyes. Las agencias federales, sobre todo el Departamento de Seguridad Nacional (que incluye a USCIS) y el Departamento de Justicia (que incluye a la EOIR), emiten reglamentos, formularios, listas de tarifas y guías de políticas.",
+            "El Presidente puede emitir órdenes ejecutivas y proclamaciones que indican cómo deben actuar las agencias. Los tribunales revisan las leyes, los reglamentos y las acciones ejecutivas, y pueden bloquearlos o anularlos. Las decisiones judiciales también se pueden apelar, así que una regla puede estar vigente, suspendida o restablecida en distintos momentos, a veces solo para ciertos grupos, como los miembros de una demanda colectiva.",
+            "Los reglamentos federales nuevos y propuestos se publican en el Federal Register (Registro Federal), muchas veces con una fecha de entrada en vigor y, en algunos casos, un período para que el público envíe comentarios. USCIS y la EOIR suelen publicar alertas en sus propios sitios cuando un cambio afecta a los solicitantes, como nuevas tarifas, nuevas direcciones de envío u órdenes judiciales.",
+            "Para conocer la situación actual, muchas personas revisan la fecha de la página que están leyendo y la comparan con la página de asilo de USCIS, la página del Formulario I-589 de USCIS, el sitio de la EOIR y el Federal Register. La página Congreso y Políticas de NewsLens sigue los proyectos de ley usando registros oficiales. Como los cambios pueden afectar cada caso de forma distinta, las personas en esta situación suelen consultar con un abogado de inmigración o un representante acreditado por el DOJ. Recuerde que la información en español explica los documentos oficiales, que suelen estar solo en inglés, y no los reemplaza."
+          ]
+        },
+        "detailed": {
+          "en": [
+            "The legal framework for asylum has several layers. The statutory base is INA § 208, 8 U.S.C. § 1158, together with the refugee definition at INA § 101(a)(42) and the expedited removal and credible fear provisions at INA § 235(b)(1). Congress can amend these provisions or add related requirements, such as fees, through new legislation; for example, USCIS attributes the Annual Asylum Fee to Public Law 119-21.",
+            "Below the statute are regulations codified in Title 8 of the Code of Federal Regulations, including 8 C.F.R. part 208 for asylum procedures. Agencies generally publish proposed rules, interim final rules, and final rules in the Federal Register, which states each document's type, effective date, and any comment period. Agencies also issue forms with edition dates, fee schedules, policy manuals, and website alerts that can change procedures without changing the statute.",
+            "Executive actions, such as executive orders and presidential proclamations, can direct agency enforcement and processing priorities. Federal courts can enjoin or vacate regulations and executive actions, and those rulings may be limited to particular plaintiffs or certified classes, stayed pending appeal, or reversed on appeal. Within the immigration courts, precedent decisions of the Board of Immigration Appeals and the Attorney General can also change how the law is applied.",
+            "Because these layers interact, the effective rule on a given date can depend on the date of filing, the person's procedural posture (affirmative, defensive, or credible fear), and whether they belong to a class covered by a court order. Official pages usually say when they were last updated; comparing that date with the date of a news report helps show whether the report is still current.",
+            "Primary places to check current status are the USCIS asylum page (https://www.uscis.gov/humanitarian/refugees-and-asylum/asylum) and its alerts, the USCIS Form I-589 page (https://www.uscis.gov/i-589), the EOIR website (https://www.justice.gov/eoir), and the Federal Register (https://www.federalregister.gov). NewsLens's Congress and Policy page tracks pending bills using official records from Congress.gov and GovInfo. This chapter's time-sensitive note lists only developments verified on official pages on the date shown; it is not a complete list.",
+            "Individuals affected by a change typically discuss its effect on their own case with an immigration attorney or a DOJ-accredited representative."
+          ],
+          "es": [
+            "El marco legal del asilo tiene varias capas. La base legal es la INA § 208 (8 U.S.C. § 1158), junto con la definición de refugiado de la INA § 101(a)(42) y las disposiciones sobre remoción expedita y temor creíble de la INA § 235(b)(1). El Congreso puede modificar estas disposiciones o agregar requisitos relacionados, como tarifas, mediante nuevas leyes; por ejemplo, USCIS atribuye la Tarifa Anual de Asilo a la Ley Pública 119-21.",
+            "Debajo de la ley están los reglamentos del Título 8 del Código de Reglamentos Federales (C.F.R.), incluida la parte 208 sobre procedimientos de asilo. En general, las agencias publican reglas propuestas, reglas finales provisionales y reglas finales en el Federal Register, que indica el tipo de documento, la fecha de entrada en vigor y cualquier período de comentarios. Las agencias también emiten formularios con fecha de edición, listas de tarifas, manuales de políticas y alertas en sus sitios que pueden cambiar los procedimientos sin cambiar la ley.",
+            "Las acciones ejecutivas, como órdenes ejecutivas y proclamaciones presidenciales, pueden orientar las prioridades de las agencias en control migratorio y tramitación. Los tribunales federales pueden suspender o anular reglamentos y acciones ejecutivas, y esas decisiones pueden limitarse a ciertos demandantes o a clases certificadas, suspenderse mientras se apelan o revocarse en apelación. Dentro de las cortes de inmigración, las decisiones precedentes de la Junta de Apelaciones de Inmigración y del Fiscal General también pueden cambiar cómo se aplica la ley.",
+            "Como estas capas interactúan, la regla que se aplica en una fecha puede depender de la fecha de presentación, de la etapa del caso (afirmativo, defensivo o de temor creíble) y de si la persona pertenece a una clase cubierta por una orden judicial. Las páginas oficiales suelen indicar cuándo se actualizaron por última vez; comparar esa fecha con la de una noticia ayuda a saber si la noticia sigue vigente.",
+            "Los principales lugares para revisar la situación actual son la página de asilo de USCIS (https://www.uscis.gov/humanitarian/refugees-and-asylum/asylum) y sus alertas, la página del Formulario I-589 de USCIS (https://www.uscis.gov/i-589), el sitio de la EOIR (https://www.justice.gov/eoir) y el Federal Register (https://www.federalregister.gov). La página Congreso y Políticas de NewsLens sigue los proyectos de ley pendientes con registros oficiales de Congress.gov y GovInfo. La nota sobre información que puede cambiar de este capítulo incluye solo novedades verificadas en páginas oficiales en la fecha indicada; no es una lista completa.",
+            "Las personas afectadas por un cambio suelen consultar su efecto en su propio caso con un abogado de inmigración o un representante acreditado por el DOJ. La información en español explica las fuentes oficiales en inglés y no las reemplaza."
+          ]
+        }
+      },
+      "definitions": [
+        {
+          "term": {
+            "en": "Regulation",
+            "es": "Reglamento"
+          },
+          "definition": {
+            "en": "A rule written by a federal agency to carry out a law. Asylum regulations are in Title 8 of the Code of Federal Regulations.",
+            "es": "Una regla escrita por una agencia federal para aplicar una ley. Los reglamentos de asilo están en el Título 8 del Código de Reglamentos Federales."
+          }
+        },
+        {
+          "term": {
+            "en": "Federal Register",
+            "es": "Federal Register (Registro Federal)"
+          },
+          "definition": {
+            "en": "The official daily publication where the federal government publishes proposed rules, final rules, notices, and presidential documents.",
+            "es": "La publicación oficial diaria donde el gobierno federal publica reglas propuestas, reglas finales, avisos y documentos presidenciales."
+          }
+        },
+        {
+          "term": {
+            "en": "Executive action",
+            "es": "Acción ejecutiva"
+          },
+          "definition": {
+            "en": "An order or proclamation from the President that directs how federal agencies act.",
+            "es": "Una orden o proclamación del Presidente que indica cómo deben actuar las agencias federales."
+          }
+        },
+        {
+          "term": {
+            "en": "Vacatur",
+            "es": "Anulación (vacatur)"
+          },
+          "definition": {
+            "en": "A court ruling that sets aside a rule so it no longer has legal effect, unless the ruling is changed on appeal.",
+            "es": "Una decisión judicial que deja sin efecto una regla, salvo que la decisión cambie en apelación."
+          }
+        }
+      ],
+      "example": {
+        "en": "Illustrative example (invented): Lucía reads a social media post from last year about asylum fees. Before relying on it, she opens the USCIS Form I-589 page, checks its last updated date, and reads the alerts at the top. She finds that the information has changed since the post was written. This example shows a way to check sources; it is not advice about any filing.",
+        "es": "Ejemplo ilustrativo (inventado): Lucía lee una publicación en redes sociales del año pasado sobre las tarifas de asilo. Antes de confiar en ella, abre la página del Formulario I-589 de USCIS, revisa la fecha de la última actualización y lee las alertas de arriba. Descubre que la información cambió desde que se escribió la publicación. Este ejemplo muestra una forma de revisar fuentes; no es un consejo sobre ninguna solicitud."
+      },
+      "why_it_matters": {
+        "en": "Asylum rules can change quickly, and relying on outdated information can lead to missed deadlines or rejected filings. Knowing where to check helps families stay current.",
+        "es": "Las reglas del asilo pueden cambiar rápido, y confiar en información vieja puede llevar a plazos vencidos o solicitudes rechazadas. Saber dónde revisar ayuda a las familias a mantenerse al día."
+      },
+      "time_sensitive": true,
+      "time_sensitive_note": {
+        "en": "Developments verified on official pages on November 12, 2026 (not a complete list): (1) USCIS says a federal court entered final judgment on June 3, 2026 (East Bay Sanctuary Covenant v. Trump, N.D. Cal.) making the vacatur of the Circumvention of Lawful Pathways rule final; the government appealed to the Ninth Circuit on July 31, 2026. (2) USCIS says updated procedures for interview rescheduling, evidence submission (14 days before the interview), and biometrics rescheduling took effect August 21, 2026, and that a court order of October 30, 2026 (The Door v. Edlow, D. Md.) means the interview rescheduling change currently does not apply to interviews for asylum applications filed by unaccompanied alien children. (3) USCIS says Public Law 119-21 requires an Annual Asylum Fee, and that fiscal year 2027 inflation-adjusted H.R. 1 fees took effect October 16, 2026. (4) USCIS says that since February 5, 2026 it has paused certain of these fees for Ms. L. Settlement Class members and their qualifying additional family members, and that, under a September 28, 2026 order of the U.S. District Court for the District of Massachusetts (Sileiri Doe v. DHS), members of a separate class (people who scheduled entry through the CBP One app, were paroled into the U.S. between May 16, 2023 and January 19, 2025, had their parole terminated by a CBP email in April 2025, and remain in the U.S.) may request, without a fee, reopening or reconsideration of certain adverse decisions issued between April 1, 2025 and April 21, 2026 that they believe resulted from that parole termination. (5) EOIR says that as of February 23, 2026 it no longer accepts checks or money orders for its fees. These may change; check the USCIS asylum page, the USCIS I-589 page, EOIR, and the Federal Register.",
+        "es": "Novedades verificadas en páginas oficiales el 12 de noviembre de 2026 (no es una lista completa): (1) USCIS indica que un tribunal federal dictó una sentencia final el 3 de junio de 2026 (East Bay Sanctuary Covenant v. Trump, Distrito Norte de California) que hizo definitiva la anulación (vacatur) de la regla final de Elusión de las Vías Legales (Circumvention of Lawful Pathways, CLP); el gobierno apeló ante el Noveno Circuito el 31 de julio de 2026. (2) USCIS indica que el 21 de agosto de 2026 entraron en vigor procedimientos actualizados sobre reprogramación de entrevistas, entrega de pruebas (14 días antes de la entrevista) y reprogramación de citas biométricas, y que una orden judicial del 30 de octubre de 2026 (The Door v. Edlow, Distrito de Maryland) hace que por ahora el cambio sobre reprogramación de entrevistas no se aplique a las entrevistas de solicitudes de asilo presentadas por menores extranjeros no acompañados. (3) USCIS indica que la Ley Pública 119-21 exige una Tarifa Anual de Asilo, y que las tarifas de H.R. 1 ajustadas por inflación para el año fiscal 2027 entraron en vigor el 16 de octubre de 2026. (4) USCIS indica que desde el 5 de febrero de 2026 suspendió algunas de estas tarifas para miembros del colectivo de demandantes del acuerdo conciliatorio del caso Ms. L. y sus familiares adicionales que califican, y que, por una orden del 28 de septiembre de 2026 del Tribunal de Distrito de EE. UU. para el Distrito de Massachusetts (Sileiri Doe v. DHS), los miembros de otro colectivo de demandantes (personas que programaron su entrada con la aplicación CBP One, recibieron un permiso de permanencia temporal (parole) entre el 16 de mayo de 2023 y el 19 de enero de 2025, cuyo parole fue cancelado por un correo electrónico de CBP en abril de 2025 y que siguen en EE. UU.) pueden pedir, sin pagar tarifa, la reapertura o reconsideración de ciertas decisiones adversas emitidas entre el 1 de abril de 2025 y el 21 de abril de 2026 que crean que se debieron a esa cancelación del parole. (5) La EOIR indica que desde el 23 de febrero de 2026 ya no acepta cheques ni giros postales para sus tarifas. Esto puede cambiar; revise la página de asilo de USCIS, la página del I-589 de USCIS, la EOIR y el Federal Register."
+      },
+      "sources": [
+        {
+          "title": "Asylum",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/humanitarian/refugees-and-asylum/asylum",
+          "published": "2026-11-03",
+          "accessed": "2026-11-12",
+          "supports": "CLP rule vacatur (June 3, 2026) and appeal (July 31, 2026); August 21, 2026 procedural changes; The Door v. Edlow order (October 30, 2026)"
+        },
+        {
+          "title": "I-589, Application for Asylum and for Withholding of Removal",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/i-589",
+          "published": "2026-10-26",
+          "accessed": "2026-11-12",
+          "supports": "Annual Asylum Fee under Public Law 119-21; October 16, 2026 fee change; Ms. L. fee pause for class members and Qualifying Additional Family Members; Sileiri Doe court order (September 28, 2026), class definition (CBP One parolees whose parole was terminated in April 2025), and reopening instructions for decisions issued April 1, 2025 to April 21, 2026"
+        },
+        {
+          "title": "Obtaining Asylum in the United States",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/humanitarian/refugees-and-asylum/asylum/obtaining-asylum-in-the-united-states",
+          "published": "2026-10-27",
+          "accessed": "2026-11-12",
+          "supports": "East Bay Sanctuary Covenant v. Trump final judgment and appeal"
+        },
+        {
+          "title": "Executive Office for Immigration Review",
+          "publisher": "Executive Office for Immigration Review (EOIR), U.S. Department of Justice",
+          "url": "https://www.justice.gov/eoir",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "EOIR as an official source; February 23, 2026 change in accepted payment methods"
+        },
+        {
+          "title": "8 U.S.C. § 1158 (INA § 208), Asylum",
+          "publisher": "Legal Information Institute, Cornell Law School",
+          "url": "https://www.law.cornell.edu/uscode/text/8/1158",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "Statutory base for asylum referenced in the framework description"
+        },
+        {
+          "title": "About the Federal Register",
+          "publisher": "Office of the Federal Register, National Archives and Records Administration",
+          "url": "https://www.archives.gov/federal-register/the-federal-register/about.html",
+          "published": "2018-08-08",
+          "accessed": "2026-11-12",
+          "supports": "Federal Register as the daily journal of the federal government; contents (agency regulations, proposed rules, notices, executive orders, proclamations); notice and comment"
+        },
+        {
+          "title": "8 CFR 1003.1 - Organization, jurisdiction, and powers of the Board of Immigration Appeals",
+          "publisher": "Legal Information Institute, Cornell Law School",
+          "url": "https://www.law.cornell.edu/cfr/text/8/1003.1",
+          "published": null,
+          "accessed": "2026-11-13",
+          "supports": "Section 1003.1(g): Board and Attorney General decisions are binding on DHS officers and immigration judges, and selected decisions serve as precedents"
+        },
+        {
+          "title": "Federal Register Tutorial",
+          "publisher": "Office of the Federal Register, National Archives",
+          "url": "https://www.archives.gov/federal-register/tutorial/text",
+          "published": null,
+          "accessed": "2026-11-13",
+          "supports": "Document types (proposed rules, final rules, interim final rules); the Federal Register indicates effective dates; comment periods usually 30, 60 or 90 days"
+        }
+      ],
+      "last_verified": "2026-11-12",
+      "reading_minutes": 6
+    }
+  ]
+}

@@ -1,0 +1,589 @@
+{
+  "id": "citizenship",
+  "topic": "citizenship",
+  "order": 5,
+  "title": {
+    "en": "Becoming a U.S. Citizen",
+    "es": "Hacerse ciudadano de EE. UU."
+  },
+  "subtitle": {
+    "en": "How people become U.S. citizens, the general requirements to naturalize, and the steps of the naturalization process.",
+    "es": "Cómo se llega a ser ciudadano estadounidense, los requisitos generales para naturalizarse y los pasos del proceso de naturalización."
+  },
+  "chapters": [
+    {
+      "id": "ways-to-become-a-citizen",
+      "title": {
+        "en": "Ways to Become a Citizen",
+        "es": "Formas de hacerse ciudadano"
+      },
+      "summary": {
+        "en": "People become U.S. citizens by birth in the United States, through U.S. citizen parents, or by naturalization.",
+        "es": "Las personas se hacen ciudadanas de EE. UU. por nacer en Estados Unidos, a través de padres ciudadanos o por naturalización."
+      },
+      "levels": {
+        "simple": {
+          "en": [
+            "There are three main ways to be a U.S. citizen. You can be born here. You can get citizenship through a parent. Or you can apply and become a citizen later.",
+            "Most people born in the United States are citizens from birth. This comes from the Fourteenth Amendment, a part of the U.S. Constitution. There are only a few limited exceptions.",
+            "A child born in another country can also be a citizen at birth. This can happen if a parent was a U.S. citizen. The rules depend on the law at the time of the birth. Some children become citizens after birth. This can happen when a child under 18 has a green card and lives in the United States in the legal and physical custody of a citizen parent.",
+            "Adults with a green card can apply to become citizens. This is called naturalization. They must meet several requirements and pass tests."
+          ],
+          "es": [
+            "Hay tres formas principales de ser ciudadano de EE. UU. Puedes nacer aquí. Puedes recibir la ciudadanía a través de tu padre o tu madre. O puedes solicitarla y hacerte ciudadano más adelante.",
+            "La mayoría de las personas que nacen en Estados Unidos son ciudadanas desde que nacen. Esto viene de la Decimocuarta Enmienda, una parte de la Constitución de EE. UU. Solo hay unas pocas excepciones limitadas.",
+            "Un niño que nace en otro país también puede ser ciudadano al nacer. Esto puede pasar si su padre o su madre era ciudadano. Las reglas dependen de la ley que existía cuando nació. Algunos niños se hacen ciudadanos después de nacer. Esto puede pasar cuando un menor de 18 años tiene green card y vive en Estados Unidos bajo la custodia legal y física de su padre o madre ciudadano.",
+            "Los adultos con green card pueden solicitar la ciudadanía. Esto se llama naturalización. Deben cumplir varios requisitos y aprobar unos exámenes."
+          ]
+        },
+        "standard": {
+          "en": [
+            "U.S. citizenship can come at birth or after birth. USCIS describes several paths: birth in the United States, birth abroad to a U.S. citizen parent, acquiring citizenship after birth through a U.S. citizen parent, and naturalization.",
+            "Birth in the United States: The Citizenship Clause of the Fourteenth Amendment says that all persons born or naturalized in the United States, and subject to its jurisdiction, are citizens. USCIS explains that this grants citizenship at birth to people born in the United States, with limited exceptions.",
+            "Through parents: A child born outside the United States may be a citizen at birth if one or both parents were U.S. citizens when the child was born. USCIS says the law in effect at the time of birth decides this, and it generally requires the citizen parent to have lived in the United States for a certain period. A child may also become a citizen automatically after birth if, before turning 18, the child is a lawful permanent resident living in the United States in the legal and physical custody of a U.S. citizen parent. Families may request proof with Form N-600, Application for Certificate of Citizenship.",
+            "Naturalization: USCIS describes naturalization as the process by which citizenship is granted to a lawful permanent resident who meets the requirements of the Immigration and Nationality Act (INA). The next chapters explain those requirements and the process.",
+            "Citizenship questions can depend on old laws and family history. People in this situation often speak with an immigration attorney or a DOJ-accredited representative."
+          ],
+          "es": [
+            "La ciudadanía estadounidense se puede obtener al nacer o después de nacer. USCIS describe varios caminos: nacer en Estados Unidos, nacer en el extranjero de un padre o madre ciudadano, adquirir la ciudadanía después de nacer a través de un padre o madre ciudadano, y la naturalización.",
+            "Nacer en Estados Unidos: La Cláusula de Ciudadanía de la Decimocuarta Enmienda dice que todas las personas nacidas o naturalizadas en Estados Unidos, y sujetas a su jurisdicción, son ciudadanas. USCIS explica que esto otorga la ciudadanía al nacer a las personas nacidas en Estados Unidos, con excepciones limitadas.",
+            "A través de los padres: Un niño nacido fuera de Estados Unidos puede ser ciudadano al nacer si uno o ambos padres eran ciudadanos cuando nació. USCIS dice que esto lo decide la ley vigente en el momento del nacimiento, y que en general se exige que el padre o la madre ciudadano haya vivido en Estados Unidos durante cierto tiempo. Un niño también puede hacerse ciudadano automáticamente después de nacer si, antes de cumplir 18 años, es residente permanente legal y vive en Estados Unidos bajo la custodia legal y física de su padre o madre ciudadano. Las familias pueden pedir un comprobante con el Formulario N-600, Application for Certificate of Citizenship (Solicitud de Certificado de Ciudadanía).",
+            "Naturalización: USCIS describe la naturalización como el proceso por el cual se otorga la ciudadanía a un residente permanente legal que cumple los requisitos de la Ley de Inmigración y Nacionalidad (INA). Los siguientes capítulos explican esos requisitos y el proceso.",
+            "Las preguntas sobre ciudadanía pueden depender de leyes antiguas y de la historia familiar. Las personas en esta situación suelen consultar con un abogado de inmigración o con un representante acreditado por el Departamento de Justicia (DOJ)."
+          ]
+        },
+        "detailed": {
+          "en": [
+            "Volume 12 of the USCIS Policy Manual groups the routes to citizenship into citizenship at birth (in the United States or abroad), acquisition of citizenship after birth through U.S. citizen parents, and naturalization, which it defines as the conferring of U.S. citizenship after birth by any means whatsoever, including acquisition of citizenship.",
+            "Birth in the United States rests on the Citizenship Clause of the Fourteenth Amendment: all persons born or naturalized in the United States, and subject to the jurisdiction thereof, are citizens of the United States and of the State wherein they reside. The INA repeats this in INA § 301 (8 U.S.C. § 1401). USCIS describes this as granting citizenship at birth with limited exceptions. The Policy Manual also notes that U.S. nationals who are not citizens, such as people born in American Samoa or Swains Island, must naturalize to become citizens.",
+            "Acquisition at birth abroad depends on the statute in effect on the child's date of birth. USCIS says a child born abroad may be a citizen at birth if one or both parents were citizens at that time, and generally the citizen parent must have met a U.S. residence or physical presence requirement; the specific periods are in Policy Manual Volume 12, Part H.",
+            "Automatic acquisition after birth is governed by INA § 320 (the Child Citizenship Act provisions). USCIS states that a child automatically becomes a citizen when, on or after February 27, 2001, all of these are met: at least one parent (including an adoptive parent) is a U.S. citizen by birth or naturalization; the child is under 18; the child is a lawful permanent resident; and the child resides in the United States in the legal and physical custody of the citizen parent. Form N-600 is used to request a Certificate of Citizenship documenting this. Earlier rules (former INA §§ 320 and 321) apply to people who met conditions before that date.",
+            "Naturalization is the application-based route for lawful permanent residents and is governed by the INA, including the general requirements in INA § 316 (8 U.S.C. § 1427). It is covered in the next two chapters.",
+            "Determining whether someone is already a citizen can require tracing parents' citizenship and residence under laws in effect decades ago. USCIS lists checking whether you are already a citizen as the first step before applying to naturalize. People in this situation often speak with an immigration attorney or a DOJ-accredited representative."
+          ],
+          "es": [
+            "El Volumen 12 del Manual de Políticas de USCIS agrupa las vías a la ciudadanía en: ciudadanía al nacer (en Estados Unidos o en el extranjero), adquisición de la ciudadanía después de nacer a través de padres ciudadanos, y naturalización, que define como el otorgamiento de la ciudadanía estadounidense después del nacimiento por cualquier medio, incluida la adquisición de la ciudadanía.",
+            "El nacimiento en Estados Unidos se basa en la Cláusula de Ciudadanía de la Decimocuarta Enmienda: todas las personas nacidas o naturalizadas en Estados Unidos, y sujetas a su jurisdicción, son ciudadanas de Estados Unidos y del estado donde residen. La INA repite esto en la sección 301 (8 U.S.C. § 1401). USCIS lo describe como la concesión de la ciudadanía al nacer, con excepciones limitadas. El Manual de Políticas también señala que los nacionales estadounidenses que no son ciudadanos, como las personas nacidas en Samoa Americana o la isla Swains, deben naturalizarse para hacerse ciudadanos.",
+            "La adquisición al nacer en el extranjero depende de la ley vigente en la fecha de nacimiento del niño. USCIS dice que un niño nacido en el extranjero puede ser ciudadano al nacer si uno o ambos padres eran ciudadanos en ese momento, y que generalmente el padre o la madre ciudadano debe haber cumplido un requisito de residencia o presencia física en Estados Unidos; los períodos específicos están en el Volumen 12, Parte H, del Manual de Políticas.",
+            "La adquisición automática después del nacimiento se rige por la sección 320 de la INA (disposiciones de la Ley de Ciudadanía Infantil, Child Citizenship Act). USCIS indica que un niño se hace ciudadano automáticamente cuando, a partir del 27 de febrero de 2001, se cumplen todas estas condiciones: al menos uno de los padres (incluido un padre o madre adoptivo) es ciudadano por nacimiento o naturalización; el niño es menor de 18 años; el niño es residente permanente legal; y el niño reside en Estados Unidos bajo la custodia legal y física del padre o madre ciudadano. El Formulario N-600 se usa para pedir un Certificado de Ciudadanía que lo documente. Para quienes cumplieron las condiciones antes de esa fecha se aplican reglas anteriores (las antiguas secciones 320 y 321 de la INA).",
+            "La naturalización es la vía por solicitud para los residentes permanentes legales y se rige por la INA, incluidos los requisitos generales de la sección 316 (8 U.S.C. § 1427). Se explica en los dos capítulos siguientes.",
+            "Saber si alguien ya es ciudadano puede requerir revisar la ciudadanía y la residencia de sus padres según leyes vigentes hace décadas. USCIS indica que el primer paso antes de solicitar la naturalización es verificar si uno ya es ciudadano. Las personas en esta situación suelen consultar con un abogado de inmigración o con un representante acreditado por el DOJ."
+          ]
+        }
+      },
+      "definitions": [
+        {
+          "term": {
+            "en": "Birthright citizenship",
+            "es": "Ciudadanía por nacimiento"
+          },
+          "definition": {
+            "en": "Citizenship a person has from the moment of birth, for example because they were born in the United States and subject to its jurisdiction.",
+            "es": "Ciudadanía que una persona tiene desde el momento en que nace, por ejemplo, por haber nacido en Estados Unidos y estar sujeta a su jurisdicción."
+          }
+        },
+        {
+          "term": {
+            "en": "Acquisition of citizenship",
+            "es": "Adquisición de la ciudadanía"
+          },
+          "definition": {
+            "en": "Getting U.S. citizenship through a U.S. citizen parent, either at birth abroad or automatically after birth before age 18, without applying to naturalize.",
+            "es": "Obtener la ciudadanía estadounidense a través de un padre o madre ciudadano, ya sea al nacer en el extranjero o automáticamente después de nacer y antes de los 18 años, sin solicitar la naturalización."
+          }
+        },
+        {
+          "term": {
+            "en": "Naturalization",
+            "es": "Naturalización"
+          },
+          "definition": {
+            "en": "The process by which a lawful permanent resident who meets the legal requirements applies for and is granted U.S. citizenship.",
+            "es": "El proceso mediante el cual un residente permanente legal que cumple los requisitos de la ley solicita y recibe la ciudadanía estadounidense."
+          }
+        },
+        {
+          "term": {
+            "en": "Certificate of Citizenship",
+            "es": "Certificado de Ciudadanía"
+          },
+          "definition": {
+            "en": "A USCIS document, requested with Form N-600, that proves a person already acquired U.S. citizenship through a parent.",
+            "es": "Documento de USCIS, que se solicita con el Formulario N-600, que prueba que una persona ya adquirió la ciudadanía estadounidense a través de su padre o madre."
+          }
+        }
+      ],
+      "example": {
+        "en": "Illustrative example: Sofía (an invented person) was born in another country and came to the United States at age 10 with a green card. Her mother naturalized when Sofía was 14, and Sofía lived with her. Sofía later learns that under INA § 320 a child can become a citizen automatically when certain conditions are met before age 18. She reads the USCIS page on Form N-600 and speaks with an accredited representative to check her situation. This example is for learning only and is not legal advice.",
+        "es": "Ejemplo ilustrativo: Sofía (una persona inventada) nació en otro país y llegó a Estados Unidos a los 10 años con green card. Su madre se naturalizó cuando Sofía tenía 14 años, y Sofía vivía con ella. Más tarde, Sofía se entera de que, según la sección 320 de la INA, un niño puede hacerse ciudadano automáticamente si se cumplen ciertas condiciones antes de los 18 años. Lee la página de USCIS sobre el Formulario N-600 y habla con un representante acreditado para revisar su situación. Este ejemplo es solo educativo y no es asesoría legal."
+      },
+      "why_it_matters": {
+        "en": "Some people are already citizens without knowing it, and knowing which path applies helps families avoid unnecessary applications and find the right proof of citizenship.",
+        "es": "Algunas personas ya son ciudadanas sin saberlo, y conocer qué camino se aplica ayuda a las familias a evitar trámites innecesarios y a encontrar el comprobante de ciudadanía correcto."
+      },
+      "time_sensitive": true,
+      "time_sensitive_note": {
+        "en": "As of November 12, 2026: On June 30, 2026, the U.S. Supreme Court decided Trump v. Barbara (No. 25-365), a challenge to Executive Order 14160. The Court held that children born in the United States to parents who are unlawfully or temporarily present are subject to the jurisdiction of the United States and are citizens at birth under the Fourteenth Amendment's Citizenship Clause. On August 6, 2026, the President signed Executive Order 14418, which directs federal agencies not to issue documents recognizing citizenship to certain U.S.-born people when neither parent is a citizen and a listed condition applies: a parent is an \"alien enemy\" as the order defines it, a parent is a certain kind of foreign government employee, a parent paid for a commercial arrangement to give birth in the United States (including through a surrogate) or committed citizenship fraud, or the birth occurred in a U.S. territory where federal law does not grant citizenship. In September 2026, USCIS updated its Policy Manual and DHS issued a rule on this for children of certain foreign government employees born on or after September 4, 2026. On September 2, 2026, a federal court in Maryland (CASA, Inc. v. Trump, No. 8:25-cv-00201) issued a preliminary injunction barring the Secretary of State, the Attorney General, the Secretary of Homeland Security, the USCIS Director, and the Social Security Commissioner (and those acting with them) from enforcing Executive Order 14418 against members of a certified class of children or otherwise denying their citizenship. The court says this class is the same as the class in Trump v. Barbara: children born in the United States after February 19, 2025 whose mother was unlawfully or temporarily present and whose father was not a U.S. citizen or permanent resident at the time of birth. The court did not block Section 2(d) of the order, which concerns certain U.S. territories, and it allowed agencies to issue public guidance on the order. USCIS says that, because of this injunction, it will not apply its new guidance to class members unless the government obtains relief from the injunction. On September 8, 2026, the government asked the court to dissolve the injunction or, alternatively, to pause it pending an appeal. The government filed its last brief on that request on October 6, 2026. In a re-check on November 15, 2026, NewsLens could not access the court docket to see whether the court has ruled on that request since then, so check for newer court orders. This area may change with further court decisions.",
+        "es": "Al 12 de noviembre de 2026: El 30 de junio de 2026, la Corte Suprema de EE. UU. decidió el caso Trump v. Barbara (No. 25-365), que impugnaba la Orden Ejecutiva 14160. La Corte decidió que los niños nacidos en Estados Unidos de padres que están en el país de manera ilegal o de forma temporal están sujetos a la jurisdicción de Estados Unidos y son ciudadanos al nacer según la Cláusula de Ciudadanía de la Decimocuarta Enmienda. El 6 de agosto de 2026, el Presidente firmó la Orden Ejecutiva 14418, que ordena a las agencias federales no emitir documentos que reconozcan la ciudadanía a ciertas personas nacidas en EE. UU. cuando ninguno de los padres es ciudadano y se da una de las situaciones de la lista: uno de los padres es considerado enemigo extranjero (alien enemy) según la definición de la orden, es cierto tipo de empleado de un gobierno extranjero, pagó un arreglo comercial para dar a luz en Estados Unidos (incluso mediante una madre sustituta) o cometió fraude para obtener la ciudadanía, o el nacimiento ocurrió en un territorio de EE. UU. donde la ley federal no otorga la ciudadanía. En septiembre de 2026, USCIS actualizó su Manual de Políticas y el DHS emitió una regla sobre esto para hijos de ciertos empleados de gobiernos extranjeros nacidos a partir del 4 de septiembre de 2026. El 2 de septiembre de 2026, un tribunal federal de Maryland (caso CASA, Inc. v. Trump, No. 8:25-cv-00201) emitió una orden judicial preliminar que prohíbe al Secretario de Estado, al Secretario de Justicia (Attorney General), al Secretario de Seguridad Nacional, al Director de USCIS y al Comisionado del Seguro Social (y a quienes actúen con ellos) aplicar la Orden Ejecutiva 14418 a los miembros de un grupo certificado de niños o negar de cualquier otra forma su ciudadanía. El tribunal dice que este grupo es el mismo del caso Trump v. Barbara: niños nacidos en Estados Unidos después del 19 de febrero de 2025 cuya madre estaba en el país de manera ilegal o de forma temporal y cuyo padre no era ciudadano ni residente permanente de EE. UU. en el momento del nacimiento. El tribunal no bloqueó la Sección 2(d) de la orden, que trata sobre ciertos territorios de EE. UU., y permitió que las agencias publicaran pautas sobre la orden. USCIS dice que, debido a esa orden judicial, no aplicará sus nuevas pautas a los miembros del grupo, salvo que un tribunal levante o modifique esa orden a favor del gobierno. El 8 de septiembre de 2026, el gobierno pidió al tribunal que anulara la orden judicial o, como alternativa, que la suspendiera mientras se resuelve una apelación. El gobierno presentó su último escrito sobre esa petición el 6 de octubre de 2026. En una nueva revisión el 15 de noviembre de 2026, NewsLens no pudo consultar el expediente judicial para ver si el tribunal ya decidió esa petición, así que consulte si hay órdenes judiciales más recientes. Este tema puede cambiar con nuevas decisiones judiciales."
+      },
+      "sources": [
+        {
+          "title": "Citizenship and Naturalization",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/citizenship/learn-about-citizenship/citizenship-and-naturalization",
+          "published": "2020-07-05",
+          "accessed": "2026-11-12",
+          "supports": "Definition of naturalization and that citizenship can come through U.S. citizen parents at birth or after birth before age 18"
+        },
+        {
+          "title": "Policy Manual, Volume 12, Part A, Chapter 2 - Born in the United States and Becoming a U.S. Naturalized Citizen",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/policy-manual/volume-12-part-a-chapter-2",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "Paths to citizenship, Fourteenth Amendment with limited exceptions, INA 301, nationals of American Samoa and Swains Island, Sept. 2026 foreign government employee guidance and Casa Inc. v. Trump non-implementation statement"
+        },
+        {
+          "title": "I Am the Child of a U.S. Citizen",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/citizenship/learn-about-citizenship/i-am-the-child-of-a-us-citizen",
+          "published": "2020-07-05",
+          "accessed": "2026-11-12",
+          "supports": "Acquisition at birth abroad depends on law at time of birth; INA 320 automatic citizenship conditions; Form N-600"
+        },
+        {
+          "title": "10 Steps to Naturalization",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/citizenship/learn-about-citizenship/10-steps-to-naturalization",
+          "published": "2025-09-10",
+          "accessed": "2026-11-12",
+          "supports": "First step is checking whether a person is already a citizen by birth or through a parent"
+        },
+        {
+          "title": "Trump v. Barbara, No. 25-365 (slip opinion and syllabus)",
+          "publisher": "Supreme Court of the United States",
+          "url": "https://www.supremecourt.gov/opinions/25pdf/25-365_4hdj.pdf",
+          "published": "2026-06-30",
+          "accessed": "2026-11-12",
+          "supports": "Decision date, Executive Order 14160 at issue, Citizenship Clause text, and holding that children of parents unlawfully or temporarily present are citizens at birth"
+        },
+        {
+          "title": "Continuing to Protect the Meaning and Value of American Citizenship (Executive Order 14418)",
+          "publisher": "The White House",
+          "url": "https://www.whitehouse.gov/presidential-actions/2026/08/continuing-to-protect-the-meaning-and-value-of-american-citizenship/",
+          "published": "2026-08-06",
+          "accessed": "2026-11-12",
+          "supports": "Date and content of Executive Order 14418, including the four listed conditions in Section 2(a)-(d)"
+        },
+        {
+          "title": "DHS Announces Rule for Certain Children Born in the United States to Foreign Government Employees",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/newsroom/alerts/dhs-announces-rule-for-certain-children-born-in-the-united-states-to-foreign-government-employees",
+          "published": "2026-09-04",
+          "accessed": "2026-11-12",
+          "supports": "Interim final rule effective Sept. 4, 2026 and non-implementation for the Casa Inc. v. Trump certified class"
+        },
+        {
+          "title": "CASA, Inc. v. Trump, No. 8:25-cv-00201, Order and Preliminary Injunction (ECF 182)",
+          "publisher": "U.S. District Court for the District of Maryland (via CourtListener RECAP)",
+          "url": "https://storage.courtlistener.com/recap/gov.uscourts.mdd.574698/gov.uscourts.mdd.574698.182.0.pdf",
+          "published": "2026-09-02",
+          "accessed": "2026-11-12",
+          "supports": "Preliminary injunction against enforcing EO 14418 or otherwise denying citizenship as to the certified class (identical to the Barbara class); Section 2(d) not enjoined"
+        },
+        {
+          "title": "CASA, Inc. v. Trump, No. 8:25-cv-00201, Memorandum Opinion (ECF 181)",
+          "publisher": "U.S. District Court for the District of Maryland (via CourtListener RECAP)",
+          "url": "https://storage.courtlistener.com/recap/gov.uscourts.mdd.574698/gov.uscourts.mdd.574698.181.0.pdf",
+          "published": "2026-09-02",
+          "accessed": "2026-11-12",
+          "supports": "Definition of the certified class (children born after Feb. 19, 2025 to mothers unlawfully or temporarily present and fathers who were not citizens or permanent residents)"
+        },
+        {
+          "title": "CASA, Inc. v. Trump, No. 8:25-cv-00201, Defendants' Motion to Dissolve Preliminary Injunction or Stay Pending Appeal (ECF 183)",
+          "publisher": "U.S. District Court for the District of Maryland (via CourtListener RECAP)",
+          "url": "https://storage.courtlistener.com/recap/gov.uscourts.mdd.574698/gov.uscourts.mdd.574698.183.0.pdf",
+          "published": "2026-09-08",
+          "accessed": "2026-11-12",
+          "supports": "Government motion filed Sept. 8, 2026 to dissolve the Sept. 2, 2026 injunction or, alternatively, stay it pending appeal"
+        },
+        {
+          "title": "CASA, Inc. v. Trump, No. 8:25-cv-00201, Defendants' Reply in Support of Motion to Dissolve or Stay (ECF 193)",
+          "publisher": "U.S. District Court for the District of Maryland (via CourtListener RECAP)",
+          "url": "https://storage.courtlistener.com/recap/gov.uscourts.mdd.574698/gov.uscourts.mdd.574698.193.0.pdf",
+          "published": "2026-10-06",
+          "accessed": "2026-11-12",
+          "supports": "Defendants' reply on the motion to dissolve or stay, filed Oct. 6, 2026"
+        },
+        {
+          "title": "CASA, Inc. v. Trump, 8:25-cv-00201 (docket)",
+          "publisher": "CourtListener (Free Law Project)",
+          "url": "https://www.courtlistener.com/docket/69563661/casa-inc-v-trump/",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "Docket entries through Oct. 20, 2026; no ruling on ECF 183 shown"
+        },
+        {
+          "title": "Registration of Lawful Permanent Residence for Children Born to Foreign Government Employees in the United States (91 FR 57249)",
+          "publisher": "Federal Register",
+          "url": "https://www.federalregister.gov/documents/2026/09/09/2026-18345/registration-of-lawful-permanent-residence-for-children-born-to-foreign-government-employees-in-the",
+          "published": "2026-09-09",
+          "accessed": "2026-11-12",
+          "supports": "DHS interim final rule, effective Sept. 4, 2026"
+        },
+        {
+          "title": "8 U.S. Code § 1431 (INA § 320)",
+          "publisher": "Legal Information Institute, Cornell Law School",
+          "url": "https://www.law.cornell.edu/uscode/text/8/1431",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "Automatic citizenship for children of citizens; Child Citizenship Act of 2000 amendments took effect 120 days after Oct. 30, 2000 and repealed former section 321 (8 U.S.C. 1432)"
+        }
+      ],
+      "last_verified": "2026-11-12",
+      "reading_minutes": 6
+    },
+    {
+      "id": "who-can-apply-to-naturalize",
+      "title": {
+        "en": "Who Can Apply to Naturalize?",
+        "es": "¿Quién puede solicitar la naturalización?"
+      },
+      "summary": {
+        "en": "Naturalization generally requires age 18, years as a permanent resident, time living in the U.S., good moral character, and knowledge of English and civics.",
+        "es": "La naturalización generalmente exige tener 18 años, varios años como residente permanente, tiempo viviendo en EE. UU., buen carácter moral y conocimientos de inglés y educación cívica."
+      },
+      "levels": {
+        "simple": {
+          "en": [
+            "To apply for citizenship, a person usually needs a green card first. They must be at least 18 years old.",
+            "Most people need to have had a green card for 5 years. People married to a U.S. citizen may only need 3 years, if they have lived with that spouse and the spouse was a citizen that whole time. They must also have spent enough time inside the United States. Long trips outside the country can cause problems.",
+            "The person must show good moral character. USCIS looks at the person's behavior as a whole. This includes following the law, being honest, and good things the person has done. They must also pass an English test and a civics test. Civics means U.S. history and how the government works. Some older people who have had a green card for many years do not need the English test. Some people with a medical disability can ask USCIS to excuse them from these tests, using Form N-648."
+          ],
+          "es": [
+            "Para solicitar la ciudadanía, normalmente una persona necesita tener green card primero. Debe tener al menos 18 años.",
+            "La mayoría necesita haber tenido green card durante 5 años. Las personas casadas con un ciudadano pueden necesitar solo 3 años, si han vivido con ese cónyuge y el cónyuge fue ciudadano todo ese tiempo. También deben haber pasado suficiente tiempo dentro de Estados Unidos. Los viajes largos fuera del país pueden causar problemas.",
+            "La persona debe demostrar buen carácter moral. USCIS mira la conducta de la persona en conjunto. Esto incluye cumplir la ley, ser honesta y las cosas buenas que ha hecho. También debe aprobar un examen de inglés y uno de educación cívica. La educación cívica trata sobre la historia de EE. UU. y cómo funciona el gobierno. Algunas personas mayores que han tenido green card por muchos años no necesitan el examen de inglés. Algunas personas con una discapacidad médica pueden pedirle a USCIS que las exima de estos exámenes, con el Formulario N-648."
+          ]
+        },
+        "standard": {
+          "en": [
+            "USCIS lists the general requirements for a permanent resident applying after 5 years. The applicant must be at least 18 when filing Form N-400 and must have been a lawful permanent resident for at least 5 years.",
+            "Time in the United States is measured in two ways. Continuous residence means living in the United States without long breaks for at least 5 years before filing. Physical presence means actually being in the country for at least 30 months during those 5 years. The applicant must also have lived for at least 3 months in the state or USCIS district where they apply. USCIS allows filing up to 90 days before the continuous residence period is completed.",
+            "Spouses of U.S. citizens have a separate path under the law. In general, they need 3 years as a permanent resident, must have lived in marital union with the citizen spouse during that time while the spouse was a citizen, and must have been physically present for at least half of the 3 years (18 months).",
+            "Other requirements apply to everyone: good moral character during the required period and up to the oath, attachment to the principles of the U.S. Constitution, the ability to read, write, and speak basic English, knowledge of U.S. history and government (civics), and taking the Oath of Allegiance. USCIS says certain applicants are exempt from the English test based on age and years as a permanent resident, and applicants with certain medical disabilities may be exempt from the English test, the civics test, or both.",
+            "Whether a trip abroad, an arrest, or a past mistake affects eligibility depends on the facts. People in this situation often speak with an immigration attorney or a DOJ-accredited representative before applying."
+          ],
+          "es": [
+            "USCIS enumera los requisitos generales para un residente permanente que solicita después de 5 años. El solicitante debe tener al menos 18 años al presentar el Formulario N-400 y debe haber sido residente permanente legal durante al menos 5 años.",
+            "El tiempo en Estados Unidos se mide de dos maneras. La residencia continua significa vivir en Estados Unidos sin interrupciones largas durante al menos 5 años antes de presentar la solicitud. La presencia física significa estar realmente en el país durante al menos 30 meses en esos 5 años. El solicitante también debe haber vivido al menos 3 meses en el estado o distrito de USCIS donde presenta la solicitud. USCIS permite presentar hasta 90 días antes de completar el período de residencia continua.",
+            "Los cónyuges de ciudadanos tienen un camino aparte según la ley. En general, necesitan 3 años como residentes permanentes, deben haber vivido en unión matrimonial con su cónyuge ciudadano durante ese tiempo, mientras el cónyuge era ciudadano, y deben haber estado físicamente presentes al menos la mitad de esos 3 años (18 meses).",
+            "Hay otros requisitos para todos: buen carácter moral durante el período exigido y hasta el juramento, apego a los principios de la Constitución de EE. UU., capacidad de leer, escribir y hablar inglés básico, conocimiento de la historia y el gobierno de EE. UU. (educación cívica) y prestar el Juramento de Lealtad. USCIS indica que ciertos solicitantes están exentos del examen de inglés según su edad y sus años como residentes permanentes, y que los solicitantes con ciertas discapacidades médicas pueden quedar exentos del examen de inglés, del de educación cívica o de ambos.",
+            "Si un viaje al extranjero, un arresto o un error del pasado afecta la elegibilidad depende de los hechos. Las personas en esta situación suelen consultar con un abogado de inmigración o con un representante acreditado por el DOJ antes de presentar la solicitud."
+          ]
+        },
+        "detailed": {
+          "en": [
+            "The general naturalization requirements are in INA § 316(a), 8 U.S.C. § 1427(a). The applicant must have resided continuously in the United States for at least 5 years after being lawfully admitted for permanent residence, been physically present for at least half of that time, resided for at least 3 months in the state or district where the application is filed, resided continuously in the United States from filing until admission to citizenship, and during the statutory period been a person of good moral character attached to the principles of the Constitution. USCIS also requires the applicant to be at least 18 at filing and permits filing 90 calendar days before completing the continuous residence requirement.",
+            "Continuous residence and physical presence are distinct. Under INA § 316(b), an absence of more than 6 months but less than 1 year breaks continuity unless the applicant shows they did not abandon their residence; the USCIS Policy Manual (Volume 12, Part D, Chapter 3) calls this a rebuttable presumption and lists evidence such as keeping U.S. employment, immediate family remaining in the United States, or keeping a U.S. home. An absence of 1 year or more automatically breaks continuity unless the applicant has an approved Form N-470, which generally must be filed before the absence reaches 1 year and after at least 1 year of uninterrupted presence as a permanent resident (available for certain qualifying work abroad, such as with the U.S. government, certain American firms, recognized American research institutions, or certain international organizations, and for certain religious work). Under INA § 316(c), these exceptions do not waive physical presence except for certain people employed by or under contract with the U.S. government.",
+            "Spouses of U.S. citizens may apply under INA § 319(a), 8 U.S.C. § 1430(a), after 3 years of continuous residence following admission as a permanent resident, if during those 3 years they lived in marital union with a spouse who was a citizen the whole time and were physically present for at least half the period. The statute provides that the marital union requirement does not apply to certain people battered or subjected to extreme cruelty by a citizen spouse or parent. The Policy Manual (Volume 12, Part G, Chapter 2) states that, in general, the applicant must remain married to the citizen, and the spouse must remain a citizen, from filing until the oath.",
+            "English and civics requirements come from INA § 312. USCIS Policy Manual Volume 12, Part E, Chapter 2 lists statutory exemptions from the English requirement: applicants 50 or older at filing with at least 20 years as a permanent resident (50/20), and 55 or older with at least 15 years (55/15). Separately, an applicant who cannot meet the English or civics requirement because of a medical disability may be exempt from one or both by filing Form N-648, Medical Certification for Disability Exceptions. These applicants must still meet the civics requirement and may take the civics test in their language of choice with an interpreter. Applicants 65 or older with at least 20 years as a permanent resident receive special consideration on the civics test.",
+            "Good moral character must be shown during the statutory period (5 years for the general path) and up to the Oath of Allegiance. In an August 15, 2025 policy memorandum (PM-602-0188), USCIS directed officers to use a holistic, totality-of-the-circumstances review that weighs positive contributions as well as misconduct, and on November 4, 2026 it issued further guidance (PM-602-0201) on failure to support dependents, public benefits, and affidavits of support. Because its application depends heavily on individual facts, people in this situation often speak with an immigration attorney or a DOJ-accredited representative."
+          ],
+          "es": [
+            "Los requisitos generales de naturalización están en la sección 316(a) de la INA, 8 U.S.C. § 1427(a). El solicitante debe haber residido de forma continua en Estados Unidos durante al menos 5 años después de ser admitido legalmente como residente permanente, haber estado físicamente presente al menos la mitad de ese tiempo, haber residido al menos 3 meses en el estado o distrito donde presenta la solicitud, residir de forma continua en Estados Unidos desde la presentación hasta su admisión como ciudadano y, durante el período legal, ser una persona de buen carácter moral con apego a los principios de la Constitución. USCIS además exige tener al menos 18 años al presentar y permite presentar 90 días calendario antes de completar el requisito de residencia continua.",
+            "La residencia continua y la presencia física son requisitos distintos. Según la sección 316(b) de la INA, una ausencia de más de 6 meses pero menos de 1 año interrumpe la continuidad, salvo que el solicitante demuestre que no abandonó su residencia; el Manual de Políticas de USCIS (Volumen 12, Parte D, Capítulo 3) lo llama una presunción refutable y menciona pruebas como conservar el empleo en EE. UU., que la familia inmediata siga en Estados Unidos o mantener una vivienda en EE. UU. Una ausencia de 1 año o más interrumpe la continuidad automáticamente, salvo que el solicitante tenga aprobado el Formulario N-470, que en general debe presentarse antes de que la ausencia llegue a 1 año y después de al menos 1 año de presencia ininterrumpida como residente permanente (disponible para ciertos trabajos en el extranjero que califican, como con el gobierno de EE. UU., ciertas empresas estadounidenses, instituciones de investigación estadounidenses reconocidas o ciertas organizaciones internacionales, y para ciertos trabajos religiosos). Según la sección 316(c) de la INA, estas excepciones no eximen del requisito de presencia física, salvo para ciertas personas empleadas por el gobierno de EE. UU. o contratadas por él.",
+            "Los cónyuges de ciudadanos pueden solicitar según la sección 319(a) de la INA, 8 U.S.C. § 1430(a), después de 3 años de residencia continua desde su admisión como residentes permanentes, si durante esos 3 años vivieron en unión matrimonial con un cónyuge que fue ciudadano todo ese tiempo y estuvieron físicamente presentes al menos la mitad del período. La ley establece que el requisito de unión matrimonial no se aplica a ciertas personas maltratadas o sometidas a crueldad extrema por su cónyuge o padre ciudadano. El Manual de Políticas (Volumen 12, Parte G, Capítulo 2) indica que, en general, el solicitante debe seguir casado con el ciudadano, y el cónyuge debe seguir siendo ciudadano, desde la presentación hasta el juramento.",
+            "Los requisitos de inglés y educación cívica vienen de la sección 312 de la INA. El Volumen 12, Parte E, Capítulo 2 del Manual de Políticas de USCIS enumera exenciones legales del requisito de inglés: solicitantes de 50 años o más al presentar con al menos 20 años como residentes permanentes (50/20), y de 55 años o más con al menos 15 años (55/15). Además, un solicitante que no puede cumplir el requisito de inglés o de educación cívica por una discapacidad médica puede quedar exento de uno o de ambos si presenta el Formulario N-648, Certificación Médica para Exenciones por Discapacidad. Estos solicitantes igual deben cumplir el requisito de educación cívica y pueden hacer ese examen en el idioma que elijan con un intérprete. Los solicitantes de 65 años o más con al menos 20 años como residentes permanentes reciben una consideración especial en el examen de educación cívica.",
+            "El buen carácter moral debe demostrarse durante el período legal (5 años en el camino general) y hasta el Juramento de Lealtad. En un memorando del 15 de agosto de 2025 (PM-602-0188), USCIS indicó a sus oficiales que hagan una evaluación integral de todas las circunstancias, que tome en cuenta tanto las contribuciones positivas como la mala conducta, y el 4 de noviembre de 2026 publicó más pautas (PM-602-0201) sobre no mantener a los dependientes, los beneficios públicos y las declaraciones juradas de patrocinio (Affidavit of Support). Como su aplicación depende mucho de los hechos de cada caso, las personas en esta situación suelen consultar con un abogado de inmigración o con un representante acreditado por el DOJ."
+          ]
+        }
+      },
+      "definitions": [
+        {
+          "term": {
+            "en": "Continuous residence",
+            "es": "Residencia continua"
+          },
+          "definition": {
+            "en": "Living in the United States as a permanent resident without long breaks. A trip of more than 6 months but less than 1 year is presumed to break it unless the person shows they did not give up their U.S. residence; 1 year or more generally breaks it.",
+            "es": "Vivir en Estados Unidos como residente permanente sin interrupciones largas. Se presume que un viaje de más de 6 meses pero menos de 1 año la interrumpe, salvo que la persona demuestre que no abandonó su residencia en EE. UU.; uno de 1 año o más generalmente la interrumpe."
+          }
+        },
+        {
+          "term": {
+            "en": "Physical presence",
+            "es": "Presencia física"
+          },
+          "definition": {
+            "en": "The total number of days a person was actually inside the United States during the required period, for example at least 30 months in 5 years.",
+            "es": "La cantidad total de días que una persona estuvo realmente dentro de Estados Unidos durante el período exigido, por ejemplo, al menos 30 meses en 5 años."
+          }
+        },
+        {
+          "term": {
+            "en": "Good moral character",
+            "es": "Buen carácter moral"
+          },
+          "definition": {
+            "en": "A legal standard about a person's conduct and honesty during the required period before applying and up to the oath, reviewed case by case.",
+            "es": "Un estándar legal sobre la conducta y la honestidad de una persona durante el período exigido antes de solicitar y hasta el juramento, que se revisa caso por caso."
+          }
+        }
+      ],
+      "example": {
+        "en": "Illustrative example: Kwame (an invented person) has been a permanent resident for almost 5 years. During that time he spent about 8 months abroad caring for a relative, then came back to his job and home. Because USCIS presumes that an absence of more than 6 months but less than 1 year breaks continuous residence unless the applicant shows with evidence that it did not, he gathers his work and housing records and talks with an attorney before filing. This example is for learning only and is not legal advice.",
+        "es": "Ejemplo ilustrativo: Kwame (una persona inventada) ha sido residente permanente casi 5 años. En ese tiempo pasó unos 8 meses en el extranjero cuidando a un familiar y luego regresó a su trabajo y a su casa. Como USCIS presume que una ausencia de más de 6 meses pero menos de 1 año interrumpe la residencia continua, salvo que el solicitante demuestre con pruebas que no fue así, él reúne sus registros de trabajo y vivienda y habla con un abogado antes de presentar la solicitud. Este ejemplo es solo educativo y no es asesoría legal."
+      },
+      "why_it_matters": {
+        "en": "Applying before meeting the time or other requirements can lead to a denial, so understanding the general rules helps people know what questions to ask.",
+        "es": "Presentar la solicitud antes de cumplir los requisitos de tiempo u otros puede llevar a una denegación, así que entender las reglas generales ayuda a saber qué preguntas hacer."
+      },
+      "time_sensitive": true,
+      "time_sensitive_note": {
+        "en": "As of November 12, 2026, USCIS evaluates good moral character under an August 15, 2025 policy memorandum (PM-602-0188) that calls for a holistic review including positive contributions, and a November 4, 2026 memorandum (PM-602-0201) on support of dependents, public benefits, and affidavits of support. These policies can change; check the USCIS Policy Manual, Volume 12, Part F before applying.",
+        "es": "Al 12 de noviembre de 2026, USCIS evalúa el buen carácter moral según un memorando del 15 de agosto de 2025 (PM-602-0188), que pide una evaluación integral que incluya las contribuciones positivas, y un memorando del 4 de noviembre de 2026 (PM-602-0201) sobre la manutención de dependientes, los beneficios públicos y las declaraciones juradas de patrocinio. Estas políticas pueden cambiar; revise el Manual de Políticas de USCIS, Volumen 12, Parte F, antes de presentar la solicitud."
+      },
+      "sources": [
+        {
+          "title": "I Am a Lawful Permanent Resident of 5 Years",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/citizenship/learn-about-citizenship/citizenship-and-naturalization/i-am-a-lawful-permanent-resident-of-5-years",
+          "published": "2026-03-16",
+          "accessed": "2026-11-12",
+          "supports": "General eligibility list: age 18, 5 years LPR, continuous residence, 30 months physical presence, 3 months in state or district, good moral character, Constitution, English, civics, oath"
+        },
+        {
+          "title": "8 U.S. Code § 1427 (INA § 316)",
+          "publisher": "Legal Information Institute, Cornell Law School",
+          "url": "https://www.law.cornell.edu/uscode/text/8/1427",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "Statutory residence, physical presence, good moral character and attachment requirements; rules on absences of 6 months to 1 year and 1 year or more"
+        },
+        {
+          "title": "8 U.S. Code § 1430 (INA § 319)",
+          "publisher": "Legal Information Institute, Cornell Law School",
+          "url": "https://www.law.cornell.edu/uscode/text/8/1430",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "3-year path for spouses of U.S. citizens, marital union, physical presence for half the period, battered spouse exception"
+        },
+        {
+          "title": "Policy Manual, Volume 12, Part D, Chapter 3 (Continuous Residence)",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/policy-manual/volume-12-part-d-chapter-3",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "Presumed break for absences over 6 months but less than 1 year, evidence to rebut it, automatic break for 1 year or more, Form N-470 for qualifying employment and religious duties"
+        },
+        {
+          "title": "Policy Manual, Volume 12, Part G, Chapter 2 - Marriage and Marital Union for Naturalization",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/policy-manual/volume-12-part-g-chapter-2",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "In general, a spouse applicant must remain married to a citizen spouse who remains a citizen from filing until the oath"
+        },
+        {
+          "title": "Policy Manual, Volume 12, Part E, Chapter 2 - English and Civics Testing",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/policy-manual/volume-12-part-e-chapter-2",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "50/20 and 55/15 English exemptions, civics in language of choice, 65/20 special consideration; medical disability exception (Form N-648) from English, civics, or both"
+        },
+        {
+          "title": "Application for Naturalization (Form N-400)",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/n-400",
+          "published": "2026-06-16",
+          "accessed": "2026-11-12",
+          "supports": "Filing up to 90 days before completing continuous residence; 5-year and 3-year bases"
+        },
+        {
+          "title": "Policy Manual, Volume 12, Part F, Chapter 1 - Purpose and Background",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/policy-manual/volume-12-part-f-chapter-1",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "Good moral character must be shown during the statutory period and up to the Oath of Allegiance"
+        },
+        {
+          "title": "PM-602-0188: Restoring a Rigorous, Holistic, and Comprehensive Good Moral Character Evaluation Standard for Aliens Applying for Naturalization",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/sites/default/files/document/policy-alerts/08.15.2025-Restoring_a_Good_Moral_Character_Evaluation_Standard_for_Aliens_Applying_for_Naturalization-Policy_Memorandum_FINAL.pdf",
+          "published": "2025-08-15",
+          "accessed": "2026-11-12",
+          "supports": "Holistic, totality-of-the-circumstances good moral character review that includes positive contributions"
+        },
+        {
+          "title": "PM-602-0201: Good Moral Character Determination: Failure to Support Dependents, Public Benefits, and Sponsorship through Affidavit or Declaration of Support",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/sites/default/files/document/policy-alerts/PM-602-201-GMCPublicBenefits-20261104.pdf",
+          "published": "2026-11-04",
+          "accessed": "2026-11-12",
+          "supports": "Good moral character guidance on failure to support dependents, public benefits, and affidavits or declarations of support"
+        }
+      ],
+      "last_verified": "2026-11-12",
+      "reading_minutes": 6
+    },
+    {
+      "id": "the-naturalization-process",
+      "title": {
+        "en": "The Naturalization Process",
+        "es": "El proceso de naturalización"
+      },
+      "summary": {
+        "en": "Naturalization usually involves filing Form N-400, a biometrics appointment, an interview with English and civics tests, a decision, and the Oath of Allegiance.",
+        "es": "La naturalización normalmente incluye presentar el Formulario N-400, una cita de datos biométricos, una entrevista con exámenes de inglés y educación cívica, una decisión y el Juramento de Lealtad."
+      },
+      "levels": {
+        "simple": {
+          "en": [
+            "To become a citizen, a person fills out Form N-400. This is the application for naturalization. Many people can send it online.",
+            "Next, there may be an appointment for fingerprints and a photo. Later, the person has an interview with a USCIS officer. The officer asks about the application. The person also takes an English test and a civics test.",
+            "If USCIS approves, the person goes to a ceremony. There, they promise loyalty to the United States. This promise is called the Oath of Allegiance. The person is not a citizen until they take the oath. Then they get a Certificate of Naturalization, which is proof of citizenship."
+          ],
+          "es": [
+            "Para hacerse ciudadana, una persona llena el Formulario N-400. Esta es la solicitud de naturalización. Muchas personas pueden enviarla en línea.",
+            "Después, puede haber una cita para tomar huellas y foto. Más tarde, la persona tiene una entrevista con un oficial de USCIS. El oficial hace preguntas sobre la solicitud. La persona también hace un examen de inglés y uno de educación cívica.",
+            "Si USCIS la aprueba, la persona va a una ceremonia. Allí promete lealtad a Estados Unidos. Esta promesa se llama Juramento de Lealtad. La persona no es ciudadana hasta que presta el juramento. Luego recibe un Certificado de Naturalización, que es la prueba de su ciudadanía."
+          ]
+        },
+        "standard": {
+          "en": [
+            "USCIS describes naturalization in a series of steps. First, check whether you might already be a citizen through a parent, and whether you are eligible. Then prepare Form N-400, Application for Naturalization, and gather supporting documents. USCIS says Form N-400 can generally be filed online through a USCIS online account or by mail, but people requesting a fee waiver or reduced fee must file on paper. Fees change, so check the official USCIS Fee Schedule (Form G-1055).",
+            "After filing, USCIS sends a receipt notice. USCIS says that a receipt notice for a filed N-400, shown with the green card, extends the green card for 2 years from the expiration date printed on the card. If required, the applicant attends a biometrics appointment where fingerprints and a photo are taken.",
+            "At the interview, a USCIS officer asks about the application and background. Unless exempt, the applicant takes an English test (speaking is judged during the interview; reading and writing require one correct sentence out of three each) and a civics test. USCIS says which civics test applies depends on the filing date: applicants who filed on or after October 20, 2025 take the 2025 test, in which the officer asks up to 20 questions and the applicant must answer 12 correctly. Applicants who fail part of the test get one more try on that part, between 60 and 90 days after the first interview. USCIS denies the application if the applicant fails again.",
+            "USCIS may grant, continue, or deny the application. If approved, the applicant attends an oath ceremony, which may be the same day or later. They return their green card, take the Oath of Allegiance, and receive a Certificate of Naturalization. USCIS stresses that a person is not a citizen until they take the oath.",
+            "People with complicated histories, such as arrests or long trips, often speak with an immigration attorney or a DOJ-accredited representative before filing."
+          ],
+          "es": [
+            "USCIS describe la naturalización en una serie de pasos. Primero, verificar si uno ya podría ser ciudadano a través de su padre o madre, y si es elegible. Luego, preparar el Formulario N-400, Application for Naturalization (Solicitud de Naturalización), y reunir los documentos de apoyo. USCIS indica que, en general, se puede presentar en línea con una cuenta de USCIS o por correo, pero quienes piden una exención o reducción de tarifa deben presentarlo en papel. Las tarifas cambian, así que conviene revisar el Fee Schedule oficial de USCIS (Formulario G-1055).",
+            "Después de presentar la solicitud, USCIS envía una notificación de recibo. USCIS indica que la notificación de recibo de un N-400, presentada junto con la green card, extiende la validez de la green card por 2 años a partir de la fecha de vencimiento que aparece en la tarjeta. Si es necesario, el solicitante va a una cita de datos biométricos donde se toman huellas y foto.",
+            "En la entrevista, un oficial de USCIS hace preguntas sobre la solicitud y los antecedentes. Salvo que esté exento, el solicitante hace un examen de inglés (el habla se evalúa durante la entrevista; en lectura y escritura debe hacer bien una oración de tres en cada parte) y un examen de educación cívica. USCIS explica que el examen de educación cívica depende de la fecha de presentación: quienes presentaron a partir del 20 de octubre de 2025 hacen el examen de 2025, en el que el oficial hace hasta 20 preguntas y hay que responder bien 12. Quien no aprueba una parte tiene un segundo intento de esa parte, entre 60 y 90 días después de la primera entrevista. Si vuelve a fallar, USCIS deniega la solicitud.",
+            "USCIS puede aprobar, aplazar o denegar la solicitud. Si la aprueba, el solicitante asiste a una ceremonia de juramento, que puede ser el mismo día o más adelante. Entrega su green card, presta el Juramento de Lealtad y recibe un Certificado de Naturalización. USCIS recalca que una persona no es ciudadana hasta que presta el juramento.",
+            "Las personas con historias complicadas, como arrestos o viajes largos, suelen consultar con un abogado de inmigración o con un representante acreditado por el DOJ antes de presentar la solicitud."
+          ]
+        },
+        "detailed": {
+          "en": [
+            "USCIS outlines ten steps: (1) determine whether you are already a citizen by birth or through automatic acquisition or derivation from a parent; (2) determine eligibility; (3) prepare Form N-400 and collect evidence; (4) submit the form and pay fees, then track the case with the receipt notice; (5) attend a biometrics appointment if required; (6) complete the interview; (7) receive a decision; (8) receive notice of the oath ceremony; (9) complete Form N-445, check in, return the Permanent Resident Card, and take the Oath of Allegiance; and (10) understand the rights and responsibilities of citizenship.",
+            "Filing: Form N-400 can generally be filed online, except that applicants requesting a fee waiver or reduced fee must file on paper. Applicants under the 5-year or 3-year rules may file up to 90 calendar days before completing continuous residence. Fees change; USCIS posts current amounts on its Fee Schedule (Form G-1055) page. USCIS states that since December 12, 2022, the N-400 receipt notice, presented with the green card, extends the card for 2 years from its \"Card Expires\" date as evidence of permanent resident status.",
+            "Interview and English test: The English requirement under INA § 312 has three parts. Speaking is assessed during the eligibility interview; for reading and writing, the applicant must correctly read aloud and write one of three sentences. The 50/20 and 55/15 exemptions described in the previous chapter apply to the English test only.",
+            "Civics test: USCIS Policy Manual Volume 12, Part E, Chapter 2 provides that applicants who filed on or after October 20, 2025 take the 2025 Naturalization Civics Test: the officer asks up to 20 questions from a list of 128, and stops once the applicant gives 12 correct answers or 9 incorrect answers. Applicants who filed before that date take the 2008 test: up to 10 questions from a list of 100, with 6 correct answers needed. Applicants 65 or older with 20 years as a permanent resident answer 10 questions drawn from a designated set of 20 and need 6 correct. USCIS says the 2025 test is based on the 2020 test with changes in administration. Applicants who fail any part are retested on that part 60 to 90 days after the initial interview.",
+            "Decision and oath: USCIS may grant, continue, or deny the N-400, and must deny it if the record shows the applicant is not eligible. Approved applicants may attend a same-day ceremony or receive a notice by mail. Citizenship begins only when the applicant takes the Oath of Allegiance at a naturalization ceremony; the applicant then receives a Certificate of Naturalization.",
+            "Because interview questions cover the whole application, including past travel and any criminal history, people in this situation often speak with an immigration attorney or a DOJ-accredited representative before filing."
+          ],
+          "es": [
+            "USCIS describe diez pasos: (1) determinar si uno ya es ciudadano por nacimiento o por adquisición o derivación automática a través de un padre o madre; (2) determinar la elegibilidad; (3) preparar el Formulario N-400 y reunir pruebas; (4) presentar el formulario y pagar las tarifas, y luego seguir el caso con la notificación de recibo; (5) asistir a una cita de datos biométricos si se requiere; (6) completar la entrevista; (7) recibir una decisión; (8) recibir el aviso de la ceremonia de juramento; (9) completar el Formulario N-445, registrarse, entregar la Tarjeta de Residente Permanente y prestar el Juramento de Lealtad; y (10) conocer los derechos y responsabilidades de la ciudadanía.",
+            "Presentación: En general, el Formulario N-400 se puede presentar en línea, salvo que quienes piden una exención o reducción de tarifa deben presentarlo en papel. Quienes solicitan bajo las reglas de 5 o 3 años pueden presentar hasta 90 días calendario antes de completar la residencia continua. Las tarifas cambian; USCIS publica los montos vigentes en su página Fee Schedule (Formulario G-1055). USCIS indica que, desde el 12 de diciembre de 2022, la notificación de recibo del N-400, presentada con la green card, extiende la tarjeta por 2 años a partir de su fecha de vencimiento (\"Card Expires\") como prueba del estatus de residente permanente.",
+            "Entrevista y examen de inglés: El requisito de inglés de la sección 312 de la INA tiene tres partes. El habla se evalúa durante la entrevista de elegibilidad; en lectura y escritura, el solicitante debe leer en voz alta y escribir correctamente una de tres oraciones. Las exenciones 50/20 y 55/15 explicadas en el capítulo anterior se aplican solo al examen de inglés.",
+            "Examen de educación cívica: El Volumen 12, Parte E, Capítulo 2 del Manual de Políticas de USCIS establece que quienes presentaron a partir del 20 de octubre de 2025 hacen el Examen de Educación Cívica de 2025: el oficial hace hasta 20 preguntas de una lista de 128 y se detiene cuando el solicitante da 12 respuestas correctas o 9 incorrectas. Quienes presentaron antes de esa fecha hacen el examen de 2008: hasta 10 preguntas de una lista de 100, y se necesitan 6 respuestas correctas. Los solicitantes de 65 años o más con 20 años como residentes permanentes responden 10 preguntas de un grupo especial de 20 y necesitan 6 correctas. USCIS dice que el examen de 2025 se basa en el de 2020, con cambios en la forma de aplicarlo. Quien no aprueba alguna parte vuelve a hacer esa parte entre 60 y 90 días después de la entrevista inicial.",
+            "Decisión y juramento: USCIS puede aprobar, aplazar o denegar el N-400, y debe denegarlo si el expediente muestra que el solicitante no es elegible. Los solicitantes aprobados pueden asistir a una ceremonia el mismo día o recibir un aviso por correo. La ciudadanía comienza solo cuando el solicitante presta el Juramento de Lealtad en una ceremonia de naturalización; después recibe un Certificado de Naturalización.",
+            "Como las preguntas de la entrevista abarcan toda la solicitud, incluidos los viajes anteriores y cualquier antecedente penal, las personas en esta situación suelen consultar con un abogado de inmigración o con un representante acreditado por el DOJ antes de presentar."
+          ]
+        }
+      },
+      "definitions": [
+        {
+          "term": {
+            "en": "Form N-400",
+            "es": "Formulario N-400"
+          },
+          "definition": {
+            "en": "The Application for Naturalization, the USCIS form a permanent resident files to apply for U.S. citizenship.",
+            "es": "La Application for Naturalization (Solicitud de Naturalización), el formulario de USCIS que presenta un residente permanente para solicitar la ciudadanía estadounidense."
+          }
+        },
+        {
+          "term": {
+            "en": "Civics test",
+            "es": "Examen de educación cívica"
+          },
+          "definition": {
+            "en": "An oral test about U.S. history and government given at the naturalization interview. The version depends on when the N-400 was filed.",
+            "es": "Un examen oral sobre la historia y el gobierno de EE. UU. que se hace en la entrevista de naturalización. La versión depende de cuándo se presentó el N-400."
+          }
+        },
+        {
+          "term": {
+            "en": "Oath of Allegiance",
+            "es": "Juramento de Lealtad"
+          },
+          "definition": {
+            "en": "The formal promise of loyalty to the United States taken at a naturalization ceremony. A person becomes a citizen only after taking it.",
+            "es": "La promesa formal de lealtad a Estados Unidos que se presta en una ceremonia de naturalización. Una persona se hace ciudadana solo después de prestarlo."
+          }
+        }
+      ],
+      "example": {
+        "en": "Illustrative example: Mei (an invented person) filed her Form N-400 in 2026. She received a receipt notice and went to a biometrics appointment. At her interview she read and wrote a sentence in English and answered civics questions from the 2025 test. Her application was approved, and a few weeks later she took the Oath of Allegiance at a ceremony and received her Certificate of Naturalization. This example is for learning only and is not legal advice.",
+        "es": "Ejemplo ilustrativo: Mei (una persona inventada) presentó su Formulario N-400 en 2026. Recibió una notificación de recibo y fue a una cita de datos biométricos. En su entrevista leyó y escribió una oración en inglés y respondió preguntas de educación cívica del examen de 2025. Su solicitud fue aprobada y, unas semanas después, prestó el Juramento de Lealtad en una ceremonia y recibió su Certificado de Naturalización. Este ejemplo es solo educativo y no es asesoría legal."
+      },
+      "why_it_matters": {
+        "en": "Knowing each step, and which test version applies, helps applicants prepare, keep track of their case, and avoid surprises at the interview.",
+        "es": "Conocer cada paso, y qué versión del examen se aplica, ayuda a los solicitantes a prepararse, seguir su caso y evitar sorpresas en la entrevista."
+      },
+      "time_sensitive": true,
+      "time_sensitive_note": {
+        "en": "As of November 12, 2026, USCIS says applicants who filed Form N-400 on or after October 20, 2025 take the 2025 civics test (12 of up to 20 questions correct), while those who filed earlier take the 2008 test (6 of up to 10 correct). USCIS also says some civics answers change because of elections, appointments, or new laws, and applicants must give the answer that is correct at the time of their interview; check uscis.gov/citizenship/testupdates before studying. Test rules, form editions, and fees can change; check uscis.gov/n-400 and the USCIS Fee Schedule (G-1055) before filing.",
+        "es": "Al 12 de noviembre de 2026, USCIS indica que quienes presentaron el Formulario N-400 a partir del 20 de octubre de 2025 hacen el examen de educación cívica de 2025 (12 respuestas correctas de hasta 20 preguntas), mientras que quienes presentaron antes hacen el examen de 2008 (6 correctas de hasta 10). USCIS también dice que algunas respuestas cambian por elecciones, nombramientos o nuevas leyes, y que el solicitante debe dar la respuesta correcta al momento de su entrevista; revise uscis.gov/citizenship/testupdates antes de estudiar. Las reglas del examen, las ediciones de los formularios y las tarifas pueden cambiar; revise uscis.gov/n-400 y el Fee Schedule de USCIS (G-1055) antes de presentar."
+      },
+      "sources": [
+        {
+          "title": "Application for Naturalization (Form N-400)",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/n-400",
+          "published": "2026-06-16",
+          "accessed": "2026-11-12",
+          "supports": "Purpose of Form N-400, online and paper filing, 90-day early filing, 2-year green card extension with receipt notice"
+        },
+        {
+          "title": "10 Steps to Naturalization",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/citizenship/learn-about-citizenship/10-steps-to-naturalization",
+          "published": "2025-09-10",
+          "accessed": "2026-11-12",
+          "supports": "Steps of the process: biometrics, interview, decision, oath notice, Form N-445, returning the green card, oath, certificate; not a citizen until the oath"
+        },
+        {
+          "title": "The Naturalization Interview and Test",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/citizenship/learn-about-citizenship/the-naturalization-interview-and-test",
+          "published": "2025-10-31",
+          "accessed": "2026-11-12",
+          "supports": "English test parts, 2008 and 2025 civics test versions by filing date, retest 60 to 90 days later"
+        },
+        {
+          "title": "Policy Manual, Volume 12, Part E, Chapter 2 - English and Civics Testing",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/policy-manual/volume-12-part-e-chapter-2",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "2025 civics test rules (12 of 20, stop at 12 correct or 9 incorrect), 65/20 special consideration, English exemptions, denial after failing any portion twice"
+        },
+        {
+          "title": "Check for Test Updates",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/citizenship/testupdates",
+          "published": "2025-09-18",
+          "accessed": "2026-11-12",
+          "supports": "Some civics answers change with elections, appointments, or statutes; answer must reflect officials serving at the time of the interview"
+        },
+        {
+          "title": "G-1055, Fee Schedule",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/g-1055",
+          "published": "2026-10-28",
+          "accessed": "2026-11-12",
+          "supports": "Official page for current filing fees"
+        }
+      ],
+      "last_verified": "2026-11-12",
+      "reading_minutes": 6
+    }
+  ]
+}

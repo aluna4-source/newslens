@@ -1,0 +1,69 @@
+{
+  "id": "2026-20941",
+  "kind": "policy",
+  "legal_kind": "proposed_rule",
+  "headline": {
+    "en": "Proposal: USCIS would stop deferring to earlier approvals when work visa holders seek extensions",
+    "es": "Propuesta: USCIS dejaría de basarse en aprobaciones anteriores al decidir extensiones de visas de trabajo"
+  },
+  "what_happened": {
+    "en": "DHS proposes to remove a regulation (8 CFR 214.1(c)(5)) that tells USCIS officers to give deference to an earlier approval when deciding a Form I-129 petition involving the same parties and the same facts. This mostly matters when an employer asks to extend a foreign worker's stay in the same work visa category. Officers could still consider a prior approval, but would no longer start from a position of deferring to it. DHS says the change would better match the law, which puts the burden of proving eligibility on the petitioner, and would strengthen review and protect U.S. workers.",
+    "es": "El DHS propone eliminar un reglamento (8 CFR 214.1(c)(5)) que indica a los oficiales de USCIS dar deferencia a una aprobación anterior al decidir una petición en el Formulario I-129 con las mismas partes y los mismos hechos. Esto importa sobre todo cuando un empleador pide extender la estadía de un trabajador extranjero en la misma categoría de visa de trabajo. Los oficiales todavía podrían tomar en cuenta una aprobación anterior, pero ya no partirían de la posición de respetarla. El DHS dice que el cambio se ajustaría mejor a la ley, que pone en el solicitante la carga de probar que cumple los requisitos, y que reforzaría la revisión y protegería a los trabajadores estadounidenses."
+  },
+  "simple_terms": {
+    "en": "When a company asks to extend a foreign worker's visa for the same job, USCIS currently generally sticks with its earlier decision unless there was a mistake, a major change, or new negative information. Under this proposal, USCIS would no longer have to start from deferring to the earlier approval, although it could still consider it. The company would still have to prove the worker qualifies. This is only a proposal and is not in effect.",
+    "es": "Cuando una empresa pide extender la visa de un trabajador extranjero para el mismo trabajo, hoy USCIS en general mantiene su decisión anterior, salvo que hubiera un error, un cambio importante o nueva información negativa. Con esta propuesta, USCIS ya no tendría que partir de respetar la aprobación anterior, aunque todavía podría tomarla en cuenta. La empresa todavía tendría que demostrar que el trabajador cumple los requisitos. Esto es solo una propuesta y no está en vigor."
+  },
+  "before": {
+    "en": "Under current 8 CFR 214.1(c)(5), adopted in a December 2024 rule (89 FR 103054), USCIS gives deference to its prior eligibility decision on a Form I-129 involving the same parties and facts, unless there was a material error, a material change, or new material information that hurts eligibility. DHS describes earlier history: a 2004 USCIS memo created the deference policy, a 2017 memo rescinded it, and in April 2021 USCIS reinstated it in its Policy Manual before it was written into the regulation in 2024.",
+    "es": "Según el reglamento vigente 8 CFR 214.1(c)(5), adoptado en una regla de diciembre de 2024 (89 FR 103054), USCIS da deferencia a su decisión anterior sobre elegibilidad en un Formulario I-129 con las mismas partes y hechos, salvo que haya un error importante, un cambio importante o nueva información importante que afecte la elegibilidad. El DHS describe la historia: un memorando de USCIS de 2004 creó la política de deferencia, un memorando de 2017 la anuló y en abril de 2021 USCIS la restableció en su Manual de Políticas antes de incluirla en el reglamento en 2024."
+  },
+  "what_changes": {
+    "en": [
+      "The deference regulation at 8 CFR 214.1(c)(5) would be removed for all requests filed on Form I-129, Petition for a Nonimmigrant Worker.",
+      "Officers would no longer be required to start from deference to a prior approval, though they could still consider it where relevant.",
+      "USCIS says it would also change its Policy Manual guidance on deference if the rule becomes final.",
+      "DHS estimates the change could lead to about 6,044 more Requests for Evidence per year."
+    ],
+    "es": [
+      "Se eliminaría el reglamento de deferencia 8 CFR 214.1(c)(5) para todas las solicitudes presentadas en el Formulario I-129, Petición de Trabajador No Inmigrante.",
+      "Los oficiales ya no tendrían que partir de la deferencia a una aprobación anterior, aunque todavía podrían tomarla en cuenta cuando sea pertinente.",
+      "USCIS dice que también cambiaría la guía sobre deferencia en su Manual de Políticas si la regla se hace final.",
+      "El DHS calcula que el cambio podría generar unas 6,044 Solicitudes de Evidencia adicionales al año."
+    ]
+  },
+  "who_affected": {
+    "en": "Employers (petitioners) and foreign workers (beneficiaries) using Form I-129, especially for extensions of stay or petition validity. The document lists classifications that use Form I-129 for extensions, including E-1, E-2, E-3, H-1B, H-1B1, H-2A, H-2B, H-3, L-1, O-1, O-2, P, Q-1, R-1, and TN workers. DHS estimates about 208,429 petitions per year would be subject to the change, based on fiscal years 2022 to 2025.",
+    "es": "Empleadores (solicitantes) y trabajadores extranjeros (beneficiarios) que usan el Formulario I-129, sobre todo para extensiones de estadía o de vigencia de la petición. El documento menciona las categorías que usan el I-129 para extensiones, entre ellas trabajadores E-1, E-2, E-3, H-1B, H-1B1, H-2A, H-2B, H-3, L-1, O-1, O-2, P, Q-1, R-1 y TN. El DHS calcula que unas 208,429 peticiones al año estarían sujetas al cambio, según los años fiscales 2022 a 2025."
+  },
+  "status": {
+    "en": "Proposed rule, published October 14, 2026 (91 FR 65119). It is not in effect. The public comment period closed November 13, 2026 (docket USCIS-2026-0529). The current deference regulation stays in place unless DHS issues a final rule.",
+    "es": "Propuesta de regla, publicada el 14 de octubre de 2026 (91 FR 65119). No está en vigor. El periodo de comentarios del público cerró el 13 de noviembre de 2026 (expediente USCIS-2026-0529). El reglamento de deferencia actual sigue vigente a menos que el DHS emita una regla final."
+  },
+  "why_it_matters": {
+    "en": "If finalized, extension requests for the same job would no longer get deference to the earlier approval, and DHS expects about 6,044 more Requests for Evidence a year. DHS says the current policy effectively shifts the burden to officers and risks repeating mistaken approvals; it says removing it would improve program integrity and protect U.S. workers.",
+    "es": "Si se hace final, las solicitudes de extensión para el mismo trabajo ya no recibirían deferencia a la aprobación anterior, y el DHS calcula unas 6,044 Solicitudes de Evidencia adicionales al año. El DHS dice que la política actual en la práctica traslada la carga a los oficiales y puede repetir aprobaciones equivocadas; dice que eliminarla mejoraría la integridad del programa y protegería a los trabajadores estadounidenses."
+  },
+  "sources": [
+    {
+      "title": "Removing Deference to Prior USCIS Determinations of Eligibility (proposed rule, 91 FR 65119)",
+      "publisher": "Federal Register / U.S. Department of Homeland Security",
+      "url": "https://www.federalregister.gov/documents/2026/10/14/2026-20941/removing-deference-to-prior-uscis-determinations-of-eligibility",
+      "published": "2026-10-14",
+      "accessed": "2026-11-15",
+      "supports": "All statements: proposed removal of 8 CFR 214.1(c)(5), current rule and its history (2004, 2017, 2021, 2024), Form I-129 classifications, population and RFE estimates, comment deadline, and DHS's stated reasons."
+    }
+  ],
+  "time_sensitive_note": {
+    "en": "The comment period closes November 13, 2026. If DHS issues a final rule, this explanation will need to be updated.",
+    "es": "El periodo de comentarios cierra el 13 de noviembre de 2026. Si el DHS emite una regla final, habrá que actualizar esta explicación."
+  },
+  "review": {
+    "status": "verified",
+    "written_by": "Claude (AI writer)",
+    "written_on": "2026-11-13",
+    "checked_by": "independent checker (Claude subagent)",
+    "checked_on": "2026-11-15",
+    "notes": "Searched the Federal Register through 2026-11-13 and found no final rule. No court action applies to a proposal; none was found. CHECKER (2026-11-15): Re-read the full NPRM. Removed unsupported wording that USCIS would review each extension 'fresh' and that extensions would face 'the same level of scrutiny as a new request'; replaced with the document's own description (no required starting deference, prior approval may still be considered; about 6,044 more RFEs a year). Status updated: comment period closed November 13, 2026. No final rule found in the Federal Register through 2026-11-15."
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "id": "119-s-5",
+  "kind": "bill",
+  "legal_kind": "enacted_law",
+  "headline": {
+    "en": "Law requires DHS to detain certain immigrants charged with theft and certain other crimes, and lets states sue",
+    "es": "Ley exige que el DHS detenga a ciertos inmigrantes acusados de robo y otros delitos, y permite demandas de los estados"
+  },
+  "what_happened": {
+    "en": "This law requires the Department of Homeland Security (DHS) to detain certain non-citizens who are in the U.S. unlawfully, or who lacked the required documents when seeking entry, if they are charged with, arrested for, convicted of, or admit to certain crimes. The crimes are burglary, theft, larceny, shoplifting, assault of a law enforcement officer, or any crime that causes death or serious bodily injury to another person. The law also lets states sue federal officials over certain immigration enforcement decisions or failures that harm the state or its residents.",
+    "es": "Esta ley obliga al Departamento de Seguridad Nacional (DHS) a detener a ciertas personas no ciudadanas que están en EE. UU. de forma ilegal, o que no tenían los documentos requeridos al pedir la entrada, si son acusadas, arrestadas, condenadas o admiten haber cometido ciertos delitos. Los delitos son robo con allanamiento (burglary), robo (theft), hurto (larceny), robo en tiendas (shoplifting), agresión a un agente del orden o cualquier delito que cause la muerte o lesiones graves a otra persona. La ley también permite que los estados demanden a funcionarios federales por ciertas decisiones o fallas en la aplicación de las leyes de inmigración que perjudiquen al estado o a sus residentes."
+  },
+  "simple_terms": {
+    "en": "If someone without legal immigration status is arrested or charged for something like shoplifting or theft, immigration authorities now have to hold them in detention. A conviction is not required. States also got a new way to go to court if they say federal immigration decisions hurt them.",
+    "es": "Si una persona sin estatus migratorio legal es arrestada o acusada por algo como robo en tiendas o hurto, las autoridades de inmigración ahora tienen que mantenerla detenida. No hace falta una condena. Los estados también tienen una nueva forma de acudir a los tribunales si dicen que las decisiones federales de inmigración los perjudican."
+  },
+  "before": null,
+  "what_changes": {
+    "en": [
+      "DHS must detain non-citizens who are unlawfully present, or lacked entry documents, and who are charged with, arrested for, convicted of, or admit to burglary, theft, larceny, shoplifting, assault of a law enforcement officer, or a crime causing death or serious bodily injury.",
+      "Detention applies even when the person has only been charged or arrested, not convicted.",
+      "DHS must issue a detainer for these individuals and take custody of them if they are not otherwise held by federal, state, or local officials.",
+      "The meaning of each listed crime is set by the law of the place where the acts occurred.",
+      "A state can ask a federal court for an injunction (a court order) over a decision to release a non-citizen from custody, failures in inspecting people seeking entry (including asylum interview requirements), failure to stop issuing visas to nationals of a country that refuses or delays taking back its nationals, parole not granted case by case, or failure to detain someone ordered removed.",
+      "A state or its residents count as harmed for these lawsuits if they suffer harm, including financial harm of more than $100."
+    ],
+    "es": [
+      "El DHS debe detener a personas no ciudadanas que están en el país de forma ilegal, o que no tenían documentos de entrada, y que son acusadas, arrestadas, condenadas o admiten haber cometido robo con allanamiento, robo, hurto, robo en tiendas, agresión a un agente del orden o un delito que cause la muerte o lesiones graves.",
+      "La detención se aplica aunque la persona solo haya sido acusada o arrestada, sin condena.",
+      "El DHS debe emitir una orden de retención (detainer) para estas personas y tomarlas bajo custodia si no están detenidas por autoridades federales, estatales o locales.",
+      "El significado de cada delito de la lista lo define la ley del lugar donde ocurrieron los hechos.",
+      "Un estado puede pedir a un tribunal federal una orden judicial (injunction) sobre una decisión de liberar de la custodia a una persona no ciudadana, fallas en la inspección de quienes piden entrar (incluidos los requisitos de entrevistas de asilo), no dejar de emitir visas a ciudadanos de un país que se niega o tarda en recibir a sus nacionales, permisos de permanencia temporal (parole) que no se otorgan caso por caso, o no detener a alguien con orden de remoción.",
+      "Para estas demandas, se considera que un estado o sus residentes sufrieron daño si tienen un perjuicio, incluido un daño económico de más de 100 dólares."
+    ]
+  },
+  "who_affected": {
+    "en": "Non-citizens who are unlawfully present in the U.S., or who did not have the necessary documents when applying for admission, and who are charged with, arrested for, convicted of, or admit to the listed crimes. It also affects state governments, which can bring these lawsuits, and the Secretary of Homeland Security, the Attorney General, and the Secretary of State, who can be sued.",
+    "es": "Personas no ciudadanas que están en EE. UU. de forma ilegal, o que no tenían los documentos necesarios al pedir la admisión, y que son acusadas, arrestadas, condenadas o admiten haber cometido los delitos de la lista. También afecta a los gobiernos estatales, que pueden presentar estas demandas, y al Secretario de Seguridad Nacional, al Secretario de Justicia (Attorney General) y al Secretario de Estado, que pueden ser demandados."
+  },
+  "status": {
+    "en": "Enacted law. S. 5 passed the Senate with an amendment on January 20, 2025 (64-35), passed the House on January 22, 2025 (263-156), and was signed by the President on January 29, 2025, becoming Public Law 119-1.",
+    "es": "Ley promulgada. El Senado aprobó el proyecto S. 5 con una enmienda el 20 de enero de 2025 (64 a 35), la Cámara de Representantes lo aprobó el 22 de enero de 2025 (263 a 156) y el Presidente lo firmó el 29 de enero de 2025, con lo que se convirtió en la Ley Pública 119-1."
+  },
+  "why_it_matters": {
+    "en": "The law adds a new group of people that DHS is required to detain, based on an arrest or charge rather than only a conviction. It also gives states a new legal path to challenge federal immigration decisions in court.",
+    "es": "La ley añade un nuevo grupo de personas que el DHS está obligado a detener, con base en un arresto o una acusación y no solo en una condena. También da a los estados una nueva vía legal para impugnar en los tribunales las decisiones federales de inmigración."
+  },
+  "why_introduced": {
+    "en": "The sponsor, Sen. Katie Britt, said in a January 29, 2025 press release that she was proud of the legislation passed \"to protect American families and honor the life and legacy of Laken Riley.\"",
+    "es": "La patrocinadora, la senadora Katie Britt, dijo en un comunicado de prensa del 29 de enero de 2025 que estaba orgullosa de la ley aprobada para proteger a las familias estadounidenses y honrar la vida y el legado de Laken Riley (traducción de NewsLens)."
+  },
+  "sources": [
+    {
+      "title": "Bill status XML, S.5 (119th Congress)",
+      "publisher": "GovInfo (U.S. Government Publishing Office)",
+      "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5.xml",
+      "published": null,
+      "accessed": "2026-11-13",
+      "supports": "Status, House vote, signing date, Public Law number; CRS summary (Public Law version, 2025-01-29) for detention requirement, covered crimes, state lawsuits, and $100 harm threshold."
+    },
+    {
+      "title": "Public Law 119-1 (Laken Riley Act), text",
+      "publisher": "GovInfo (U.S. Government Publishing Office)",
+      "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ1/html/PLAW-119publ1.htm",
+      "published": "2025-01-29",
+      "accessed": "2026-11-13",
+      "supports": "Detainer and custody requirement, definitions set by local jurisdiction, lawsuits against the Secretary of Homeland Security, the Attorney General and the Secretary of State, approval date."
+    },
+    {
+      "title": "S.5 - Laken Riley Act",
+      "publisher": "Congress.gov (Library of Congress)",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5",
+      "published": null,
+      "accessed": "2026-11-13",
+      "supports": "Bill overview and actions (reference link; returned HTTP 403 to automated checking, so every fact was verified against the GovInfo record instead)."
+    },
+    {
+      "title": "President Trump Signs U.S. Senator Katie Britt's Laken Riley Act into Law",
+      "publisher": "Office of Sen. Katie Britt",
+      "url": "https://www.britt.senate.gov/news/press-releases/president-trump-signs-u-s-senator-katie-britts-laken-riley-act-into-law/",
+      "published": "2025-01-29",
+      "accessed": "2026-11-13",
+      "supports": "Sponsor's stated reasons (why_introduced)."
+    }
+  ],
+  "time_sensitive_note": null,
+  "review": {
+    "status": "verified",
+    "written_by": "NewsLens writer agent (Claude)",
+    "written_on": "2026-11-13",
+    "checked_by": "independent checker (Claude subagent)",
+    "checked_on": "2026-11-15",
+    "notes": "Before is null: the CRS summary does not describe prior law. No court rulings on this law were reviewed or included. Checker (2026-11-15): verified every sentence against the BILLSTATUS XML (actions, Public Law CRS summary), the Public Law 119-1 text and the sponsor's release. Corrected: headline said 'ICE' (law says DHS) and 'violent crimes' (narrowed to the listed crimes); status now gives the Senate's January 20, 2025 vote (64-35, with an amendment); who can be sued now includes the Attorney General and names the Secretary of Homeland Security; 'order action' changed to 'injunction'; Spanish crime list now keeps theft and larceny separate; sponsor quote reworded to match the release; Britt link updated to its final URL."
+  }
+}

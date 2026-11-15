@@ -1,0 +1,439 @@
+{
+  "id": "visas",
+  "topic": "visas",
+  "order": 3,
+  "title": {
+    "en": "Understanding Visas",
+    "es": "Entender las visas"
+  },
+  "subtitle": {
+    "en": "How visas, immigration status, and the I-94 record fit together, and the most common visa categories.",
+    "es": "Cómo se relacionan la visa, el estatus migratorio y el registro I-94, y cuáles son las categorías de visa más comunes."
+  },
+  "chapters": [
+    {
+      "id": "visas-status-admission",
+      "title": {
+        "en": "Visas, Status, and Admission",
+        "es": "Visa, estatus y admisión"
+      },
+      "summary": {
+        "en": "A visa lets you ask to enter the U.S.; an officer decides at the border, and your I-94 record shows how long you were admitted for.",
+        "es": "La visa te permite pedir la entrada a EE. UU.; un oficial decide en la frontera, y tu registro I-94 muestra por cuánto tiempo te admitieron."
+      },
+      "levels": {
+        "simple": {
+          "en": [
+            "A visa is a travel document. A U.S. embassy or consulate in another country gives it. It lets you travel to the U.S. and ask to come in. It does not promise you can enter.",
+            "When you arrive, an officer from CBP checks you. CBP is the U.S. border agency. The officer decides if you can enter. Being let in after this check is called \"admission.\"",
+            "Your I-94 is the record of your arrival. It usually shows the date you must leave by. Your visa and your I-94 can have different dates. Your status is the kind of stay you have, like student or visitor.",
+            "There are two big groups of visas. Nonimmigrant visas are for temporary stays, like visiting or studying. Immigrant visas are for people coming to live here for good."
+          ],
+          "es": [
+            "La visa es un documento de viaje. La entrega una embajada o consulado de EE. UU. en otro país. Te permite viajar a EE. UU. y pedir entrar. No garantiza que puedas entrar.",
+            "Cuando llegas, un oficial de CBP te revisa. CBP es la agencia de fronteras de EE. UU. El oficial decide si puedes entrar. Que te dejen entrar después de esa revisión se llama \"admisión\".",
+            "Tu I-94 es el registro de tu llegada. Por lo general, muestra la fecha en que debes salir. Tu visa y tu I-94 pueden tener fechas distintas. Tu estatus es el tipo de estadía que tienes, como estudiante o visitante.",
+            "Hay dos grandes grupos de visas. Las visas de no inmigrante son para estadías temporales, como visitar o estudiar. Las visas de inmigrante son para quienes vienen a vivir aquí de forma permanente."
+          ]
+        },
+        "standard": {
+          "en": [
+            "Three ideas are easy to confuse: the visa, admission, and status. USCIS explains that a visa does not grant the right to enter the United States. It lets the holder apply for entry in a certain category, and U.S. Customs and Border Protection (CBP) officers decide admission at the port of entry (an airport, seaport, or land border crossing).",
+            "Admission means lawful entry after inspection by an immigration officer. When CBP admits a visitor, it creates Form I-94, the Arrival/Departure Record. Today most I-94s are electronic, and travelers can look up and print theirs on CBP's I-94 website (i94.cbp.dhs.gov). The I-94 shows the \"admit until\" date, which controls how long the person may stay in that admission.",
+            "Status is the category a person holds after admission, such as student or temporary worker, along with its conditions. A visa can expire while the person is still in the U.S.; DHS has explained that the person may stay until the departure date CBP recorded, as long as they keep their status. The opposite can also happen: a person can still hold an unexpired visa but fall out of status by breaking its conditions.",
+            "Nonimmigrant visas are for temporary stays with a specific purpose, such as tourism, study, or temporary work. Immigrant visas are for people coming to live permanently. A person who enters with an immigrant visa and is admitted by CBP becomes a lawful permanent resident (green card holder).",
+            "The Visa Waiver Program lets citizens of certain participating countries come for business or tourism for up to 90 days without a visa. They first get approval through the Electronic System for Travel Authorization (ESTA). CBP notes that ESTA approval does not decide admissibility; the officer at the port of entry still decides."
+          ],
+          "es": [
+            "Hay tres ideas que se confunden con facilidad: la visa, la admisión y el estatus. USCIS explica que la visa no da derecho a entrar a Estados Unidos. Permite pedir la entrada en cierta categoría, y los oficiales de Aduanas y Protección Fronteriza (CBP) deciden la admisión en el puerto de entrada (un aeropuerto, puerto marítimo o cruce fronterizo terrestre).",
+            "La admisión es la entrada legal después de una inspección por un oficial de inmigración. Cuando CBP admite a un visitante, crea el Formulario I-94, el Registro de Entrada-Salida. Hoy la mayoría de los I-94 son electrónicos, y los viajeros pueden consultar e imprimir el suyo en el sitio de I-94 de CBP (i94.cbp.dhs.gov). El I-94 muestra la fecha \"admit until\" (admitido hasta), que marca cuánto tiempo puede quedarse la persona en esa admisión.",
+            "El estatus es la categoría que tiene una persona después de ser admitida, como estudiante o trabajador temporal, junto con sus condiciones. Una visa puede vencer mientras la persona sigue en EE. UU.; el DHS ha explicado que la persona puede quedarse hasta la fecha de salida que registró CBP, siempre que mantenga su estatus. También puede pasar lo contrario: alguien puede tener una visa vigente pero perder su estatus por no cumplir sus condiciones.",
+            "Las visas de no inmigrante son para estadías temporales con un propósito específico, como turismo, estudio o trabajo temporal. Las visas de inmigrante son para quienes vienen a vivir de forma permanente. Quien entra con una visa de inmigrante y es admitido por CBP se convierte en residente permanente legal (titular de green card).",
+            "El Programa de Exención de Visas (Visa Waiver Program) permite que ciudadanos de ciertos países participantes vengan por negocios o turismo hasta por 90 días sin visa. Primero deben obtener aprobación en el Sistema Electrónico de Autorización de Viaje (ESTA). CBP aclara que la aprobación de ESTA no decide si la persona es admisible; el oficial en el puerto de entrada sigue decidiendo."
+          ]
+        },
+        "detailed": {
+          "en": [
+            "Statutory framework. The Immigration and Nationality Act (INA) defines \"immigrant\" by exclusion: INA § 101(a)(15), 8 U.S.C. § 1101(a)(15), says an immigrant is \"every alien except an alien who is within one of the following classes of nonimmigrant aliens,\" and then lists the nonimmigrant classes (lettered A through V, which is where visa names like B, F, H, and L come from). USCIS's glossary describes a nonimmigrant as a noncitizen admitted for a specific temporary period with clear conditions on the stay.",
+            "The presumption of immigrant intent. Under INA § 214(b), 8 U.S.C. § 1184(b), every noncitizen is presumed to be an immigrant until they establish entitlement to nonimmigrant status, both to the consular officer when applying for a visa and to the immigration officer when applying for admission. The statute excludes L and V nonimmigrants and H-1B workers (but not H-1B1 workers from Chile and Singapore) from this presumption. Under INA § 214(a)(1), nonimmigrant admission is for the time and under the conditions set by regulation.",
+            "Visa versus admission. The visa is issued by the Department of State abroad. USCIS's glossary states that \"a visa does not grant the bearer the right to enter the United States\"; it allows the holder to apply for entry, and CBP decides admission. INA § 101(a)(13)(A) defines admission as \"the lawful entry of the alien into the United States after inspection and authorization by an immigration officer.\" Entry without inspection is therefore not an admission.",
+            "The I-94 and duration of stay. CBP issues Form I-94, the Arrival/Departure Record, mostly in electronic form; travelers retrieve it at i94.cbp.dhs.gov or through the CBP Link mobile app. The I-94's admit-until date governs the authorized stay. Academic students (F), exchange visitors (J), and most foreign media representatives (I), and their dependents, used to be admitted for \"D/S\" (duration of status), meaning for as long as they kept a valid status. A DHS final rule published July 17, 2026 (scheduled to take effect September 15, 2026) would replace D/S for these groups with fixed admission periods. However, on September 14, 2026 a federal court in Massachusetts postponed the rule's effective date and barred DHS and ICE from implementing it while the case continues (Presidents' Alliance on Higher Education and Immigration v. DHS, No. 1:26-cv-13799), so D/S admission has not been replaced. Under the rule as written: for F and J, up to the length of the program, not more than 4 years, plus 30 days to prepare to leave (for F students this replaces the earlier 60-day period); for I, generally up to 240 days. people who need more time would have to apply to USCIS for an extension of stay. The rule's transition provisions say F and J nonimmigrants admitted in D/S and maintaining status on its effective date may stay until their program end date or work permit expiration date, whichever is later, but not more than 4 years from that date (plus a departure period); I nonimmigrants admitted in D/S and maintaining status on that date may stay as long as needed to complete their activity, but not past May 13, 2027 (December 14, 2026 for those traveling on certain passports issued by the People's Republic of China), unless they apply to USCIS for an extension of stay. A DHS Study in the States article (2016, marked by DHS as possibly outdated) explains that a visa may expire after admission while the person remains in status until the recorded departure date.",
+            "Immigrant visas and permanent residence. A person outside the U.S. with an approved immigrant petition and an available visa number applies for an immigrant visa at a U.S. consulate (consular processing). USCIS explains that when a CBP officer admits the person on that immigrant visa, they become a lawful permanent resident. People already in the U.S. may instead seek permanent residence through adjustment of status, if eligible.",
+            "Visa Waiver Program. CBP describes the VWP as permitting citizens of participating countries to travel for business or tourism for up to 90 days without a visa, with eligibility screened in advance through ESTA. ESTA approval is not a determination of admissibility; CBP officers decide at arrival. The list of participating countries changes over time and should be checked on official pages. VWP travelers are admitted in a separate category (for business visitors, WB) rather than in B-1 or B-2 visa status."
+          ],
+          "es": [
+            "Marco legal. La Ley de Inmigración y Nacionalidad (INA) define \"inmigrante\" por exclusión: la sección 101(a)(15) de la INA, 8 U.S.C. § 1101(a)(15), dice que un inmigrante es toda persona extranjera excepto la que pertenece a una de las clases de no inmigrante que enumera (con letras de la A a la V; de ahí vienen nombres de visas como B, F, H y L). El glosario de USCIS describe al no inmigrante como una persona extranjera admitida por un periodo temporal específico y con condiciones claras para su estadía.",
+            "La presunción de intención de inmigrar. Según la sección 214(b) de la INA, 8 U.S.C. § 1184(b), se presume que toda persona extranjera es inmigrante hasta que demuestre que tiene derecho a un estatus de no inmigrante, tanto ante el funcionario consular al pedir la visa como ante el oficial de inmigración al pedir la admisión. La ley excluye de esta presunción a los no inmigrantes L y V y a los trabajadores H-1B (pero no a los H-1B1 de Chile y Singapur). Según la sección 214(a)(1), la admisión como no inmigrante es por el tiempo y bajo las condiciones que fijen los reglamentos.",
+            "Visa frente a admisión. El Departamento de Estado emite la visa en el extranjero. El glosario de USCIS dice que la visa no le da a su titular el derecho a entrar a Estados Unidos; le permite pedir la entrada, y CBP decide la admisión. La sección 101(a)(13)(A) de la INA define la admisión como la entrada legal de la persona extranjera a EE. UU. después de la inspección y autorización de un oficial de inmigración. Por eso, entrar sin inspección no es una admisión.",
+            "El I-94 y la duración de la estadía. CBP emite el Formulario I-94, el Registro de Entrada-Salida, en su mayoría en formato electrónico; se puede obtener en i94.cbp.dhs.gov o con la aplicación móvil CBP Link. La fecha \"admit until\" (admitido hasta) del I-94 rige la estadía autorizada. Antes, los estudiantes académicos (F), los visitantes de intercambio (J) y la mayoría de los representantes de medios extranjeros (I), y sus dependientes, eran admitidos por \"D/S\" (duración del estatus), es decir, mientras mantuvieran un estatus válido. Una regla final del DHS publicada el 17 de julio de 2026 (con entrada en vigor prevista para el 15 de septiembre de 2026) reemplazaría el D/S para estos grupos por periodos de admisión fijos. Sin embargo, el 14 de septiembre de 2026 un tribunal federal de Massachusetts pospuso la entrada en vigor de la regla y prohibió al DHS y a ICE aplicarla mientras continúa el caso (Presidents' Alliance on Higher Education and Immigration v. DHS, No. 1:26-cv-13799), así que la admisión por D/S no ha sido reemplazada. Según el texto de la regla: para F y J, hasta la duración del programa, sin pasar de 4 años, más 30 días para prepararse para salir (para los estudiantes F, esto reemplaza el periodo anterior de 60 días); para I, en general hasta 240 días. quienes necesitaran más tiempo tendrían que pedir a USCIS una extensión de estadía. Las disposiciones de transición de la regla dicen que los no inmigrantes F y J admitidos con D/S que mantengan su estatus en la fecha de entrada en vigor pueden quedarse hasta la fecha de fin de su programa o el vencimiento de su permiso de trabajo, la que sea posterior, pero no más de 4 años desde esa fecha (más un periodo para salir del país); los no inmigrantes I admitidos con D/S que mantengan su estatus en esa fecha pueden quedarse el tiempo necesario para terminar su actividad, pero no después del 13 de mayo de 2027 (el 14 de diciembre de 2026 para quienes viajan con ciertos pasaportes de la República Popular China), salvo que pidan a USCIS una extensión de estadía. Un artículo de Study in the States del DHS (2016, que el DHS marca como posiblemente desactualizado) explica que la visa puede vencer después de la admisión mientras la persona sigue en estatus hasta la fecha de salida registrada.",
+            "Visas de inmigrante y residencia permanente. Una persona fuera de EE. UU. con una petición de inmigrante aprobada y un número de visa disponible pide una visa de inmigrante en un consulado de EE. UU. (procesamiento consular). USCIS explica que, cuando un oficial de CBP admite a la persona con esa visa de inmigrante, se convierte en residente permanente legal. Quienes ya están en EE. UU. pueden, si califican, pedir la residencia permanente mediante el ajuste de estatus.",
+            "Programa de Exención de Visas. CBP describe el VWP como un programa que permite a ciudadanos de países participantes viajar por negocios o turismo hasta por 90 días sin visa, con una revisión previa a través de ESTA. La aprobación de ESTA no decide la admisibilidad; los oficiales de CBP deciden al llegar. La lista de países participantes cambia con el tiempo y se debe revisar en páginas oficiales. Los viajeros del VWP son admitidos en una categoría distinta (para visitantes de negocios, WB) y no con estatus de visa B-1 o B-2."
+          ]
+        }
+      },
+      "definitions": [
+        {
+          "term": {
+            "en": "Visa",
+            "es": "Visa"
+          },
+          "definition": {
+            "en": "A travel document issued by a U.S. embassy or consulate that lets a person ask for entry in a certain category. It does not guarantee entry.",
+            "es": "Un documento de viaje que emite una embajada o consulado de EE. UU. y que permite a una persona pedir la entrada en cierta categoría. No garantiza la entrada."
+          }
+        },
+        {
+          "term": {
+            "en": "Admission",
+            "es": "Admisión"
+          },
+          "definition": {
+            "en": "Lawful entry into the U.S. after inspection and authorization by an immigration officer.",
+            "es": "La entrada legal a EE. UU. después de la inspección y autorización de un oficial de inmigración."
+          }
+        },
+        {
+          "term": {
+            "en": "Form I-94 (Arrival/Departure Record)",
+            "es": "Formulario I-94 (Registro de Entrada-Salida)"
+          },
+          "definition": {
+            "en": "CBP's record of a visitor's admission, usually electronic, showing the category and the date until which the person was admitted.",
+            "es": "El registro de CBP sobre la admisión de un visitante, normalmente electrónico, que muestra la categoría y la fecha hasta la cual fue admitido."
+          }
+        },
+        {
+          "term": {
+            "en": "Nonimmigrant",
+            "es": "No inmigrante"
+          },
+          "definition": {
+            "en": "A noncitizen admitted for a specific temporary period and purpose, with conditions on the stay.",
+            "es": "Una persona extranjera admitida por un periodo y un propósito temporales específicos, con condiciones para su estadía."
+          }
+        }
+      ],
+      "example": {
+        "en": "Illustrative example (invented): Lucía is a student whose visa stamp in her passport expires next month, but she is still studying full time. She looks up her I-94 on the CBP website and sees \"D/S\" instead of a date. She learns that her expiring visa matters mainly for her next trip abroad. She also learns that a 2026 DHS rule that would end D/S for students has been postponed by a federal court while a lawsuit continues, so she asks her school's international student office how this applies to her.",
+        "es": "Ejemplo ilustrativo (inventado): Lucía es estudiante y la visa en su pasaporte vence el mes que viene, pero sigue estudiando a tiempo completo. Consulta su I-94 en el sitio de CBP y ve \"D/S\" en lugar de una fecha. Aprende que el vencimiento de su visa importa sobre todo para su próximo viaje al extranjero. También se entera de que una regla del DHS de 2026 que eliminaría el D/S para los estudiantes fue pospuesta por un tribunal federal mientras continúa una demanda, así que le pregunta a la oficina de estudiantes internacionales de su escuela cómo se aplica a su caso."
+      },
+      "why_it_matters": {
+        "en": "Many people think their visa date is the date they must leave. Knowing the difference between the visa, the I-94, and status helps people avoid overstaying by mistake or worrying needlessly.",
+        "es": "Muchas personas creen que la fecha de su visa es la fecha en que deben salir. Entender la diferencia entre la visa, el I-94 y el estatus ayuda a evitar quedarse más tiempo del permitido por error o preocuparse sin necesidad."
+      },
+      "time_sensitive": true,
+      "time_sensitive_note": {
+        "en": "As of November 15, 2026: a DHS final rule (Federal Register document 2026-14439) would replace \"duration of status\" (D/S) with fixed admission periods for F (academic student), J (exchange visitor), and I (foreign media) nonimmigrants and their dependents. It was scheduled to take effect September 15, 2026, but on September 14, 2026 the U.S. District Court for the District of Massachusetts postponed its effective date and barred DHS and ICE from implementing it pending further order or a final decision (No. 1:26-cv-13799). The government has appealed, so this could change. The Visa Waiver Program country list can also change. Check official CBP, USCIS, and Study in the States pages.",
+        "es": "Al 15 de noviembre de 2026: una regla final del DHS (documento 2026-14439 del Registro Federal) reemplazaría la \"duración del estatus\" (D/S) por periodos de admisión fijos para los no inmigrantes F (estudiantes académicos), J (visitantes de intercambio) e I (medios extranjeros) y sus dependientes. Su entrada en vigor estaba prevista para el 15 de septiembre de 2026, pero el 14 de septiembre de 2026 el Tribunal de Distrito de EE. UU. para el Distrito de Massachusetts la pospuso y prohibió al DHS y a ICE aplicarla hasta nueva orden o una decisión final (No. 1:26-cv-13799). El gobierno apeló, así que esto podría cambiar. La lista de países del Programa de Exención de Visas también puede cambiar. Revisa las páginas oficiales de CBP, USCIS y Study in the States."
+      },
+      "sources": [
+        {
+          "title": "Glossary",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/tools/glossary",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "Definitions of nonimmigrant, visa (does not grant right to enter; CBP decides admission), admission, I-94 Arrival/Departure Record, port of entry, duration of status (D/S), lawful permanent resident"
+        },
+        {
+          "title": "8 U.S.C. § 1101 - Definitions (INA § 101)",
+          "publisher": "Legal Information Institute, Cornell Law School (text of the U.S. Code)",
+          "url": "https://www.law.cornell.edu/uscode/text/8/1101",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "Definition of immigrant by exclusion of nonimmigrant classes (a)(15); definition of admission (a)(13)(A)"
+        },
+        {
+          "title": "8 U.S.C. § 1184 - Admission of nonimmigrants (INA § 214)",
+          "publisher": "Legal Information Institute, Cornell Law School (text of the U.S. Code)",
+          "url": "https://www.law.cornell.edu/uscode/text/8/1184",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "Nonimmigrant admission for time and conditions set by regulation; presumption of immigrant status and its exceptions (L, V, and H-1B, but not H-1B1)"
+        },
+        {
+          "title": "I-94 Instructions",
+          "publisher": "U.S. Customs and Border Protection (CBP)",
+          "url": "https://www.cbp.gov/travel/international-visitors/i-94-instructions",
+          "published": "2026-07-22",
+          "accessed": "2026-11-12",
+          "supports": "I-94 is the Arrival/Departure Record, collected electronically; retrieval at the CBP I-94 website or CBP Link mobile app; admit-until date"
+        },
+        {
+          "title": "Visa Waiver Program",
+          "publisher": "U.S. Customs and Border Protection (CBP)",
+          "url": "https://www.cbp.gov/travel/international-visitors/visa-waiver-program",
+          "published": "2024-11-12",
+          "accessed": "2026-11-12",
+          "supports": "VWP allows business or tourism travel for up to 90 days without a visa; ESTA screening; ESTA does not determine admissibility"
+        },
+        {
+          "title": "Temporary Visitors for Business",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/working-in-the-united-states/temporary-visitors-for-business",
+          "published": "2020-04-22",
+          "accessed": "2026-11-12",
+          "supports": "WB category for business visitors admitted under the Visa Waiver Program"
+        },
+        {
+          "title": "Consular Processing",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/green-card/green-card-processes-and-procedures/consular-processing",
+          "published": "2023-07-20",
+          "accessed": "2026-11-12",
+          "supports": "Immigrant visa abroad; admission on an immigrant visa makes the person a lawful permanent resident; contrast with adjustment of status"
+        },
+        {
+          "title": "Student Visa vs. Student Status: What's the Difference?",
+          "publisher": "Study in the States, U.S. Department of Homeland Security (DHS); page marked as possibly outdated",
+          "url": "https://studyinthestates.dhs.gov/2016/01/student-visa-vs-student-status-what-difference",
+          "published": "2016-01-27",
+          "accessed": "2026-11-12",
+          "supports": "A visa does not guarantee entrance; a visa may expire after admission while the person remains in status until the recorded departure date"
+        },
+        {
+          "title": "Establishing a Fixed Time Period of Admission and an Extension of Stay Procedure for Nonimmigrant Academic Students, Exchange Visitors, and Representatives of Foreign Information Media (Final Rule, FR Doc. 2026-14439)",
+          "publisher": "Department of Homeland Security (U.S. Immigration and Customs Enforcement), Federal Register",
+          "url": "https://www.federalregister.gov/documents/2026/07/17/2026-14439/establishing-a-fixed-time-period-of-admission-and-an-extension-of-stay-procedure-for-nonimmigrant",
+          "published": "2026-07-17",
+          "accessed": "2026-11-12",
+          "supports": "Final rule (scheduled effective Sept. 15, 2026, postponed by court order) that would replace duration of status with fixed admission periods for F, J, and I nonimmigrants (F and J up to program length, not to exceed 4 years; I generally up to 240 days); extension of stay through USCIS; transition rules for F and J nonimmigrants maintaining status on Sept. 15, 2026 (up to 4 years) and separate dates for I nonimmigrants"
+        },
+        {
+          "title": "Preliminary Injunction Order Postponing Effective Date of Final Rule (Doc. 51), Presidents' Alliance on Higher Education and Immigration v. DHS, No. 1:26-cv-13799-FDS (D. Mass. Sept. 14, 2026)",
+          "publisher": "U.S. District Court for the District of Massachusetts (court filing copy via CourtListener RECAP)",
+          "url": "https://storage.courtlistener.com/recap/gov.uscourts.mad.305059/gov.uscourts.mad.305059.51.0.pdf",
+          "published": "2026-09-14",
+          "accessed": "2026-11-15",
+          "supports": "The rule's effective date is postponed under 5 U.S.C. 705 and DHS/ICE are preliminarily enjoined from implementing it, pending further order of the court or resolution on the merits"
+        }
+      ],
+      "last_verified": "2026-11-15",
+      "reading_minutes": 5
+    },
+    {
+      "id": "common-visa-categories",
+      "title": {
+        "en": "Common Visa Categories",
+        "es": "Categorías de visa comunes"
+      },
+      "summary": {
+        "en": "A general tour of visitor, student, and temporary work categories, plus family and employment immigrant visas.",
+        "es": "Un recorrido general por las categorías de visitante, estudiante y trabajo temporal, y por las visas de inmigrante por familia y por empleo."
+      },
+      "levels": {
+        "simple": {
+          "en": [
+            "Each visa has letters, like B, F, or H. The letters show why the person is coming.",
+            "B visas are for short visits. B-1 is for business, like going to a meeting. B-2 is for tourism, like visiting family. F-1 is for students at a school or university.",
+            "Some visas are for temporary work. Usually a U.S. employer must ask the government first. One example is H-1B. It is for jobs that need a college degree in a certain field.",
+            "Immigrant visas are for living here for good. Often a close family member or an employer asks for you. Rules for work visas have changed recently, so check the official pages."
+          ],
+          "es": [
+            "Cada visa tiene letras, como B, F o H. Las letras muestran para qué viene la persona.",
+            "Las visas B son para visitas cortas. La B-1 es para negocios, como ir a una reunión. La B-2 es para turismo, como visitar a la familia. La F-1 es para estudiantes de una escuela o universidad.",
+            "Algunas visas son para trabajar por un tiempo. Por lo general, un empleador de EE. UU. debe pedirlo primero al gobierno. Un ejemplo es la H-1B. Es para trabajos que piden un título universitario en un área específica.",
+            "Las visas de inmigrante son para vivir aquí de forma permanente. A menudo un familiar cercano o un empleador hace la petición. Las reglas de las visas de trabajo han cambiado hace poco, así que revisa las páginas oficiales."
+          ]
+        },
+        "standard": {
+          "en": [
+            "Visitors: the B category covers people visiting temporarily for business (B-1) or for pleasure (B-2), who keep a home abroad they do not plan to give up. USCIS gives examples of B-1 business activities such as consulting with business partners, negotiating agreements, and attending business conferences. Some travelers can visit for these purposes without a visa through the Visa Waiver Program instead.",
+            "Students: F-1 is for academic students and M-1 is for vocational students, both coming for full-time study. Under the law, an F-1 student must have a home abroad they do not intend to abandon. The J-1 category covers educational and cultural exchange programs. Spouses and children use related categories such as F-2, M-2, and J-2.",
+            "Temporary workers: most work categories start with a petition by a U.S. employer to USCIS on Form I-129. Examples include H-1B for specialty occupations (jobs that normally require at least a bachelor's degree in a specific field), H-2A for temporary or seasonal farm work, H-2B for temporary non-farm work, L-1 for transfers within the same company, O-1 for people with extraordinary ability, and TN for certain professionals from Mexico and Canada. Some categories, such as TN and the E treaty categories, do not always require an employer petition first.",
+            "Immigrant visas through family: U.S. citizens can petition for \"immediate relatives\" (spouses, unmarried children under 21, and parents if the citizen is at least 21), and citizens and permanent residents can petition for certain other relatives in \"preference\" categories. Immigrant visas through employment: USCIS says there are five employment-based preference categories based on things like skills, education, or experience.",
+            "Some of these rules are changing. The H-1B program in particular has been affected by a 2025 presidential proclamation and court decisions in 2026, described in the time-sensitive note below. People considering a specific category often speak with an immigration attorney or a DOJ-accredited representative."
+          ],
+          "es": [
+            "Visitantes: la categoría B cubre a quienes visitan temporalmente por negocios (B-1) o por placer o turismo (B-2) y mantienen un hogar en el extranjero que no piensan dejar. USCIS da ejemplos de actividades de negocios B-1, como consultar con socios comerciales, negociar acuerdos y asistir a conferencias de negocios. Algunos viajeros pueden hacer estas visitas sin visa a través del Programa de Exención de Visas.",
+            "Estudiantes: la F-1 es para estudiantes académicos y la M-1 para estudiantes de formación técnica o vocacional, ambos para estudiar a tiempo completo. Según la ley, el estudiante F-1 debe tener un hogar en el extranjero que no piensa abandonar. La categoría J-1 cubre programas de intercambio educativo y cultural. Los cónyuges e hijos usan categorías relacionadas como F-2, M-2 y J-2.",
+            "Trabajadores temporales: la mayoría de las categorías de trabajo empiezan con una petición de un empleador de EE. UU. ante USCIS en el Formulario I-129. Algunos ejemplos: H-1B para ocupaciones especializadas (trabajos que normalmente piden al menos una licenciatura en un área específica), H-2A para trabajo agrícola temporal o de temporada, H-2B para trabajo temporal no agrícola, L-1 para traslados dentro de la misma empresa, O-1 para personas con habilidades extraordinarias y TN para ciertos profesionales de México y Canadá. Algunas categorías, como TN y las categorías E de tratados, no siempre requieren primero una petición del empleador.",
+            "Visas de inmigrante por familia: los ciudadanos estadounidenses pueden pedir a sus \"familiares inmediatos\" (cónyuges, hijos solteros menores de 21 años y padres, si el ciudadano tiene al menos 21 años), y los ciudadanos y residentes permanentes pueden pedir a ciertos otros familiares en categorías de \"preferencia\". Visas de inmigrante por empleo: USCIS dice que hay cinco categorías de preferencia basadas en el empleo, según aspectos como habilidades, estudios o experiencia.",
+            "Algunas de estas reglas están cambiando. El programa H-1B, en particular, ha sido afectado por una proclamación presidencial de 2025 y por decisiones judiciales de 2026, descritas en la nota sobre información que cambia con el tiempo. Quienes evalúan una categoría específica suelen consultar con un abogado de inmigración o un representante acreditado por el DOJ."
+          ]
+        },
+        "detailed": {
+          "en": [
+            "Nonimmigrant classes come from the lettered subparagraphs of INA § 101(a)(15), 8 U.S.C. § 1101(a)(15). Subparagraph (B) covers a noncitizen with a foreign residence they have no intention of abandoning who is \"visiting the United States temporarily for business or temporarily for pleasure\"; it excludes people coming to study, to perform skilled or unskilled labor, or as foreign media representatives. USCIS describes B-1 as a temporary business visitor conducting activities of a commercial or professional nature, such as consulting with business associates, negotiating contracts, and attending conferences.",
+            "Subparagraph (F) covers a bona fide student with a foreign residence they have no intention of abandoning who comes temporarily to pursue a full course of study. USCIS lists F (academic) and M (vocational) for full-time students, with F-2 and M-2 for dependents and F-3 and M-3 for Canadian or Mexican commuter students, and J for educational and cultural exchange programs. Rules on student employment are set out separately and are not covered here.",
+            "Temporary worker classifications listed by USCIS include E-1, E-2, and E-3 (treaty traders, treaty investors, and certain Australian professionals); H-1B (specialty occupations); H-2A and H-2B (temporary agricultural and non-agricultural workers); H-3 (trainees); I (foreign media); L-1A and L-1B (intracompany transferees who are managers or executives, or who have specialized knowledge); O-1 and O-2 (extraordinary ability and support staff); the P categories (athletes and entertainers); Q-1 (cultural exchange); R-1 (religious workers); and TN (professionals from Mexico and Canada; USCIS's list still describes them under NAFTA, which the USMCA replaced). USCIS says a prospective employer generally must file a nonimmigrant petition, Form I-129, while E-1, E-2, E-3, and TN workers may in some cases obtain status without a prior petition.",
+            "H-1B in general terms. USCIS describes a specialty occupation as one requiring highly specialized knowledge and normally at least a bachelor's degree in a directly related field, or its equivalent. The process generally runs: the employer obtains a certified Labor Condition Application from the Department of Labor, files Form I-129 with USCIS, and, if approved, the worker applies for a visa abroad (if required) and then seeks admission from CBP in H-1B status. Under INA § 214(b), H-1B workers (but not H-1B1 workers from Chile and Singapore) are not subject to the presumption of immigrant intent. Numerical limits and selection procedures exist but are not described here because they change and were not verified for this chapter.",
+            "Family-based immigration. USCIS distinguishes immediate relatives of U.S. citizens (spouses, unmarried children under 21, and parents of citizens who are at least 21) from family preference categories (other relatives of citizens, such as siblings and adult children, and relatives of lawful permanent residents). Fiance(e)s, widow(er)s, and VAWA self-petitioners have separate routes. A relative usually starts the process with Form I-130.",
+            "Employment-based immigration. USCIS describes five employment-based immigrant preference categories. Among them: the first preference includes people with extraordinary ability in the sciences, arts, education, business, or athletics; the second includes members of professions holding advanced degrees, people of exceptional ability, and national interest waiver applicants; the third includes skilled workers, professionals, and other workers. An employer usually files Form I-140, and immigrant investors file Form I-526 (standalone investors) or Form I-526E (regional center investors). Applicants abroad then go through consular processing; those in the U.S. may seek adjustment of status. Wait times depend on visa availability, which is not covered here."
+          ],
+          "es": [
+            "Las clases de no inmigrante vienen de los incisos con letras de la sección 101(a)(15) de la INA, 8 U.S.C. § 1101(a)(15). El inciso (B) cubre a la persona extranjera con residencia en el extranjero que no piensa abandonar y que visita Estados Unidos temporalmente por negocios o por placer; excluye a quienes vienen a estudiar, a trabajar (calificado o no calificado) o como representantes de medios extranjeros. USCIS describe la B-1 como la de un visitante de negocios temporal que realiza actividades de carácter comercial o profesional, como consultar con socios, negociar contratos y asistir a conferencias.",
+            "El inciso (F) cubre a un estudiante de buena fe, con residencia en el extranjero que no piensa abandonar, que viene temporalmente a cursar un programa completo de estudios. USCIS enumera la F (académica) y la M (vocacional) para estudiantes de tiempo completo, con F-2 y M-2 para dependientes y F-3 y M-3 para estudiantes de Canadá o México que viajan diariamente, y la J para programas de intercambio educativo y cultural. Las reglas sobre empleo de estudiantes se establecen aparte y no se cubren aquí.",
+            "Entre las clasificaciones de trabajadores temporales que enumera USCIS están: E-1, E-2 y E-3 (comerciantes e inversionistas por tratado, y ciertos profesionales de Australia); H-1B (ocupaciones especializadas); H-2A y H-2B (trabajadores temporales agrícolas y no agrícolas); H-3 (personas en capacitación); I (medios de comunicación extranjeros); L-1A y L-1B (traslados dentro de una empresa, para gerentes o ejecutivos, o para personas con conocimientos especializados); O-1 y O-2 (habilidad extraordinaria y personal de apoyo); las categorías P (atletas y artistas); Q-1 (intercambio cultural); R-1 (trabajadores religiosos); y TN (profesionales de México y Canadá; la lista de USCIS todavía los describe bajo el TLCAN/NAFTA, que fue reemplazado por el T-MEC/USMCA). USCIS dice que, en general, el futuro empleador debe presentar una petición de no inmigrante, el Formulario I-129, aunque los trabajadores E-1, E-2, E-3 y TN en algunos casos pueden obtener el estatus sin petición previa.",
+            "La H-1B en términos generales. USCIS describe una ocupación especializada como la que requiere conocimientos muy especializados y, normalmente, al menos una licenciatura en un área directamente relacionada, o su equivalente. El proceso suele ser así: el empleador obtiene una Solicitud de Condición Laboral (LCA) certificada por el Departamento de Trabajo, presenta el Formulario I-129 ante USCIS y, si se aprueba, el trabajador pide la visa en el extranjero (si la necesita) y luego solicita a CBP la admisión con estatus H-1B. Según la sección 214(b) de la INA, los trabajadores H-1B (pero no los H-1B1 de Chile y Singapur) no están sujetos a la presunción de intención de inmigrar. Existen límites numéricos y procesos de selección, pero no se describen aquí porque cambian y no se verificaron para este capítulo.",
+            "Inmigración basada en la familia. USCIS distingue entre los familiares inmediatos de ciudadanos estadounidenses (cónyuges, hijos solteros menores de 21 años y padres de ciudadanos que tengan al menos 21 años) y las categorías de preferencia familiar (otros familiares de ciudadanos, como hermanos e hijos adultos, y familiares de residentes permanentes). Los prometidos, viudos y quienes hacen una autopetición bajo VAWA (Ley de Violencia contra la Mujer) tienen vías separadas. Por lo general, un familiar inicia el proceso con el Formulario I-130.",
+            "Inmigración basada en el empleo. USCIS describe cinco categorías de preferencia de inmigrante basadas en el empleo. Entre ellas: la primera incluye a personas con habilidad extraordinaria en ciencias, artes, educación, negocios o deportes; la segunda, a profesionales con títulos avanzados, personas con habilidad excepcional y solicitantes de exención por interés nacional; la tercera, a trabajadores calificados, profesionales y otros trabajadores. Por lo general, el empleador presenta el Formulario I-140, y los inversionistas presentan el Formulario I-526 (inversionistas independientes) o el I-526E (inversionistas de centros regionales). Quienes están en el extranjero pasan luego por el procesamiento consular; quienes están en EE. UU. pueden pedir el ajuste de estatus. Los tiempos de espera dependen de la disponibilidad de visas, que no se cubre aquí."
+          ]
+        }
+      },
+      "definitions": [
+        {
+          "term": {
+            "en": "Petition",
+            "es": "Petición"
+          },
+          "definition": {
+            "en": "A request filed with USCIS by an employer or relative asking the government to recognize that a person qualifies for a category, such as Form I-129, I-130, or I-140.",
+            "es": "Una solicitud que presenta ante USCIS un empleador o familiar para que el gobierno reconozca que una persona califica para una categoría, como los Formularios I-129, I-130 o I-140."
+          }
+        },
+        {
+          "term": {
+            "en": "Specialty occupation",
+            "es": "Ocupación especializada"
+          },
+          "definition": {
+            "en": "For H-1B purposes, a job that requires highly specialized knowledge and normally at least a bachelor's degree in a directly related field, or its equivalent.",
+            "es": "Para la H-1B, un trabajo que requiere conocimientos muy especializados y, normalmente, al menos una licenciatura en un área directamente relacionada, o su equivalente."
+          }
+        },
+        {
+          "term": {
+            "en": "Immediate relative",
+            "es": "Familiar inmediato"
+          },
+          "definition": {
+            "en": "The spouse, unmarried child under 21, or parent (if the citizen is at least 21) of a U.S. citizen.",
+            "es": "El cónyuge, hijo soltero menor de 21 años o padre o madre (si el ciudadano tiene al menos 21 años) de un ciudadano estadounidense."
+          }
+        },
+        {
+          "term": {
+            "en": "Preference category",
+            "es": "Categoría de preferencia"
+          },
+          "definition": {
+            "en": "A group of family or employment immigrant visas, separate from immediate relatives, used for relatives such as siblings or for workers grouped by skills and education.",
+            "es": "Un grupo de visas de inmigrante por familia o por empleo, distinto del de familiares inmediatos, para parientes como hermanos o para trabajadores agrupados según sus habilidades y estudios."
+          }
+        }
+      ],
+      "example": {
+        "en": "Illustrative example (invented): Tomás, an engineer abroad, gets a job offer from a U.S. company. He learns that, in general, the company would file a petition for him in a temporary work category, and that recent policy and court changes affect the H-1B program. Before deciding anything, he and the company check the current USCIS H-1B page and talk with an immigration attorney.",
+        "es": "Ejemplo ilustrativo (inventado): Tomás, un ingeniero que vive en el extranjero, recibe una oferta de trabajo de una empresa de EE. UU. Aprende que, en general, la empresa presentaría una petición para él en una categoría de trabajo temporal, y que cambios recientes de política y decisiones judiciales afectan el programa H-1B. Antes de decidir, él y la empresa revisan la página actual de USCIS sobre la H-1B y hablan con un abogado de inmigración."
+      },
+      "why_it_matters": {
+        "en": "Each visa category has its own purpose and conditions. Understanding the basic categories helps people ask better questions and recognize when a rule may have changed.",
+        "es": "Cada categoría de visa tiene su propio propósito y condiciones. Entender las categorías básicas ayuda a hacer mejores preguntas y a notar cuando una regla puede haber cambiado."
+      },
+      "time_sensitive": true,
+      "time_sensitive_note": {
+        "en": "As of November 12, 2026, the USCIS H-1B page (last reviewed/updated September 21, 2026) says: a September 19, 2025 presidential proclamation restricts entry of certain H-1B workers and requires an additional payment for certain petitions filed on or after September 21, 2025; on June 8, 2026 a federal district court vacated the guidance implementing that payment requirement, and on July 24, 2026 the First Circuit denied the government's request for a stay, with DHS saying it will comply while it considers next steps; and a DHS final rule requiring certain employers (those with 50 or more U.S. employees, more than half of them in H-1B or L-1 status) to pay a separate statutory fee on H-1B and L-1 petitions took effect September 9, 2026. Separately, a DHS final rule (Federal Register document 2026-14439) that would replace \"duration of status\" with fixed admission periods for F (academic student), J (exchange visitor), and I (foreign media) nonimmigrants was postponed by a federal court on September 14, 2026, before its scheduled September 15 effective date; the case is ongoing. NewsLens does not list fee amounts. Visa rules, travel restrictions, and the Visa Waiver Program country list can change; check official USCIS, CBP, and Department of State pages.",
+        "es": "Al 12 de noviembre de 2026, la página de USCIS sobre la H-1B (última revisión/actualización: 21 de septiembre de 2026) dice: una proclamación presidencial del 19 de septiembre de 2025 restringe la entrada de ciertos trabajadores H-1B y exige un pago adicional para ciertas peticiones presentadas a partir del 21 de septiembre de 2025; el 8 de junio de 2026 un tribunal federal de distrito anuló la guía que aplicaba ese pago, y el 24 de julio de 2026 el Primer Circuito negó la solicitud del gobierno de suspender esa decisión, y el DHS dice que cumplirá mientras evalúa sus próximos pasos; además, una regla final del DHS que exige a ciertos empleadores (los que tienen 50 o más empleados en EE. UU., más de la mitad con estatus H-1B o L-1) pagar un cargo separado establecido por ley en las peticiones H-1B y L-1 entró en vigor el 9 de septiembre de 2026. Por otra parte, un tribunal federal pospuso el 14 de septiembre de 2026, antes de su entrada en vigor prevista para el 15 de septiembre, una regla final del DHS (documento 2026-14439 del Registro Federal) que reemplazaría la \"duración del estatus\" por periodos de admisión fijos para los no inmigrantes F (estudiantes académicos), J (visitantes de intercambio) e I (medios extranjeros); el caso continúa. NewsLens no incluye montos de tarifas. Las reglas de visas, las restricciones de viaje y la lista de países del Programa de Exención de Visas pueden cambiar; revisa las páginas oficiales de USCIS, CBP y el Departamento de Estado."
+      },
+      "sources": [
+        {
+          "title": "8 U.S.C. § 1101 - Definitions (INA § 101)",
+          "publisher": "Legal Information Institute, Cornell Law School (text of the U.S. Code)",
+          "url": "https://www.law.cornell.edu/uscode/text/8/1101",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "B visitor class (temporary business or pleasure, foreign residence) and F student class (full course of study, foreign residence)"
+        },
+        {
+          "title": "Temporary Visitors for Business",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/working-in-the-united-states/temporary-visitors-for-business",
+          "published": "2020-04-22",
+          "accessed": "2026-11-12",
+          "supports": "B-1 business visitor activities; Visa Waiver Program as an alternative for business travel"
+        },
+        {
+          "title": "Students and Exchange Visitors",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/working-in-the-united-states/students-and-exchange-visitors",
+          "published": "2025-01-24",
+          "accessed": "2026-11-12",
+          "supports": "F (academic) and M (vocational) full-time student categories, dependents, commuter students, and J exchange visitors"
+        },
+        {
+          "title": "Temporary (Nonimmigrant) Workers",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/working-in-the-united-states/temporary-nonimmigrant-workers",
+          "published": "2026-08-20",
+          "accessed": "2026-11-12",
+          "supports": "List of temporary worker classifications; employer nonimmigrant petition generally required; E-1, E-2, E-3, and TN exceptions"
+        },
+        {
+          "title": "H-1B Specialty Occupations",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/working-in-the-united-states/h-1b-specialty-occupations",
+          "published": "2026-09-21",
+          "accessed": "2026-11-12",
+          "supports": "Definition of specialty occupation; LCA, I-129, visa, and admission steps; Sept. 19, 2025 proclamation, June 8, 2026 court decision, July 24, 2026 First Circuit stay denial; DHS 9-11 Biometric Fee rule for covered employers (50 or more U.S. employees, more than 50 percent in H-1B or L-1 status), effective Sept. 9, 2026"
+        },
+        {
+          "title": "Working in the United States",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/working-in-the-united-states",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "Temporary versus permanent workers; five employment-based immigrant visa preference categories"
+        },
+        {
+          "title": "Green Card Eligibility Categories",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/green-card/green-card-eligibility-categories",
+          "published": "2026-09-04",
+          "accessed": "2026-11-12",
+          "supports": "Immediate relatives versus family preference categories; other family routes; first, second, and third employment-based preference descriptions; immigrant investor category"
+        },
+        {
+          "title": "Consular Processing",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/green-card/green-card-processes-and-procedures/consular-processing",
+          "published": "2023-07-20",
+          "accessed": "2026-11-12",
+          "supports": "Petitions on Forms I-130, I-140, and I-526; consular processing abroad versus adjustment of status"
+        },
+        {
+          "title": "8 U.S.C. § 1184 - Admission of nonimmigrants (INA § 214)",
+          "publisher": "Legal Information Institute, Cornell Law School (text of the U.S. Code)",
+          "url": "https://www.law.cornell.edu/uscode/text/8/1184",
+          "published": null,
+          "accessed": "2026-11-12",
+          "supports": "H-1B workers (but not H-1B1 workers) excluded from the presumption of immigrant intent"
+        },
+        {
+          "title": "I-526E, Immigrant Petition by Regional Center Investor",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/i-526e",
+          "published": "2026-06-01",
+          "accessed": "2026-11-12",
+          "supports": "Form I-526E is the immigrant petition for regional center investors"
+        },
+        {
+          "title": "I-526, Immigrant Petition by Standalone Investor",
+          "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/i-526",
+          "published": "2026-06-01",
+          "accessed": "2026-11-12",
+          "supports": "Form I-526 is the immigrant petition for standalone investors"
+        },
+        {
+          "title": "Establishing a Fixed Time Period of Admission and an Extension of Stay Procedure for Nonimmigrant Academic Students, Exchange Visitors, and Representatives of Foreign Information Media (Final Rule, FR Doc. 2026-14439)",
+          "publisher": "Department of Homeland Security (U.S. Immigration and Customs Enforcement), Federal Register",
+          "url": "https://www.federalregister.gov/documents/2026/07/17/2026-14439/establishing-a-fixed-time-period-of-admission-and-an-extension-of-stay-procedure-for-nonimmigrant",
+          "published": "2026-07-17",
+          "accessed": "2026-11-12",
+          "supports": "Final rule (scheduled effective Sept. 15, 2026, postponed by court order) that would replace duration of status with fixed admission periods for F, J, and I nonimmigrants"
+        },
+        {
+          "title": "Preliminary Injunction Order Postponing Effective Date of Final Rule (Doc. 51), Presidents' Alliance on Higher Education and Immigration v. DHS, No. 1:26-cv-13799-FDS (D. Mass. Sept. 14, 2026)",
+          "publisher": "U.S. District Court for the District of Massachusetts (court filing copy via CourtListener RECAP)",
+          "url": "https://storage.courtlistener.com/recap/gov.uscourts.mad.305059/gov.uscourts.mad.305059.51.0.pdf",
+          "published": "2026-09-14",
+          "accessed": "2026-11-15",
+          "supports": "The rule's effective date is postponed under 5 U.S.C. 705 and DHS/ICE are preliminarily enjoined from implementing it, pending further order of the court or resolution on the merits"
+        }
+      ],
+      "last_verified": "2026-11-15",
+      "reading_minutes": 6
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "119-hr-993",
+  "kind": "bill",
+  "legal_kind": "bill",
+  "headline": {
+    "en": "House-passed bill would require CBP to plan for new border technology such as AI and advanced sensors",
+    "es": "Proyecto aprobado por la Cámara exigiría a CBP un plan para usar nueva tecnología fronteriza, como IA y sensores avanzados"
+  },
+  "what_happened": {
+    "en": "This bill would require U.S. Customs and Border Protection (CBP) and the Department of Homeland Security's Science and Technology Directorate to develop a plan to identify, integrate, and deploy emerging technologies for border security. Examples named include artificial intelligence, machine learning, automation, fiber-optic sensing, radar, LIDAR and hyperspectral sensors, and imaging and identification systems. CBP could also create Innovation Teams to research and adapt commercial technologies.",
+    "es": "Este proyecto de ley exigiría que la Oficina de Aduanas y Protección Fronteriza (CBP) y la Dirección de Ciencia y Tecnología del Departamento de Seguridad Nacional preparen un plan para identificar, integrar y desplegar tecnologías emergentes de seguridad fronteriza. Los ejemplos mencionados incluyen inteligencia artificial, aprendizaje automático, automatización, sensores de fibra óptica, radar, sensores LIDAR e hiperespectrales, y sistemas de imágenes e identificación. CBP también podría crear Equipos de Innovación para investigar y adaptar tecnologías comerciales."
+  },
+  "simple_terms": {
+    "en": "The border agency would have to write a plan for using newer technology, like artificial intelligence and advanced sensors, and send it to Congress. The plan would also have to look at privacy and security effects on people who live near the border. It has passed the House but is not law.",
+    "es": "La agencia fronteriza tendría que redactar un plan para usar tecnología más nueva, como inteligencia artificial y sensores avanzados, y enviarlo al Congreso. El plan también tendría que analizar los efectos en la privacidad y la seguridad de las personas que viven cerca de la frontera. Fue aprobado por la Cámara de Representantes, pero no es ley."
+  },
+  "before": null,
+  "what_changes": {
+    "en": [
+      "CBP and the DHS Science and Technology Directorate would have to develop a plan to identify, integrate, and deploy emerging technologies for border security.",
+      "CBP would be authorized to set up one or more Innovation Teams to research and adapt commercial technologies.",
+      "The plan would have to include goals and timelines, performance measures, technologies used by other federal agencies, purchasing authorities, how older CBP border technology programs could be replaced, and the expected privacy and security impact on border communities.",
+      "DHS, acting through CBP and its Science and Technology Directorate, would have to send the plan to the House and Senate homeland security committees within 180 days of enactment, and CBP would have to report to those committees every year on the Innovation Teams' activities."
+    ],
+    "es": [
+      "CBP y la Dirección de Ciencia y Tecnología del DHS tendrían que preparar un plan para identificar, integrar y desplegar tecnologías emergentes de seguridad fronteriza.",
+      "CBP podría crear uno o más Equipos de Innovación para investigar y adaptar tecnologías comerciales.",
+      "El plan tendría que incluir metas y plazos, medidas de desempeño, tecnologías que usan otras agencias federales, facultades de compra, cómo podrían reemplazarse los programas tecnológicos fronterizos antiguos de CBP y el impacto esperado en la privacidad y la seguridad de las comunidades fronterizas.",
+      "El DHS, por medio de CBP y su Dirección de Ciencia y Tecnología, tendría que enviar el plan a los comités de seguridad nacional de la Cámara y del Senado en un plazo de 180 días después de que se apruebe la ley, y CBP tendría que informar cada año a esos comités sobre las actividades de los Equipos de Innovación."
+    ]
+  },
+  "who_affected": {
+    "en": "CBP and the DHS Science and Technology Directorate. The plan must also address the expected privacy and security impact of the technology on border communities.",
+    "es": "CBP y la Dirección de Ciencia y Tecnología del DHS. El plan también debe abordar el impacto esperado de la tecnología en la privacidad y la seguridad de las comunidades fronterizas."
+  },
+  "status": {
+    "en": "A bill, not law. H.R. 993 passed the House on March 10, 2025 (406-9) under a suspension of the rules. It was received in the Senate on March 11, 2025 and referred to the Senate Committee on Homeland Security and Governmental Affairs, which is the latest official action.",
+    "es": "Proyecto de ley, no es ley. La Cámara de Representantes aprobó H.R. 993 el 10 de marzo de 2025 (406 a 9) mediante un procedimiento acelerado (suspensión de las reglas). El Senado lo recibió el 11 de marzo de 2025 y lo envió a su Comité de Seguridad Nacional y Asuntos Gubernamentales, que es la acción oficial más reciente."
+  },
+  "why_it_matters": {
+    "en": "If enacted, the bill would require a formal plan and yearly reports to Congress on how CBP adopts new border technologies, including a review of privacy and security effects on border communities.",
+    "es": "Si se aprobara, el proyecto exigiría un plan formal e informes anuales al Congreso sobre cómo CBP adopta nuevas tecnologías fronterizas, incluida una revisión de los efectos en la privacidad y la seguridad de las comunidades fronterizas."
+  },
+  "why_introduced": {
+    "en": "The sponsor, Rep. J. Luis Correa, said in a March 10, 2025 press release that with this bill \"Congress will better-understand how our officers can use new technology to stop the fentanyl trade.\"",
+    "es": "El patrocinador, el representante J. Luis Correa, dijo en un comunicado del 10 de marzo de 2025 que con este proyecto el Congreso entenderá mejor cómo los agentes pueden usar nueva tecnología para frenar el tráfico de fentanilo (traducción de NewsLens)."
+  },
+  "sources": [
+    {
+      "title": "Bill status XML, H.R.993 (119th Congress)",
+      "publisher": "GovInfo (U.S. Government Publishing Office)",
+      "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr993.xml",
+      "published": null,
+      "accessed": "2026-11-13",
+      "supports": "Status, House vote, Senate referral (latest action 2025-03-11); CRS summary (Introduced in House, 2025-02-05) for the plan, Innovation Teams, plan contents, and reporting deadlines."
+    },
+    {
+      "title": "H.R. 993, Engrossed in House (text as passed by the House)",
+      "publisher": "GovInfo (U.S. Government Publishing Office)",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr993eh/xml/BILLS-119hr993eh.xml",
+      "published": "2025-03-10",
+      "accessed": "2026-11-15",
+      "supports": "House-passed text, identical to the introduced text; plan recipients (House and Senate homeland security committees), 180-day deadline, annual Innovation Team reports."
+    },
+    {
+      "title": "H.R.993 - Emerging Innovative Border Technologies Act",
+      "publisher": "Congress.gov (Library of Congress)",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/993",
+      "published": null,
+      "accessed": "2026-11-13",
+      "supports": "Bill overview and actions (reference link; returned HTTP 403 to automated checking, so every fact was verified against the GovInfo record instead)."
+    },
+    {
+      "title": "House Passes Correa, Luttrell Bipartisan Bill to Integrate Technology and Border Security",
+      "publisher": "Office of Rep. J. Luis Correa",
+      "url": "https://correa.house.gov/news/press-releases/03/11/2025/house-passes-correa-luttrell-bipartisan-bill-to-integrate-technology-and-border-security",
+      "published": "2025-03-10",
+      "accessed": "2026-11-13",
+      "supports": "Sponsor's stated reasons (why_introduced)."
+    }
+  ],
+  "time_sensitive_note": null,
+  "review": {
+    "status": "verified",
+    "written_by": "NewsLens writer agent (Claude)",
+    "written_on": "2026-11-13",
+    "checked_by": "independent checker (Claude subagent)",
+    "checked_on": "2026-11-15",
+    "notes": "The only CRS summary is of the introduced version. Checker (2026-11-15): compared the introduced and House-engrossed texts on GovInfo; they are the same, so the summary applies to the passed bill. Verified status (House passed 406-9 under suspension on 2025-03-10; latest action Senate HSGAC referral 2025-03-11) and the Correa quote (release dated March 10, 2025). Corrected: the reporting item now says DHS (through CBP and S&T) submits the plan to the House and Senate homeland security committees, as the text says, rather than 'CBP to Congress'. Before is null: the sources do not describe current CBP technology practices."
+  }
+}
