@@ -13,6 +13,7 @@ Parts marked **(to fill in)** are for your own testing. Everything else records 
 | 2026-11-12 | V1.0 | Article summarizer: paste an article and the website calls the paid Claude API (Haiku 5.5) for English and Spanish summaries, with code-checked supporting quotes | First working version |
 | 2026-11-12 | V1.1 | **No-cost import mode**: the website saves articles, Claude Code writes summaries with `/newslens-summarize`, and NewsLens checks the format, the article fingerprint, and the quotes | The student chose not to buy API credits |
 | 2026-11-13 | **V2.1** | **Product audit and fixes** (see [PRODUCT_AUDIT.md](PRODUCT_AUDIT.md)): Today's Immigration Brief (honest about dates); separate Congress updates; six policy categories (bills, enacted laws, executive actions, agency rules, court rulings, agency news); USCIS news feed; plain-language "In simple terms" lines; chapter overviews; compact time-sensitive banners; stale-data warnings; Spanish labels; reading-progress bug fix; phone layout and contrast fixes | The student asked for a full user-experience audit, not just fact-checking |
+| 2026-11-15 | **V2.3** | **Public website on GitHub Pages:** https://aluna4-source.github.io/newslens/ . `build_static.py` saves every data answer from the real server code as a file; a GitHub Actions workflow tests, downloads fresh official data, builds, and publishes on every push and twice a day. A "not legal advice" note on every explainer page. No features removed. | The student needed a permanent public link for professors that works with their Mac off, at no cost |
 | 2026-11-13 to 11-15 | **V2.2** | **Explanation library** (see PRODUCT_AUDIT.md, "Version 2.2"): one checked file per bill and policy document with 8 sections (what happened, simple terms, the rule before, what would change, who is affected, is it law, why it matters, sources with dates), EN + ES; explainer pages; "Awaiting review" labels for anything unchecked; 3 chapter corrections found by the review | The student said "In simple terms" lines that only explained the document type and dates did not explain what actually changed |
 | 2026-11-12 | **V2.0** | **Redesign: immigration education and policy tracker.** Bilingual library (9 books, 27 chapters, 3 reading levels), Congress & Policy tracker using free official data (GovInfo, Federal Register), My Library (bookmarks, highlights, progress), local search, navy and ivory reading-app design, phone layout, dark mode | V1 required too many manual steps and focused on uploading articles. The new goal is helping ordinary people understand immigration law, for free, with no AI service. |
 
@@ -44,6 +45,7 @@ Run them with:
 | 2026-11-12 | V1.0 | 33 passed | Quote checking, input checks, pretend-AI summaries |
 | 2026-11-12 | V1.1 | 62 passed | Adds the article library, summary-file checks, the checker script, import endpoints |
 | 2026-11-13 | V2.1 | **82 passed** | Adds: USCIS feed reader, 24-hour stale warning, news endpoint (empty and with data), and the refresh endpoint accepting news, checked without any real download |
+| 2026-11-15 | V2.3 | **168 passed** (also run by GitHub Actions before every publish) | Adds 5 tests in `tests/test_static_build.py`: every data file is built, links work from the `/newslens/` subfolder, the library is complete, only verified explanations are published, no private files |
 | 2026-11-15 | V2.2 | **163 passed** | Adds 81 tests in `tests/test_explanations.py`: the checker's rules, every explanation file valid and substantive, bill legal kind matches the official record (law only with a Public Law number), policy legal kind matches the Federal Register type, only verified explanations reach the website. The 82 earlier tests still pass. |
 | 2026-11-12 | V2.0 | **77 passed** | 40 kept V1 tests (quote checking and library code), plus 26 new tests in `tests/test_v2.py` |
 
@@ -105,6 +107,15 @@ Not tested: a real screen reader, a real phone touchscreen, or fully closing and
 ## Part 2c: Version 2.2 checks (2026-11-15)
 
 Browser tests (preview browser): explainer pages in English and Spanish, desktop and phone size (375 × 812), an awaiting-review page, the bill and rule lists, and the corrected visas chapter. All passed with no console errors; full table in PRODUCT_AUDIT.md. Two interface problems were found and fixed (issues #33 and #34). The user's server on port 5050 was restarted and its `/api/explanations/status` reports 32 verified, 3 not verified, 0 file problems.
+
+---
+
+## Part 2d: Public website checks (2026-11-15)
+
+- **GitHub Actions run** (Publish NewsLens, commit 55a4122): every step succeeded, including the tests, the fresh official-data download, the build, and the deploy.
+- **Public files** (checked with `curl` on https://aluna4-source.github.io/newslens/): the page, app.js, style.css, and all 5 data files return 200; `/.env` returns 404. The data was downloaded from GovInfo, the Federal Register, and USCIS by GitHub at 18:27 UTC with no errors. 32 explanations verified, 3 awaiting review, the same as locally.
+- **Browser test:** the preview browser in this Claude install can't open outside websites, so the exact files were **downloaded from the public site** and served from a `/newslens/` folder, the way GitHub Pages serves them. `app.js` was byte-identical to the local file. Passed: home, library (9 books), a chapter, Simple level, Save → My Library, chapter completion, bills with a fresh "Last verified" time and no stale warning, an 8-section explainer with the not-legal-advice note, an awaiting-review page, search, Spanish, phone size (375 × 812) with no sideways scrolling, and no console warnings.
+- **Not tested by Claude:** opening the public address itself in a browser, a real phone, or a screen reader. Open the link on your own phone and laptop to confirm.
 
 ---
 
