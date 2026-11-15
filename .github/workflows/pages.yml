@@ -1,0 +1,60 @@
+# Publishes NewsLens to GitHub Pages (free) and keeps its official data current.
+#
+# Runs when you push to main, twice a day on a schedule, or when you click
+# "Run workflow" on the repository's Actions tab. It:
+#   1. runs the automated tests,
+#   2. downloads fresh official data (GovInfo, Federal Register, USCIS),
+#   3. builds the static site with build_static.py,
+#   4. publishes it to https://<your-username>.github.io/<repository>/.
+# No secrets are needed. If you add a free Congress.gov key as a repository
+# secret named CONGRESS_API_KEY, it is used to find more bills; it never
+# appears in the published files.
+
+name: Publish NewsLens
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 6,18 * * *"   # about 1:17 and 13:17 Indiana time, every day
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version-file: .python-version
+      - name: Install
+        run: pip install -r requirements-dev.txt   # includes pytest; no paid service is called
+      - name: Run the automated tests
+        run: python -m pytest -q
+      - name: Build the site with fresh official data
+        env:
+          CONGRESS_API_KEY: ${{ secrets.CONGRESS_API_KEY }}
+        run: python build_static.py --refresh --out _site
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

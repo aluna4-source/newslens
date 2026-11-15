@@ -87,36 +87,41 @@ Never paste the key into a chat or share the `.env` file.
 | **Built from official data by fixed rules** | "In simple terms" lines for policy documents; "Is this already a law?" and "What happens next?" for bills; the daily Featured reading | Follows the live data |
 | **Simulated or demo data** | **None in the app.** Only the automated tests use small invented samples, labeled "TEST ONLY". | — |
 
-## The public website (free hosting on Render)
+## The public website (free, on GitHub Pages)
 
-NewsLens is also published as a public website on **Render's free plan**, deployed from the project's **GitHub** repository. It runs on Render's servers, so it works when your Mac is off and needs no paid service, API, or domain.
+**Public address:** https://aluna4-source.github.io/newslens/
 
-**How it's set up**
-- `render.yaml` tells Render how to run the site: a free Python web service, started with `gunicorn app:app --workers 1 --threads 4`.
-- `requirements.txt` lists what the website needs (Flask, python-dotenv, gunicorn). `requirements-dev.txt` adds the tools for your own computer (pytest).
-- `.python-version` asks Render for Python 3.14.
-- `data/cache/` is published as a snapshot of the public official data, so the site has content the moment it starts. The site then refreshes it from the official sources on its own.
-- **Not published** (see `.gitignore`): `.env` (your private settings), `.venv/`, `backup/`, `articles/`, `summaries/`, and Claude Code's local settings.
+NewsLens is published for free with **GitHub Pages**, from the GitHub repository `aluna4-source/newslens`. It runs on GitHub's servers, so it works when your Mac is off, never "sleeps", and needs no paid service, API, or domain.
 
-**What to expect on the free plan** (from Render's docs, checked November 15, 2026)
-- After **15 minutes with no visitors** the site goes to sleep. The next visitor waits **about one minute** while it wakes up, and Render shows a loading page meanwhile. Open the link a minute before you present it.
-- The server's disk is temporary: freshly downloaded data is lost when the site sleeps or restarts. On waking, it starts from the published snapshot and re-downloads the official data in the background.
-- 750 free hours a month, enough for one site. Without a payment method on file, Render pauses the site instead of charging you if a limit is reached.
-- Bookmarks, highlights, and reading progress are saved in each visitor's own browser, as before.
+**How it works.** GitHub Pages can only serve files; it can't run the Flask server. So a GitHub Actions workflow (`.github/workflows/pages.yml`, free for public repositories) does this automatically **on every push to `main` and twice a day**:
+1. runs the automated tests;
+2. downloads fresh official data (GovInfo, Federal Register, USCIS), the same way the local server does;
+3. runs `build_static.py`, which asks the real NewsLens server code for every piece of data and saves each answer as a file (`api/content.json`, `api/bills.json`, …). Only verified explanations are included, exactly as on the local site;
+4. publishes the result to GitHub Pages.
+
+Everything else (library, reading levels, English/Spanish, search, bookmarks, highlights, chapter completion) already runs in the visitor's browser, so it works the same. **Differences from the local server:**
+- Official data updates **twice a day** (and on every push), not on demand. **Check for updates** shows the newest published copy. Every page still shows when the data was last verified, and warns if it is more than 24 hours old.
+- Bookmarks, highlights, and progress are saved in each visitor's own browser.
+
+**Not published:** `.env`, `.venv/`, `backup/`, `articles/`, `summaries/`, Claude Code's local settings (see `.gitignore`). No keys are needed. An optional free Congress.gov key can be added as a repository secret (**Settings → Secrets and variables → Actions → New repository secret**, name `CONGRESS_API_KEY`); it is used only during the build and never appears on the site.
 
 **How to update the public website after you change NewsLens**
 1. Make and test your changes on your Mac (`.venv/bin/python app.py`, then `.venv/bin/python -m pytest -q`).
-2. In Terminal, in the project folder, run:
+2. In Terminal, in the project folder:
    ```bash
    git add -A
    git commit -m "Describe what you changed"
    git push
    ```
-3. Render notices the push and redeploys automatically (usually a few minutes). Watch it under **Events** in your Render dashboard; the site switches to the new version when the deploy says "Live".
+3. On GitHub, open the repository's **Actions** tab and watch **Publish NewsLens**. When it shows a green check (usually 1–3 minutes), the public site has the new version. Reload the page (it may take a few more minutes for browsers to see the change).
 
-If a deploy fails, Render keeps the previous version online. Open the failed deploy's **Logs** to see why.
+If the run fails (red ✗), the public site keeps the previous version. Click the run to see which step failed. A failed test stops publishing on purpose.
 
-Optional: to let the public site find more bills automatically, add your free Congress.gov key in the Render dashboard (**Environment → CONGRESS_API_KEY**). Never put it in a file that goes to GitHub.
+To rebuild without changing anything (for example, to fetch the latest official data right away): **Actions → Publish NewsLens → Run workflow**.
+
+**Note:** GitHub pauses scheduled runs in a public repository after 60 days with no activity. If that happens, the site stays up but its data stops updating (the 24-hour warning will appear). Pushing any change, or clicking **Run workflow** / re-enabling the workflow on the Actions tab, restarts it.
+
+*(`render.yaml` is an alternative setup for Render's free plan. It isn't used by the GitHub Pages site.)*
 
 ## How to test the main features yourself
 
@@ -150,7 +155,9 @@ The tests check that every explanation file is complete, bilingual, sourced, and
 | File / folder | What it does |
 |---|---|
 | `app.py` | The web server |
-| `render.yaml`, `requirements.txt`, `.python-version` | Settings for the free public host (Render) |
+| `build_static.py`, `.github/workflows/pages.yml` | Build and publish the public GitHub Pages site |
+| `requirements.txt`, `requirements-dev.txt`, `.python-version` | Python packages and version (website / development) |
+| `render.yaml` | Optional alternative host settings (Render); not used by GitHub Pages |
 | `sources.py` | Downloads and saves official data (GovInfo, Federal Register, optional Congress.gov) and works out each bill's status |
 | `content.py` | Loads and checks the library content |
 | `content/library/*.json` | The library books (English and Spanish, three levels each) |

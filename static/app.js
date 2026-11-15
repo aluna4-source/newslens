@@ -159,6 +159,7 @@
       "topic.enforcement": "Enforcement", "topic.border": "Border", "topic.work": "Work", "topic.general": "Immigration policy",
       "kind.bill": "Bill in Congress",
       "toast.refreshing": "Checking the official sources…",
+      "toast.staticRefresh": "Showing the newest copy published on this site. The public site re-checks the official sources automatically twice a day.",
       "notfound.title": "Page not found", "notfound.body": "That page doesn't exist.", "notfound.home": "Go home",
       "err.content": "The library couldn't be loaded. Is NewsLens still running in Terminal?",
       // Version 2.1 additions
@@ -364,6 +365,7 @@
       "topic.enforcement": "Aplicación de la ley", "topic.border": "Frontera", "topic.work": "Trabajo", "topic.general": "Política de inmigración",
       "kind.bill": "Proyecto de ley",
       "toast.refreshing": "Consultando las fuentes oficiales…",
+      "toast.staticRefresh": "Se muestra la copia más reciente publicada en este sitio. El sitio público vuelve a consultar las fuentes oficiales automáticamente dos veces al día.",
       "notfound.title": "Página no encontrada", "notfound.body": "Esa página no existe.", "notfound.home": "Ir al inicio",
       "err.content": "No se pudo cargar la biblioteca. ¿Sigue NewsLens abierto en la Terminal?",
       // Versión 2.1
@@ -535,10 +537,26 @@
     clearTimeout(toastTimer);
     toastTimer = setTimeout(() => { el.hidden = true; }, 2600);
   }
+  // On the public GitHub Pages site there is no server: build_static.py saves
+  // each /api/... answer as a file (api/....json), refreshed by GitHub Actions.
+  const STATIC_SITE = !!window.NEWSLENS_STATIC;
   async function api(path, options) {
+    if (STATIC_SITE) {
+      if (path.startsWith("/api/refresh/")) return { started: false, message: t("toast.staticRefresh") };
+      const live = path !== "/api/content";
+      path = path.replace(/^\/api\//, "api/") + ".json" + (live ? `?t=${Date.now()}` : "");
+      options = undefined;
+    }
     const response = await fetch(path, options);
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
-    return response.json();
+    const json = await response.json();
+    if (STATIC_SITE && json && json.fetched_at) {
+      // Work out the age now, in the visitor's browser, not when the files were built.
+      json.age_hours = (Date.now() - Date.parse(json.fetched_at)) / 3600000;
+      json.stale = json.age_hours > 24;
+      json.refreshing = false;
+    }
+    return json;
   }
 
   // =====================================================================

@@ -23,3 +23,6 @@ backup/
 # Claude Code settings for this computer only
 .claude/settings.local.json
 .claude/launch.json
+
+# Built copy of the public website (made by build_static.py)
+_site/
