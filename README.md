@@ -87,6 +87,37 @@ Never paste the key into a chat or share the `.env` file.
 | **Built from official data by fixed rules** | "In simple terms" lines for policy documents; "Is this already a law?" and "What happens next?" for bills; the daily Featured reading | Follows the live data |
 | **Simulated or demo data** | **None in the app.** Only the automated tests use small invented samples, labeled "TEST ONLY". | — |
 
+## The public website (free hosting on Render)
+
+NewsLens is also published as a public website on **Render's free plan**, deployed from the project's **GitHub** repository. It runs on Render's servers, so it works when your Mac is off and needs no paid service, API, or domain.
+
+**How it's set up**
+- `render.yaml` tells Render how to run the site: a free Python web service, started with `gunicorn app:app --workers 1 --threads 4`.
+- `requirements.txt` lists what the website needs (Flask, python-dotenv, gunicorn). `requirements-dev.txt` adds the tools for your own computer (pytest).
+- `.python-version` asks Render for Python 3.14.
+- `data/cache/` is published as a snapshot of the public official data, so the site has content the moment it starts. The site then refreshes it from the official sources on its own.
+- **Not published** (see `.gitignore`): `.env` (your private settings), `.venv/`, `backup/`, `articles/`, `summaries/`, and Claude Code's local settings.
+
+**What to expect on the free plan** (from Render's docs, checked November 15, 2026)
+- After **15 minutes with no visitors** the site goes to sleep. The next visitor waits **about one minute** while it wakes up, and Render shows a loading page meanwhile. Open the link a minute before you present it.
+- The server's disk is temporary: freshly downloaded data is lost when the site sleeps or restarts. On waking, it starts from the published snapshot and re-downloads the official data in the background.
+- 750 free hours a month, enough for one site. Without a payment method on file, Render pauses the site instead of charging you if a limit is reached.
+- Bookmarks, highlights, and reading progress are saved in each visitor's own browser, as before.
+
+**How to update the public website after you change NewsLens**
+1. Make and test your changes on your Mac (`.venv/bin/python app.py`, then `.venv/bin/python -m pytest -q`).
+2. In Terminal, in the project folder, run:
+   ```bash
+   git add -A
+   git commit -m "Describe what you changed"
+   git push
+   ```
+3. Render notices the push and redeploys automatically (usually a few minutes). Watch it under **Events** in your Render dashboard; the site switches to the new version when the deploy says "Live".
+
+If a deploy fails, Render keeps the previous version online. Open the failed deploy's **Logs** to see why.
+
+Optional: to let the public site find more bills automatically, add your free Congress.gov key in the Render dashboard (**Environment → CONGRESS_API_KEY**). Never put it in a file that goes to GitHub.
+
 ## How to test the main features yourself
 
 1. **Home:** check that Today's Immigration Brief says whether anything was published today, and that each card shows a source, a published date, and a "Last checked" time.
@@ -119,6 +150,7 @@ The tests check that every explanation file is complete, bilingual, sourced, and
 | File / folder | What it does |
 |---|---|
 | `app.py` | The web server |
+| `render.yaml`, `requirements.txt`, `.python-version` | Settings for the free public host (Render) |
 | `sources.py` | Downloads and saves official data (GovInfo, Federal Register, optional Congress.gov) and works out each bill's status |
 | `content.py` | Loads and checks the library content |
 | `content/library/*.json` | The library books (English and Spanish, three levels each) |
