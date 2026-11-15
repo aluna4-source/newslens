@@ -26,3 +26,6 @@ backup/
 
 # Built copy of the public website (made by build_static.py)
 _site/
+
+# Local helper for uploading
+upload-to-github.command
