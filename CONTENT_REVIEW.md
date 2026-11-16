@@ -295,7 +295,7 @@ Also re-checked today: **Supreme Court No. 26-239.** The docket shows "DISTRIBUT
 - [ ] Have a legal-aid lawyer review the Know Your Rights chapter (the only chapter that still produced a contradiction in Round 3)
 - [x] Reviewed the other 24 chapters the same way (Part B: Round 1, fixes, Round 2, and Round 3 where needed)
 - [x] Re-checked No. 26-239 on November 13, 2026: relisted for the 11/6 and 11/13 conferences, no decision yet; both chapters updated
-- [ ] Re-check No. 26-239 again after the Court releases the order list for its November 13 conference
+- [x] Re-checked No. 26-239 after the November 13 order list: **certiorari granted, limited to Questions 1 and 2**; both chapters updated November 15, 2026
 - [ ] You: spot-checks 4, 6, 9 and 10 above
 
 ---
@@ -321,3 +321,23 @@ Checked and **left unchanged**: the Immigration Courts chapter says the February
 - [ ] Check later court orders for the 3 awaiting-review items (needs PACER or a CourtListener account).
 - [ ] A lawyer's review of the explanations (none has been done).
 - [ ] A Spanish speaker's read of the explanation Spanish (spot-check 6 applies here too).
+
+---
+
+# Part D: awaiting-review items, the first news edition, and chapter updates (November 15, 2026)
+
+**Awaiting-review explanations re-checked** by a new independent subagent, with the main session reading the key court filings itself (details in PRODUCT_AUDIT.md, "Version 2.4"):
+
+| Item | Result | Deciding evidence |
+|---|---|---|
+| 2026-14539 public charge | **Verified** | S.D.N.Y. joint letter, Doc. 57 (Oct. 2, 2026): "There are no outstanding motions"; docket entries through Nov. 13 show no blocking order |
+| 2026-21024 civil penalties | **Verified** (main session corrected the motion's name and removed an unsupported phrase) | D. Mass. Docs. 114 and 130; the stay names only the interim rule; the TRO motion against the final rule is being briefed |
+| 2026-16403 birthright citizenship | **Still awaiting review** (the checker proposed verifying; the main session declined) | Records end at Oct. 20, 2026 (Doc. 194); a later ruling can't be ruled out |
+
+**First Daily Immigration News edition (Nov. 15, 2026):** 5 stories drafted by a writer subagent, then checked by a separate subagent. The checker corrected every story: a renewal count ("7th renewal" was actually the 6th continuation), a prediction removed ("could still be challenged in court"), an unsupported date removed ("ended September 30, 2026"), "very likely" corrected to the Court's "exceedingly likely", and a statement attributed to the government's petition rather than stated as fact. The main session then checked the core facts of each story against the primary source.
+
+**Chapters corrected:**
+- Asylum ("Who May Qualify") and Deportation & Removal ("What Is Removal"): No. 26-239 is no longer "pending"; the Court granted review on Nov. 13, 2026 (order list read by the main session).
+- Green cards ("Adjustment vs. consular processing"): public charge litigation status now stated from court records.
+
+**Open:** a PACER check for 2026-16403; a lawyer's review; a Spanish speaker's review of the news summaries.

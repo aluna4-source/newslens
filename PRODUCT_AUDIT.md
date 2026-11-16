@@ -242,7 +242,7 @@ The audit did not assume a feature works because its code exists or a test passe
 3. Bills found automatically with a Congress.gov key have no hand-checked explanation.
 4. A free Congress.gov key is needed to find other bills automatically.
 5. Official documents are in English only, and are labeled that way in Spanish.
-6. Content needs regular human re-checks. In particular, Supreme Court No. 26-239 is pending, and the Know Your Rights chapters still need a legal professional's review.
+6. Content needs regular human re-checks. (Supreme Court No. 26-239 was granted review on November 13, 2026; both chapters were updated on November 15.) The Know Your Rights chapters still need a legal professional's review.
 7. Not tested: a real screen reader, a real phone touchscreen, or closing and reopening the browser application.
 8. Saved items live in one browser on one device.
 
@@ -356,3 +356,68 @@ The 3 awaiting-review items have complete drafts, but their current court status
 3. **No lawyer has reviewed the explanations.** They are educational summaries, checked against official sources by AI reviewers.
 4. **Spanish** was written and checked by AI, not by a professional translator.
 5. Explanations are as of their "checked on" date. Time-sensitive items (court cases, fee amounts) need re-checking.
+
+---
+
+# Version 2.4: Daily Immigration News, a current homepage, and the last review items (November 15, 2026)
+
+**Backup first:** the published version was tagged `v2.3-published` (commit 55a4122) and archived to `backup/v2.3-published-55a4122.tar.gz` before any edit.
+
+## 1. Explanations that were awaiting review
+
+| Item | Before | Now | Evidence |
+|---|---|---|---|
+| 2026-14539 public charge rule | Awaiting review (court status unknown; a news report of a "Boston injunction" had been linked to it by mistake) | **Verified** | Three lawsuits in S.D.N.Y. (Judge Abrams); the parties' Oct. 2, 2026 joint letter says "There are no outstanding motions" (read by the main session); summary judgment briefing set for Dec. 2026–Mar. 2027; docket entries through Nov. 13, 2026 show no order blocking the rule. The "Boston injunction" was the separate student D/S case. |
+| 2026-21024 civil penalties final rule | Awaiting review (did the Sept. 30 stay reach the final rule?) | **Verified** | The stay order names only the 2025 interim rule and its fines; DHS ratified earlier fines on Oct. 26, 2026; the plaintiffs' Nov. 6 motion for a temporary restraining order is being briefed (government response due Nov. 16, reply Nov. 23, per the Nov. 10 order, read by the main session). The text says no ruling yet, through Doc. 130. Main-session fix: the motion is now named as the court names it, and an unsupported "the government opposes" was replaced with the deadline. |
+| 2026-16403 birthright citizenship order | Awaiting review | **Still awaiting review** | The checker marked it verified, but the court records it could read stop at Oct. 20, 2026 (Doc. 194). A ruling between Oct. 20 and Nov. 15 can't be ruled out without the PACER docket, so the main session kept it unpublished. |
+
+**Result:** 34 of 35 explanations verified.
+
+## 2. Why older items appeared on the homepage, and the fix
+
+**Diagnosis (checked against the Federal Register API on Nov. 15, 2026):**
+1. **A real ordering bug:** the homepage brief sorted official documents by date and then **appended** the newest USCIS release after the sort, so a Nov. 6 item always appeared below Oct. 14 items.
+2. **The sources really had nothing newer:** the Federal Register has **0** rules or proposed rules changing Title 8 (immigration regulations) since Oct. 14, 2026; USCIS and EOIR published only paperwork notices (filtered out on purpose). The newest USCIS news release was Nov. 6 and the newest USCIS alert Oct. 26. NewsLens wasn't hiding newer items; it only watched a few official feeds, and official immigration rulemaking was quiet.
+3. **Missing coverage:** USCIS alerts were not collected, and recent developments from courts and other agencies (for example HUD's Nov. 12 rule on immigration-status checks, or the Supreme Court's Nov. 13 order) never appear in those feeds.
+
+**Fixes:**
+- The homepage now has two separate sections: **Daily Immigration News** (verified news summaries, then the newest USCIS announcements labeled as the agency's own words) and **Congress & Policy Updates** (Federal Register rules and executive actions only, with legal status).
+- Congress & Policy Updates sorts by **publication date**, newest first, shows checked explanations first, and shows the effective date separately ("Federal Register effective date"). It states the date of the newest document ("The newest immigration document in the Federal Register is from October 14, 2026") and links to unexplained documents instead of showing "awaiting review" cards on the homepage.
+- The **USCIS Alerts** feed is now collected, merged with news releases, de-duplicated, and sorted newest first.
+- No publication date is ever changed.
+
+Other feeds were tested and not used: the DOJ news feed contained FOIA report reminders; the DHS, ICE, CBP, and State Department feed addresses returned error pages or blocked access.
+
+## 3. Daily Immigration News
+
+- **Format and rules:** `content/news/NEWS_GUIDE.md`. Each story covers what happened, why it matters, who may be affected, background, what kind of development it is (`proposal`, `regulation`, `enacted_law`, `congressional_action`, `court_ruling`, `executive_action`, `agency_announcement`, `other`), its legal status, sources labeled official/court/reporting with dates, EN + ES, and a visible "Verified summary" badge with the check date.
+- **Validator (`news.py`):** 7-day freshness window; source date never after the edition date; official or court primary source; reporting can't be a .gov page; the primary source must be listed; no duplicate `dedupe_key` anywhere in the archive; at most 5 verified per day; checker ≠ writer; EN/ES numbers must match (allowing "billion" → "mil millones"); Spanish can't be a copy of English. Only verified stories reach the website.
+- **First edition (Nov. 15, 2026): 5 of 5 published**, each drafted by a writer subagent and corrected and verified by an independent checker:
+  1. Supreme Court grants review in No. 26-239 (asylum proclamation), limited to Questions 1 and 2 (court ruling; Nov. 13).
+  2. Supreme Court stays the Big Bend border-barrier injunction, No. 26A560 (court ruling; Nov. 9).
+  3. HUD final rule on citizenship/immigration-status verification (regulation; Nov. 12; effective Dec. 14).
+  4. CDC continues the 30-day Ebola-related entry suspension (other: public health order; published Nov. 13).
+  5. ICE's fiscal year 2026 arrest and deportation figures, attributed to ICE (agency announcement; Nov. 12).
+  16 candidates were considered; 11 were rejected (outside the window, not immigration-related, routine, or naming private individuals), listed with reasons in `edition.json`.
+- **Main-session spot-checks:** the Nov. 13 order list text; the Big Bend per curiam (dates, "exceedingly likely", the §102(c)(2)(A) limit, Justice Jackson would deny); the ICE release figures and date; the HUD and CDC publication and effective dates from the Federal Register API.
+- **Archive:** `#/news` lists every edition, newest first; `#/news/<date>` shows one day; each story has its own page.
+
+**Is fully automatic AI writing of five articles a day possible for free? No, not reliably.** GitHub Actions doesn't include an AI model; automatic writing would need an AI provider (normally a paid API, or a limited free tier whose terms may not allow it), and it would remove the independent check that found errors in every batch of drafts. What **is** automatic and free: collecting official updates daily, ordering, validation, and publishing. The writing and checking run on demand with the `/newslens-daily-news` Claude Code skill.
+
+## 4. Library chapters updated
+
+- **Asylum: "Who May Qualify"** and **Deportation & Removal: "What Is Removal"** (EN + ES): No. 26-239 was granted review on Nov. 13, 2026 (limited to Questions 1 and 2); "no decision" replaced; the Court's order list added as a source. Read by the main session.
+- **Green cards: "Adjustment vs. consular processing"** (EN + ES): the public charge caveat now states the verified litigation status (three lawsuits in S.D.N.Y.; no order blocking the rule in records through Nov. 13, 2026), with the court filing as a source.
+
+## 5. Tests and browser checks
+
+`.venv/bin/python -m pytest -q` → **192 passed** (168 before). New `tests/test_news.py` (24 tests): freshness window, sorting (editions and stories newest first; USCIS feed newest first with alerts merged), duplicate detection across days, the five-per-day limit, fewer-than-five with a note, official/court primary source, reporting labels, EN/ES number consistency (also run over all 35 explanations), checker ≠ writer, and that drafts/awaiting stories never reach `/api/daily-news`.
+
+Browser (preview browser; static build served from `/newslens/` like GitHub Pages): homepage sections and order; 5 verified news cards with badges and dates; no "awaiting review" cards on the homepage; a story page with 6 sections and the disclaimer; the archive; Congress & Policy cards with publication and effective dates; a chapter with the updated 26-239 text; Save → My Library; chapter completion; search; bills (12 of 12 explained); public charge explainer (8 sections); birthright order still awaiting review; Spanish at 375 × 812 with no sideways scrolling; no console warnings. One bug found and fixed: news card previews cut "U.S." mid-abbreviation.
+
+## 6. Still needs attention
+
+1. **2026-16403** (birthright citizenship order): needs a PACER check of D. Md. 8:25-cv-00201 after ECF 194.
+2. **Daily editions need a person to run `/newslens-daily-news`** each day (or whenever wanted). No edition appears on days it isn't run; the homepage then says "No new edition has been published yet today" and shows the latest edition with its date.
+3. The CDC story's source has an internal inconsistency (signed Nov. 9 vs. issued Nov. 10; EDT vs. EST); the story avoids the conflicting details.
+4. No lawyer or professional translator has reviewed the explanations or news summaries.

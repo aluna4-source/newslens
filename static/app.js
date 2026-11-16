@@ -163,6 +163,37 @@
       "notfound.title": "Page not found", "notfound.body": "That page doesn't exist.", "notfound.home": "Go home",
       "err.content": "The library couldn't be loaded. Is NewsLens still running in Terminal?",
       // Version 2.1 additions
+      "dn.title": "Daily Immigration News",
+      "dn.sub": "Up to five plain-language summaries of new immigration developments each day. Each one is written from official sources and checked by a second reviewer before it appears. News is not law: each story says what kind of development it is.",
+      "dn.edition": "Edition of {date}",
+      "dn.count": "{n} of {target} daily summaries published",
+      "dn.noneToday": "No new edition has been published yet today ({date}). The latest edition is from {latest}.",
+      "dn.empty": "No verified news summaries have been published yet.",
+      "dn.notVerified": "{n} more summary(ies) for this day are still awaiting review and are not shown.",
+      "dn.read": "Read the summary",
+      "dn.previous": "Previous days",
+      "dn.archive": "News archive",
+      "dn.archiveSub": "Every edition of Daily Immigration News, newest first. Summaries are never re-dated or recycled.",
+      "dn.source": "Source",
+      "dn.published": "Published {date}",
+      "dn.verifiedOn": "Verified {date}",
+      "dn.verifiedBadge": "Verified summary",
+      "dn.s1": "What happened?", "dn.s2": "Why does it matter?", "dn.s3": "Who may be affected?",
+      "dn.s4": "Background", "dn.s5": "What kind of development is this?", "dn.s6": "Sources",
+      "dn.kind.official": "Official source", "dn.kind.court": "Court record", "dn.kind.reporting": "News reporting (context only)",
+      "dn.checked": "This summary was checked against these sources on {date}.",
+      "dn.agencyUpdates": "New from official agencies",
+      "dn.agencyUpdatesSub": "The newest USCIS announcements and alerts, in the agency's own words (not summarized or verified by NewsLens).",
+      "dn.backArchive": "All news",
+      "dn.notFound": "This news summary isn't available.",
+      "dn.alert": "USCIS alert",
+      "ek.proposal": "Proposal (not law)", "ek.regulation": "Regulation", "ek.enacted_law": "Enacted law",
+      "ek.congressional_action": "Action in Congress", "ek.court_ruling": "Court ruling", "ek.executive_action": "Executive action",
+      "ek.agency_announcement": "Agency announcement", "ek.other": "Other development",
+      "cp.title": "Congress & Policy Updates",
+      "cp.sub": "Official rules, proposed rules, and executive actions from the Federal Register, with their legal status. Checked explanations come first, newest first; each card shows the publication date and, separately, any effective date.",
+      "cp.newest": "The newest immigration document in the Federal Register is from {date}.",
+      "cp.awaitingMore": "{n} other recent document(s) are awaiting a checked explanation.",
       "brief.title": "Today's Immigration Brief",
       "brief.today": "{n} official update(s) published today, {date}.",
       "brief.noneToday": "No new official updates were published today ({date}). These are the most recent ones, with their real dates.",
@@ -174,7 +205,7 @@
       "brief.pressRelease": "Agency press release",
       "brief.pressNote": "This is the agency's own announcement, not independent news.",
       "home.featured": "Featured reading",
-      "home.congress": "Congress updates",
+      "home.congress": "Bills in Congress",
       "home.congressSub": "Latest official actions on the immigration bills NewsLens follows.",
       "home.congressNone": "Congress data isn't available right now.",
       "fresh.stale": "Warning: this information is {hours} hours old because the last automatic check didn't finish. It may be out of date.",
@@ -369,6 +400,37 @@
       "notfound.title": "Página no encontrada", "notfound.body": "Esa página no existe.", "notfound.home": "Ir al inicio",
       "err.content": "No se pudo cargar la biblioteca. ¿Sigue NewsLens abierto en la Terminal?",
       // Versión 2.1
+      "dn.title": "Noticias migratorias del día",
+      "dn.sub": "Hasta cinco resúmenes en lenguaje sencillo de novedades migratorias cada día. Cada uno se escribe con fuentes oficiales y lo revisa una segunda persona antes de publicarse. Una noticia no es una ley: cada resumen indica qué tipo de novedad es.",
+      "dn.edition": "Edición del {date}",
+      "dn.count": "{n} de {target} resúmenes diarios publicados",
+      "dn.noneToday": "Todavía no se ha publicado una edición hoy ({date}). La edición más reciente es del {latest}.",
+      "dn.empty": "Todavía no se han publicado resúmenes de noticias revisados.",
+      "dn.notVerified": "{n} resumen(es) más de este día siguen pendientes de revisión y no se muestran.",
+      "dn.read": "Leer el resumen",
+      "dn.previous": "Días anteriores",
+      "dn.archive": "Archivo de noticias",
+      "dn.archiveSub": "Todas las ediciones de Noticias migratorias del día, de la más reciente a la más antigua. Los resúmenes nunca se cambian de fecha ni se reciclan.",
+      "dn.source": "Fuente",
+      "dn.published": "Publicado el {date}",
+      "dn.verifiedOn": "Revisado el {date}",
+      "dn.verifiedBadge": "Resumen revisado",
+      "dn.s1": "¿Qué pasó?", "dn.s2": "¿Por qué es importante?", "dn.s3": "¿A quién podría afectar?",
+      "dn.s4": "Contexto", "dn.s5": "¿Qué tipo de novedad es?", "dn.s6": "Fuentes",
+      "dn.kind.official": "Fuente oficial", "dn.kind.court": "Documento judicial", "dn.kind.reporting": "Noticia de prensa (solo como contexto)",
+      "dn.checked": "Este resumen se revisó con estas fuentes el {date}.",
+      "dn.agencyUpdates": "Novedades de agencias oficiales",
+      "dn.agencyUpdatesSub": "Los anuncios y alertas más recientes de USCIS, en palabras de la agencia (NewsLens no los resume ni los revisa).",
+      "dn.backArchive": "Todas las noticias",
+      "dn.notFound": "Este resumen de noticias no está disponible.",
+      "dn.alert": "Alerta de USCIS",
+      "ek.proposal": "Propuesta (no es ley)", "ek.regulation": "Reglamento", "ek.enacted_law": "Ley aprobada",
+      "ek.congressional_action": "Acción en el Congreso", "ek.court_ruling": "Decisión judicial", "ek.executive_action": "Acción ejecutiva",
+      "ek.agency_announcement": "Anuncio de una agencia", "ek.other": "Otra novedad",
+      "cp.title": "Novedades del Congreso y de políticas",
+      "cp.sub": "Reglas oficiales, propuestas de reglas y acciones ejecutivas del Registro Federal, con su situación legal. Primero aparecen las que tienen una explicación revisada, de la más reciente a la más antigua; cada tarjeta muestra la fecha de publicación y, por separado, la fecha de vigencia si la hay.",
+      "cp.newest": "El documento migratorio más reciente del Registro Federal es del {date}.",
+      "cp.awaitingMore": "Hay {n} documento(s) reciente(s) más pendientes de una explicación revisada.",
       "brief.title": "Resumen migratorio de hoy",
       "brief.today": "{n} novedad(es) oficial(es) publicada(s) hoy, {date}.",
       "brief.noneToday": "Hoy ({date}) no se publicaron novedades oficiales nuevas. Estas son las más recientes, con sus fechas reales.",
@@ -380,7 +442,7 @@
       "brief.pressRelease": "Comunicado de prensa de una agencia",
       "brief.pressNote": "Este es el anuncio de la propia agencia, no una noticia independiente.",
       "home.featured": "Lectura destacada",
-      "home.congress": "Novedades del Congreso",
+      "home.congress": "Proyectos de ley en el Congreso",
       "home.congressSub": "Las acciones oficiales más recientes sobre los proyectos de ley de inmigración que sigue NewsLens.",
       "home.congressNone": "La información del Congreso no está disponible en este momento.",
       "fresh.stale": "Atención: esta información tiene {hours} horas porque la última consulta automática no terminó. Puede estar desactualizada.",
@@ -709,10 +771,11 @@
     if (a === "policy" && b) return { name: "policy", id: b, params };
     if (a === "my") return { name: "my", tab: b || "saved", params };
     if (a === "search") return { name: "search", params };
+    if (a === "news") return c ? { name: "story", date: b, slug: c, params } : { name: "news", date: b || null, params };
     return { name: "notfound", params };
   }
 
-  const navFor = { home: "home", library: "library", book: "library", read: "library", congress: "congress", bill: "congress", policy: "congress", my: "my", search: "search" };
+  const navFor = { home: "home", library: "library", book: "library", read: "library", congress: "congress", bill: "congress", policy: "congress", my: "my", search: "search", news: "home", story: "home" };
   let lastRouteKey = "";
   let renderCount = 0;
 
@@ -737,7 +800,7 @@
       return;
     }
     if (myRender !== renderCount) return;
-    const renderers = { home: viewHome, library: viewLibrary, book: viewBook, read: viewReader, congress: viewCongress, bill: viewBill, policy: viewPolicy, my: viewMy, search: viewSearch, notfound: viewNotFound };
+    const renderers = { home: viewHome, library: viewLibrary, book: viewBook, read: viewReader, congress: viewCongress, bill: viewBill, policy: viewPolicy, news: viewNewsArchive, story: viewStory, my: viewMy, search: viewSearch, notfound: viewNotFound };
     const done = renderers[route.name](view, route, () => myRender === renderCount);
     if (opts.keepScroll) window.scrollTo(0, scrollY);
     else if (isNewPage) window.scrollTo(0, 0);
@@ -749,6 +812,7 @@
   function pageTitle(route) {
     if (route.name === "read") { const ch = findChapter(route.key); return ch ? L(ch.title) : t("reader.notFound"); }
     if (route.name === "book") { const b = findBook(route.id); return b ? L(b.title) : t("library.title"); }
+    if (route.name === "news" || route.name === "story") return t("dn.title");
     return { home: t("nav.home"), library: t("library.title"), congress: t("congress.title"), bill: t("congress.tabBills"), policy: t("congress.tabPolicy"), my: t("my.title"), search: t("search.title"), notfound: t("notfound.title") }[route.name] || "NewsLens";
   }
 
@@ -838,10 +902,17 @@
         <a class="btn primary" href="#/read/${esc(featured._key)}">${esc(t("home.startReading"))} ${icon("arrowRight")}</a>
       </section>` : ""}
 
+      <section class="section" aria-labelledby="daily-title">
+        <div class="section-head"><h2 id="daily-title">${esc(t("dn.title"))}</h2>
+          <a href="#/news">${esc(t("dn.previous"))}</a></div>
+        <p class="muted small">${esc(t("dn.sub"))}</p>
+        <div id="home-daily"><div class="skeleton"></div></div>
+      </section>
+
       <section class="section" aria-labelledby="brief-title">
-        <div class="section-head"><h2 id="brief-title">${esc(t("brief.title"))}</h2>
+        <div class="section-head"><h2 id="brief-title">${esc(t("cp.title"))}</h2>
           <a href="#/congress/rules">${esc(t("home.seeAll"))}</a></div>
-        <p class="muted small">${esc(t("brief.sub"))}</p>
+        <p class="muted small">${esc(t("cp.sub"))}</p>
         <div id="home-brief"><div class="skeleton"></div></div>
       </section>
 
@@ -869,31 +940,54 @@
         <div class="grid grid-3">${data.topics.filter((tp) => findBook(tp.book)).map(topicCard).join("")}</div>
       </section>`;
 
-    const [policy, news, bills] = await Promise.allSettled([loadLive("policy"), loadLive("news"), loadLive("bills")]);
+    const [policy, news, bills, daily] = await Promise.allSettled([loadLive("policy"), loadLive("news"), loadLive("bills"), loadLive("daily-news")]);
     if (!alive()) return;
+
+    // ---- Daily Immigration News (verified summaries) + newest agency announcements ----
+    const dbox = $("#home-daily");
+    if (dbox) {
+      const editions = daily.status === "fulfilled" ? daily.value.editions.filter((e) => e.stories.length) : [];
+      const latest = editions[0];
+      const today = todayISO();
+      let html = "";
+      if (!latest) html += `<div class="empty"><p>${esc(t("dn.empty"))}</p></div>`;
+      else {
+        html += `<p class="brief-status">${icon(latest.date === today ? "check" : "info")} ${esc(latest.date === today
+          ? `${t("dn.edition", { date: fmtDate(latest.date) })} · ${t("dn.count", { n: latest.stories.length, target: latest.target })}`
+          : t("dn.noneToday", { date: fmtDate(today), latest: fmtDate(latest.date) }))}</p>
+          ${latest.note && latest.stories.length < latest.target ? `<p class="small muted">${esc(L(latest.note))}</p>` : ""}
+          <div class="grid grid-2">${latest.stories.map(storyCard).join("")}</div>`;
+      }
+      if (news.status === "fulfilled" && news.value.items.length) {
+        const recent = [...news.value.items].sort((a, b) => (b.published || "").localeCompare(a.published || "")).slice(0, 2);
+        html += `<h3 class="subhead">${esc(t("dn.agencyUpdates"))}</h3><p class="small muted">${esc(t("dn.agencyUpdatesSub"))}</p>
+          <div class="grid grid-2">${recent.map((n) => briefCardNews(n, news.value.fetched_at)).join("")}</div>`;
+      }
+      dbox.innerHTML = html;
+    }
 
     // ---- Today's Immigration Brief ----
     const brief = $("#home-brief");
     if (brief) {
-      const items = [];
-      // Official rule and policy documents come first. At most one agency press release is
-      // added, so the brief isn't dominated by an agency's own messaging.
-      if (policy.status === "fulfilled") for (const d of policy.value.documents.slice(0, 5)) items.push({ date: d.publication_date, html: briefCardPolicy(d, policy.value.fetched_at) });
-      items.sort((a, b) => (b.date || "").localeCompare(a.date || ""));
-      if (news.status === "fulfilled" && news.value.items[0]) {
-        const n = news.value.items[0];
-        items.push({ date: n.published, html: briefCardNews(n, news.value.fetched_at) });
-      }
+      // Official legal documents only (news and agency announcements are in Daily Immigration News).
+      // Newest first by PUBLICATION date; documents with a checked explanation come first.
+      const docs = policy.status === "fulfilled" ? [...policy.value.documents].sort((a, b) => (b.publication_date || "").localeCompare(a.publication_date || "")) : [];
+      const recent = docs.slice(0, 12);
+      const picked = [...recent.filter(verified).slice(0, 4)];
+      if (picked.length < 4) picked.push(...recent.filter((d) => !verified(d)).slice(0, 4 - picked.length));
+      const items = picked.map((d) => ({ date: d.publication_date, html: briefCardPolicy(d, policy.value.fetched_at) }));
+      const awaitingMore = recent.filter((d) => !verified(d) && !picked.includes(d)).length;
       if (!items.length) {
         const busy = [policy, news].some((r) => r.value && r.value.refreshing);
         brief.innerHTML = `<div class="empty"><h3>${esc(busy ? t("common.loading") : t("common.unavailable"))}</h3><p>${esc(busy ? t("common.checking") : t("common.neverFetched"))}</p></div>`;
       } else {
         const today = todayISO();
         const nToday = items.filter((i) => i.date === today).length;
-        const stale = [policy, news].map((r) => r.value).find((v) => v && v.stale);
-        brief.innerHTML = `<p class="brief-status">${icon(nToday ? "check" : "info")} ${esc(nToday ? t("brief.today", { n: nToday, date: fmtDate(today) }) : t("brief.noneToday", { date: fmtDate(today) }))}</p>
+        const stale = [policy].map((r) => r.value).find((v) => v && v.stale);
+        brief.innerHTML = `<p class="brief-status">${icon(nToday ? "check" : "info")} ${esc(nToday ? t("brief.today", { n: nToday, date: fmtDate(today) }) : t("cp.newest", { date: fmtDate(docs[0].publication_date) }))}</p>
           ${stale ? `<p class="stale-warning" role="status">${icon("alert")} ${esc(t("fresh.stale", { hours: Math.round(stale.age_hours) }))}</p>` : ""}
-          <div class="grid grid-2">${items.slice(0, 6).map((i) => i.html).join("")}</div>`;
+          <div class="grid grid-2">${items.map((i) => i.html).join("")}</div>
+          ${awaitingMore ? `<p class="small muted" style="margin-top:.75rem"><a href="#/congress/rules">${esc(t("cp.awaitingMore", { n: awaitingMore }))}</a></p>` : ""}`;
       }
     }
 
@@ -926,7 +1020,7 @@
   }
   function briefCardNews(n, fetchedAt) {
     return `<article class="card brief-card">
-      <div class="card-meta"><span class="chip">${esc(t("brief.pressRelease"))}</span></div>
+      <div class="card-meta"><span class="chip">${esc(n.feed === "alert" ? t("dn.alert") : t("brief.pressRelease"))}</span></div>
       <h3 lang="en">${esc(n.title)}</h3>
       <div class="card-meta"><span>${esc(agencyName(n.source))}</span><span>${esc(t("brief.published", { date: fmtDate(n.published) }))}</span></div>
       <p class="simple-summary"><strong>${esc(t("brief.inSimpleTerms"))}:</strong> ${esc(t("brief.pressNote"))}</p>
@@ -1287,6 +1381,62 @@
         ${n.summary ? `<p class="small" lang="en">${esc(n.summary)}</p>` : ""}
         <div class="card-actions">${ext(n.url, t("common.readMore"), "btn small primary")}</div>
       </article>`).join("") : `<div class="empty"><p>${esc(d.refreshing ? t("common.checking") : t("news.none"))}</p></div>`}</div>`;
+  }
+
+  // ---- Daily Immigration News ----
+  function storyCard(s) {
+    const [date] = [s.edition];
+    const slug = s.id.slice(date.length + 1);
+    return `<article class="card brief-card">
+      <div class="card-meta"><span class="chip kind-chip">${esc(t(`ek.${s.event_kind}`))}</span><span class="badge ok">${icon("check")} ${esc(t("dn.verifiedBadge"))}</span></div>
+      <h3>${esc(L(s.headline))}</h3>
+      <div class="card-meta"><span>${esc(s.primary_source.publisher)}</span><span>${esc(t("dn.published", { date: fmtDate(s.primary_source.published) }))}</span></div>
+      <p class="simple-summary">${esc(truncate(L(s.what_happened), 230))}</p>
+      <p class="tiny muted">${esc(t("dn.verifiedOn", { date: fmtDate(s.review.checked_on) }))}</p>
+      <div class="card-actions"><a class="btn small primary" href="#/news/${esc(date)}/${esc(slug)}">${esc(t("dn.read"))}</a>${ext(s.primary_source.url, t("common.officialSource"))}</div>
+    </article>`;
+  }
+  async function viewNewsArchive(view, route, alive) {
+    view.innerHTML = `<div class="skeleton"></div>`;
+    let d;
+    try { d = await loadLive("daily-news"); } catch { view.innerHTML = `<div class="empty"><p>${esc(t("common.unavailable"))}</p></div>`; return; }
+    if (!alive()) return;
+    const editions = d.editions.filter((e) => e.stories.length && (!route.date || e.date === route.date));
+    view.innerHTML = `<span class="eyebrow">${esc(t("dn.title"))}</span><h1>${esc(route.date ? t("dn.edition", { date: fmtDate(route.date) }) : t("dn.archive"))}</h1>
+        <p class="muted" style="max-width:62ch">${esc(t("dn.archiveSub"))}</p>${route.date ? `<p><a href="#/news">← ${esc(t("dn.backArchive"))}</a></p>` : ""}
+      ${editions.length ? editions.map((e) => `<section class="section" aria-label="${esc(t("dn.edition", { date: fmtDate(e.date) }))}">
+        <div class="section-head"><h2><a href="#/news/${esc(e.date)}">${esc(t("dn.edition", { date: fmtDate(e.date) }))}</a></h2></div>
+        <p class="small muted">${esc(t("dn.count", { n: e.stories.length, target: e.target }))}${e.not_verified_count ? ` · ${esc(t("dn.notVerified", { n: e.not_verified_count }))}` : ""}</p>
+        ${e.note && e.stories.length < e.target ? `<p class="small">${esc(L(e.note))}</p>` : ""}
+        <div class="grid grid-2">${e.stories.map(storyCard).join("")}</div></section>`).join("")
+      : `<div class="empty"><p>${esc(t("dn.empty"))}</p></div>`}`;
+  }
+  async function viewStory(view, route, alive) {
+    view.innerHTML = `<div class="skeleton"></div>`;
+    let d;
+    try { d = await loadLive("daily-news"); } catch { view.innerHTML = `<div class="empty"><p>${esc(t("common.unavailable"))}</p></div>`; return; }
+    if (!alive()) return;
+    const edition = d.editions.find((e) => e.date === route.date);
+    const s = edition && edition.stories.find((x) => x.id === `${route.date}-${route.slug}`);
+    if (!s) { view.innerHTML = `<div class="empty"><h3>${esc(t("dn.notFound"))}</h3><p><a href="#/news">${esc(t("dn.backArchive"))}</a></p></div>`; return; }
+    const sec = (n, title, body) => `<section class="ex-section"><h2><span class="ex-num">${n}</span>${esc(title)}</h2>${body}</section>`;
+    const p = (x) => `<p>${esc(L(x))}</p>`;
+    const sources = s.sources.map((x) => `<li><a href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener noreferrer" lang="en">${esc(x.title)}<span class="sr-only"> ${esc(t("common.newTab"))}</span></a>
+      <span class="tiny muted"> · ${esc(x.publisher || "")} · ${esc(t(`dn.kind.${x.kind}`))}${x.published ? ` · ${esc(t("dn.published", { date: fmtDate(x.published) }))}` : ""}</span></li>`).join("");
+    view.innerHTML = `<article class="explainer">
+      <p><a href="#/news/${esc(s.edition)}">← ${esc(t("dn.edition", { date: fmtDate(s.edition) }))}</a></p>
+      <span class="eyebrow">${esc(s.primary_source.publisher)} · ${esc(t("dn.published", { date: fmtDate(s.primary_source.published) }))}</span>
+      <h1>${esc(L(s.headline))}</h1>
+      <div class="card-meta"><span class="chip kind-chip">${esc(t(`ek.${s.event_kind}`))}</span><span class="badge ok">${icon("check")} ${esc(t("dn.verifiedBadge"))} · ${esc(fmtDate(s.review.checked_on))}</span></div>
+      <div class="card-actions">${ext(s.primary_source.url, t("dn.source"), "btn small primary")}</div>
+      ${sec(1, t("dn.s1"), p(s.what_happened))}
+      ${sec(2, t("dn.s2"), p(s.why_it_matters))}
+      ${sec(3, t("dn.s3"), p(s.who_affected))}
+      ${sec(4, t("dn.s4"), p(s.background))}
+      ${sec(5, t("dn.s5"), `<p><strong>${esc(t(`ek.${s.event_kind}`))}.</strong> ${esc(L(s.status_note))}</p>`)}
+      ${sec(6, t("dn.s6"), `<ul class="sources">${sources}</ul><p class="tiny muted" style="margin-top:.75rem">${esc(t("dn.checked", { date: fmtDate(s.review.checked_on) }))}</p>`)}
+      <p class="ex-disclaimer" role="note">${esc(t("ex.disclaimer"))}</p>
+    </article>`;
   }
 
   function renderBillList(body) {

@@ -40,6 +40,7 @@ ENDPOINTS = {
     "bills": "/api/bills",
     "policy": "/api/policy",
     "news": "/api/news",
+    "daily-news": "/api/daily-news",
     "explanations/status": "/api/explanations/status",
 }
 STATIC_FLAG = "<script>window.NEWSLENS_STATIC = true;</script>"

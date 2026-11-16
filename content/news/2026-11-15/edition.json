@@ -1,0 +1,122 @@
+{
+  "date": "2026-11-15",
+  "target": 5,
+  "note": {
+    "en": "Five developments met the bar this week, and each was independently checked against its primary source. One (the ICE fiscal year 2026 figures) is an agency statistics release, not a new policy, and all its numbers are attributed to ICE and DHS. Another (the CDC entry order) is a new 30-day order that continues an existing public health order.",
+    "es": "Cinco novedades cumplieron los requisitos esta semana, y cada una se verificó de forma independiente con su fuente principal. Una (las cifras de ICE del año fiscal 2026) es un comunicado de estadísticas de la agencia, no una nueva política, y todas sus cifras se atribuyen a ICE y al DHS. Otra (la orden de entrada de los CDC) es una nueva orden de 30 días que continúa una orden de salud pública existente."
+  },
+  "considered": [
+    {
+      "title": "HUD final rule: Housing and Community Development Act of 1980: Verification of Eligible Status (FR Doc 2026-23003)",
+      "url": "https://www.federalregister.gov/documents/2026/11/12/2026-23003/housing-and-community-development-act-of-1980-verification-of-eligible-status",
+      "published": "2026-11-12",
+      "decision": "published",
+      "reason": "Final rule on citizenship/immigration-status verification in HUD-assisted housing; published Nov 12, in window; verified against full FR text."
+    },
+    {
+      "title": "CDC order continuing suspension of entry of certain persons over Ebola (FR Doc 2026-23114)",
+      "url": "https://www.federalregister.gov/documents/2026/11/13/2026-23114/order-under-sections-362-and-365-of-the-public-health-service-act-continuing-the-suspension-of-the",
+      "published": "2026-11-13",
+      "decision": "published",
+      "reason": "New 30-day order (took effect Nov 10, published Nov 13) continuing an existing suspension of entry for noncitizens including LPRs; in window; verified against full FR text and presented as a continuation."
+    },
+    {
+      "title": "Supreme Court: Mullin v. Friends of the Ruidosa Church, No. 26A560 (stay granted)",
+      "url": "https://www.supremecourt.gov/opinions/26pdf/26a560_onkq.pdf",
+      "published": "2026-11-09",
+      "decision": "published",
+      "reason": "Per curiam stay (Nov 9) of injunction against border-barrier waivers; in window; verified against the opinion."
+    },
+    {
+      "title": "Supreme Court: Mullin v. Refugee and Immigrant Center for Education and Legal Services, No. 26-239 (certiorari granted)",
+      "url": "https://www.supremecourt.gov/orders/courtorders/111326zr_09m1.pdf",
+      "published": "2026-11-13",
+      "decision": "published",
+      "reason": "Cert granted Nov 13, limited to Questions 1 and 2, in the asylum proclamation case; in window; verified via order list, docket, and petition."
+    },
+    {
+      "title": "ICE: ICE breaks records in fiscal year 2026, with most arrests and deportations in Agency's history",
+      "url": "https://www.ice.gov/news/releases/ice-breaks-records-fiscal-year-2026-most-arrests-and-deportations-agencys-history",
+      "published": "2026-11-12",
+      "decision": "published",
+      "reason": "Official FY2026 enforcement figures released Nov 12; in window; all numbers attributed to ICE/DHS; published as an agency statistics announcement, not policy."
+    },
+    {
+      "title": "State Department: designation of Los Lorenzanas as a Foreign Terrorist Organization (FR Doc 2026-23246)",
+      "url": "https://www.federalregister.gov/d/2026-23246",
+      "published": "2026-11-16",
+      "decision": "rejected",
+      "reason": "Published November 16, outside the window; also a terrorism designation, not immigration policy."
+    },
+    {
+      "title": "State Department: Specially Designated Global Terrorist designation (FR Doc 2026-23240)",
+      "url": "https://www.federalregister.gov/d/2026-23240",
+      "published": "2026-11-16",
+      "decision": "rejected",
+      "reason": "Published November 16, outside the window; not immigration policy."
+    },
+    {
+      "title": "State Department press statement: Foreign Terrorist Designations of Guatemalan Groups",
+      "url": "https://www.state.gov/press-releases/",
+      "published": "2026-11-13",
+      "decision": "rejected",
+      "reason": "Terrorism/sanctions designation, not an immigration development. Exact statement URL not captured; listing page given."
+    },
+    {
+      "title": "State Department: online passport renewal (DS-11) pilot notice (FR Doc 2026-23317)",
+      "url": "https://www.federalregister.gov/d/2026-23317",
+      "published": "2026-11-16",
+      "decision": "rejected",
+      "reason": "Published November 16, outside the window; concerns U.S. passports, not immigration."
+    },
+    {
+      "title": "USDA: Supplemental Nutrition Assistance Program: Reforming Categorical Eligibility (FR Doc 2026-22936)",
+      "url": "https://www.federalregister.gov/documents/2026/11/10/2026-22936/supplemental-nutrition-assistance-program-reforming-categorical-eligibility",
+      "published": "2026-11-10",
+      "decision": "rejected",
+      "reason": "Proposed rule concerns TANF-based categorical eligibility, not immigration status."
+    },
+    {
+      "title": "CMS: Medicare and Medicaid Programs; Cutting Administrative Requirements for Excellence in Patient Care (FR Doc 2026-22812)",
+      "url": "https://www.federalregister.gov/documents/2026/11/10/2026-22812/medicare-and-medicaid-programs-cutting-administrative-requirements-for-excellence-in-patient-care",
+      "published": "2026-11-10",
+      "decision": "rejected",
+      "reason": "General administrative burden-reduction proposal; immigration mention is incidental."
+    },
+    {
+      "title": "DOJ: Attorney General Memorandum on Implementing English as the Official Language; Request for Information (FR Doc 2026-22966)",
+      "url": "https://www.federalregister.gov/documents/2026/11/12/2026-22966/attorney-general-memorandum-on-implementing-english-as-the-official-language-request-for-information",
+      "published": "2026-11-12",
+      "decision": "rejected",
+      "reason": "Language-access policy, not immigration law or policy."
+    },
+    {
+      "title": "DOL: Office of Administrative Law Judges rules of practice (FR Doc 2026-22761)",
+      "url": "https://www.federalregister.gov/d/2026-22761",
+      "published": "2026-11-09",
+      "decision": "rejected",
+      "reason": "Procedural rule; immigration-related programs mentioned only incidentally."
+    },
+    {
+      "title": "Supreme Court order list, November 9, 2026",
+      "url": "https://www.supremecourt.gov/orders/courtorders/110926zor_ap6c.pdf",
+      "published": "2026-11-09",
+      "decision": "rejected",
+      "reason": "Order list contains cert denials in some immigration-related cases but no grants, stays, or rulings on immigration policy; no new development."
+    },
+    {
+      "title": "ICE news releases, November 9-13, 2026 (individual arrests and removals)",
+      "url": "https://www.ice.gov/newsroom",
+      "published": "2026-11-13",
+      "decision": "rejected",
+      "reason": "Individual enforcement cases, not policy developments; also would name private individuals."
+    },
+    {
+      "title": "USCIS newsroom and alerts",
+      "url": "https://www.uscis.gov/newsroom/alerts",
+      "published": "2026-11-06",
+      "decision": "rejected",
+      "reason": "Newest news item dated November 6 and newest alert October 26; nothing in the window."
+    }
+  ]
+}

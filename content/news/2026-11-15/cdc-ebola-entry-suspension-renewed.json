@@ -1,0 +1,56 @@
+{
+  "id": "2026-11-15-cdc-ebola-entry-suspension-renewed",
+  "edition": "2026-11-15",
+  "event_kind": "other",
+  "headline": {
+    "en": "CDC continues 30-day suspension of entry for noncitizens recently in DR Congo, Uganda or South Sudan over Ebola",
+    "es": "CDC continúan 30 días la suspensión de entrada de no ciudadanos que estuvieron en RD del Congo, Uganda o Sudán del Sur"
+  },
+  "what_happened": {
+    "en": "A new Centers for Disease Control and Prevention (CDC) order, which took effect November 10, 2026, and was published in the Federal Register on November 13, continues an existing suspension of the entry into the United States of noncitizens who were in the Democratic Republic of the Congo, Uganda, or South Sudan during the previous 21 days. It is a continuation of an earlier order, not a new policy, and it runs for 30 days, through December 10, 2026. Lawful permanent residents are covered by the order.",
+    "es": "Una nueva orden de los Centros para el Control y la Prevención de Enfermedades (CDC), que entró en vigor el 10 de noviembre de 2026 y se publicó en el Registro Federal el 13 de noviembre, continúa una suspensión ya existente de la entrada a Estados Unidos de no ciudadanos que estuvieron en la República Democrática del Congo, Uganda o Sudán del Sur durante los 21 días anteriores. Es una continuación de una orden anterior, no una nueva política, y dura 30 días, hasta el 10 de diciembre de 2026. Los residentes permanentes legales están cubiertos por la orden."
+  },
+  "why_it_matters": {
+    "en": "The order cites the Ebola outbreak and says that, as of November 6, 2026, the Democratic Republic of the Congo reported 10,879 confirmed cases and 5,302 deaths. It does not apply to U.S. citizens and nationals or to U.S. armed forces and government personnel serving overseas, associated personnel, and their spouses and children. It also allows exceptions decided by customs officers with supervisor approval, and exceptions provisionally granted by CDC and confirmed at entry under a DHS-approved process.",
+    "es": "La orden cita el brote de ébola e indica que, al 6 de noviembre de 2026, la República Democrática del Congo reportó 10,879 casos confirmados y 5,302 muertes. No se aplica a ciudadanos ni nacionales estadounidenses, ni a miembros de las fuerzas armadas y personal del gobierno de Estados Unidos en el extranjero, personal asociado y sus cónyuges e hijos. También permite excepciones decididas por oficiales de aduanas con aprobación de un supervisor, y excepciones concedidas provisionalmente por los CDC y confirmadas al momento de la entrada bajo un proceso aprobado por el DHS."
+  },
+  "who_affected": {
+    "en": "Noncitizens, including lawful permanent residents, who were in the Democratic Republic of the Congo, Uganda, or South Sudan in the 21 days before seeking to enter the United States, unless an exception applies.",
+    "es": "No ciudadanos, incluidos los residentes permanentes legales, que estuvieron en la República Democrática del Congo, Uganda o Sudán del Sur en los 21 días antes de intentar entrar a Estados Unidos, salvo que aplique una excepción."
+  },
+  "background": {
+    "en": "The first order was signed on May 18, 2026, under sections 362 and 365 of the Public Health Service Act, and amended on May 22, 2026, to cover lawful permanent residents. According to the order, new 30-day orders continuing it without change were signed on June 21, July 13, August 12, September 11, and October 11, 2026. The order says Uganda completed its 42-day enhanced monitoring period on August 27, 2026, and South Sudan has not reported any confirmed cases in the current outbreak.",
+    "es": "La primera orden se firmó el 18 de mayo de 2026, bajo las secciones 362 y 365 de la Ley del Servicio de Salud Pública, y se enmendó el 22 de mayo de 2026 para incluir a los residentes permanentes legales. Según la orden, se firmaron nuevas órdenes de 30 días que la continuaron sin cambios el 21 de junio, el 13 de julio, el 12 de agosto, el 11 de septiembre y el 11 de octubre de 2026. La orden indica que Uganda completó su período de vigilancia reforzada de 42 días el 27 de agosto de 2026 y que Sudán del Sur no ha reportado casos confirmados en el brote actual."
+  },
+  "status_note": {
+    "en": "This is a temporary public health order, not a statute or regulation; the order states it is not a rule subject to notice and comment. It is in effect through December 10, 2026, and may be amended or rescinded before then. CDC is accepting public comments until November 30, 2026.",
+    "es": "Esta es una orden temporal de salud pública, no una ley ni un reglamento; la orden indica que no es una regla sujeta a aviso y comentarios. Está vigente hasta el 10 de diciembre de 2026 y puede enmendarse o anularse antes de esa fecha. Los CDC aceptan comentarios públicos hasta el 30 de noviembre de 2026."
+  },
+  "primary_source": {
+    "title": "Order Under Sections 362 and 365 of the Public Health Service Act; Continuing the Suspension of the Right To Introduce Certain Persons (91 FR 73243)",
+    "publisher": "Centers for Disease Control and Prevention, Federal Register",
+    "url": "https://www.federalregister.gov/documents/2026/11/13/2026-23114/order-under-sections-362-and-365-of-the-public-health-service-act-continuing-the-suspension-of-the",
+    "published": "2026-11-13",
+    "official": true
+  },
+  "sources": [
+    {
+      "title": "Order Under Sections 362 and 365 of the Public Health Service Act; Continuing the Suspension of the Right To Introduce Certain Persons (91 FR 73243)",
+      "publisher": "Centers for Disease Control and Prevention, Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/11/13/2026-23114/order-under-sections-362-and-365-of-the-public-health-service-act-continuing-the-suspension-of-the",
+      "published": "2026-11-13",
+      "accessed": "2026-11-15",
+      "supports": "Order dates, scope, exceptions, LPR coverage, outbreak figures, order history, comment deadline",
+      "kind": "official"
+    }
+  ],
+  "dedupe_key": "federalregister:2026-23114",
+  "review": {
+    "status": "verified",
+    "written_by": "writer (Claude subagent)",
+    "written_on": "2026-11-15",
+    "checked_by": "independent checker (Claude subagent)",
+    "checked_on": "2026-11-15",
+    "notes": "Checked against the full FR text (91 FR 73243, docket CDC-2026-0892). Distinct: a new 30-day order continuing the earlier one; the text now says plainly that it is a continuation. History per the order: May 18 original; May 22 amended (LPRs); continuations signed June 21, July 13, Aug 12, Sept 11, Oct 11; this one is the sixth continuation. I removed 'seventh renewal' framing and 'renewed about every 30 days'. Dates: summary says issued Nov 10, signature block says '9th day of November' and the effective time is Nov 10 at 5:00 p.m. (EST in DATES, 'Eastern Daylight Time' in the order body). The story uses 'took effect November 10' and omits times. event_kind 'other' kept: an agency public health order, not a presidential document or press release. Immigration-relevant: it suspends entry of noncitizens, including LPRs, and DHS/customs officers enforce it. Removed the cdc.gov signed-order source: it returned Access Denied and could not be read. Changed 'expires ... unless renewed' to the order's own 'may be amended or rescinded'. 'Not an immigration regulation' replaced with the order's own statement that it is not a notice-and-comment rule. Exceptions reworded to match the order. Headline: 'renews' changed to 'continues', and 'Congo' to 'DR Congo'."
+  }
+}

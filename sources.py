@@ -38,6 +38,7 @@ CONGRESS_API = "https://api.congress.gov/v3"
 FEDREG_API = "https://www.federalregister.gov/api/v1/documents.json"
 # USCIS's public "News Releases" RSS feed (free, official, no key).
 USCIS_NEWS_RSS = "https://www.uscis.gov/news/rss-feed/23269"
+USCIS_ALERTS_RSS = "https://www.uscis.gov/news/rss-feed/22984"
 
 BILL_TYPES = {"hr": "H.R.", "s": "S.", "hjres": "H.J.Res.", "sjres": "S.J.Res."}
 CONGRESS_GOV_TYPE_SLUG = {
@@ -463,8 +464,17 @@ def parse_rss(raw: bytes, source: str) -> list[dict]:
 
 
 def fetch_agency_news() -> list[dict]:
-    return parse_rss(_get(USCIS_NEWS_RSS, accept="application/rss+xml"),
-                     "U.S. Citizenship and Immigration Services (USCIS)")[:30]
+    """USCIS news releases and USCIS alerts, newest first (by the feed's own date)."""
+    agency = "U.S. Citizenship and Immigration Services (USCIS)"
+    items = [{**i, "feed": "news_release"} for i in parse_rss(_get(USCIS_NEWS_RSS, accept="application/rss+xml"), agency)[:30]]
+    try:
+        alerts = parse_rss(_get(USCIS_ALERTS_RSS, accept="application/rss+xml"), agency)[:20]
+    except (SourceError, ET.ParseError):
+        alerts = []  # the news releases alone are still useful
+    seen = {i["url"] for i in items}
+    items += [{**i, "feed": "alert"} for i in alerts if i["url"] not in seen]
+    items.sort(key=lambda i: i.get("published") or "", reverse=True)
+    return items
 
 # ---------------------------------------------------------------------------
 # Cache: saved copies with "fetched at" times, refreshed in the background
@@ -615,7 +625,7 @@ class DataStore:
             return previous
         data = {
             "fetched_at": _now_iso(),
-            "source": "USCIS News Releases RSS feed (uscis.gov)",
+            "source": "USCIS News Releases and Alerts RSS feeds (uscis.gov)",
             "items": items,
         }
         self._write("news", data)

@@ -31,7 +31,8 @@ Nothing needs to be installed or paid for. The project's Python environment (`.v
 
 | Page | What you can do |
 |---|---|
-| **Home** | Featured reading (a different chapter each day); **Today's Immigration Brief** (official updates with a plain-language explanation, source, publication date, and last-checked time, and an honest note when nothing new was published today); **Congress updates**; Continue Reading; Explore Topics |
+| **Home** | Featured reading (a different chapter each day); **Daily Immigration News** (up to five verified plain-language news summaries per day, plus the newest USCIS announcements labeled as the agency's own words); **Congress & Policy Updates** (Federal Register rules and executive actions with legal status, publication date and effective date shown separately, checked explanations first, newest first); **Bills in Congress**; Continue Reading; Explore Topics |
+| **Daily Immigration News archive** (`#/news`) | Every edition by date, newest first; each story has its own page with 6 sections: what happened, why it matters, who may be affected, background, what kind of development it is (proposal, regulation, court ruling, agency announcement…), and sources labeled as official, court record, or news reporting |
 | **Library** | 9 books and 27 chapters: Asylum, DACA, Visas, Green Cards, Citizenship, Deportation & Removal, Immigration Courts, How Immigration Law Is Made, and Know Your Rights |
 | **Reading a chapter** | Switch between **Simple**, **Standard**, and **Detailed** (separately written versions), and between English and Spanish. Select words to highlight them, save the chapter, and see key terms, an example, "Why this matters", and sources. The chapter is marked as read when you reach the end. |
 | **Congress & Policy → Bills** | 12 immigration bills from the 119th Congress, each with a plain-language headline, status, sponsor, last action, a labeled progress bar ("Stage 3 of 6: Passed House"), filters, and links to Congress.gov. **Read the explanation** opens a full explainer page (see below). |
@@ -53,7 +54,7 @@ Nothing needs to be installed or paid for. The project's Python environment (`.v
 | Bill status, sponsors, actions, official summaries | **GovInfo** Bill Status records (Library of Congress / Government Publishing Office). Free, no key. | Downloaded automatically, at most twice a day, or when you click **Check for updates**. |
 | **Explanation library** (bills and policy documents) | One JSON file per item in `content/explanations/bills/` and `content/explanations/policy/`, written from the official text (bill text, Federal Register document, court orders) and then checked sentence by sentence by a separate reviewer. See `content/explanations/EXPLANATION_GUIDE.md`. | Each file records its sources, the date each was accessed, who checked it, and when. The site shows **only** files marked `verified`. The live status block on bill pages updates on its own. |
 | Policy updates | **Federal Register API**. Free, no key. | Downloaded automatically, like bills |
-| Agency news | **USCIS News Releases RSS feed** (https://www.uscis.gov/news/rss-feed/23269). Free, no key. | Downloaded automatically, like bills. Shown word for word, labeled as the agency's own announcements. |
+| Agency news | **USCIS News Releases RSS feed** (https://www.uscis.gov/news/rss-feed/23269) and **USCIS Alerts RSS feed** (https://www.uscis.gov/news/rss-feed/22984). Free, no key. | Downloaded automatically, like bills. Shown word for word, labeled as the agency's own announcements. |
 
 Downloaded data is saved in `data/cache/` with the time it was fetched, and every page shows "Last verified with the official source: …". If the data is more than 24 hours old (because the last check failed), a warning appears. If the internet isn't available, NewsLens shows the last saved copy. If there is no saved copy, it says the data isn't available yet; it never makes anything up.
 
@@ -123,16 +124,31 @@ To rebuild without changing anything (for example, to fetch the latest official 
 
 *(`render.yaml` is an alternative setup for Render's free plan. It isn't used by the GitHub Pages site.)*
 
+## Daily Immigration News: how it works (and what is automatic)
+
+**Goal:** up to five new, verified, plain-language immigration news summaries per day, in English and Spanish. **Never invented, re-dated, or recycled**; fewer than five is published (with an explanation) when fewer real developments meet the standard.
+
+| Part | Automatic? | How |
+|---|---|---|
+| Collecting official updates (Federal Register, USCIS news releases and **USCIS alerts**, bill actions) | **Yes**, free, every day | GitHub Actions twice a day; shown with real publication dates, newest first, in the agency's own words |
+| Writing plain-language summaries (what happened, why it matters, who's affected, background, legal status) in EN + ES | **No** | Done in Claude Code with the `/newslens-daily-news` skill: a writer subagent drafts from primary sources, a different checker subagent verifies or rejects |
+| Checking rules (7-day freshness window, no duplicates across the archive, max 5/day, official primary source, reporting labeled as reporting, EN/ES numbers match, checker ≠ writer) | **Yes** | `news.py` and `tests/test_news.py`; GitHub refuses to publish if a test fails |
+| Publishing and the archive | **Yes**, after you upload | Stories live in `content/news/<date>/`; every edition stays in the archive |
+
+**Can five AI-written articles per day be fully automatic for free?** Not reliably. GitHub Actions has no built-in AI model. Writing summaries automatically would need an AI provider (an API key, usually paid, or a free tier with usage limits and terms that may not allow this use), and it would skip the independent checking that caught real errors in every batch of drafts. NewsLens therefore automates the free, reliable parts (collection, ordering, validation, publishing), and the writing and checking happen when you run `/newslens-daily-news` in Claude Code, which uses the Claude plan you already have and needs your Mac on for that step only. The public site itself stays up and keeps updating official data with your Mac off.
+
+**To publish an edition:** in Claude Code, in this project, run `/newslens-daily-news`, review the result, then upload (see "How to update the public website").
+
 ## How to test the main features yourself
 
-1. **Home:** check that Today's Immigration Brief says whether anything was published today, and that each card shows a source, a published date, and a "Last checked" time.
+1. **Home:** **Daily Immigration News** shows the edition date and "5 of 5 daily summaries published" (or an honest note if fewer). Open a story: 6 numbered sections, sources, verified date. Click **Previous days** for the archive. **Congress & Policy Updates** shows publication and effective dates separately.
 2. **Library → Understanding Asylum → Chapter 1:** switch **Simple / Standard / Detailed** (the text changes), then **EN / ES**.
 3. **Highlight:** select a few words in the chapter and click **Highlight**. Then click the yellow text and **Remove highlight**.
 4. **Save:** click **Save**, then open **My Library**. The chapter is listed. Remove it there.
 5. **Progress:** scroll to the end of a chapter. "Chapter complete ✓" appears, and the chapter gets a check mark in its book.
 6. **Refresh the page (Command-R):** your level, language, saved items, and highlights are still there.
 7. **Congress & Policy → Bills:** click **Explain in simple terms** on a bill, and use the Status filter "Passed House". None of those should say "law".
-8. **Explainer pages:** in **Bills**, click **Read the explanation** on H.R. 1689; check the 8 numbered sections, the live status block, and the sources with "checked on" dates. Switch to **ES**. In **Agency rules & notices**, open the student-visa rule (2026-14439: "on hold by court order") and the public charge rule (2026-14539), which must say **awaiting review** and show no explanation.
+8. **Explainer pages:** in **Bills**, click **Read the explanation** on H.R. 1689; check the 8 numbered sections, the live status block, and the sources with "checked on" dates. Switch to **ES**. In **Agency rules & notices**, open the student-visa rule (2026-14439: "on hold by court order") the public charge rule (2026-14539, now verified, with its court status dated), and the birthright citizenship order (2026-16403), which must say **awaiting review** and show no explanation.
 9. **Search:** try the suggested questions.
 10. **Phone size:** make the browser window narrow. The bottom navigation bar appears, and nothing is cut off.
 
@@ -163,6 +179,8 @@ The tests check that every explanation file is complete, bilingual, sourced, and
 | `content/library/*.json` | The library books (English and Spanish, three levels each) |
 | `content/bills/watchlist.json` | The bills NewsLens follows |
 | `explanations.py` | Loads and checks the explanation library; only `verified` explanations are sent to the website |
+| `news.py`, `content/news/` | Daily Immigration News: the validator and the archive (one folder per day; rules in `content/news/NEWS_GUIDE.md`) |
+| `.claude/skills/newslens-daily-news/` | The Claude Code skill that writes and checks a day's edition |
 | `content/explanations/` | The explanation library (one file per bill or policy document) and `EXPLANATION_GUIDE.md` (how to write, check, and update one) |
 | `content/CONTENT_GUIDE.md` | Rules for writing or updating content (accuracy, levels, Spanish, format) |
 | `templates/index.html`, `static/` | The website (HTML, CSS, JavaScript; no outside libraries) |
@@ -176,7 +194,7 @@ The tests check that every explanation file is complete, bilingual, sourced, and
 ## Limitations (please read)
 
 - **Content must be re-checked by a person.** Chapters were researched from official pages on November 12, 2026. Some official sites blocked automated reading, so a few facts were left out rather than guessed. Time-sensitive chapters (for example DACA, asylum policy, birthright citizenship) can go out of date quickly.
-- **Not every policy document has an explanation yet.** As of November 15, 2026, all 12 followed bills and 20 of the 23 explained policy documents are verified (32 of 35). Three are **awaiting review** because their court status could not be confirmed from court records: the public charge rule (2026-14539), the civil penalties rule (2026-21024), and the birthright citizenship order (2026-16403). The other 37 Federal Register documents in the feed have no explanation and are labeled awaiting review. Explanations were written and checked by Claude subagents against official sources; they have **not** been reviewed by a lawyer.
+- **Not every policy document has an explanation yet.** As of November 15, 2026, 34 of 35 explanations are verified (all 12 bills, 22 of 23 policy documents). One is **awaiting review**: the birthright citizenship order (2026-16403), because the court records NewsLens could read stop at October 20, 2026 and a later ruling can't be ruled out without the full court docket (PACER). The other 37 Federal Register documents in the feed have no explanation and are labeled awaiting review. Explanations were written and checked by Claude subagents against official sources; they have **not** been reviewed by a lawyer.
 - **NewsLens doesn't track lawsuits or court orders automatically.** The Court rulings tab links to official court sources.
 - **NewsLens doesn't track later changes to a policy automatically.** The "Federal Register effective date" label is the date printed in the document; a court may have delayed or blocked it since (for example, the student-visa rule 2026-14439 was postponed by a court on September 14, 2026). Verified explanations describe known court orders as of their "checked on" date.
 - **Only the followed bills have plain-language explanations.** Bills found automatically with a Congress.gov key show the official summary instead.

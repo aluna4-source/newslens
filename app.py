@@ -20,6 +20,7 @@ from flask import Flask, jsonify, render_template, request
 
 from content import TOPICS, ContentStore
 from explanations import load_all as load_explanations, public_view
+from news import DAILY_TARGET, load_archive, public_archive
 from sources import DataStore, current_congress
 
 PROJECT_DIR = Path(__file__).resolve().parent
@@ -38,6 +39,7 @@ data_store = DataStore(
 AUTO_REFRESH = os.environ.get("NEWSLENS_OFFLINE", "").strip() != "1"
 STALE_AFTER_HOURS = 24
 EXPLANATIONS_DIR = PROJECT_DIR / "content" / "explanations"
+NEWS_DIR = PROJECT_DIR / "content" / "news"
 
 
 @app.get("/")
@@ -105,6 +107,13 @@ def explanations_status():
     explained, problems = load_explanations(EXPLANATIONS_DIR)
     verified = sorted(k for k, v in explained.items() if v["review"]["status"] == "verified")
     return jsonify(verified=verified, not_verified=sorted(set(explained) - set(verified)), problems=problems)
+
+
+@app.get("/api/daily-news")
+def get_daily_news():
+    """Daily Immigration News: verified plain-language summaries, by day (newest first)."""
+    editions, problems = load_archive(NEWS_DIR)
+    return jsonify(editions=public_archive(editions), target=DAILY_TARGET, problem_count=len(problems))
 
 
 @app.get("/api/news")

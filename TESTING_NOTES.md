@@ -13,6 +13,7 @@ Parts marked **(to fill in)** are for your own testing. Everything else records 
 | 2026-11-12 | V1.0 | Article summarizer: paste an article and the website calls the paid Claude API (Haiku 5.5) for English and Spanish summaries, with code-checked supporting quotes | First working version |
 | 2026-11-12 | V1.1 | **No-cost import mode**: the website saves articles, Claude Code writes summaries with `/newslens-summarize`, and NewsLens checks the format, the article fingerprint, and the quotes | The student chose not to buy API credits |
 | 2026-11-13 | **V2.1** | **Product audit and fixes** (see [PRODUCT_AUDIT.md](PRODUCT_AUDIT.md)): Today's Immigration Brief (honest about dates); separate Congress updates; six policy categories (bills, enacted laws, executive actions, agency rules, court rulings, agency news); USCIS news feed; plain-language "In simple terms" lines; chapter overviews; compact time-sensitive banners; stale-data warnings; Spanish labels; reading-progress bug fix; phone layout and contrast fixes | The student asked for a full user-experience audit, not just fact-checking |
+| 2026-11-15 | **V2.4** | **Daily Immigration News** (verified EN/ES news summaries, up to 5/day, archive by date), homepage split into news vs. Congress & Policy, newest-first fix, USCIS alerts feed, 2 of 3 awaiting-review explanations verified, 3 chapters updated | The student found October items above newer ones and "awaiting review" labels on the homepage, and wanted daily news |
 | 2026-11-15 | **V2.3** | **Public website on GitHub Pages:** https://aluna4-source.github.io/newslens/ . `build_static.py` saves every data answer from the real server code as a file; a GitHub Actions workflow tests, downloads fresh official data, builds, and publishes on every push and twice a day. A "not legal advice" note on every explainer page. No features removed. | The student needed a permanent public link for professors that works with their Mac off, at no cost |
 | 2026-11-13 to 11-15 | **V2.2** | **Explanation library** (see PRODUCT_AUDIT.md, "Version 2.2"): one checked file per bill and policy document with 8 sections (what happened, simple terms, the rule before, what would change, who is affected, is it law, why it matters, sources with dates), EN + ES; explainer pages; "Awaiting review" labels for anything unchecked; 3 chapter corrections found by the review | The student said "In simple terms" lines that only explained the document type and dates did not explain what actually changed |
 | 2026-11-12 | **V2.0** | **Redesign: immigration education and policy tracker.** Bilingual library (9 books, 27 chapters, 3 reading levels), Congress & Policy tracker using free official data (GovInfo, Federal Register), My Library (bookmarks, highlights, progress), local search, navy and ivory reading-app design, phone layout, dark mode | V1 required too many manual steps and focused on uploading articles. The new goal is helping ordinary people understand immigration law, for free, with no AI service. |
@@ -45,6 +46,7 @@ Run them with:
 | 2026-11-12 | V1.0 | 33 passed | Quote checking, input checks, pretend-AI summaries |
 | 2026-11-12 | V1.1 | 62 passed | Adds the article library, summary-file checks, the checker script, import endpoints |
 | 2026-11-13 | V2.1 | **82 passed** | Adds: USCIS feed reader, 24-hour stale warning, news endpoint (empty and with data), and the refresh endpoint accepting news, checked without any real download |
+| 2026-11-15 | V2.4 | **192 passed** | Adds 24 tests in `tests/test_news.py`: freshness, sorting, duplicates, the 5/day limit, official sources, reporting labels, EN/ES numbers (also over all explanations), checker ≠ writer, only verified news published |
 | 2026-11-15 | V2.3 | **168 passed** (also run by GitHub Actions before every publish) | Adds 5 tests in `tests/test_static_build.py`: every data file is built, links work from the `/newslens/` subfolder, the library is complete, only verified explanations are published, no private files |
 | 2026-11-15 | V2.2 | **163 passed** | Adds 81 tests in `tests/test_explanations.py`: the checker's rules, every explanation file valid and substantive, bill legal kind matches the official record (law only with a Public Law number), policy legal kind matches the Federal Register type, only verified explanations reach the website. The 82 earlier tests still pass. |
 | 2026-11-12 | V2.0 | **77 passed** | 40 kept V1 tests (quote checking and library code), plus 26 new tests in `tests/test_v2.py` |
@@ -314,7 +316,7 @@ Severity: **High** = wrong or misleading information; **Medium** = confusing, br
 | 20 | 2026-11-12 | Know Your Rights: Stopped or Detained (Round 1 fix) | The fix stated the 100-mile statute without the Supreme Court's limits, suggesting officers can search any car within 100 miles without a warrant | High (safety) | Round 2 caught it; *Almeida-Sanchez*, *Brignoni-Ponce*, *Martinez-Fuerte* added after Claude Code confirmed them | **Fixed** |
 | 21 | 2026-11-13 | Same chapter (Round 2 fix) | Said only patrol officers need probable cause or consent to search, implying checkpoint searches don't | High (safety) | Round 3 caught it; *United States v. Ortiz* (1975) confirmed and added at all levels | **Fixed 2026-11-13** |
 | 22 | 2026-11-12 | Asylum: Application Process (Round 1 fix) | Said biometrics appointments can be rescheduled "only for exceptional circumstances" (that applies only after a missed appointment) | Medium | Caught by Round 2 | **Fixed** |
-| 23 | 2026-11-13 | Two chapters citing Supreme Court No. 26-239 | The Court considered the petition at its Nov. 13, 2026 conference; the chapters say "pending" | Medium (time-sensitive) | Update after the Court's order list is released | **Open** |
+| 23 | 2026-11-13 → **fixed 2026-11-15** | Two chapters citing Supreme Court No. 26-239 (cert granted Nov. 13; chapters updated) | The Court considered the petition at its Nov. 13, 2026 conference; the chapters say "pending" | Medium (time-sensitive) | Update after the Court's order list is released | **Open** |
 | 24 | 2026-11-13 | Reading a Bill Page | Congress.gov blocks automated reading, so page-layout claims were reworded cautiously but can't be fully checked automatically | Low | A person checks in a browser (CONTENT_REVIEW spot-check 9) | **Open** |
 | 25 | 2026-11-13 | Reading progress | Opening a chapter right after scrolling another page saved the old scroll position (100% for an unread chapter) | Medium | Progress now updates only when the chapter itself is scrolled; a re-test saved 0% | **Fixed** |
 | 26 | 2026-11-13 | Spanish interface | Policy document types, the Federal Register button, and agency names were in English | Medium | Translated; official names keep their abbreviations; English titles labeled | **Fixed** |
@@ -327,7 +329,13 @@ Severity: **High** = wrong or misleading information; **Medium** = confusing, br
 | 33 | 2026-11-15 | Policy badge | Green "Effective date …" badge implied a rule is in force even when a court has blocked it | High (misleading) | Now "Federal Register effective date: …" in a neutral color, EN + ES | **Fixed 2026-11-15** |
 | 34 | 2026-11-15 | Spanish, screen readers | "(opens in a new tab)" read in English | Low | Translated | **Fixed 2026-11-15** |
 | 35 | 2026-11-15 | Explanations 2026-14539, 2026-21024, 2026-16403 | Later court activity couldn't be confirmed (dockets inaccessible) | Medium | Held as "Awaiting review"; never shown | **Open**: needs a docket check |
-| 36 | | | | | | |
+| 36 | 2026-11-15 | Homepage brief | The newest USCIS item was appended after the date sort, so Nov. 6 appeared below Oct. 14 items | Medium | Separate news and policy sections, each sorted newest first | **Fixed** |
+| 37 | 2026-11-15 | Homepage | "Awaiting review" cards shown on the homepage | Medium | Checked explanations first; unexplained documents linked, not shown as cards | **Fixed** |
+| 38 | 2026-11-15 | Official feeds | USCIS alerts not collected; DHS/ICE/CBP/State feeds unusable | Medium | USCIS alerts added; others documented as unavailable | **Partly fixed** |
+| 39 | 2026-11-15 | 2026-21024 (checker's text) | Named a motion differently from the court; said "the government opposes" without a source | Medium | Main session read Doc. 130 and corrected both | **Fixed** |
+| 40 | 2026-11-15 | 2026-16403 | Checker proposed "verified" despite a 26-day gap in court records | High (process) | Main session kept it awaiting review | **Open**: needs PACER |
+| 41 | 2026-11-15 | News cards | Preview cut "U.S." mid-abbreviation | Low | Word-boundary preview | **Fixed** |
+| 42 | | | | | | |
 
 ---
 
@@ -343,3 +351,20 @@ Severity: **High** = wrong or misleading information; **Medium** = confusing, br
 - A free Congress.gov key, so NewsLens also finds new immigration bills automatically.
 - Track the court cases named in the time-sensitive notes, with their status checked by hand and dated.
 - Optional: a free local AI model (Ollama) to draft simplified policy summaries, shown only alongside the official text and checked with the quote checker from V1. This needs your permission to install.
+
+---
+
+## Part 2e: Version 2.4 checks (2026-11-15)
+
+- **Automated:** 192 passed (see Part 1).
+- **Browser** (static build from `/newslens/`, desktop and 375 × 812, EN and ES): see the table in PRODUCT_AUDIT.md, "Version 2.4", section 5. All passed, with no console warnings.
+- **Unverified content can't appear as verified:** tested in code (`test_unverified_stories_are_never_published`, `test_daily_news_endpoint_shows_only_verified`, `test_only_verified_explanations_are_published`) and in the browser (2026-16403 shows "awaiting review" with no explanation).
+
+### Claude behavior log, V2.4
+
+| Step | What happened | What it shows |
+|---|---|---|
+| Re-check of 3 awaiting items | The checker found court records the earlier checker couldn't reach (CourtListener search pages) and verified 2 well. It also proposed verifying the third despite a 26-day gap it had itself reported. | Checkers can be thorough yet still lean toward "verified"; a final human-style decision rule (no unconfirmed current status) was needed |
+| News writer | Found 5 real developments in the window, rejected 11 with reasons, and flagged its own weak points for the checker | Good self-reporting; it still made errors (renewal count, an unstated fiscal-year end date, a prediction) |
+| News checker | Corrected all 5 stories before verifying | The two-step process caught errors in every story |
+| Main session | Read 5 primary documents itself (order list, per curiam, ICE release, 2 court filings), and found a misnamed motion and an unsupported phrase the checker had left in | Spot-checks by a third reader still found problems |

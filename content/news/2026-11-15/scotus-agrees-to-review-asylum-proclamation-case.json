@@ -1,0 +1,74 @@
+{
+  "id": "2026-11-15-scotus-agrees-to-review-asylum-proclamation-case",
+  "edition": "2026-11-15",
+  "event_kind": "court_ruling",
+  "headline": {
+    "en": "Supreme Court agrees to hear government's appeal over 2025 proclamation barring asylum at southern border",
+    "es": "Corte Suprema revisará la apelación del gobierno sobre la proclamación de 2025 que bloquea el asilo en la frontera sur"
+  },
+  "what_happened": {
+    "en": "On November 13, 2026, the U.S. Supreme Court granted the federal government's petition for certiorari in Mullin v. Refugee and Immigrant Center for Education and Legal Services (No. 26-239). The Court limited its review to two questions: whether Proclamation 10888 (January 2025) and its implementing guidance, which suspended entry of certain people at the southern border and barred them from asylum and other protections, are lawful; and whether 8 U.S.C. 1252(f)(1) bars the classwide relief the district court ordered. It declined to take up a third question about the class definition.",
+    "es": "El 13 de noviembre de 2026, la Corte Suprema de Estados Unidos concedió la petición de certiorari del gobierno federal en Mullin v. Refugee and Immigrant Center for Education and Legal Services (No. 26-239). La Corte limitó su revisión a dos preguntas: si la Proclamación 10888 (enero de 2025) y sus guías de implementación, que suspendieron la entrada de ciertas personas en la frontera sur y les impidieron solicitar asilo y otras protecciones, son legales; y si 8 U.S.C. 1252(f)(1) prohíbe la reparación a nivel de grupo (clase) que ordenó el tribunal de distrito. No aceptó una tercera pregunta sobre la definición de la clase."
+  },
+  "why_it_matters": {
+    "en": "Lower courts ruled against the proclamation's asylum restrictions: the U.S. Court of Appeals for the D.C. Circuit held on April 24, 2026, that the proclamation and guidance are unlawful to the extent they bypass the removal procedures in the Immigration and Nationality Act and the rights to apply for asylum and withholding of removal. According to the government's August 2026 petition, the appeals court stayed issuance of its mandate, and an earlier partial stay of the district court's order remains in place.",
+    "es": "Los tribunales inferiores fallaron en contra de las restricciones al asilo de la proclamación: la Corte de Apelaciones del Circuito de D.C. decidió el 24 de abril de 2026 que la proclamación y las guías son ilegales en la medida en que evitan los procedimientos de remoción de la Ley de Inmigración y Nacionalidad y los derechos a solicitar asilo y suspensión de remoción. Según la petición del gobierno de agosto de 2026, la corte de apelaciones suspendió la emisión de su mandato, y una suspensión parcial anterior de la orden del tribunal de distrito sigue vigente."
+  },
+  "who_affected": {
+    "en": "People covered by Proclamation 10888, including those who cross the southern border between ports of entry, and the class certified in the case. The plaintiffs are 13 individuals and three nonprofit organizations: RAICES, Las Americas Immigrant Advocacy Center, and the Florence Immigrant & Refugee Rights Project.",
+    "es": "Las personas cubiertas por la Proclamación 10888, incluidas quienes cruzan la frontera sur entre puertos de entrada, y la clase certificada en el caso. Los demandantes son 13 personas y tres organizaciones sin fines de lucro: RAICES, Las Americas Immigrant Advocacy Center y Florence Immigrant & Refugee Rights Project."
+  },
+  "background": {
+    "en": "The proclamation was issued on January 20, 2025, under 8 U.S.C. 1182(f) and 1185(a). The federal district court in Washington, D.C., ruled against it on July 2, 2025, and the D.C. Circuit affirmed in 2026 and denied rehearing on July 23, 2026.",
+    "es": "La proclamación se emitió el 20 de enero de 2025, bajo 8 U.S.C. 1182(f) y 1185(a). El tribunal federal de distrito en Washington, D.C., falló en su contra el 2 de julio de 2025, y el Circuito de D.C. confirmó ese fallo en 2026 y negó una nueva audiencia el 23 de julio de 2026."
+  },
+  "status_note": {
+    "en": "Granting certiorari means only that the Supreme Court will hear the case; it has not decided the questions. Briefing and oral argument dates have not been announced in the order.",
+    "es": "Conceder el certiorari solo significa que la Corte Suprema escuchará el caso; no ha decidido las preguntas. La orden no anuncia fechas para escritos ni argumentos orales."
+  },
+  "primary_source": {
+    "title": "Order List (Certiorari Granted), November 13, 2026 — No. 26-239, Mullin v. Refugee and Immigrant Center for Education and Legal Services",
+    "publisher": "Supreme Court of the United States",
+    "url": "https://www.supremecourt.gov/orders/courtorders/111326zr_09m1.pdf",
+    "published": "2026-11-13",
+    "official": true
+  },
+  "sources": [
+    {
+      "title": "Order List (Certiorari Granted), November 13, 2026",
+      "publisher": "Supreme Court of the United States",
+      "url": "https://www.supremecourt.gov/orders/courtorders/111326zr_09m1.pdf",
+      "published": "2026-11-13",
+      "accessed": "2026-11-15",
+      "supports": "Grant of certiorari limited to Questions 1 and 2",
+      "kind": "court"
+    },
+    {
+      "title": "Docket No. 26-239",
+      "publisher": "Supreme Court of the United States",
+      "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/26-239.html",
+      "published": "2026-11-13",
+      "accessed": "2026-11-15",
+      "supports": "Docket entries, lower court case number, rehearing denial date, grant entry",
+      "kind": "court"
+    },
+    {
+      "title": "Petition for a Writ of Certiorari, Mullin v. RAICES (with appendix: D.C. Circuit opinion, district court opinion and orders)",
+      "publisher": "U.S. Department of Justice (Solicitor General), filed in the Supreme Court",
+      "url": "https://www.supremecourt.gov/DocketPDF/26/26-239/419860/20260824104858426_Mullin_v_RAICES_petition_final.pdf",
+      "published": "2026-08-24",
+      "accessed": "2026-11-15",
+      "supports": "Questions presented, procedural history, D.C. Circuit holding, mandate stayed and asylum restrictions remain in place, parties, proclamation date",
+      "kind": "court"
+    }
+  ],
+  "dedupe_key": "court:scotus:26-239:cert-granted-2026-11-13",
+  "review": {
+    "status": "verified",
+    "written_by": "writer (Claude subagent)",
+    "written_on": "2026-11-15",
+    "checked_by": "independent checker (Claude subagent)",
+    "checked_on": "2026-11-15",
+    "notes": "Checked against the Nov 13 order list (111326zr): 'granted limited to Questions 1 and 2 presented by the petition'. The docket for 26-239 matches. Checked against the petition (filed Aug 24, 2026): Q1 is the lawfulness of Proclamation 10888 and guidance; Q2 is 8 U.S.C. 1252(f)(1) and classwide relief; Q3 (class definition) was not granted; the proclamation was issued Jan 20, 2025 under 1182(f)/1185(a); D.D.C. ruled July 2, 2025; D.C. Cir. ruled Apr 24, 2026; rehearing denied July 23, 2026; 13 individuals plus 3 named nonprofits. Fix: 'so the asylum restrictions remain in place while the case continues' changed to the petition's own statements (mandate stayed; the earlier partial stay remains in place), attributed to the August 2026 petition, so the story makes no claim about current status in its own voice. ES headline: 'frontera' changed to 'frontera sur' to match EN. 'Suspensión de remoción' matches the USCIS term. No predictions. Not covered by content/explanations. event_kind court_ruling (order granting review), with a status note saying no merits decision."
+  }
+}

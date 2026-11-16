@@ -1,0 +1,56 @@
+{
+  "id": "2026-11-15-hud-verification-of-eligible-status",
+  "edition": "2026-11-15",
+  "event_kind": "regulation",
+  "headline": {
+    "en": "HUD final rule requires citizenship or immigration-status checks for all household members in covered housing aid",
+    "es": "Regla final de HUD exige verificar ciudadanía o estatus migratorio de todo el hogar en ciertas ayudas de vivienda"
+  },
+  "what_happened": {
+    "en": "On November 12, 2026, the Department of Housing and Urban Development (HUD) published a final rule on verifying U.S. citizenship or eligible immigration status in programs covered by Section 214 of the Housing and Community Development Act of 1980. The rule requires verification for all applicants and recipients regardless of age, removing the age-62 exemption, and removes the option for a household member to elect not to contend eligible status. It takes effect December 14, 2026.",
+    "es": "El 12 de noviembre de 2026, el Departamento de Vivienda y Desarrollo Urbano (HUD) publicó una regla final sobre la verificación de la ciudadanía estadounidense o del estatus migratorio elegible en los programas cubiertos por la Sección 214 de la Ley de Vivienda y Desarrollo Comunitario de 1980. La regla exige la verificación de todos los solicitantes y beneficiarios sin importar su edad, con lo que elimina la exención para personas de 62 años o más, y elimina la opción de que un miembro del hogar elija no reclamar un estatus elegible. Entra en vigor el 14 de diciembre de 2026."
+  },
+  "why_it_matters": {
+    "en": "Under the rule, people who declare U.S. citizenship must provide a signed declaration, a verification consent form, and their Social Security number, and acceptable evidence of citizenship includes a U.S. birth certificate, a naturalization certificate, or a valid U.S. passport. Eligible immigration status is verified through the SAVE system, and housing agencies or owners may grant an extension of up to 30 more days to submit evidence, for 60 days in total. The rule also makes prorated assistance for mixed-status families temporary while verification is pending, where the statute permits.",
+    "es": "Según la regla, las personas que declaren ser ciudadanas estadounidenses deben presentar una declaración firmada, un formulario de consentimiento para la verificación y su número de Seguro Social, y las pruebas aceptables de ciudadanía incluyen un acta de nacimiento estadounidense, un certificado de naturalización o un pasaporte estadounidense vigente. El estatus migratorio elegible se verifica mediante el sistema SAVE, y las agencias de vivienda o los propietarios pueden conceder una extensión de hasta 30 días adicionales para entregar pruebas, es decir, 60 días en total. La regla también hace temporal la ayuda prorrateada para familias de estatus mixto mientras la verificación está pendiente, cuando la ley lo permite."
+  },
+  "who_affected": {
+    "en": "Applicants for and recipients of assistance in the covered HUD programs, including Public Housing, Section 8 rental assistance, and Section 236, and in particular mixed-status families. HUD's Regulatory Impact Analysis estimates that about 20,000 mixed-status families were receiving assistance as of December 2024, and that about 16,000 of them have children present.",
+    "es": "Solicitantes y beneficiarios de ayuda en los programas de HUD cubiertos, incluidos la Vivienda Pública, la ayuda de alquiler de la Sección 8 y la Sección 236, y en particular las familias de estatus mixto. El Análisis de Impacto Regulatorio de HUD calcula que unas 20,000 familias de estatus mixto recibían ayuda en diciembre de 2024, y que unas 16,000 de ellas tienen hijos en el hogar."
+  },
+  "background": {
+    "en": "Section 214 (42 U.S.C. 1436a) limits these housing programs to U.S. citizens and noncitizens with eligible immigration status. HUD proposed this rule on February 20, 2026, and says it received 16,238 public comments before the comment period closed on April 21, 2026.",
+    "es": "La Sección 214 (42 U.S.C. 1436a) limita estos programas de vivienda a ciudadanos estadounidenses y a no ciudadanos con estatus migratorio elegible. HUD propuso esta regla el 20 de febrero de 2026 y dice que recibió 16,238 comentarios públicos antes de que cerrara el período de comentarios el 21 de abril de 2026."
+  },
+  "status_note": {
+    "en": "This is a final rule, effective December 14, 2026. Under the rule, tenants in mixed families who have not already submitted evidence must do so within 90 days of the effective date, and other affected tenants at their next annual or interim reexamination.",
+    "es": "Esta es una regla final, vigente a partir del 14 de diciembre de 2026. Según la regla, los inquilinos de familias mixtas que aún no hayan presentado pruebas deben hacerlo dentro de los 90 días posteriores a la fecha de vigencia, y los demás inquilinos afectados en su próxima reevaluación anual o provisional."
+  },
+  "primary_source": {
+    "title": "Housing and Community Development Act of 1980: Verification of Eligible Status (final rule), 91 FR 72978",
+    "publisher": "Department of Housing and Urban Development, Federal Register",
+    "url": "https://www.federalregister.gov/documents/2026/11/12/2026-23003/housing-and-community-development-act-of-1980-verification-of-eligible-status",
+    "published": "2026-11-12",
+    "official": true
+  },
+  "sources": [
+    {
+      "title": "Housing and Community Development Act of 1980: Verification of Eligible Status (final rule), 91 FR 72978",
+      "publisher": "Department of Housing and Urban Development, Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/11/12/2026-23003/housing-and-community-development-act-of-1980-verification-of-eligible-status",
+      "published": "2026-11-12",
+      "accessed": "2026-11-15",
+      "supports": "All facts: rule content, effective date, deadlines, comment count, proposed-rule date, regulatory impact estimates",
+      "kind": "official"
+    }
+  ],
+  "dedupe_key": "federalregister:2026-23003",
+  "review": {
+    "status": "verified",
+    "written_by": "writer (Claude subagent)",
+    "written_on": "2026-11-15",
+    "checked_by": "independent checker (Claude subagent)",
+    "checked_on": "2026-11-15",
+    "notes": "Checked against the full FR text (91 FR 72978; docket FR-6524-F-02; RIN 2501-AE16). Confirmed: published Nov 12 and effective Dec 14, 2026; verification regardless of age; HUD 'is removing the age-62 exemption'; 'do not contend' option removed; signed declaration, consent form, and SSN for declared citizens; acceptable documents listed; SAVE; extension of an additional 30 days (60 total); prorated assistance made temporary where the statute permits; RIA estimate of about 20,000 mixed-status families as of Dec 2024 and about 16,000 with children present; proposed Feb 20, 2026 (91 FR 8151); comment period ended Apr 21, 2026, with 16,238 comments; 90-day deadline for mixed families and next annual/interim reexamination for others. Fixes: removed 'could still be challenged in court' (speculative). Attributed family counts to HUD's RIA. Reworded the documents sentence as acceptable evidence ('such as' a list, not all required). Extension attributed to housing agencies/owners. ES 'no declare tener estatus elegible' changed to 'elija no reclamar un estatus elegible' to match 'elect not to contend'. Section 214 = 42 U.S.C. 1436a confirmed. Event kind 'regulation' is correct."
+  }
+}

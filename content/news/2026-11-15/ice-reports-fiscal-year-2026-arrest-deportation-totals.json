@@ -1,0 +1,56 @@
+{
+  "id": "2026-11-15-ice-reports-fiscal-year-2026-arrest-deportation-totals",
+  "edition": "2026-11-15",
+  "event_kind": "agency_announcement",
+  "headline": {
+    "en": "ICE reports more than 483,000 deportations and 491,000 arrests in fiscal year 2026",
+    "es": "ICE informa más de 483,000 deportaciones y 491,000 arrestos en el año fiscal 2026"
+  },
+  "what_happened": {
+    "en": "On November 12, 2026, U.S. Immigration and Customs Enforcement (ICE) published a news release saying the Department of Homeland Security announced that ICE carried out 483,200 deportations and more than 491,000 immigration arrests in fiscal year 2026. ICE says both are the highest totals in the agency's history.",
+    "es": "El 12 de noviembre de 2026, el Servicio de Inmigración y Control de Aduanas (ICE) publicó un comunicado de prensa que dice que el Departamento de Seguridad Nacional anunció que ICE realizó 483,200 deportaciones y más de 491,000 arrestos migratorios en el año fiscal 2026. ICE dice que ambas cifras son las más altas en la historia de la agencia."
+  },
+  "why_it_matters": {
+    "en": "According to ICE, these are its year-end enforcement figures for fiscal year 2026. ICE says the previous deportation record was 442,640 in fiscal year 2025, and that the fiscal year 2026 arrest total includes nearly 475,000 administrative arrests.",
+    "es": "Según ICE, estas son sus cifras de control migratorio de fin de año para el año fiscal 2026. ICE dice que el récord anterior de deportaciones fue de 442,640 en el año fiscal 2025, y que el total de arrestos del año fiscal 2026 incluye casi 475,000 arrestos administrativos."
+  },
+  "who_affected": {
+    "en": "Noncitizens arrested or deported by ICE during fiscal year 2026.",
+    "es": "No ciudadanos arrestados o deportados por ICE durante el año fiscal 2026."
+  },
+  "background": {
+    "en": "ICE also reported more than 48,000 arrests and 44,000 removals in September 2026, and said August 2026 set a single-month arrest record of 50,925.",
+    "es": "ICE también informó más de 48,000 arrestos y 44,000 remociones en septiembre de 2026, y dijo que agosto de 2026 estableció un récord mensual de arrestos con 50,925."
+  },
+  "status_note": {
+    "en": "This is an agency press release reporting statistics, not a new law, rule, or policy. The figures are ICE's and DHS's own and have not been independently verified here.",
+    "es": "Este es un comunicado de prensa de la agencia que informa estadísticas, no una nueva ley, regla o política. Las cifras son de ICE y del DHS y no han sido verificadas de forma independiente aquí."
+  },
+  "primary_source": {
+    "title": "ICE breaks records in fiscal year 2026, with most arrests and deportations in Agency's history",
+    "publisher": "U.S. Immigration and Customs Enforcement",
+    "url": "https://www.ice.gov/news/releases/ice-breaks-records-fiscal-year-2026-most-arrests-and-deportations-agencys-history",
+    "published": "2026-11-12",
+    "official": true
+  },
+  "sources": [
+    {
+      "title": "ICE breaks records in fiscal year 2026, with most arrests and deportations in Agency's history",
+      "publisher": "U.S. Immigration and Customs Enforcement",
+      "url": "https://www.ice.gov/news/releases/ice-breaks-records-fiscal-year-2026-most-arrests-and-deportations-agencys-history",
+      "published": "2026-11-12",
+      "accessed": "2026-11-15",
+      "supports": "All figures and the 'record' characterization (agency claims)",
+      "kind": "official"
+    }
+  ],
+  "dedupe_key": "https://www.ice.gov/news/releases/ice-breaks-records-fiscal-year-2026-most-arrests-and-deportations-agencys-history",
+  "review": {
+    "status": "verified",
+    "written_by": "writer (Claude subagent)",
+    "written_on": "2026-11-15",
+    "checked_by": "independent checker (Claude subagent)",
+    "checked_on": "2026-11-15",
+    "notes": "Checked against the ICE release page (dated November 12, 2026, Washington, DC). All figures match the release: more than 491,000 arrests; 483,200 deportations ('more than 483,000'); FY25 record 442,640; nearly 475,000 administrative arrests; September: more than 48,000 arrests and 44,000 removals; August single-month arrest record of 50,925. Removed 'which ended September 30, 2026' (EN and ES); the release does not state the fiscal year end date. why_it_matters is now fully attributed to ICE. Meets the bar as an official agency announcement in the window, labeled as statistics and not policy (event_kind agency_announcement). The release's political comparisons and quotes and its named individuals are deliberately omitted."
+  }
+}

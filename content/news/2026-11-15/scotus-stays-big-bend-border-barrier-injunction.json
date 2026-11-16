@@ -1,0 +1,56 @@
+{
+  "id": "2026-11-15-scotus-stays-big-bend-border-barrier-injunction",
+  "edition": "2026-11-15",
+  "event_kind": "court_ruling",
+  "headline": {
+    "en": "Supreme Court pauses order that halted border-barrier construction in Texas's Big Bend area while case continues",
+    "es": "La Corte Suprema suspende la orden que detuvo la construcción de barreras fronterizas en la zona de Big Bend, Texas"
+  },
+  "what_happened": {
+    "en": "On November 9, 2026, the U.S. Supreme Court, in an unsigned order in Mullin v. Friends of the Ruidosa Church (No. 26A560), granted the government's request to stay a federal district court injunction. That injunction, entered October 2, 2026, by the Western District of Texas, had blocked waivers issued by the Secretary of Homeland Security and halted border-barrier construction in the Big Bend Sector. Justice Jackson would have denied the stay.",
+    "es": "El 9 de noviembre de 2026, la Corte Suprema de Estados Unidos, en una orden no firmada en Mullin v. Friends of the Ruidosa Church (No. 26A560), concedió la solicitud del gobierno de suspender una orden judicial (injunction) de un tribunal federal de distrito. Esa orden, dictada el 2 de octubre de 2026 por el Distrito Oeste de Texas, había bloqueado exenciones emitidas por el Secretario de Seguridad Nacional y detenido la construcción de barreras fronterizas en el Sector Big Bend. La jueza Jackson habría negado la suspensión."
+  },
+  "why_it_matters": {
+    "en": "The Court said the government is 'exceedingly likely' to prevail on its argument that the district court lacked jurisdiction, because section 102 of the Illegal Immigration Reform and Immigrant Responsibility Act of 1996 allows claims arising from these waivers to be brought only if they allege a violation of the Constitution. It reasoned that the plaintiffs' 'major questions' claim, however labeled, is a statutory claim, not a constitutional one. It also cited a declaration from a U.S. Customs and Border Protection official saying the injunction was costing the government nearly half a million dollars per day that 'cannot be recouped.'",
+    "es": "La Corte dijo que es 'sumamente probable' que el gobierno prevalezca en su argumento de que el tribunal de distrito no tenía jurisdicción, porque la sección 102 de la Ley de Reforma de la Inmigración Ilegal y Responsabilidad del Inmigrante de 1996 permite presentar reclamos derivados de estas exenciones solo si alegan una violación de la Constitución. Razonó que el reclamo de 'cuestiones mayores' de los demandantes, como sea que se denomine, es un reclamo legal, no constitucional. También citó una declaración de un funcionario de la Oficina de Aduanas y Protección Fronteriza de EE. UU. que dice que la orden judicial le costaba al gobierno casi medio millón de dólares por día que 'no se pueden recuperar'."
+  },
+  "who_affected": {
+    "en": "The parties to the case: the federal government and the plaintiffs, who include a river guide, an environmental nonprofit, and a nonprofit that preserves a historic church in Ruidosa, Texas. The stay pauses the injunction that had halted all construction associated with the waivers in the Big Bend Sector.",
+    "es": "Las partes del caso: el gobierno federal y los demandantes, que incluyen a un guía de río, una organización ambiental sin fines de lucro y una organización sin fines de lucro que preserva una iglesia histórica en Ruidosa, Texas. La suspensión deja en pausa la orden judicial que había detenido toda la construcción asociada a las exenciones en el Sector Big Bend."
+  },
+  "background": {
+    "en": "Section 102 of the 1996 law authorizes the Secretary of Homeland Security to build border barriers and roads 'to deter illegal crossings in areas of high illegal entry' and to waive other laws to speed construction. According to the Court, the Secretary found the Big Bend Sector 'is an area of high illegal entry' and waived several environmental and conservation laws in notices published in the Federal Register in 2026. The plaintiffs challenged those waivers, and the district court blocked them with a preliminary injunction.",
+    "es": "La sección 102 de la ley de 1996 autoriza al Secretario de Seguridad Nacional a construir barreras y caminos fronterizos 'para disuadir los cruces ilegales en zonas de alta entrada ilegal' y a dejar sin efecto otras leyes para agilizar la construcción. Según la Corte, el Secretario determinó que el Sector Big Bend 'es una zona de alta entrada ilegal' y dejó sin efecto varias leyes ambientales y de conservación en avisos publicados en el Registro Federal en 2026. Los demandantes impugnaron esas exenciones, y el tribunal de distrito las bloqueó con una orden judicial preliminar."
+  },
+  "status_note": {
+    "en": "This is a temporary stay, not a final decision on the merits. It lasts while the government files, and the Court decides, a petition for review (certiorari), if timely sought; it ends automatically if the Court denies the petition, and if the Court grants it, the stay lasts until the Court's final judgment is sent down.",
+    "es": "Esta es una suspensión temporal, no una decisión final sobre el fondo. Dura mientras el gobierno presenta, y la Corte decide, una petición de revisión (certiorari), si se presenta a tiempo; termina automáticamente si la Corte niega la petición, y si la Corte la concede, la suspensión dura hasta que se emita la sentencia final de la Corte."
+  },
+  "primary_source": {
+    "title": "Mullin v. Friends of the Ruidosa Church, No. 26A560 (per curiam order on application for stay)",
+    "publisher": "Supreme Court of the United States",
+    "url": "https://www.supremecourt.gov/opinions/26pdf/26a560_onkq.pdf",
+    "published": "2026-11-09",
+    "official": true
+  },
+  "sources": [
+    {
+      "title": "Mullin v. Friends of the Ruidosa Church, No. 26A560 (per curiam order on application for stay)",
+      "publisher": "Supreme Court of the United States",
+      "url": "https://www.supremecourt.gov/opinions/26pdf/26a560_onkq.pdf",
+      "published": "2026-11-09",
+      "accessed": "2026-11-15",
+      "supports": "All facts: stay, reasoning, statutory language, Big Bend finding, parties, district court injunction date, CBP declaration on costs, duration, Justice Jackson's vote",
+      "kind": "court"
+    }
+  ],
+  "dedupe_key": "court:scotus:26A560:per-curiam-2026-11-09",
+  "review": {
+    "status": "verified",
+    "written_by": "writer (Claude subagent)",
+    "written_on": "2026-11-15",
+    "checked_by": "independent checker (Claude subagent)",
+    "checked_on": "2026-11-15",
+    "notes": "Checked against the per curiam (26A560, dated Nov 9, 2026). Fixes: 'very likely' changed to the Court's 'exceedingly likely' (ES 'sumamente probable'). §102(c)(2)(A) paraphrase tightened to the Court's quote: a claim 'may only be brought alleging a violation of the Constitution'. Cost attributed to the CBP official's declaration ('cannot be recouped'), not a 'government statement'. 'Allows construction to proceed for now' replaced with the stay pausing the injunction that halted all associated construction; the headline was reworded the same way. Immigration relevance stated only as the Court does: §102(a) 'to deter illegal crossings in areas of high illegal entry' and the Secretary's Big Bend finding. Added the duration if cert is granted. Confirmed: W.D. Tex. No. 3:26-cv-01099 PI entered Oct 2, 2026; plaintiffs as described; Justice Jackson would deny. event_kind court_ruling. No overlap with explanations."
+  }
+}

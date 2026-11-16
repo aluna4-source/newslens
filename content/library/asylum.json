@@ -291,8 +291,8 @@
       },
       "time_sensitive": true,
       "time_sensitive_note": {
-        "en": "As of November 12, 2026, USCIS says that on June 3, 2026, a federal court (N.D. Cal., East Bay Sanctuary Covenant v. Trump) entered a final judgment making the vacatur of the Circumvention of Lawful Pathways (CLP) rule final, and that USCIS may no longer find someone ineligible for asylum based on that rule's presumption. USCIS also says the government filed an appeal to the Ninth Circuit on July 31, 2026, so this may change. Separately, a government petition in Mullin v. Refugee and Immigrant Center for Education and Legal Services (No. 26-239), a case about limits on seeking asylum at the southern border, is pending at the U.S. Supreme Court. The Court's docket shows the petition was distributed for its November 6 and November 13, 2026 conferences; as of November 13, 2026, it shows no decision on whether the Court will hear the case. Check the USCIS asylum page for updates.",
-        "es": "Al 12 de noviembre de 2026, USCIS indica que el 3 de junio de 2026 un tribunal federal (Distrito Norte de California, East Bay Sanctuary Covenant v. Trump) dictó una sentencia final que hizo definitiva la anulación de la regla Circumvention of Lawful Pathways (CLP), y que USCIS ya no puede declarar a alguien no elegible para asilo con base en la presunción de esa regla. USCIS también indica que el gobierno apeló ante el Noveno Circuito el 31 de julio de 2026, así que esto puede cambiar. Por separado, está pendiente ante la Corte Suprema una petición del gobierno en el caso Mullin v. Refugee and Immigrant Center for Education and Legal Services (n.º 26-239), sobre límites para pedir asilo en la frontera sur; el expediente de la Corte muestra que la petición se distribuyó para sus conferencias del 6 y del 13 de noviembre de 2026; al 13 de noviembre de 2026, no muestra ninguna decisión sobre si la Corte aceptará el caso. Consulte la página de asilo de USCIS para ver actualizaciones."
+        "en": "As of November 12, 2026, USCIS says that on June 3, 2026, a federal court (N.D. Cal., East Bay Sanctuary Covenant v. Trump) entered a final judgment making the vacatur of the Circumvention of Lawful Pathways (CLP) rule final, and that USCIS may no longer find someone ineligible for asylum based on that rule's presumption. USCIS also says the government filed an appeal to the Ninth Circuit on July 31, 2026, so this may change. Separately, a government petition in Mullin v. Refugee and Immigrant Center for Education and Legal Services (No. 26-239), a case about limits on seeking asylum at the southern border, is before the U.S. Supreme Court. On November 13, 2026, the Supreme Court agreed to hear the case, limited to Questions 1 and 2 of the government's petition. Agreeing to hear a case is not a decision on the merits; the Court has not yet ruled. Check the USCIS asylum page for updates.",
+        "es": "Al 12 de noviembre de 2026, USCIS indica que el 3 de junio de 2026 un tribunal federal (Distrito Norte de California, East Bay Sanctuary Covenant v. Trump) dictó una sentencia final que hizo definitiva la anulación de la regla Circumvention of Lawful Pathways (CLP), y que USCIS ya no puede declarar a alguien no elegible para asilo con base en la presunción de esa regla. USCIS también indica que el gobierno apeló ante el Noveno Circuito el 31 de julio de 2026, así que esto puede cambiar. Por separado, está ante la Corte Suprema una petición del gobierno en el caso Mullin v. Refugee and Immigrant Center for Education and Legal Services (n.º 26-239), sobre límites para pedir asilo en la frontera sur; el 13 de noviembre de 2026, la Corte Suprema aceptó revisar el caso, limitado a las preguntas 1 y 2 de la petición del gobierno. Aceptar revisar un caso no es una decisión sobre el fondo; la Corte todavía no ha decidido. Consulte la página de asilo de USCIS para ver actualizaciones."
       },
       "sources": [
         {
@@ -342,9 +342,17 @@
           "published": "2026-08-24",
           "accessed": "2026-11-13",
           "supports": "Question presented: whether Proclamation No. 10888, which suspended entry of certain aliens crossing the southern border and precluded their access to asylum, and its implementing guidance are lawful; distributed for the Nov. 6 and Nov. 13, 2026 conferences, no decision shown as of Nov. 13, 2026"
+        },
+        {
+          "title": "Order List (Friday, November 13, 2026), Supreme Court of the United States",
+          "publisher": "Supreme Court of the United States",
+          "url": "https://www.supremecourt.gov/orders/courtorders/111326zr_09m1.pdf",
+          "published": "2026-11-13",
+          "accessed": "2026-11-15",
+          "supports": "No. 26-239, Mullin v. Refugee and Immigrant Center: the petition for a writ of certiorari is granted limited to Questions 1 and 2 presented by the petition"
         }
       ],
-      "last_verified": "2026-11-12",
+      "last_verified": "2026-11-15",
       "reading_minutes": 6
     },
     {
