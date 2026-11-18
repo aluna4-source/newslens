@@ -239,6 +239,9 @@ mark.hl { background: var(--mark); color: inherit; border-radius: 3px; padding: 
 .callout p:last-child { margin-bottom: 0; }
 .callout.warn { background: var(--warn-bg); border-color: color-mix(in srgb, var(--warn) 30%, transparent); }
 .callout.warn h3 { color: var(--warn); }
+.callout.legal-unconfirmed { border-width: 2px; border-left-width: 6px; border-color: var(--warn); }
+.callout.legal-unconfirmed h3 { display: flex; align-items: center; gap: .4rem; margin-top: 0; }
+.callout.legal-unconfirmed p { margin: .45rem 0; }
 .callout.info { background: var(--info-bg); border-color: color-mix(in srgb, var(--info) 25%, transparent); }
 .callout.info h3 { color: var(--info); }
 .callout.why { border-left: 4px solid var(--gold); }

@@ -1,0 +1,90 @@
+{
+  "id": "2025-18473",
+  "kind": "policy",
+  "legal_kind": "proposed_rule",
+  "headline": {
+    "en": "Proposal to favor higher-paid workers in the H-1B selection, later adopted as a final rule in December 2025",
+    "es": "Propuesta para favorecer a trabajadores mejor pagados en la selección H-1B, adoptada después como regla final en diciembre de 2025"
+  },
+  "what_happened": {
+    "en": "On September 24, 2025, the Department of Homeland Security (DHS) proposed to change how U.S. Citizenship and Immigration Services (USCIS) picks H-1B registrations when there are more than the annual limit allows. Instead of a purely random draw, each worker would get more chances based on the wage level of the job offer. The Labor Department sorts wages for each job and area into four levels, from level I (lowest) to level IV (highest). A worker would get four entries for level IV, down to one entry for level I. DHS adopted this proposal without changing its regulatory text in a final rule published December 29, 2025 (Federal Register document 2025-23853).",
+    "es": "El 24 de septiembre de 2025, el Departamento de Seguridad Nacional (DHS) propuso cambiar la forma en que el Servicio de Ciudadanía e Inmigración de EE. UU. (USCIS) escoge los registros H-1B cuando hay más de los que permite el límite anual. En lugar de un sorteo totalmente al azar, cada trabajador tendría más oportunidades según el nivel salarial de la oferta de empleo. El Departamento de Trabajo clasifica los salarios de cada empleo y zona en cuatro niveles, del nivel I (el más bajo) al nivel IV (el más alto). Un trabajador tendría cuatro entradas en el nivel IV, y así hacia abajo hasta una entrada en el nivel I. El DHS adoptó esta propuesta sin cambiar su texto reglamentario en una regla final publicada el 29 de diciembre de 2025 (documento 2025-23853 del Federal Register)."
+  },
+  "simple_terms": {
+    "en": "H-1B visas let U.S. employers hire foreign workers for a time, mostly in specialty jobs. When employers register more workers than there are visas, USCIS holds a drawing. This proposal said that workers offered higher pay would get more tickets in the drawing. A proposal does not change the rules by itself. DHS made it a final rule in December 2025. The final rule, not this proposal, sets the rules.",
+    "es": "Las visas H-1B permiten a empleadores de EE. UU. contratar por un tiempo a trabajadores extranjeros, sobre todo en empleos especializados. Cuando los empleadores registran a más trabajadores que las visas disponibles, USCIS hace un sorteo. Esta propuesta decía que los trabajadores con una oferta de mejor pago tendrían más boletos en el sorteo. Una propuesta no cambia las reglas por sí sola. El DHS la convirtió en regla final en diciembre de 2025. Las reglas las fija la regla final, no esta propuesta."
+  },
+  "before": {
+    "en": "According to the proposal, employers first register each worker online, and USCIS randomly selects among unique workers (each worker counts once, however many registrations are filed for them). The draw did not take the offered wage into account. Congress limits most new H-1B visas to 65,000 each year, plus 20,000 for people with a master's degree or higher from a U.S. school.",
+    "es": "Según la propuesta, los empleadores primero registran en línea a cada trabajador, y USCIS escoge al azar entre trabajadores únicos (cada trabajador cuenta una vez, sin importar cuántos registros se presenten a su nombre). El sorteo no tomaba en cuenta el salario ofrecido. El Congreso limita la mayoría de las nuevas visas H-1B a 65,000 cada año, más 20,000 para personas con una maestría o un título superior de una institución de EE. UU."
+  },
+  "what_changes": {
+    "en": [
+      "Proposed: when a random selection is needed, each unique worker is entered into the pool according to the highest OEWS wage level (Occupational Employment and Wage Statistics, a Labor Department wage survey) that the offered wage meets for that job and area: level IV four times, level III three times, level II two times, level I one time.",
+      "Proposed: this would apply to the regular cap, to the master's degree exemption, and to petitions in any year the registration system is suspended.",
+      "Proposed: each worker would still be selected only once and counted once, and the change would not alter the prevailing wage level (the Labor Department's measure of usual pay for a job in an area) for Labor Department purposes.",
+      "What happened next: DHS says it received 2,731 comments during the 30-day comment period and issued the final rule as proposed, without changes to the regulatory text, on December 29, 2025, with an effective date of February 27, 2026."
+    ],
+    "es": [
+      "Propuesto: cuando haga falta un sorteo, cada trabajador único entra al sorteo según el nivel salarial OEWS más alto (Occupational Employment and Wage Statistics, una encuesta de salarios del Departamento de Trabajo) que alcance el salario ofrecido para ese empleo y zona: nivel IV cuatro veces, nivel III tres veces, nivel II dos veces y nivel I una vez.",
+      "Propuesto: esto se aplicaría al límite regular, a la exención para títulos de maestría y a las peticiones en cualquier año en que el sistema de registro esté suspendido.",
+      "Propuesto: cada trabajador seguiría siendo seleccionado una sola vez y contado una sola vez, y el cambio no alteraría el nivel de salario prevaleciente (la medida del Departamento de Trabajo del pago habitual para un empleo en una zona) para los fines del Departamento de Trabajo.",
+      "Lo que pasó después: el DHS dice que recibió 2,731 comentarios durante el periodo de comentarios de 30 días y publicó la regla final tal como se propuso, sin cambios en el texto reglamentario, el 29 de diciembre de 2025, con fecha de entrada en vigor el 27 de febrero de 2026."
+    ]
+  },
+  "who_affected": {
+    "en": "U.S. employers that register workers for H-1B petitions subject to the annual cap, and the foreign workers they register. NewsLens's explanation of the final rule describes the rule as adopted.",
+    "es": "Empleadores de EE. UU. que registran trabajadores para peticiones H-1B sujetas al límite anual, y los trabajadores extranjeros que registran. La explicación de NewsLens sobre la regla final describe la regla tal como se adoptó."
+  },
+  "status": {
+    "en": "Proposed rule, published September 24, 2025 (volume 90 of the Federal Register, page 45986). A proposed rule is a proposal the agency publishes for public comment; it does not change the rules unless the agency later publishes a final rule. Comments were due October 24, 2025. DHS then published a final rule on December 29, 2025 (Federal Register document 2025-23853), with an effective date of February 27, 2026. That final rule, not this proposal, is what governs. See NewsLens's explanation of the final rule for its current status.",
+    "es": "Propuesta de regla, publicada el 24 de septiembre de 2025 (volumen 90 del Federal Register, página 45986). Una propuesta de regla es una propuesta que la agencia publica para recibir comentarios del público; no cambia las reglas a menos que la agencia publique después una regla final. El plazo para comentarios venció el 24 de octubre de 2025. Luego, el DHS publicó una regla final el 29 de diciembre de 2025 (documento 2025-23853 del Federal Register), con fecha de entrada en vigor el 27 de febrero de 2026. Esa regla final, y no esta propuesta, es la que rige. Consulte la explicación de NewsLens sobre la regla final para conocer su situación actual."
+  },
+  "why_it_matters": {
+    "en": "DHS said the goal was to encourage employers to offer higher wages and to favor higher-skilled, higher-paid workers, while keeping a chance for employers to hire H-1B workers at all wage levels. Because DHS adopted the proposal unchanged, the final rule now describes how the selection works.",
+    "es": "El DHS dijo que el objetivo era animar a los empleadores a ofrecer salarios más altos y favorecer a trabajadores más calificados y mejor pagados, manteniendo la posibilidad de contratar trabajadores H-1B en todos los niveles salariales. Como el DHS adoptó la propuesta sin cambios, ahora es la regla final la que describe cómo funciona la selección."
+  },
+  "sources": [
+    {
+      "title": "Weighted Selection Process for Registrants and Petitioners Seeking To File Cap-Subject H-1B Petitions (Proposed rule, 90 FR 45986, FR Doc. 2025-18473)",
+      "publisher": "Federal Register / U.S. Department of Homeland Security",
+      "url": "https://www.federalregister.gov/documents/2025/09/24/2025-18473/weighted-selection-process-for-registrants-and-petitioners-seeking-to-file-cap-subject-h-1b",
+      "published": "2025-09-24",
+      "accessed": "2026-11-18",
+      "supports": "Publication date, citation, comment deadline (DATES), Purpose and Summary (current registration and random selection of unique beneficiaries, proposed weighting by OEWS wage level, coverage of regular cap, advanced degree exemption and suspended registration, counting each beneficiary once, no change to DOL prevailing wage level, DHS's stated aims), description of the H-1B program and the 65,000 and 20,000 limits."
+    },
+    {
+      "title": "Weighted Selection Process for Registrants and Petitioners Seeking To File Cap-Subject H-1B Petitions (Final rule, 90 FR 60864, FR Doc. 2025-23853)",
+      "publisher": "Federal Register / U.S. Department of Homeland Security",
+      "url": "https://www.federalregister.gov/documents/2025/12/29/2025-23853/weighted-selection-process-for-registrants-and-petitioners-seeking-to-file-cap-subject-h-1b",
+      "published": "2025-12-29",
+      "accessed": "2026-11-18",
+      "supports": "Final rule issued as proposed without modifications to the regulatory text; 2,731 comments received during the 30-day comment period; effective date February 27, 2026 (DATES)."
+    }
+  ],
+  "time_sensitive_note": null,
+  "legal_status_check": {
+    "result": "not_applicable",
+    "checked_on": "2026-11-18",
+    "records_through": "2026-11-17",
+    "summary": {
+      "en": "Not applicable in the usual way: this was a proposal, and DHS replaced it with a final rule published December 29, 2025 (Federal Register document 2025-23853), effective February 27, 2026. Federal Register searches by its regulation identifier number (RIN 1615-AD01) and by title keywords, covering documents published through November 17, 2026, found no other document under that RIN. The final rule's current legal status is covered in NewsLens's separate explanation of that rule.",
+      "es": "No aplica de la forma habitual: esto era una propuesta, y el DHS la reemplazó con una regla final publicada el 29 de diciembre de 2025 (documento 2025-23853 del Federal Register), con entrada en vigor el 27 de febrero de 2026. Las búsquedas en el Federal Register por su número de identificación de regulación (RIN 1615-AD01) y por palabras del título, que abarcan documentos publicados hasta el 17 de noviembre de 2026, no encontraron ningún otro documento con ese RIN. La situación legal actual de la regla final se trata en la explicación separada de NewsLens sobre esa regla."
+    },
+    "sources_checked": [
+      "Federal Register API, documents with RIN 1615-AD01 (searched 2026-11-18; records through 2026-11-17): 2025-18473 (this proposal) and 2025-23853 (final rule) only",
+      "Federal Register API, keyword search \"weighted selection\" in documents published since 2025-01-01 (searched 2026-11-18): 6 results; besides these two, only later separate H-1B documents (a fee proposal, a wage proposal, a presidential proclamation and the Unified Agenda), identified by title only; none is under RIN 1615-AD01",
+      "Federal Register text of final rule 2025-23853 (read 2026-11-18): DATES (effective February 27, 2026) and statement that it is issued as proposed without changes to the regulatory text"
+    ]
+  },
+  "human_legal_review": null,
+  "review": {
+    "status": "verified",
+    "method": "ai_source_check",
+    "written_by": "NewsLens writer agent (Claude), audit batch 3",
+    "written_on": "2026-11-17",
+    "checked_by": "independent checker (Claude subagent), audit batch 3",
+    "checked_on": "2026-11-18",
+    "notes": "Kept short on purpose: the proposal was replaced by final rule 2025-23853, which has its own explanation (its legal status is marked unconfirmed there because court records could not be fully searched). Content comes from the proposal's DATES and Purpose and Summary sections and from the final rule's statements about comments and adoption as proposed. The proposal's estimated selection probabilities and cost figures were left out to keep this short. The 'mostly in specialty jobs' wording simplifies the proposal's description of the H-1B program (specialty occupations, certain Defense Department projects, and fashion models of distinguished merit). Checker corrections (2026-11-18): Removed 'every worker had the same chance' (the proposal says master's-degree holders had a higher chance) and 'each year more employers apply' (not in the source); qualified the 65,000 cap as applying to most new H-1B visas; explained the four wage levels and prevailing wage; fixed Spanish 'y hasta'; spelled out citations; re-did legal-status check."
+  }
+}

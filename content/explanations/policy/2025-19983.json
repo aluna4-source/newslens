@@ -1,0 +1,99 @@
+{
+  "id": "2025-19983",
+  "kind": "policy",
+  "legal_kind": "final_rule",
+  "headline": {
+    "en": "CBP makes permanent the 2022 switch from paper to electronic passenger and crew lists for commercial ships",
+    "es": "La CBP hace permanente el cambio de 2022 de listas de pasajeros y tripulación en papel a listas electrónicas para barcos comerciales"
+  },
+  "what_happened": {
+    "en": "U.S. Customs and Border Protection (CBP), part of the Department of Homeland Security (DHS), published a final rule on November 17, 2025, effective the same day. It adopts without change an interim final rule from December 28, 2021. An interim final rule is a rule that takes effect before the agency finishes taking public comments. That rule requires commercial vessel operators to send the information on CBP Form I-418, the Passenger List and Crew List, electronically instead of on paper. CBP received no public comments.",
+    "es": "La Oficina de Aduanas y Protección Fronteriza (CBP), que forma parte del Departamento de Seguridad Nacional (DHS), publicó una regla final el 17 de noviembre de 2025, vigente ese mismo día. Adopta sin cambios una regla final provisional del 28 de diciembre de 2021. Una regla final provisional es una regla que entra en vigor antes de que la agencia termine de recibir comentarios del público. Esa regla exige que los operadores de barcos comerciales envíen la información del Formulario I-418 de la CBP, la Lista de Pasajeros y Tripulación, de forma electrónica en lugar de en papel. La CBP no recibió comentarios del público."
+  },
+  "simple_terms": {
+    "en": "Commercial ships arriving from or leaving for foreign places must tell the government who is on board. Ship operators used to hand in a paper list as well as sending the same information electronically. Since 2022, the electronic version is generally enough. This rule makes that change final.",
+    "es": "Los barcos comerciales que llegan desde el extranjero o salen hacia el extranjero deben informar al gobierno quién va a bordo. Los operadores de barcos antes entregaban una lista en papel además de enviar la misma información de forma electrónica. Desde 2022, en general basta con la versión electrónica. Esta regla hace definitivo ese cambio."
+  },
+  "before": {
+    "en": "According to the rule, before the 2021 interim rule took effect on February 28, 2022, CBP generally required commercial vessel operators to submit a paper Form I-418 when arriving at and departing from U.S. ports, in addition to sending manifest data electronically ahead of arrival. Not submitting the paper form could lead to fines and penalties. CBP had run a test of electronic submission since 2011.",
+    "es": "Según la regla, antes de que la regla provisional de 2021 entrara en vigor el 28 de febrero de 2022, la CBP generalmente exigía que los operadores de barcos comerciales entregaran un Formulario I-418 en papel al llegar a puertos de EE. UU. y al salir de ellos, además de enviar los datos del manifiesto de forma electrónica antes de llegar. No entregar el formulario en papel podía causar multas y sanciones. La CBP había hecho una prueba de envío electrónico desde 2011."
+  },
+  "what_changes": {
+    "en": [
+      "Commercial vessel operators must send the Form I-418 information through an electronic data interchange system approved by CBP. CBP uses the Coast Guard's electronic Notice of Arrival/Departure (eNOA/D) system for this. A paper Form I-418 is generally no longer required.",
+      "Sending the information electronically counts as the vessel master's (captain's) certification that the information is accurate. So signatures on a paper form are generally no longer needed.",
+      "CBP keeps the authority to require a paper Form I-418 if technical problems, such as system outages, make electronic submission impossible, and at its discretion.",
+      "The final rule adopts the 2021 interim rule without change, so nothing new changes on November 17, 2025."
+    ],
+    "es": [
+      "Los operadores de barcos comerciales deben enviar la información del Formulario I-418 por un sistema electrónico de intercambio de datos aprobado por la CBP. La CBP usa para esto el sistema electrónico de Aviso de Llegada y Salida (eNOA/D) de la Guardia Costera. En general, ya no se exige el Formulario I-418 en papel.",
+      "Enviar la información de forma electrónica cuenta como la certificación del capitán del barco de que la información es correcta. Por eso, en general ya no se necesitan firmas en un formulario en papel.",
+      "La CBP mantiene la facultad de exigir un Formulario I-418 en papel si problemas técnicos, como caídas del sistema, impiden el envío electrónico, y a su criterio.",
+      "La regla final adopta la regla provisional de 2021 sin cambios, así que no cambia nada nuevo el 17 de noviembre de 2025."
+    ]
+  },
+  "who_affected": {
+    "en": "Operators and masters (captains) of commercial vessels, including cargo ships and cruise ships, arriving in the United States from a foreign place or departing for one, and CBP.",
+    "es": "Los operadores y capitanes de barcos comerciales, incluidos barcos de carga y cruceros, que llegan a Estados Unidos desde el extranjero o salen hacia el extranjero, y la CBP."
+  },
+  "status": {
+    "en": "Final rule published November 17, 2025 (90 FR 51081), effective November 17, 2025. It finalizes the interim final rule published December 28, 2021 (86 FR 73618), which had been in effect since February 28, 2022.",
+    "es": "Regla final publicada el 17 de noviembre de 2025 (90 FR 51081), vigente desde el 17 de noviembre de 2025. Hace definitiva la regla final provisional publicada el 28 de diciembre de 2021 (86 FR 73618), que estaba vigente desde el 28 de febrero de 2022."
+  },
+  "why_it_matters": {
+    "en": "The rule changes how passenger and crew information is sent to CBP; it does not describe any change to who may enter the United States. CBP estimates net cost savings of $18.4 million a year (annualized, at a 7 percent discount rate). CBP says electronic filing removes duplicate submissions and simplifies vessel inspections.",
+    "es": "La regla cambia la forma en que se envía a la CBP la información de pasajeros y tripulación; no describe ningún cambio sobre quién puede entrar a Estados Unidos. La CBP calcula ahorros netos de $18.4 millones al año (anualizados, con una tasa de descuento del 7 por ciento). La CBP dice que la presentación electrónica elimina envíos duplicados y simplifica las inspecciones de barcos."
+  },
+  "sources": [
+    {
+      "title": "Automation of CBP Form I-418 for Vessels (90 FR 51081, FR Doc. 2025-19983), final rule",
+      "publisher": "Federal Register / U.S. Customs and Border Protection, Department of Homeland Security",
+      "url": "https://www.federalregister.gov/documents/2025/11/17/2025-19983/automation-of-cbp-form-i-418-for-vessels",
+      "published": "2025-11-17",
+      "accessed": "2026-11-18",
+      "supports": "All statements: dates, adoption without change, no comments received, prior paper requirement and penalties, 2011 test program, eNOA/D as approved system, electronic certification, paper backup authority, IFR effective February 28, 2022 (Table 1 note), $18.4 million net annualized cost savings, affected population."
+    },
+    {
+      "title": "Automation of CBP Form I-418 for Vessels (86 FR 73618, FR Doc. 2021-27571), interim final rule",
+      "publisher": "Federal Register / U.S. Customs and Border Protection, Department of Homeland Security",
+      "url": "https://www.federalregister.gov/documents/2021/12/28/2021-27571/automation-of-cbp-form-i-418-for-vessels",
+      "published": "2021-12-28",
+      "accessed": "2026-11-18",
+      "supports": "The interim rule's publication date (December 28, 2021) and February 28, 2022 effective date (Federal Register API metadata, checked 2026-11-18)."
+    },
+    {
+      "title": "eCFR, 8 CFR 251.1, as of 2026-11-16",
+      "publisher": "Electronic Code of Federal Regulations (Office of the Federal Register)",
+      "url": "https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-251/section-251.1",
+      "published": null,
+      "accessed": "2026-11-18",
+      "supports": "Current text requires submission through an electronic data interchange system approved by CBP."
+    }
+  ],
+  "time_sensitive_note": null,
+  "legal_status_check": {
+    "result": "confirmed",
+    "checked_on": "2026-11-18",
+    "records_through": "2026-11-17",
+    "summary": {
+      "en": "The rule took effect November 17, 2025. A Federal Register search by its regulation identifier number (1651-AB18) found only the 2021 interim rule and this final rule. A search for \"I-418\" since November 1, 2025 found no later document, through November 17, 2026. The current eCFR text of 8 CFR 251.1 (up to date as of November 16, 2026) includes the electronic submission requirement. A web search found no reports of a court challenge; court dockets were not searched directly.",
+      "es": "La regla entró en vigor el 17 de noviembre de 2025. Una búsqueda en el Federal Register por su número de identificación de regulación (1651-AB18) encontró solo la regla provisional de 2021 y esta regla final. Una búsqueda de \"I-418\" desde el 1 de noviembre de 2025 no encontró documentos posteriores, hasta el 17 de noviembre de 2026. El texto actual del eCFR del 8 CFR 251.1 (actualizado al 16 de noviembre de 2026) incluye el requisito de envío electrónico. Una búsqueda web no encontró informes de una demanda; no se buscaron directamente expedientes judiciales."
+    },
+    "sources_checked": [
+      "Federal Register API, documents with RIN 1651-AB18 (searched 2026-11-18): 2021-27571, 2025-19983",
+      "Federal Register term search \"I-418\" since 2025-11-01 (searched 2026-11-18): only 2025-19983",
+      "eCFR 8 CFR 251.1, point-in-time 2026-11-16",
+      "Web search for court challenges to the Form I-418 rule (2026-11-18): none found"
+    ]
+  },
+  "human_legal_review": null,
+  "review": {
+    "status": "verified",
+    "method": "ai_source_check",
+    "written_by": "NewsLens writer agent (Claude), audit batch 4",
+    "written_on": "2026-11-18",
+    "checked_by": "independent checker (Claude subagent), audit batch 4",
+    "checked_on": "2026-11-18",
+    "notes": "Written from the final rule's sections I-III (regulatory impact tables only skimmed). The title 19 (customs) changes in 19 CFR part 4 were not separately checked in eCFR. The exceptions to the I-418 requirement ('with limited exceptions') are not detailed because the final rule does not list them. CHECKER (2026-11-18): Checked against the final rule (Summary, DATES, sections I-III.A.2, Table 1 note), the interim rule's API metadata (effective 2022-02-28) and eCFR 8 CFR 251.1. Corrections: (1) simple_terms and who_affected now say ships traveling from or to foreign places (the rule's scope), and 'generally' added. (2) why_it_matters: 'a paperwork change for shipping companies, not a change to who may enter' reworded to what the rule describes; the $18.4 million figure is now labeled annualized at a 7 percent discount rate. (3) eNOA/D spelled out and described as the system CBP uses; 'master' explained; long sentences split. Legal-status check re-run; confirmed."
+  }
+}

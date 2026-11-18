@@ -1,0 +1,95 @@
+{
+  "id": "2025-19235",
+  "kind": "policy",
+  "legal_kind": "final_rule",
+  "headline": {
+    "en": "Farm employers filing H-2A petitions online can file before the Labor Department finishes its approval",
+    "es": "Los empleadores agrícolas que presentan peticiones H-2A en línea pueden hacerlo antes de que el Departamento de Trabajo termine su aprobación"
+  },
+  "what_happened": {
+    "en": "The Department of Homeland Security (DHS) changed when U.S. Citizenship and Immigration Services (USCIS) must receive a temporary labor certification for some H-2A petitions. H-2A is the visa program for temporary or seasonal farm workers. A temporary labor certification is the Department of Labor's (DOL's) approval saying there are not enough able, willing and qualified U.S. workers for the job, and that hiring foreign workers will not hurt the wages and working conditions of similar U.S. workers. Employers filing electronically for unnamed workers may now file with USCIS once DOL accepts their application, before DOL approves it, so both agencies can work on the case at the same time.",
+    "es": "El Departamento de Seguridad Nacional (DHS) cambió el momento en que el Servicio de Ciudadanía e Inmigración de EE. UU. (USCIS) debe recibir una certificación laboral temporal para algunas peticiones H-2A. H-2A es el programa de visas para trabajadores agrícolas temporales o de temporada. Una certificación laboral temporal es la aprobación del Departamento de Trabajo (DOL) que indica que no hay suficientes trabajadores estadounidenses capaces, dispuestos y calificados para el empleo, y que contratar trabajadores extranjeros no perjudicará los salarios ni las condiciones de trabajo de trabajadores estadounidenses similares. Los empleadores que presentan electrónicamente peticiones para trabajadores no nombrados ahora pueden presentarlas ante USCIS una vez que el DOL acepte su solicitud, antes de que el DOL la apruebe, para que ambas agencias trabajen en el caso al mismo tiempo."
+  },
+  "simple_terms": {
+    "en": "To hire seasonal farm workers on H-2A visas, an employer first needs approval from the Labor Department and then from USCIS. Before, the employer had to wait for the Labor Department's approval before filing with USCIS. Now, if the employer files online and does not name the workers yet, it can file with USCIS earlier. USCIS still cannot approve the petition until the Labor Department approves. DHS estimates this shifts the work forward by about two weeks.",
+    "es": "Para contratar trabajadores agrícolas de temporada con visas H-2A, un empleador primero necesita la aprobación del Departamento de Trabajo y luego la de USCIS. Antes, el empleador tenía que esperar la aprobación del Departamento de Trabajo para presentar ante USCIS. Ahora, si el empleador presenta en línea y todavía no nombra a los trabajadores, puede presentar ante USCIS antes. USCIS todavía no puede aprobar la petición hasta que el Departamento de Trabajo la apruebe. El DHS calcula que esto adelanta el trabajo unas dos semanas."
+  },
+  "before": {
+    "en": "DHS regulations required an H-2A petition to be filed together with a single valid temporary labor certification from DOL, and a petition filed without it was automatically denied. Since 2022, DOL has required employers to file their labor certification applications electronically, with limited exceptions. Petitioners filing on paper had to include a printed copy of DOL's signed final approval.",
+    "es": "El reglamento del DHS exigía que la petición H-2A se presentara junto con una sola certificación laboral temporal válida del DOL, y una petición presentada sin ella se negaba automáticamente. Desde 2022, el DOL exige que los empleadores presenten sus solicitudes de certificación laboral de forma electrónica, con excepciones limitadas. Quienes presentaban en papel tenían que incluir una copia impresa de la aprobación final firmada del DOL."
+  },
+  "what_changes": {
+    "en": [
+      "An H-2A petition for unnamed workers filed electronically (on Form I-129H2A) may be filed after DOL issues a Notice of Acceptance of the labor certification application and before DOL approves it. The employer must give the DOL case number.",
+      "USCIS will not approve the petition until DOL approves the labor certification. If DOL changes the application, such as the start date or the number of workers, USCIS will adjust the petition.",
+      "If the petition is filed before DOL's Notice of Acceptance, or DOL denies the labor certification, USCIS will deny the petition. DHS notes filing fees are not refundable.",
+      "Filing early is optional. Employers can still wait for DOL's approval before filing.",
+      "Paper petitions and petitions that name specific workers are not affected and must still be filed after DOL approval."
+    ],
+    "es": [
+      "Una petición H-2A para trabajadores no nombrados presentada electrónicamente (en el Formulario I-129H2A) puede presentarse después de que el DOL emita un Aviso de Aceptación de la solicitud de certificación laboral y antes de que el DOL la apruebe. El empleador debe dar el número de caso del DOL.",
+      "USCIS no aprobará la petición hasta que el DOL apruebe la certificación laboral. Si el DOL cambia la solicitud, como la fecha de inicio o el número de trabajadores, USCIS ajustará la petición.",
+      "Si la petición se presenta antes del Aviso de Aceptación del DOL, o si el DOL niega la certificación laboral, USCIS negará la petición. El DHS señala que las tarifas de presentación no se reembolsan.",
+      "Presentar antes es opcional. Los empleadores todavía pueden esperar la aprobación del DOL para presentar.",
+      "Las peticiones en papel y las peticiones que nombran a trabajadores específicos no se ven afectadas y deben seguir presentándose después de la aprobación del DOL."
+    ]
+  },
+  "who_affected": {
+    "en": "U.S. agricultural employers, their agents and associations that file H-2A petitions electronically for unnamed workers, and the workers they hire. DHS estimates that 73.0 percent of H-2A petitions each year are for unnamed workers and that 94.8 percent of petitioners file such petitions. Employers that use the early option risk losing their filing fees if DOL denies the certification; DHS lists Form I-129 fees for unnamed workers of $460 for small employers and nonprofits and $530 for others, plus the Asylum Program Fee of $600, or $300 for small employers, with nonprofits exempt.",
+    "es": "Empleadores agrícolas de EE. UU., sus agentes y asociaciones que presentan electrónicamente peticiones H-2A para trabajadores no nombrados, y los trabajadores que contratan. El DHS calcula que el 73.0 por ciento de las peticiones H-2A de cada año son para trabajadores no nombrados y que el 94.8 por ciento de los peticionarios presentan ese tipo de peticiones. Los empleadores que usan la opción anticipada se arriesgan a perder sus tarifas si el DOL niega la certificación; el DHS indica tarifas del Formulario I-129 para trabajadores no nombrados de $460 para pequeños empleadores y organizaciones sin fines de lucro y de $530 para los demás, más la Tarifa del Programa de Asilo de $600, o $300 para pequeños empleadores, de la que están exentas las organizaciones sin fines de lucro."
+  },
+  "status": {
+    "en": "Final rule, published and effective October 2, 2025 (90 FR 47507). DHS issued it without a proposed rule or public comment because it says the change is a procedural rule (a rule about how people deal with the agency, which does not change their rights). USCIS's H-2A web page, updated September 1, 2026, describes the early filing option. No later Federal Register document changing the rule was found in records searched through November 17, 2026.",
+    "es": "Regla final, publicada y con entrada en vigor el 2 de octubre de 2025 (90 FR 47507). El DHS la emitió sin una regla propuesta ni comentarios del público porque dice que el cambio es una regla de procedimiento (una regla sobre cómo las personas tratan con la agencia, que no cambia sus derechos). La página web de USCIS sobre H-2A, actualizada el 1 de septiembre de 2026, describe la opción de presentación anticipada. En los registros revisados hasta el 17 de noviembre de 2026 no se encontró ningún documento posterior del Federal Register que cambie la regla."
+  },
+  "why_it_matters": {
+    "en": "DHS says the change is part of a joint effort with DOL to modernize and streamline (simplify) the H-2A process for farm employers. DHS estimates that letting both agencies work at the same time shifts productivity forward by about two weeks; it does not extend how long H-2A workers may stay. DHS says limiting the option to online filing is meant to encourage electronic filing.",
+    "es": "El DHS dice que el cambio es parte de un esfuerzo conjunto con el DOL para modernizar y simplificar el proceso H-2A para los empleadores agrícolas. El DHS calcula que permitir que ambas agencias trabajen al mismo tiempo adelanta la productividad unas dos semanas; no extiende el tiempo que los trabajadores H-2A pueden quedarse. El DHS dice que limitar la opción a la presentación en línea busca fomentar la presentación electrónica."
+  },
+  "sources": [
+    {
+      "title": "Facilitating Earlier Filing of Certain Electronically Submitted H-2A Petitions (final rule, 90 FR 47507, FR Doc. 2025-19235)",
+      "publisher": "Federal Register / U.S. Department of Homeland Security",
+      "url": "https://www.federalregister.gov/documents/2025/10/02/2025-19235/facilitating-earlier-filing-of-certain-electronically-submitted-h-2a-petitions",
+      "published": "2025-10-02",
+      "accessed": "2026-11-18",
+      "supports": "All statements: SUMMARY and DATES, background (TLC requirement, DOL purpose of the TLC, 2022 mandatory electronic filing, printed copy for paper filings), purpose and new 8 CFR 214.2(h)(5)(i)(A) and (D) text (Notice of Acceptance, ETA case number, no approval before TLC approval, modifications, denials, optional, named and paper petitions unaffected), procedural-rule basis for no notice and comment, percentages, fees, two-week productivity estimate, reasons for limiting to electronic filing."
+    },
+    {
+      "title": "H-2A Temporary Agricultural Workers",
+      "publisher": "U.S. Citizenship and Immigration Services",
+      "url": "https://www.uscis.gov/working-in-the-united-states/temporary-workers/h-2a-temporary-agricultural-workers",
+      "published": null,
+      "accessed": "2026-11-18",
+      "supports": "USCIS describes filing Form I-129H2A for unnamed workers after DOL's Notice of Acceptance and that no petition is approved before DOL approves the TLC (page last reviewed September 1, 2026)."
+    }
+  ],
+  "time_sensitive_note": null,
+  "legal_status_check": {
+    "result": "confirmed",
+    "checked_on": "2026-11-18",
+    "records_through": "2026-11-17",
+    "summary": {
+      "en": "The rule took effect on October 2, 2025. USCIS's H-2A page (updated September 1, 2026) describes the early filing option. No later Federal Register document changing the rule was found through November 17, 2026. Web searches found no lawsuit against this rule and no court order about it.",
+      "es": "La regla entró en vigor el 2 de octubre de 2025. La página de USCIS sobre H-2A (actualizada el 1 de septiembre de 2026) describe la opción de presentación anticipada. No se encontró ningún documento posterior del Federal Register que cambie la regla hasta el 17 de noviembre de 2026. Las búsquedas en internet no encontraron ninguna demanda contra esta regla ni ninguna orden judicial sobre ella."
+    },
+    "sources_checked": [
+      "Federal Register API, documents with RIN 1615-AD04 (searched 2026-11-18; records through 2026-11-17): only 2025-19235",
+      "Federal Register API, all final rules amending 8 CFR part 214 published since 2025-09-01 (searched 2026-11-18): later rules 2026-02131, 2026-14439 and 2026-16319 amend other paragraphs, not 214.2(h)(5)(i)",
+      "eCFR versioner API, version history of 8 CFR 214.2 (eCFR up to date as of 2026-11-16)",
+      "USCIS H-2A Temporary Agricultural Workers page (last reviewed 2026-09-01; accessed 2026-11-18)",
+      "Web searches (2026-11-18) for lawsuits about the H-2A early filing rule: none found",
+      "CourtListener search and docket pages (2026-11-18): blocked automated access (HTTP 401/403), so CourtListener's own search could not be used; individual RECAP PDFs listed here were opened directly"
+    ]
+  },
+  "review": {
+    "status": "verified",
+    "method": "ai_source_check",
+    "written_by": "NewsLens writer agent (Claude), audit batch 2",
+    "written_on": "2026-11-17",
+    "checked_by": "independent checker (Claude subagent), audit batch 2",
+    "checked_on": "2026-11-18",
+    "notes": "Content from the final rule text and the USCIS H-2A page. The fee amounts are those DHS listed in the rule in October 2025 and may have changed since; they are attributed to DHS. Legal status set to unconfirmed only because no court search could be done. eCFR section text could not be fetched (the site redirects automated requests to an unblock page); only the eCFR versioner API's amendment dates were used. CourtListener became unavailable during this session (HTTP 403, empty 202 bot-check responses, timeouts); no attempt was made to bypass it. A checker should run the court search before choosing confirmed. CHECKER (2026-11-18): Content re-checked against the rule text (including new 8 CFR 214.2(h)(5)(i)(A)(2): petitions filed before DOL's notice of acceptance are denied) and the USCIS H-2A page; percentages and fees confirmed. Corrections: the labor certification description now matches the rule (able, willing and qualified U.S. workers; wages and working conditions of similar workers); 'moves the start of work forward' changed to the rule's 'shifts productivity forward' idea; 'faster and simpler' changed to the rule's 'modernize and streamline'. Legal status changed to confirmed after the checker's separate search."
+  },
+  "human_legal_review": null
+}

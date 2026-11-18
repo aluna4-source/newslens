@@ -1,0 +1,119 @@
+{
+  "id": "2025-23853",
+  "kind": "policy",
+  "legal_kind": "final_rule",
+  "headline": {
+    "en": "H-1B lottery now gives higher-paid jobs more chances to be picked",
+    "es": "La lotería de H-1B ahora da más oportunidades de ser elegidos a los empleos mejor pagados"
+  },
+  "what_happened": {
+    "en": "The Department of Homeland Security (DHS) changed how U.S. Citizenship and Immigration Services (USCIS) picks H-1B registrations when there are more registrations than visas available under the annual cap (the yearly limit set by law). Instead of a fully random lottery, each worker is entered a number of times based on the wage level of the job offer: four times for wage level IV (the highest), three for level III, two for level II and once for level I. Each worker still counts only once toward the number of visas, and workers at every wage level can still be picked. The final rule adopts the September 24, 2025 proposal (FR Doc. 2025-18473) without changing the regulatory text.",
+    "es": "El Departamento de Seguridad Nacional (DHS) cambió la forma en que el Servicio de Ciudadanía e Inmigración de EE. UU. (USCIS) elige los registros de H-1B cuando hay más registros que visas disponibles bajo el límite anual (el tope fijado por ley cada año). En lugar de una lotería totalmente al azar, cada trabajador entra un número de veces según el nivel salarial de la oferta de empleo: cuatro veces para el nivel salarial IV (el más alto), tres para el nivel III, dos para el nivel II y una para el nivel I. Cada trabajador sigue contando una sola vez para el número de visas, y los trabajadores de todos los niveles salariales todavía pueden ser elegidos. La regla final adopta la propuesta del 24 de septiembre de 2025 (FR Doc. 2025-18473) sin cambiar el texto reglamentario."
+  },
+  "simple_terms": {
+    "en": "The H-1B visa lets U.S. employers hire foreign workers for specialized jobs that usually need a college degree. Each year there are more requests than visas, so USCIS holds a lottery. Before, every worker had the same chance. Now, a worker whose offered pay is higher compared with others in the same job and area gets more tickets in the lottery. DHS estimated that the chance of being picked would be about 15 percent for the lowest wage level and about 61 percent for the highest.",
+    "es": "La visa H-1B permite que empleadores de EE. UU. contraten a trabajadores extranjeros para empleos especializados que normalmente requieren un título universitario. Cada año hay más solicitudes que visas, así que USCIS hace una lotería. Antes, todos los trabajadores tenían la misma probabilidad. Ahora, un trabajador cuyo salario ofrecido es más alto comparado con otros en el mismo empleo y la misma zona recibe más boletos en la lotería. El DHS calculó que la probabilidad de ser elegido sería de alrededor del 15 por ciento para el nivel salarial más bajo y de alrededor del 61 por ciento para el más alto."
+  },
+  "before": {
+    "en": "By law, up to 65,000 new H-1B visas or statuses can be granted each fiscal year, plus up to 20,000 more for workers with a qualifying U.S. master's or higher degree. Since the fiscal year 2021 cap season, employers have had to register each worker online first, and only selected registrations can be filed as petitions. Since February 2024, USCIS has selected by unique worker, so each worker had the same chance no matter how many registrations were filed for them. A 2021 rule that would have ranked registrations by wage was vacated (canceled) by a court and then withdrawn. DHS says that rule was expected to make it likely that registrations at wage level I, the lowest level, would not be selected.",
+    "es": "Por ley, se pueden otorgar hasta 65,000 visas o estatus H-1B nuevos cada año fiscal, más hasta 20,000 adicionales para trabajadores con una maestría o un título superior válido de EE. UU. Desde la temporada del límite del año fiscal 2021, los empleadores deben registrar primero a cada trabajador en línea, y solo los registros elegidos pueden presentarse como peticiones. Desde febrero de 2024, USCIS elige por trabajador único, así que cada trabajador tenía la misma probabilidad sin importar cuántos registros se presentaran por él. Una regla de 2021 que habría ordenado los registros por salario fue anulada por un tribunal y luego retirada. El DHS dice que se esperaba que esa regla hiciera probable que los registros del nivel salarial I, el más bajo, no fueran elegidos."
+  },
+  "what_changes": {
+    "en": [
+      "On each registration, the employer must choose the highest Occupational Employment and Wage Statistics (OEWS) wage level, from the Department of Labor's wage data, that the offered pay equals or exceeds for the job's occupation code and work location. If the offered pay is below level I because it is based on another legitimate wage source, the employer must choose level I.",
+      "If the worker will work in several locations, the employer must choose the lowest matching wage level. If the pay is a range, the lowest pay in the range is used. If several employers register the same worker, USCIS uses the lowest wage level among them.",
+      "When a random selection is needed, workers are entered four times (level IV), three times (level III), two times (level II) or once (level I). This applies to both the regular cap and the advanced-degree cap, and to petitions if USCIS ever suspends registration.",
+      "The petition filed later must match the registration, including the occupation code, and must offer at least the wage for the level chosen. Employers must submit evidence of the wage level chosen. USCIS may deny or revoke a petition that does not meet these requirements.",
+      "DHS estimated the chance of selection would change from 29.59 percent for everyone to 15.29 percent (level I), 30.58 percent (level II), 45.87 percent (level III) and 61.16 percent (level IV), based on past data.",
+      "Employers that are exempt from the H-1B cap, such as universities and nonprofit or government research organizations, are not affected by the lottery change."
+    ],
+    "es": [
+      "En cada registro, el empleador debe elegir el nivel salarial más alto de las Estadísticas de Empleo y Salarios Ocupacionales (OEWS), datos salariales del Departamento de Trabajo, que el salario ofrecido iguala o supera para el código de ocupación y el lugar de trabajo. Si el salario ofrecido es menor que el nivel I porque se basa en otra fuente salarial legítima, el empleador debe elegir el nivel I.",
+      "Si el trabajador trabajará en varios lugares, el empleador debe elegir el nivel salarial más bajo que corresponda. Si el salario es un rango, se usa el salario más bajo del rango. Si varios empleadores registran al mismo trabajador, USCIS usa el nivel salarial más bajo entre ellos.",
+      "Cuando se necesita una selección al azar, los trabajadores entran cuatro veces (nivel IV), tres veces (nivel III), dos veces (nivel II) o una vez (nivel I). Esto se aplica tanto al límite regular como al límite para títulos avanzados, y a las peticiones si USCIS suspende alguna vez el registro.",
+      "La petición que se presente después debe coincidir con el registro, incluido el código de ocupación, y debe ofrecer al menos el salario del nivel elegido. Los empleadores deben presentar pruebas del nivel salarial elegido. USCIS puede negar o revocar una petición que no cumpla estos requisitos.",
+      "El DHS calculó que la probabilidad de selección cambiaría del 29.59 por ciento para todos al 15.29 por ciento (nivel I), 30.58 por ciento (nivel II), 45.87 por ciento (nivel III) y 61.16 por ciento (nivel IV), según datos anteriores.",
+      "Los empleadores exentos del límite de H-1B, como universidades y organizaciones de investigación sin fines de lucro o del gobierno, no se ven afectados por el cambio en la lotería."
+    ]
+  },
+  "who_affected": {
+    "en": "U.S. employers that register workers for cap-subject H-1B petitions and the workers they register, including people eligible for the advanced-degree exemption. DHS estimated that, out of about 85,000 initial H-1B cap visas a year, level I selections would fall by about 10,099 while level II, III and IV selections would rise by about 2,373, 4,496 and 3,230. Employers exempt from the cap are not affected.",
+    "es": "Empleadores de EE. UU. que registran trabajadores para peticiones H-1B sujetas al límite y los trabajadores que registran, incluidas las personas que pueden usar la exención por título avanzado. El DHS calculó que, de unas 85,000 visas H-1B iniciales bajo el límite cada año, las selecciones de nivel I bajarían en unas 10,099, mientras que las de los niveles II, III y IV subirían en unas 2,373, 4,496 y 3,230. Los empleadores exentos del límite no se ven afectados."
+  },
+  "status": {
+    "en": "Final rule, published December 29, 2025 (90 FR 60864), with an effective date of February 27, 2026, in time for the fiscal year 2027 registration season. It applies to registrations (or petitions) submitted on or after that date. In an August 25, 2026 proposed rule, DHS stated that these changes took effect on February 27, 2026, and USCIS's registration web page, updated September 21, 2026, describes the weighted selection. No later Federal Register document changing the rule, and no court challenge to it, was found in the records searched through November 17, 2026.",
+    "es": "Regla final, publicada el 29 de diciembre de 2025 (90 FR 60864), con fecha de entrada en vigor del 27 de febrero de 2026, a tiempo para la temporada de registro del año fiscal 2027. Se aplica a registros (o peticiones) presentados en esa fecha o después. En una regla propuesta del 25 de agosto de 2026, el DHS dijo que estos cambios entraron en vigor el 27 de febrero de 2026, y la página web de USCIS sobre el registro, actualizada el 21 de septiembre de 2026, describe la selección ponderada. En los registros revisados hasta el 17 de noviembre de 2026 no se encontró ningún documento posterior del Federal Register que cambie la regla ni ninguna impugnación judicial contra ella."
+  },
+  "why_it_matters": {
+    "en": "The H-1B selection decides which registered workers employers may file new cap-subject H-1B petitions for each year. DHS says the change better serves the program's purpose and discourages what it calls abuse of the program to fill relatively lower-paid positions, while still allowing selection at all wage levels. Commenters raised concerns about effects on entry-level workers, recent graduates, and lower-wage sectors and regions; DHS responded that lower wage levels still have a chance of selection.",
+    "es": "La selección de H-1B decide por qué trabajadores registrados pueden los empleadores presentar nuevas peticiones H-1B sujetas al límite cada año. El DHS dice que el cambio sirve mejor al propósito del programa y desalienta lo que llama el abuso del programa para cubrir puestos relativamente peor pagados, aunque sigue permitiendo la selección en todos los niveles salariales. Quienes enviaron comentarios expresaron preocupación por los efectos sobre trabajadores principiantes, recién graduados y sectores y regiones con salarios más bajos; el DHS respondió que los niveles salariales más bajos todavía tienen probabilidad de ser elegidos."
+  },
+  "sources": [
+    {
+      "title": "Weighted Selection Process for Registrants and Petitioners Seeking To File Cap-Subject H-1B Petitions (final rule, 90 FR 60864, FR Doc. 2025-23853)",
+      "publisher": "Federal Register / U.S. Department of Homeland Security",
+      "url": "https://www.federalregister.gov/documents/2025/12/29/2025-23853/weighted-selection-process-for-registrants-and-petitioners-seeking-to-file-cap-subject-h-1b",
+      "published": "2025-12-29",
+      "accessed": "2026-11-18",
+      "supports": "All statements about the rule: summary, DATES, Implementation (applies to registrations on or after effective date; FY 2027 season), no changes from the NPRM, background (65,000 and 20,000 caps, registration since FY 2021, beneficiary-centric selection since February 2024, vacated and withdrawn 2021 rule), regulatory text (wage-level selection rules, weights, petition consistency and evidence, suspended-registration process), selection probabilities and petition shifts (Tables 13 and 14), cap-exempt employers, DHS reasons and responses to comments."
+    },
+    {
+      "title": "Weighted Selection Process for Registrants and Petitioners Seeking To File Cap-Subject H-1B Petitions (proposed rule, FR Doc. 2025-18473)",
+      "publisher": "Federal Register / U.S. Department of Homeland Security",
+      "url": "https://www.federalregister.gov/documents/2025/09/24/2025-18473/weighted-selection-process-for-registrants-and-petitioners-seeking-to-file-cap-subject-h-1b",
+      "published": "2025-09-24",
+      "accessed": "2026-11-18",
+      "supports": "The proposal that this final rule adopted (date and document number)."
+    },
+    {
+      "title": "Fee for Certain H-1B Petitions (proposed rule, FR Doc. 2026-17324)",
+      "publisher": "Federal Register / U.S. Department of Homeland Security",
+      "url": "https://www.federalregister.gov/documents/2026/08/25/2026-17324/fee-for-certain-h-1b-petitions",
+      "published": "2026-08-25",
+      "accessed": "2026-11-18",
+      "supports": "DHS statement that the H-1B cap selection changes took effect on February 27, 2026, before the FY 2027 cap season, and that USCIS uses a weighted selection process."
+    },
+    {
+      "title": "H-1B Electronic Registration Process",
+      "publisher": "U.S. Citizenship and Immigration Services",
+      "url": "https://www.uscis.gov/working-in-the-united-states/temporary-workers/h-1b-specialty-occupations-and-fashion-models/h-1b-electronic-registration-process",
+      "published": null,
+      "accessed": "2026-11-18",
+      "supports": "USCIS describes the wage-level information required on registrations and the weighted selection (page last reviewed September 21, 2026)."
+    }
+  ],
+  "time_sensitive_note": {
+    "en": "The rule applies to each H-1B cap season. A court ruling or a later rule could change how future selections are made.",
+    "es": "La regla se aplica a cada temporada del límite de H-1B. Un fallo judicial o una regla posterior podría cambiar cómo se hacen las selecciones futuras."
+  },
+  "legal_status_check": {
+    "result": "confirmed",
+    "checked_on": "2026-11-18",
+    "records_through": "2026-11-17",
+    "summary": {
+      "en": "The rule took effect on February 27, 2026. DHS said so in an August 25, 2026 proposed rule, and USCIS's registration page describes the weighted selection. No later Federal Register document changing the rule was found through November 17, 2026. Two lawsuits about the separate $100,000 H-1B fee mention this rule, but court records show they do not challenge it, and no other lawsuit against it was found.",
+      "es": "La regla entró en vigor el 27 de febrero de 2026. El DHS lo dijo en una regla propuesta del 25 de agosto de 2026, y la página de registro de USCIS describe la selección ponderada. No se encontró ningún documento posterior del Federal Register que cambie la regla hasta el 17 de noviembre de 2026. Dos demandas sobre la tarifa separada de $100,000 para H-1B mencionan esta regla, pero los expedientes judiciales muestran que no la impugnan, y no se encontró ninguna otra demanda contra ella."
+    },
+    "sources_checked": [
+      "Federal Register API, documents with RIN 1615-AD01 (searched 2026-11-18; records through 2026-11-17): 2025-18473 (proposed rule) and 2025-23853 only",
+      "Federal Register API, all final rules amending 8 CFR part 214 published since 2025-09-01 (searched 2026-11-18): later rules 2026-02131, 2026-14439 and 2026-16319 amend other paragraphs",
+      "Federal Register document 2026-17324 (H-1B fee proposed rule, 2026-08-25): says the selection changes took effect 2026-02-27",
+      "eCFR versioner API, version history of 8 CFR 214.2 (eCFR up to date as of 2026-11-16): amendment dated 2026-02-27",
+      "USCIS H-1B Electronic Registration Process page (last reviewed 2026-09-21; accessed 2026-11-18)",
+      "Court record: appellants' opening brief, Chamber of Commerce v. DHS, D.C. Cir. No. 25-5473 (filed 2026-01-09): cites this rule and says it is 'not at issue here'; reply brief (filed 2026-02-06) and the D.D.C. complaint (No. 1:25-cv-03675, filed before this rule was published) do not challenge it",
+      "Court records: Global Nurse Force v. Trump, N.D. Cal. No. 4:25-cv-08454, first amended complaint (Dkt. 74, filed 2025-12-18, before this rule was published) and order of 2026-09-30 (Dkt. 130), CourtListener RECAP copies: both concern Presidential Proclamation 10973 ($100,000 fee) only",
+      "Web searches (2026-11-18) for lawsuits against the weighted selection rule: none found; a March 10, 2026 law-firm post said none had been filed",
+      "CourtListener search and docket pages (2026-11-18): blocked automated access (HTTP 401/403), so CourtListener's own search could not be used; individual RECAP PDFs listed here were opened directly"
+    ]
+  },
+  "review": {
+    "status": "verified",
+    "method": "ai_source_check",
+    "written_by": "NewsLens writer agent (Claude), audit batch 2",
+    "written_on": "2026-11-17",
+    "checked_by": "independent checker (Claude subagent), audit batch 2",
+    "checked_on": "2026-11-18",
+    "notes": "Content from the final rule text (Executive Summary, Background, regulatory text, RIA Tables 12-14). Selection probabilities are DHS's pre-rule estimates, not actual FY 2027 results; actual FY 2027 selection figures were not reviewed. Unofficial web reports (not cited) say no lawsuit specifically targets this rule as of September 2026, but this was not confirmed from court records. CourtListener search hits were limited to cases about the separate $100,000 H-1B fee (Chamber of Commerce v. DHS, D.C. Cir. 25-5473; Global Nurse Force v. Trump, N.D. Cal. 4:25-cv-08454), which cite the rule; their complaints were not read. eCFR section text could not be fetched (the site redirects automated requests to an unblock page); only the eCFR versioner API's amendment dates were used. CourtListener became unavailable during this session (HTTP 403, empty 202 bot-check responses, timeouts); no attempt was made to bypass it. A checker should run the court search before choosing confirmed. CHECKER (2026-11-18): Content re-checked against the final rule (no changes from NPRM, background, Tables 13-14, regulatory text), 2026-17324 and the USCIS page; all figures confirmed. Corrections: 'cap' and 'vacated' explained; the 2021-rule sentence now matches DHS's wording (level I registrations expected not to be selected) instead of 'little chance'; why_it_matters first sentence corrected (selection decides which registered workers can be petitioned for, not 'which employers can hire many'); DHS's 'abuse' framing attributed; status no longer says legal status is unconfirmed. Legal status confirmed from court records: the Chamber's D.C. Circuit brief says the rule is 'not at issue', and Global Nurse Force's amended complaint and September 30, 2026 order concern only the $100,000 proclamation."
+  },
+  "human_legal_review": null
+}

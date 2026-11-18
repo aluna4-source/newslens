@@ -22,6 +22,11 @@ LANGS = ("en", "es")
 LEGAL_KINDS = {"bill", "enacted_law", "proposed_rule", "final_rule", "interim_final_rule",
                "presidential_action", "notice"}
 REVIEW_STATUSES = {"draft", "verified", "awaiting_review"}
+# The legal-status check is separate from the content check: confirming what a
+# document SAYS is not the same as confirming that it is in effect TODAY.
+LEGAL_STATUS_RESULTS = {"confirmed", "unconfirmed", "not_applicable"}
+REVIEW_METHODS = {"ai_source_check"}  # automated checks by Claude agents, never a lawyer
+DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 TEXT_FIELDS = ("headline", "what_happened", "simple_terms", "who_affected", "status", "why_it_matters")
 BILL_ID = re.compile(r"^\d{2,3}-(hr|s|hjres|sjres)-\d+$")
 POLICY_ID = re.compile(r"^\d{4}-\d{4,6}$")
@@ -95,7 +100,46 @@ def check_explanation(item: dict, expected_id: str | None = None) -> list[str]:
         problems.append(f"{iid}: review.status must be one of {sorted(REVIEW_STATUSES)}")
     if review.get("status") == "verified" and not (review.get("checked_by") and review.get("checked_on")):
         problems.append(f"{iid}: a verified explanation needs checked_by and checked_on")
+    if review.get("method") is not None and review.get("method") not in REVIEW_METHODS:
+        problems.append(f"{iid}: review.method must be one of {sorted(REVIEW_METHODS)}")
+    problems += _check_legal_status(iid, item.get("legal_status_check"))
+    problems += _check_human_review(iid, item.get("human_legal_review"))
     return problems
+
+
+def _check_legal_status(iid: str, lsc) -> list[str]:
+    """The optional legal_status_check block (required for items reviewed in the
+    November 2026 audit; see content/explanations/EXPLANATION_GUIDE.md)."""
+    if lsc is None:
+        return []
+    p = []
+    if not isinstance(lsc, dict):
+        return [f"{iid}: legal_status_check must be an object"]
+    if lsc.get("result") not in LEGAL_STATUS_RESULTS:
+        p.append(f"{iid}: legal_status_check.result must be one of {sorted(LEGAL_STATUS_RESULTS)}")
+    for field in ("checked_on", "records_through"):
+        if not DATE.match(str(lsc.get(field) or "")):
+            p.append(f"{iid}: legal_status_check.{field} must be a date (YYYY-MM-DD)")
+    if not _bilingual_text(lsc.get("summary")):
+        p.append(f"{iid}: legal_status_check.summary needs English and Spanish text")
+    if lsc.get("result") == "unconfirmed":
+        for field in ("uncertain", "needed"):
+            if not _bilingual_text(lsc.get(field)):
+                p.append(f"{iid}: an unconfirmed legal status needs '{field}' in English and Spanish")
+    checked = lsc.get("sources_checked")
+    if not (isinstance(checked, list) and checked and all(isinstance(x, str) and x.strip() for x in checked)):
+        p.append(f"{iid}: legal_status_check.sources_checked must list what was searched")
+    return p
+
+
+def _check_human_review(iid: str, review) -> list[str]:
+    """A review by a qualified person. Only a human may fill this in; AI checks never do."""
+    if review is None:
+        return []
+    if not (isinstance(review, dict) and review.get("reviewer") and review.get("qualification")
+            and DATE.match(str(review.get("date") or ""))):
+        return [f"{iid}: human_legal_review needs reviewer, qualification and date (or null)"]
+    return []
 
 
 def load_all(base: Path) -> tuple[dict[str, dict], list[str]]:
@@ -118,8 +162,18 @@ def load_all(base: Path) -> tuple[dict[str, dict], list[str]]:
 
 
 def public_view(item: dict | None) -> dict:
-    """What the website receives: the explanation if verified, otherwise a clear
-    'awaiting review' marker (drafts are never shown)."""
-    if not item or (item.get("review") or {}).get("status") != "verified":
+    """What the website receives. review_status is one of:
+      not_written         no explanation file exists
+      awaiting_review     written but its content isn't checked (draft or awaiting_review): NOT shown
+      status_unconfirmed  content checked, but current legal status could not be confirmed:
+                          shown with a prominent warning
+      verified            content checked and legal status checked (or no status check recorded,
+                          for items checked before the November 2026 audit)
+    """
+    if not item:
+        return {"review_status": "not_written", "explanation": None}
+    if (item.get("review") or {}).get("status") != "verified":
         return {"review_status": "awaiting_review", "explanation": None}
+    if (item.get("legal_status_check") or {}).get("result") == "unconfirmed":
+        return {"review_status": "status_unconfirmed", "explanation": item}
     return {"review_status": "verified", "explanation": item}

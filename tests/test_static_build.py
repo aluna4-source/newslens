@@ -55,6 +55,9 @@ def test_only_verified_explanations_are_published(site):
             key = item.get("key") or item.get("id")
             if item["review_status"] == "verified":
                 assert key in status["verified"] and item["explanation"]
+            elif item["review_status"] == "status_unconfirmed":
+                assert key in status["status_unconfirmed"] and item["explanation"]
+                assert item["explanation"]["legal_status_check"]["result"] == "unconfirmed"
             else:
                 assert item["explanation"] is None
                 assert key not in status["verified"]

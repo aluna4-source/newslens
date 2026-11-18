@@ -87,7 +87,7 @@ def test_only_verified_explanations_are_shown():
     assert public_view(good_item())["review_status"] == "verified"
     draft = good_item(review={"status": "draft", "checked_by": None, "checked_on": None})
     assert public_view(draft) == {"review_status": "awaiting_review", "explanation": None}
-    assert public_view(None)["review_status"] == "awaiting_review"
+    assert public_view(None) == {"review_status": "not_written", "explanation": None}
 
 
 def test_restates_title_detection():
@@ -146,6 +146,10 @@ def test_bill_explanation_matches_official_status(path):
 
 FR_TYPES = {"proposed_rule": {"Proposed Rule"}, "final_rule": {"Rule"}, "interim_final_rule": {"Rule"},
             "presidential_action": {"Presidential Document"}, "notice": {"Notice"}}
+# The Federal Register files some documents under "Proposed Rule" although they propose
+# nothing (a denial of rulemaking petitions, a withdrawal of proposals). Labeling those
+# "Proposed rule · not in effect" would mislead, so they may use "notice" instead.
+FILED_AS_PROPOSED_BUT_PROPOSE_NOTHING = {"2026-19642", "2025-17526"}
 
 
 @pytest.mark.parametrize("path", sorted((EXPLANATIONS / "policy").glob("*.json")), ids=lambda p: p.stem)
@@ -157,7 +161,8 @@ def test_policy_explanation_matches_federal_register_type(path):
     doc = next((d for d in data["documents"] if d["id"] == item["id"]), None)
     if doc is None:
         pytest.skip("document not in the current download")
-    assert doc["doc_type"] in FR_TYPES[item["legal_kind"]], f"{item['id']}: {item['legal_kind']} vs {doc['doc_type']}"
+    allowed = FR_TYPES[item["legal_kind"]] | ({"Proposed Rule"} if item["id"] in FILED_AS_PROPOSED_BUT_PROPOSE_NOTHING else set())
+    assert doc["doc_type"] in allowed, f"{item['id']}: {item['legal_kind']} vs {doc['doc_type']}"
     assert not restates_title(item["what_happened"]["en"], doc["title"])
 
 
@@ -192,7 +197,7 @@ def test_policy_endpoint_attaches_only_verified_explanations(web):
     docs = {d["id"]: d for d in client.get("/api/policy").get_json()["documents"]}
     assert docs["2099-00001"]["review_status"] == "verified" and docs["2099-00001"]["explanation"]["headline"]["en"]
     assert docs["2099-00002"]["review_status"] == "awaiting_review" and docs["2099-00002"]["explanation"] is None
-    assert docs["2099-00003"]["review_status"] == "awaiting_review"
+    assert docs["2099-00003"]["review_status"] == "not_written" and docs["2099-00003"]["explanation"] is None
 
 
 def test_explanations_status_endpoint(web):

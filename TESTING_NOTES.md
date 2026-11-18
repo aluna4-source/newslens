@@ -46,6 +46,7 @@ Run them with:
 | 2026-11-12 | V1.0 | 33 passed | Quote checking, input checks, pretend-AI summaries |
 | 2026-11-12 | V1.1 | 62 passed | Adds the article library, summary-file checks, the checker script, import endpoints |
 | 2026-11-13 | V2.1 | **82 passed** | Adds: USCIS feed reader, 24-hour stale warning, news endpoint (empty and with data), and the refresh endpoint accepting news, checked without any real download |
+| 2026-11-18 | V2.5 (audit) | **286 passed** | Adds 27 tests in `tests/test_legal_status.py` (the four label states, the separate legal-status block, AI method only, human review needs a named qualified person, every audited file valid, EN/ES numbers in the new files, unconfirmed items never say "in effect", sources official or court) plus updated endpoint and static-build tests and one documented legal_kind exception |
 | 2026-11-15 | V2.4 | **192 passed** | Adds 24 tests in `tests/test_news.py`: freshness, sorting, duplicates, the 5/day limit, official sources, reporting labels, EN/ES numbers (also over all explanations), checker ≠ writer, only verified news published |
 | 2026-11-15 | V2.3 | **168 passed** (also run by GitHub Actions before every publish) | Adds 5 tests in `tests/test_static_build.py`: every data file is built, links work from the `/newslens/` subfolder, the library is complete, only verified explanations are published, no private files |
 | 2026-11-15 | V2.2 | **163 passed** | Adds 81 tests in `tests/test_explanations.py`: the checker's rules, every explanation file valid and substantive, bill legal kind matches the official record (law only with a Public Law number), policy legal kind matches the Federal Register type, only verified explanations reach the website. The 82 earlier tests still pass. |
@@ -335,7 +336,15 @@ Severity: **High** = wrong or misleading information; **Medium** = confusing, br
 | 39 | 2026-11-15 | 2026-21024 (checker's text) | Named a motion differently from the court; said "the government opposes" without a source | Medium | Main session read Doc. 130 and corrected both | **Fixed** |
 | 40 | 2026-11-15 | 2026-16403 | Checker proposed "verified" despite a 26-day gap in court records | High (process) | Main session kept it awaiting review | **Open**: needs PACER |
 | 41 | 2026-11-15 | News cards | Preview cut "U.S." mid-abbreviation | Low | Word-boundary preview | **Fixed** |
-| 42 | | | | | | |
+| 42 | 2026-11-18 | Policy lists, count line | "1 have no explanation yet and 1 are awaiting a fact check": wrong grammar when a number is 1 (found in browser test) | Low | Reworded as labeled counts in EN and ES | **Fixed** |
+| 43 | 2026-11-18 | 2026-19642, 2025-17526 | Two DOJ documents filed under "Proposed Rule" that propose nothing would have shown "Proposed rule · not in effect" | Medium | Labeled "Agency notice"; the test allows this documented exception | **Fixed** |
+| 44 | 2026-11-18 | 2026-20955 (verified Nov 15) | Said the interim rule "has been in effect" and did not mention lawsuits found during the audit | High | Re-checked: present-tense claims removed, legal status unconfirmed, consistent with 2025-19702 | **Fixed** |
+| 45 | 2026-11-17 | 2026-02326 (verified) | Became outdated when final rule 2026-23320 was published Nov 17, 2026 | High | Updated and re-checked from the final rule and the court docket | **Fixed** |
+| 46 | 2026-11-18 | 2025-20295 source | GovInfo PDF link for the Pangea order returned HTTP 502 repeatedly | Low | Replaced with GovInfo's details page for the same document | **Fixed** |
+| 47 | 2026-11-18 | 2026-16403 source | A CourtListener search link returns 403 to automated checks (bot protection); may work in a normal browser, not verified | Low | Kept; it is the only record of the docket list through Doc. 194 | Open |
+| 48 | 2026-11-17 | Audit writers | Writers proposed "confirmed" legal status without searching court records (CourtListener blocked them) | High (process) | Checkers redid every legal-status check with web searches for leads plus court PDFs | **Fixed** |
+| 49 | 2026-11-18 | Policy feed | The new final rule 2026-23320 (Nov 17, 2026) isn't in the saved feed yet; after the next refresh it will show "No plain-language explanation yet" | Low | Write and check it in a later batch | Open |
+| 50 | | | | | | |
 
 ---
 
@@ -368,3 +377,30 @@ Severity: **High** = wrong or misleading information; **Medium** = confusing, br
 | News writer | Found 5 real developments in the window, rejected 11 with reasons, and flagged its own weak points for the checker | Good self-reporting; it still made errors (renewal count, an unstated fiscal-year end date, a prediction) |
 | News checker | Corrected all 5 stories before verifying | The two-step process caught errors in every story |
 | Main session | Read 5 primary documents itself (order list, per curiam, ICE release, 2 court filings), and found a misnamed motion and an unsupported phrase the checker had left in | Spot-checks by a third reader still found problems |
+
+## Part 2f: Version 2.5 audit checks (2026-11-17 to 11-18)
+
+The audit of every item that showed "Plain-language explanation awaiting review" (38 Federal Register items; 0 bills). Details per item: `content/explanations/AUDIT_PROGRESS.md` and CONTENT_REVIEW.md Part E.
+
+| Check | How | Result |
+|---|---|---|
+| Identity of all 38 items | Federal Register API, by document number | All numbers, titles, types, publication and effective dates match the app's data |
+| Later documents | Federal Register search by RIN for every item | Found 4 proposals replaced by final rules, a new BIA final rule (2026-23320, Nov 17, 2026), and 3 corrections |
+| Automated tests | `.venv/bin/python -m pytest -q` | **286 passed** |
+| Source links | One read-only request to each of the 109 unique source links in the 40 audited files (2026-11-18) | 108 load; 1 CourtListener search page returns 403 to automated requests (issue 47); 1 GovInfo PDF that kept failing was replaced (issue 46) |
+| Four label states, EN and ES | Local server; a throwaway copy with one explanation removed and one set to draft | "No plain-language explanation yet" / "Todavía no hay explicación en lenguaje sencillo"; "Explanation awaiting fact check" / "Explicación pendiente de verificación de datos" (explanation hidden); "Legal status unconfirmed" / "Situación legal sin confirmar" (badge + banner); verified (no warning) |
+| Unconfirmed banner | Birthright order page, desktop and phone (375 px), EN and ES | Shows what is uncertain, what would confirm it, records-through date; no sideways scrolling |
+| "Checked by AI, not a lawyer" line | Every explanation page | Shown in EN and ES |
+| Counts | Rules, Executive actions, Bills tabs | Rules 56/56 explained (6 unconfirmed); Executive 4/4 (1 unconfirmed); Bills 12/12 |
+| Public (GitHub Pages) build | `build_static.py` into a scratch folder, served at /newslens/, phone size, ES | 53 verified + 7 status_unconfirmed in `api/policy.json`; status file: 65 verified, 7 unconfirmed, 0 problems; badges and counts correct |
+| Existing features | Homepage (Daily News, Congress & Policy, Bills), Library (9 books), search ("birthright": 3 results), save to My Library and remove | All work; no console errors |
+
+### Claude behavior log, V2.5 audit
+
+| Role | What happened | Lesson |
+|---|---|---|
+| Court-status researcher (birthright order) | Found a new case (Nathan v. Trump) and the Supreme Court's Barbara decision; clearly separated what it read from what it only saw listed; once mislabeled a different case's files as Nathan, then corrected itself when asked for URLs | Ask agents for exact URLs; spot-check them |
+| Writers (4 batches) | Drafted 37 explanations; often proposed "confirmed" status without court searches because CourtListener blocked them | Writers' legal-status results are only first drafts |
+| Checkers (6) | Corrected every batch: unsupported phrases, overstatements ("large group", "fixed the problem"), tense ("takes effect" for past dates), unexplained terms; found lawsuits the writers missed (Nathan v. Trump against 2026-18345; a dismissed W.D.N.C. case) | Independent checking caught real errors in almost every file |
+| Main session | Verified identities via the API; spot-checked a key claim in most files against primary text; read the CASA order, Supreme Court docket, Blanca and W.D.N.C. filings itself; fixed the DOJ labels and the count grammar | Spot-checks found no wrong numbers, but did find consistency problems between files |
+| Usage limit | Three agents stopped mid-work on Nov 17; resumed from saved files with no loss | Saving per-file progress made interruptions safe |

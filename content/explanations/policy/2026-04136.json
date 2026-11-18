@@ -1,0 +1,97 @@
+{
+  "id": "2026-04136",
+  "kind": "policy",
+  "legal_kind": "interim_final_rule",
+  "headline": {
+    "en": "Lawyers and government agencies must now file online in immigration-related employment cases before OCAHO; people without lawyers may choose to",
+    "es": "Los abogados y las agencias del gobierno ahora deben presentar en línea en los casos de empleo relacionados con inmigración ante la OCAHO; las personas sin abogado pueden elegir hacerlo"
+  },
+  "what_happened": {
+    "en": "The Executive Office for Immigration Review (EOIR), part of the Justice Department, published an interim final rule on March 2, 2026, effective the same day. An interim final rule takes effect right away, before the agency finishes taking public comments. It covers the Office of the Chief Administrative Hearing Officer (OCAHO), which hears certain immigration-related employment cases. The rule requires attorneys, other authorized representatives, the Department of Homeland Security (DHS), and the Justice Department's Immigrant and Employee Rights Section (IER) to file documents through an online system, the OCAHO Portal. It also updates how documents are served (delivered to the other side) and makes several smaller procedural changes.",
+    "es": "La Oficina Ejecutiva de Revisión de Casos de Inmigración (EOIR), que forma parte del Departamento de Justicia, publicó una regla final provisional el 2 de marzo de 2026, vigente ese mismo día. Una regla final provisional entra en vigor de inmediato, antes de que la agencia termine de recibir comentarios del público. Cubre la Oficina del Director de Audiencias Administrativas (OCAHO), que decide ciertos casos de empleo relacionados con inmigración. La regla exige que los abogados, otros representantes autorizados, el Departamento de Seguridad Nacional (DHS) y la Sección de Derechos de Inmigrantes y Empleados (IER) del Departamento de Justicia presenten documentos mediante un sistema en línea, el Portal de la OCAHO. También actualiza cómo se notifican los documentos (cómo se entregan a la otra parte) y hace varios cambios de procedimiento menores."
+  },
+  "simple_terms": {
+    "en": "OCAHO is a court-like office inside the Justice Department. It hears cases about unlawful hiring of workers, immigration document fraud, and unfair immigration-related employment practices. Before, most papers were sent by mail, and email filing was a voluntary test. Now lawyers and government agencies must file online. People without a lawyer can still use paper, or choose to file online.",
+    "es": "La OCAHO es una oficina que funciona como un tribunal dentro del Departamento de Justicia. Decide casos sobre la contratación ilegal de trabajadores, el fraude de documentos de inmigración y las prácticas laborales injustas relacionadas con la inmigración. Antes, la mayoría de los papeles se enviaban por correo, y presentar por correo electrónico era una prueba voluntaria. Ahora los abogados y las agencias del gobierno deben presentar en línea. Las personas sin abogado todavía pueden usar papel, o elegir presentar en línea."
+  },
+  "before": {
+    "en": "According to the rule, OCAHO began a voluntary email filing pilot in May 2014 and later extended it indefinitely. Parties otherwise filed and served documents on paper, and in some cases by fax. The rules required an administrative law judge to schedule a hearing or prehearing conference within 30 days of receiving a respondent's answer.",
+    "es": "Según la regla, la OCAHO empezó en mayo de 2014 un programa piloto voluntario para presentar por correo electrónico y después lo extendió sin fecha de fin. Fuera de eso, las partes presentaban y notificaban documentos en papel y, en algunos casos, por fax. Las reglas exigían que un juez de derecho administrativo programara una audiencia o una conferencia previa dentro de los 30 días después de recibir la respuesta de la parte demandada."
+  },
+  "what_changes": {
+    "en": [
+      "Mandatory online filing through the OCAHO Portal for DHS, IER, and attorneys and authorized representatives, in new and pending cases. Users register through DOJ Login, the Justice Department's sign-in system, which checks identity with more than one step (multi-factor authentication).",
+      "Pro se parties (people without a lawyer) may choose online filing; once they opt in, they stay in for the case unless the judge allows otherwise. A judge may require online filing in a specific case when paper filing is infeasible or impracticable.",
+      "When all parties file online, OCAHO serves documents electronically for them. Otherwise, filers serve the other side by email, mail, or personal delivery. Fax filing is removed. OCAHO orders sent by email to online users count as served and can start appeal periods.",
+      "Rules for outages: if the system fails unexpectedly on a filing deadline, OCAHO will adjust deadlines; for planned outages, users must file another way in time. Classified information must still be filed on paper. OCAHO may suspend users who repeatedly misuse the system.",
+      "Signature rules allow ink, encrypted digital, electronic, and \"/s/\" signatures, depending on how a document is filed. Online filers do not need to send extra paper copies.",
+      "Other changes: removes the 30-day hearing-scheduling requirement, allows hearings by video in appropriate cases, lets judges refer cases to a settlement officer, and says discovery papers are not filed with the judge unless ordered."
+    ],
+    "es": [
+      "Presentación en línea obligatoria por el Portal de la OCAHO para el DHS, la IER, y los abogados y representantes autorizados, en casos nuevos y pendientes. Los usuarios se registran por DOJ Login, el sistema de acceso del Departamento de Justicia, que verifica la identidad en más de un paso (autenticación de varios factores).",
+      "Las partes pro se (personas sin abogado) pueden elegir presentar en línea; una vez que se inscriben, siguen así durante el caso salvo que el juez permita otra cosa. Un juez puede exigir la presentación en línea en un caso concreto cuando presentar en papel no es viable o no es práctico.",
+      "Cuando todas las partes presentan en línea, la OCAHO notifica los documentos electrónicamente por ellas. Si no, quien presenta debe notificar a la otra parte por correo electrónico, correo postal o entrega en persona. Se elimina la presentación por fax. Las órdenes de la OCAHO enviadas por correo electrónico a usuarios en línea cuentan como notificadas y pueden iniciar los plazos de apelación.",
+      "Reglas para fallas del sistema: si el sistema falla de forma imprevista el día de un plazo, la OCAHO ajustará los plazos; si la interrupción estaba anunciada, los usuarios deben presentar de otra forma a tiempo. La información clasificada se sigue presentando en papel. La OCAHO puede suspender a usuarios que abusen repetidamente del sistema.",
+      "Las reglas de firma permiten firmas con tinta, digitales cifradas, electrónicas y \"/s/\", según cómo se presente el documento. Quienes presentan en línea no tienen que enviar copias extra en papel.",
+      "Otros cambios: elimina el requisito de programar la audiencia en 30 días, permite audiencias por video en los casos apropiados, deja que los jueces remitan casos a un funcionario de conciliación y dice que los documentos de intercambio de pruebas (discovery) no se presentan ante el juez salvo que se ordene."
+    ]
+  },
+  "who_affected": {
+    "en": "Parties in OCAHO cases: DHS in cases about employer hiring and document rules (sections 274A and 274C of the Immigration and Nationality Act), IER and private attorneys in unfair immigration-related employment practice cases (section 274B), the employers and individuals on the other side, and their representatives.",
+    "es": "Las partes en casos ante la OCAHO: el DHS en casos sobre reglas de contratación y documentos de los empleadores (secciones 274A y 274C de la Ley de Inmigración y Nacionalidad), la IER y abogados privados en casos de prácticas laborales injustas relacionadas con la inmigración (sección 274B), los empleadores y las personas de la otra parte, y sus representantes."
+  },
+  "status": {
+    "en": "Interim final rule published March 2, 2026 (91 FR 9989), effective March 2, 2026. Comments were due by April 1, 2026. The Justice Department says the rule is exempt from advance notice and comment because it only concerns agency procedure. As of November 18, 2026, NewsLens found no final rule replacing it in the Federal Register.",
+    "es": "Regla final provisional publicada el 2 de marzo de 2026 (91 FR 9989), vigente desde el 2 de marzo de 2026. Los comentarios se debían presentar a más tardar el 1 de abril de 2026. El Departamento de Justicia dice que la regla no necesita aviso y comentario previos porque solo trata del procedimiento de la agencia. Al 18 de noviembre de 2026, NewsLens no encontró en el Federal Register una regla final que la reemplace."
+  },
+  "why_it_matters": {
+    "en": "The Justice Department says online filing will cut mail delays, especially for parties outside the continental United States, reduce confusion about filing dates, and save parties mailing costs. It says the rule changes how parties present their cases, not their legal rights.",
+    "es": "El Departamento de Justicia dice que la presentación en línea reducirá los retrasos del correo, sobre todo para partes fuera de la parte continental de Estados Unidos, reducirá la confusión sobre las fechas de presentación y ahorrará costos de envío a las partes. Dice que la regla cambia cómo las partes presentan sus casos, no sus derechos legales."
+  },
+  "sources": [
+    {
+      "title": "Office of the Chief Administrative Hearing Officer Electronic Filing (91 FR 9989, FR Doc. 2026-04136), interim final rule",
+      "publisher": "Federal Register / Executive Office for Immigration Review, Department of Justice",
+      "url": "https://www.federalregister.gov/documents/2026/03/02/2026-04136/office-of-the-chief-administrative-hearing-officer-electronic-filing",
+      "published": "2026-03-02",
+      "accessed": "2026-11-18",
+      "supports": "All statements: dates, OCAHO role and case types (INA 274A, 274B, 274C), email pilot history since May 2014, mandatory e-filing and who it covers, pro se opt-in, DOJ Login registration, service rules and removal of fax, outage rules, classified information, misuse suspension, signatures, duplicate copies, other amendments (28 CFR 68.2, 68.5, 68.13, 68.18, 68.52, 68.54), APA procedural exemption, DOJ's stated benefits."
+    },
+    {
+      "title": "eCFR, 28 CFR 68.6, as of 2026-11-16",
+      "publisher": "Electronic Code of Federal Regulations (Office of the Federal Register)",
+      "url": "https://www.ecfr.gov/current/title-28/chapter-I/part-68/section-68.6",
+      "published": null,
+      "accessed": "2026-11-18",
+      "supports": "The electronic filing provisions appear in the current regulation text."
+    }
+  ],
+  "time_sensitive_note": {
+    "en": "This is an interim final rule. The Justice Department may issue a final rule after reviewing comments, which could change these procedures.",
+    "es": "Es una regla final provisional. El Departamento de Justicia puede emitir una regla final después de revisar los comentarios, lo que podría cambiar estos procedimientos."
+  },
+  "legal_status_check": {
+    "result": "confirmed",
+    "checked_on": "2026-11-18",
+    "records_through": "2026-11-17",
+    "summary": {
+      "en": "The rule took effect March 2, 2026. A Federal Register search by its regulation identifier number (1125-AB23) found only this document, so no final rule, delay, or withdrawal has been published through November 17, 2026. Other 2026 rules amended the same part of the regulations (28 CFR part 68) for different topics. The current eCFR text of 28 CFR 68.6 (up to date as of November 16, 2026) includes the electronic filing provisions, and its only source note is this rule (91 FR 9996), so the later 2026 rules did not amend that section. No court challenge appeared in the sources reviewed; court dockets were not searched.",
+      "es": "La regla entró en vigor el 2 de marzo de 2026. Una búsqueda en el Federal Register por su número de identificación de regulación (1125-AB23) encontró solo este documento, así que hasta el 17 de noviembre de 2026 no se ha publicado regla final, aplazamiento ni retiro. Otras reglas de 2026 modificaron la misma parte del reglamento (28 CFR parte 68) sobre otros temas. El texto actual del eCFR del 28 CFR 68.6 (actualizado al 16 de noviembre de 2026) incluye las disposiciones de presentación electrónica, y su única nota de origen es esta regla (91 FR 9996), así que las reglas posteriores de 2026 no modificaron esa sección. En las fuentes revisadas no apareció ninguna demanda; no se buscaron expedientes judiciales."
+    },
+    "sources_checked": [
+      "Federal Register documents with RIN 1125-AB23 (searched 2026-11-18): only 2026-04136",
+      "Federal Register term search \"Office of the Chief Administrative Hearing Officer\" since 2026-03-01 (searched 2026-11-18): 2026-08484 (CALJ final rule) and 2026-16290 (marriage broker penalties) also concern 28 CFR part 68 on other topics",
+      "eCFR 28 CFR 68.6, current text (title 28 up to date as of 2026-11-16); source note: Dir. Order No. 04-2026, 91 FR 9996, Mar. 2, 2026"
+    ]
+  },
+  "human_legal_review": null,
+  "review": {
+    "status": "verified",
+    "method": "ai_source_check",
+    "written_by": "NewsLens writer agent (Claude), audit batch 4",
+    "written_on": "2026-11-18",
+    "checked_by": "independent checker (Claude subagent), audit batch 4",
+    "checked_on": "2026-11-18",
+    "notes": "Written from the rule's preamble (sections II-IV). The regulatory text was spot-checked only through the current eCFR 28 CFR 68.6. Whether 2026-08484 or 2026-16290 altered any e-filing provision was not checked in detail; their abstracts concern other topics. 'Fines against employers for hiring rules' simplifies INA 274A/274C cases as described in the rule; a checker may refine. Checker corrections (2026-11-18): simple_terms: removed unsupported 'small court' and 'fines against employers'; case types now follow the rule's description (unlawful employment, document fraud, unfair immigration-related employment practices, INA 274A/274C/274B); DOJ Login and multi-factor authentication explained; 'infeasible or impracticable' restored; legal-status summary now notes the eCFR source note shows no later amendment of 68.6. Regulatory text checked only for 68.6 via eCFR."
+  }
+}

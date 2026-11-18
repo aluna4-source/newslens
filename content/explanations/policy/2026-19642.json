@@ -1,0 +1,84 @@
+{
+  "id": "2026-19642",
+  "kind": "policy",
+  "legal_kind": "notice",
+  "headline": {
+    "en": "Justice Department turns down 10 requests for new rules, including 8 on asylum, detention and immigration court issues",
+    "es": "El Departamento de Justicia rechaza 10 solicitudes de nuevas reglas, entre ellas 8 sobre asilo, detención y cortes de inmigración"
+  },
+  "what_happened": {
+    "en": "On September 25, 2026, the Department of Justice (DOJ) published its answer to 10 letters and petitions asking it to write new regulations. It said no to all of them. Under the Administrative Procedure Act, any interested person may petition an agency to issue, change or repeal a rule. Eight of the requests were about immigration: asylum standards, interpreters at asylum interviews, bond and detention, review of Alternatives to Detention conditions, gender-based asylum claims, and a trafficking victims law. This document does not change any rule; it only explains why DOJ will not start the requested rulemakings.",
+    "es": "El 25 de septiembre de 2026, el Departamento de Justicia (DOJ) publicó su respuesta a 10 cartas y peticiones que le pedían redactar nuevos reglamentos. Las rechazó todas. Según la Ley de Procedimiento Administrativo (Administrative Procedure Act), cualquier persona interesada puede pedir a una agencia que emita, cambie o derogue una regla. Ocho de las solicitudes trataban de inmigración: criterios de asilo, intérpretes en las entrevistas de asilo, fianzas y detención, revisión de las condiciones de los programas de Alternativas a la Detención, solicitudes de asilo por violencia de género y una ley sobre víctimas de trata. Este documento no cambia ninguna regla; solo explica por qué el DOJ no iniciará los procesos de reglamentación solicitados."
+  },
+  "simple_terms": {
+    "en": "People and groups can ask the government to make new rules. Over several years, lawyers, members of Congress, advocacy groups and individuals asked the Justice Department for new immigration rules. The Justice Department has now said no to these requests and gave its reasons. Nothing in the existing rules changes because of this document.",
+    "es": "Las personas y los grupos pueden pedir al gobierno que haga nuevas reglas. Durante varios años, abogados, miembros del Congreso, organizaciones y personas particulares pidieron al Departamento de Justicia nuevas reglas de inmigración. El Departamento de Justicia ahora dijo que no a estas solicitudes y dio sus razones. Nada en las reglas existentes cambia por este documento."
+  },
+  "before": null,
+  "what_changes": {
+    "en": [
+      "Asylum \"unable or unwilling\" standard (100 law professors, 2021; Marta Alicia Mejia Alvarenga, 2023): denied. DOJ says Attorney General decision Matter of S-S-F-M- (2025) now controls and that the question is best decided case by case. For Mejia Alvarenga, DOJ adds that the 2021 executive order she relied on (E.O. 14010) was revoked and her case was already decided by a federal appeals court.",
+      "\"Particular social group\" rules (Sandra Beatriz Bustamante Leiva, 2023): denied. A particular social group is one of the grounds for asylum, based on belonging to a certain group. DOJ says E.O. 14010 was revoked on January 20, 2025. A request for rules under the William Wilberforce Trafficking Victims Protection Reauthorization Act of 2008 (TVPRA) (Jonathan M. Kaufman, 2022) was also turned down. DOJ says that letter is really about one person's case and that DOJ is already considering possible rules on the TVPRA.",
+      "Bond and detention (four members of Congress, 2023) and immigration judge review of Alternatives to Detention conditions (Amica Center and 28 other groups, 2024): denied. DOJ says these requests do not fit Executive Order 14165. That order sets a policy of detaining noncitizens arrested on suspicion of breaking federal or state law, to the maximum extent the law allows, until they are removed.",
+      "Interpreters at affirmative asylum interviews with U.S. Citizenship and Immigration Services (USCIS), where people apply for asylum outside of court (American Civil Liberties Union, or ACLU, and 52 other groups, 2024): denied because DOJ says that regulation belongs to the Department of Homeland Security, not DOJ.",
+      "Gender-based asylum protections (American Bar Association, 2024): denied. DOJ says Matter of S-S-F-M- and existing law are clear enough and that judge training does not need a regulation.",
+      "Two non-immigration requests were also denied: one about lab sales commissions under a kickback law, the Eliminating Kickbacks in Recovery Act (EKRA) and one asking for licenses to own high-velocity ammunition."
+    ],
+    "es": [
+      "Criterio de asilo de que el gobierno \"no puede o no quiere\" proteger (100 profesores de derecho, 2021; Marta Alicia Mejia Alvarenga, 2023): rechazadas. El DOJ dice que la decisión del Fiscal General Matter of S-S-F-M- (2025) ahora es la que rige y que la cuestión se decide mejor caso por caso. Para Mejia Alvarenga, el DOJ añade que la orden ejecutiva de 2021 en que se basaba (E.O. 14010) fue revocada y que una corte federal de apelaciones ya decidió su caso.",
+      "Reglas sobre \"grupo social determinado\" (Sandra Beatriz Bustamante Leiva, 2023): rechazada. Un grupo social determinado es uno de los motivos para pedir asilo, basado en pertenecer a cierto grupo. El DOJ dice que la E.O. 14010 fue revocada el 20 de enero de 2025. También se rechazó una solicitud de reglas bajo la ley de víctimas de trata de 2008 conocida como TVPRA (William Wilberforce Trafficking Victims Protection Reauthorization Act of 2008) (Jonathan M. Kaufman, 2022). El DOJ dice que esa carta en realidad trata del caso de una persona y que el DOJ ya está considerando posibles reglas sobre la TVPRA.",
+      "Fianzas y detención (cuatro miembros del Congreso, 2023) y revisión por un juez de inmigración de las condiciones de Alternativas a la Detención (Amica Center y otros 28 grupos, 2024): rechazadas. El DOJ dice que estas solicitudes no concuerdan con la Orden Ejecutiva 14165. Esa orden fija la política de detener, en la mayor medida que permita la ley y hasta su expulsión, a las personas no ciudadanas arrestadas por sospecha de violar leyes federales o estatales.",
+      "Intérpretes en las entrevistas de asilo afirmativo ante el Servicio de Ciudadanía e Inmigración de EE. UU. (USCIS), donde las personas piden asilo fuera de la corte (Unión Americana de Libertades Civiles, o ACLU, y otros 52 grupos, 2024): rechazada porque el DOJ dice que ese reglamento corresponde al Departamento de Seguridad Nacional, no al DOJ.",
+      "Protecciones de asilo por violencia de género (Colegio de Abogados de Estados Unidos, American Bar Association, 2024): rechazada. El DOJ dice que Matter of S-S-F-M- y la ley existente son lo bastante claros y que la capacitación de los jueces no necesita un reglamento.",
+      "También se rechazaron dos solicitudes que no son de inmigración: una sobre comisiones de ventas de laboratorios bajo una ley contra sobornos, la Eliminating Kickbacks in Recovery Act (EKRA) y otra que pedía licencias para poseer munición de alta velocidad."
+    ]
+  },
+  "who_affected": {
+    "en": "The people and groups that sent the requests. Because no rule changes, the existing rules and decisions on these topics stay as they were.",
+    "es": "Las personas y los grupos que enviaron las solicitudes. Como ninguna regla cambia, las reglas y decisiones existentes sobre estos temas siguen igual."
+  },
+  "status": {
+    "en": "Published September 25, 2026 (volume 91 of the Federal Register, page 60905) and dated September 21, 2026. The Federal Register lists it under proposed rules, but it does not propose any rule. Its official action is \"Petitions for rulemaking; denial.\" The date it lists is September 25, 2026. It changes no regulations. DOJ says the public can comment on any proposed rule it may publish on these topics in the future.",
+    "es": "Publicado el 25 de septiembre de 2026 (volumen 91 del Federal Register, página 60905) y fechado el 21 de septiembre de 2026. El Federal Register lo clasifica entre las propuestas de regla, pero no propone ninguna regla. Su acción oficial es el rechazo de peticiones de reglamentación (\"Petitions for rulemaking; denial\"). La fecha que indica es el 25 de septiembre de 2026. No cambia ningún reglamento. El DOJ dice que el público podrá comentar cualquier propuesta de regla que publique en el futuro sobre estos temas."
+  },
+  "why_it_matters": {
+    "en": "It shows that, for these asylum questions, DOJ says it will rely on Attorney General decisions and case-by-case rulings, not new regulations. It also shows DOJ applying a January 2025 executive order on detention to decline changes to bond and detention procedures.",
+    "es": "Muestra que, para estas cuestiones de asilo, el DOJ dice que se apoyará en decisiones del Fiscal General y en fallos caso por caso, y no en nuevos reglamentos. También muestra que el DOJ aplica una orden ejecutiva de enero de 2025 sobre detención para rechazar cambios en los procedimientos de fianza y detención."
+  },
+  "sources": [
+    {
+      "title": "Department of Justice; Response to Correspondence Requesting Rulemaking (91 FR 60905, FR Doc. 2026-19642)",
+      "publisher": "Federal Register / U.S. Department of Justice, Office of the Attorney General",
+      "url": "https://www.federalregister.gov/documents/2026/09/25/2026-19642/department-of-justice-response-to-correspondence-requesting-rulemaking",
+      "published": "2026-09-25",
+      "accessed": "2026-11-18",
+      "supports": "All content statements: ACTION line ('Petitions for rulemaking; denial'), SUMMARY (10 submissions, all declined), DATES, signature date September 21, 2026, Background (5 U.S.C. 553(e)), sections II.A-H (each immigration submission, its date and sender, and DOJ's reasons: Matter of S-S-F-M-, revocation of E.O. 14010 on January 20, 2025, Fifth Circuit decision in Mejia-Alvarenga v. Garland, TVPRA rulemaking under consideration, E.O. 14165, DHS authority over 8 CFR 208.9, training), sections III.A-B (EKRA and ammunition petitions), and the statements that the public may comment on future proposed rules. Federal Register document type 'Proposed Rule' from the API record."
+    }
+  ],
+  "time_sensitive_note": null,
+  "legal_status_check": {
+    "result": "not_applicable",
+    "checked_on": "2026-11-18",
+    "records_through": "2026-11-17",
+    "summary": {
+      "en": "Not applicable in the usual way: this document denies requests for new rules and does not create or change any regulation. It has no regulation identifier number. Federal Register keyword searches covering documents published through November 17, 2026 found no later DOJ document responding to these requests.",
+      "es": "No aplica de la forma habitual: este documento rechaza solicitudes de nuevas reglas y no crea ni cambia ningún reglamento. No tiene número de identificación de regulación. Las búsquedas por palabras clave en el Federal Register que abarcan documentos publicados hasta el 17 de noviembre de 2026 no encontraron ningún documento posterior del DOJ que responda a estas solicitudes."
+    },
+    "sources_checked": [
+      "Federal Register API record for 2026-19642 (read 2026-11-18): type Proposed Rule, action 'Petitions for rulemaking; denial', no RIN",
+      "Federal Register API, keyword search \"Response to Correspondence Requesting Rulemaking\" in documents published since 2025-01-01 (searched 2026-11-18): only 2026-19642",
+      "Federal Register API, keyword search \"requesting rulemaking\" in documents published since 2025-01-01 (searched 2026-11-18): only 2026-19642",
+      "Federal Register API, keyword search \"petition for rulemaking\" denial in documents published since 2025-01-01 (searched 2026-11-18): 52 results; no later DOJ document on these requests"
+    ]
+  },
+  "human_legal_review": null,
+  "review": {
+    "status": "verified",
+    "method": "ai_source_check",
+    "written_by": "NewsLens writer agent (Claude), audit batch 3",
+    "written_on": "2026-11-18",
+    "checked_by": "independent checker (Claude subagent), audit batch 3",
+    "checked_on": "2026-11-18",
+    "notes": "The whole document was read. 'Took effect on publication' is based on the DATES line (September 25, 2026) and the action being a denial; DOJ does not use the words 'effective date'. Note the document says '100 law professors' and the ACLU 'and 52 other organizations'. The 'Securing Our Borders' order is E.O. 14165 (January 20, 2025). Written and status-checked on 2026-11-18 after a usage-limit pause; the document was read on 2026-11-17. Checker corrections (2026-11-18): Added the publication date; 'any interested person' (the law's words) instead of 'anyone'; separated the TVPRA request and gave DOJ's reason for it; explained particular social group and affirmative asylum; described E.O. 14165 accurately (people arrested on suspicion of breaking the law); spelled out ACLU, TVPRA, EKRA; removed unsupported 'took effect on publication' and the unnamed affected group. | Main session 2026-11-18: legal_kind changed from proposed_rule to notice, because the document proposes no rule; the badge 'Proposed rule · not in effect' would misdescribe it. The status text already explains that the Federal Register files it under proposed rules."
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "id": "2026-14560",
+  "kind": "policy",
+  "legal_kind": "notice",
+  "headline": {
+    "en": "ICE gave the public 30 more days to comment on renewing a form used to bill \"Space Available\" passengers on ICE charter flights",
+    "es": "ICE dio al público 30 días más para comentar sobre la renovación de un formulario que se usa para cobrar a los pasajeros de \"espacio disponible\" en vuelos chárter de ICE"
+  },
+  "what_happened": {
+    "en": "U.S. Immigration and Customs Enforcement (ICE) published a 30-day notice on July 20, 2026 under the Paperwork Reduction Act. This law requires federal agencies to get approval from the Office of Management and Budget (OMB) before collecting information from the public. ICE said it would ask OMB to extend its approval of the \"Flight Manifest/Billing Agreement.\" ICE says this form is used to confirm \"Space Available\" passengers on ICE-chartered flights and to bill them the full coach (economy) fare for their seats. Comments were accepted until August 19, 2026.",
+    "es": "El Servicio de Inmigración y Control de Aduanas (ICE) publicó un aviso de 30 días el 20 de julio de 2026 bajo la Ley de Reducción de Trámites (Paperwork Reduction Act). Esta ley exige que las agencias federales obtengan la aprobación de la Oficina de Administración y Presupuesto (OMB) antes de recopilar información del público. ICE dijo que pediría a la OMB que extienda su aprobación del \"Flight Manifest/Billing Agreement\" (manifiesto de vuelo y acuerdo de facturación, traducción de NewsLens). ICE dice que este formulario se usa para confirmar a los pasajeros de \"espacio disponible\" (Space Available) en vuelos fletados por ICE y para cobrarles la tarifa completa de clase económica por sus asientos. Se aceptaron comentarios hasta el 19 de agosto de 2026."
+  },
+  "simple_terms": {
+    "en": "ICE uses a form to confirm certain passengers who fly on \"Space Available\" seats on flights ICE charters, and to bill them for those seats. Agencies need OMB's approval to keep using forms like this. This notice gave the public 30 more days to comment while ICE asked OMB to extend that approval. It does not change any immigration rule.",
+    "es": "ICE usa un formulario para confirmar a ciertos pasajeros que viajan en asientos de \"espacio disponible\" en vuelos que ICE fleta, y para cobrarles esos asientos. Las agencias necesitan la aprobación de la OMB para seguir usando formularios así. Este aviso dio al público 30 días más para comentar mientras ICE pedía a la OMB que extendiera esa aprobación. No cambia ninguna regla de inmigración."
+  },
+  "before": {
+    "en": "The notice says this is an extension of a collection OMB had already approved. ICE first published it for a 60-day comment period on December 17, 2025, received several comments, and says it addressed them in a supporting statement on reginfo.gov.",
+    "es": "El aviso dice que se trata de la extensión de una recopilación que la OMB ya había aprobado. ICE la publicó primero para un período de comentarios de 60 días el 17 de diciembre de 2025, recibió varios comentarios y dice que los respondió en una declaración de apoyo en reginfo.gov."
+  },
+  "what_changes": {
+    "en": [
+      "The notice describes this as an extension of the existing approval. It does not describe any change to the form.",
+      "ICE estimates 250 respondents, about 0.25 hours (15 minutes) for each response, 63 hours a year in total, and a total yearly cost to the public of $2,391.",
+      "ICE lists the affected public as individuals or households."
+    ],
+    "es": [
+      "El aviso describe esto como una extensión de la aprobación existente. No describe ningún cambio al formulario.",
+      "ICE calcula 250 personas que responden, unas 0.25 horas (15 minutos) por cada respuesta, 63 horas al año en total y un costo anual total para el público de $2,391.",
+      "ICE indica que el público afectado son personas u hogares."
+    ]
+  },
+  "who_affected": {
+    "en": "\"Space Available\" passengers on ICE-chartered flights, described in the notice as individuals or households. The notice does not say who these passengers are.",
+    "es": "Los pasajeros de \"espacio disponible\" en vuelos fletados por ICE, descritos en el aviso como personas u hogares. El aviso no dice quiénes son estos pasajeros."
+  },
+  "status": {
+    "en": "Paperwork Reduction Act notice published July 20, 2026 (91 FR 45280). The comment period closed August 19, 2026. This notice is a step in OMB's review; it does not itself approve the form or create any rule.",
+    "es": "Aviso bajo la Ley de Reducción de Trámites publicado el 20 de julio de 2026 (91 FR 45280). El período de comentarios cerró el 19 de agosto de 2026. Este aviso es un paso en la revisión de la OMB; por sí mismo no aprueba el formulario ni crea ninguna regla."
+  },
+  "why_it_matters": {
+    "en": "This is a routine paperwork step. ICE says it uses this form to bill \"Space Available\" passengers on its charter flights the full coach fare.",
+    "es": "Es un trámite de rutina. ICE dice que usa este formulario para cobrar la tarifa completa de clase económica a los pasajeros de \"espacio disponible\" en sus vuelos chárter."
+  },
+  "sources": [
+    {
+      "title": "Flight Manifest/Billing Agreement (91 FR 45280, FR Doc. 2026-14560), 30-day notice",
+      "publisher": "Federal Register / U.S. Immigration and Customs Enforcement, Department of Homeland Security",
+      "url": "https://www.federalregister.gov/documents/2026/07/20/2026-14560/flight-manifestbilling-agreement",
+      "published": "2026-07-20",
+      "accessed": "2026-11-18",
+      "supports": "All statements: purpose of the form, extension of a currently approved collection, earlier 60-day notice on December 17, 2025, comments addressed in supporting statement, comment deadline August 19, 2026, affected public, burden estimates."
+    },
+    {
+      "title": "Agency Information Collection Activities; Extension of a Currently Approved Collection: Flight Manifest/Billing Agreement (90 FR 58571, FR Doc. 2025-23087), 60-day notice",
+      "publisher": "Federal Register / U.S. Immigration and Customs Enforcement, Department of Homeland Security",
+      "url": "https://www.federalregister.gov/documents/2025/12/17/2025-23087/agency-information-collection-activities-extension-of-a-currently-approved-collection-flight",
+      "published": "2025-12-17",
+      "accessed": "2026-11-18",
+      "supports": "The earlier 60-day notice was published December 17, 2025, with comments due February 17, 2026 (Federal Register API metadata)."
+    }
+  ],
+  "time_sensitive_note": null,
+  "legal_status_check": {
+    "result": "not_applicable",
+    "checked_on": "2026-11-18",
+    "records_through": "2026-11-17",
+    "summary": {
+      "en": "This is a request for public comment on renewing a paperwork approval, not a rule, so there is no question of it being in effect or enforceable. A Federal Register search for \"Flight Manifest\" found no later notice on this collection after July 20, 2026, through November 17, 2026. NewsLens did not check OMB's decision on reginfo.gov.",
+      "es": "Es una solicitud de comentarios públicos sobre la renovación de una aprobación de trámites, no una regla, así que no se plantea si está en vigor o si es aplicable. Una búsqueda de \"Flight Manifest\" en el Federal Register no encontró avisos posteriores sobre esta recopilación después del 20 de julio de 2026, hasta el 17 de noviembre de 2026. NewsLens no verificó la decisión de la OMB en reginfo.gov."
+    },
+    "sources_checked": [
+      "Federal Register API, term search \"Flight Manifest\" (all dates, searched 2026-11-18)"
+    ]
+  },
+  "human_legal_review": null,
+  "review": {
+    "status": "verified",
+    "method": "ai_source_check",
+    "written_by": "NewsLens writer agent (Claude), audit batch 4",
+    "written_on": "2026-11-18",
+    "checked_by": "independent checker (Claude subagent), audit batch 4",
+    "checked_on": "2026-11-18",
+    "notes": "Written from the full notice text. The notice does not define 'Space Available' passengers, so no explanation of who they are is given. The OMB supporting statement on reginfo.gov and OMB's decision were not reviewed. The notice gives 0.25 hours per response; '15 minutes' is the same figure in minutes. Checker corrections (2026-11-18): headline and simple_terms no longer say this was the 'last chance' before ICE asked OMB (the notice says ICE was submitting the request to OMB and comments go to OMB); what_happened says ICE 'said it would' ask OMB; burden figures corrected (the notice gives 250 respondents, not 250 a year; 63 is annual hours); first what_changes item now only says what the notice says (an extension, no described change); why_it_matters attributed to ICE; '(traducción de NewsLens)' added to the Spanish rendering of the form title; 'Space Available' kept in quotes because the notice does not define it."
+  }
+}

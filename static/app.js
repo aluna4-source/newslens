@@ -245,21 +245,33 @@
       "reader.supportsEn": "(source notes in English)",
       // Version 2.2: explanation library
       "ex.read": "Read the explanation",
-      "ex.awaiting": "Plain-language explanation awaiting review",
-      "ex.awaitingBody": "NewsLens hasn't finished checking a plain-language explanation for this item, so this page shows only the official facts. Read the official document for the details.",
+      "ex.awaiting": "Explanation awaiting fact check",
+      "ex.awaitingBody": "A plain-language explanation has been written but its facts haven't been checked against the official sources yet, so it isn't shown. This page shows only the official facts. Read the official document for the details.",
+      "ex.notWritten": "No plain-language explanation yet",
+      "ex.notWrittenBody": "NewsLens hasn't written a plain-language explanation for this document yet. Everything below comes directly from the official record. Read the official document for the details.",
+      "ex.unconfirmed": "Legal status unconfirmed",
+      "ex.unconfirmedTitle": "We could not confirm whether this is in effect today",
+      "ex.unconfirmedBody": "The explanation below describes what the official document says; that part was checked. Whether it can be enforced right now could not be confirmed, so NewsLens does not say whether it is in effect.",
+      "ex.uncertain": "What is uncertain",
+      "ex.needed": "What would confirm it",
+      "ex.recordsThrough": "Records checked through {date} (checked on {checked}).",
+      "ex.statusCheck": "Legal status: {summary}",
+      "ex.statusChecked": "Legal status checked on {checked}, using records through {date}.",
+      "ex.aiCheck": "How this was checked: an automated AI source check (Claude agents) compared this explanation with the official sources listed. It was not reviewed by a lawyer.",
+      "ex.humanReview": "Reviewed by {who} ({qual}) on {date}.",
       "ex.s1": "What happened?", "ex.s2": "What does this mean in simple terms?", "ex.s3": "What was the rule before?",
       "ex.s4": "What would change?", "ex.s4done": "What changed?", "ex.s5": "Who could be affected?",
       "ex.s6": "Is this already law?", "ex.s7": "Why does this matter?", "ex.s8": "Where does this information come from?",
       "ex.whyIntroduced": "Why was it introduced?",
       "ex.beforeUnknown": "The official sources NewsLens reviewed don't describe the earlier rule, so it isn't summarized here.",
-      "ex.checked": "This explanation was checked against these sources on {date}.",
+      "ex.checked": "The facts in this explanation were checked against these sources on {date}.",
       "ex.official": "Read the official summary (English)",
       "ex.liveStatus": "Latest official record",
       "ex.officialTitle": "Official title",
       "ex.prev": "Previous", "ex.next": "Next", "ex.backBills": "All bills", "ex.backPolicy": "All policy updates",
       "ex.explained": "Explained",
       "ex.disclaimer": "This explanation is general information to help you understand official documents. It is not legal advice and may not fit your situation. For advice about your case, talk to an immigration attorney or a DOJ-accredited representative.",
-      "ex.explainedCount": "{a} of {b} items have a checked plain-language explanation. The rest say \"awaiting review\".",
+      "ex.explainedCount": "Checked plain-language explanations: {a} of {b} (legal status unconfirmed: {u}). No explanation yet: {n}. Awaiting a fact check: {w}.",
       "about.doc": "About this document",
       "lk.bill": "Bill in Congress · a proposal", "lk.enacted_law": "Law passed by Congress", "lk.proposed_rule": "Proposed rule · not in effect",
       "lk.final_rule": "Final rule · agency regulation", "lk.interim_final_rule": "Interim final rule · agency regulation",
@@ -482,21 +494,33 @@
       "reader.supportsEn": "(notas de la fuente en inglés)",
       // Versión 2.2: biblioteca de explicaciones
       "ex.read": "Leer la explicación",
-      "ex.awaiting": "Explicación en lenguaje sencillo pendiente de revisión",
-      "ex.awaitingBody": "NewsLens todavía no terminó de revisar una explicación en lenguaje sencillo para este documento, así que esta página muestra solo los datos oficiales. Lea el documento oficial para conocer los detalles.",
+      "ex.awaiting": "Explicación pendiente de verificación de datos",
+      "ex.awaitingBody": "Se escribió una explicación en lenguaje sencillo, pero sus datos todavía no se han comparado con las fuentes oficiales, así que no se muestra. Esta página muestra solo los datos oficiales. Lea el documento oficial para conocer los detalles.",
+      "ex.notWritten": "Todavía no hay explicación en lenguaje sencillo",
+      "ex.notWrittenBody": "NewsLens todavía no ha escrito una explicación en lenguaje sencillo para este documento. Todo lo que aparece abajo viene directamente del registro oficial. Lea el documento oficial para conocer los detalles.",
+      "ex.unconfirmed": "Situación legal sin confirmar",
+      "ex.unconfirmedTitle": "No pudimos confirmar si esto está vigente hoy",
+      "ex.unconfirmedBody": "La explicación de abajo describe lo que dice el documento oficial; esa parte se verificó. No se pudo confirmar si se puede aplicar en este momento, así que NewsLens no dice si está vigente.",
+      "ex.uncertain": "Qué no se sabe",
+      "ex.needed": "Qué haría falta para confirmarlo",
+      "ex.recordsThrough": "Registros revisados hasta el {date} (revisión del {checked}).",
+      "ex.statusCheck": "Situación legal: {summary}",
+      "ex.statusChecked": "Situación legal revisada el {checked}, con registros hasta el {date}.",
+      "ex.aiCheck": "Cómo se verificó: una revisión automática de fuentes con IA (agentes de Claude) comparó esta explicación con las fuentes oficiales indicadas. No la revisó un abogado.",
+      "ex.humanReview": "Revisado por {who} ({qual}) el {date}.",
       "ex.s1": "¿Qué pasó?", "ex.s2": "¿Qué significa en palabras sencillas?", "ex.s3": "¿Cuál era la regla antes?",
       "ex.s4": "¿Qué cambiaría?", "ex.s4done": "¿Qué cambió?", "ex.s5": "¿A quién podría afectar?",
       "ex.s6": "¿Ya es ley?", "ex.s7": "¿Por qué es importante?", "ex.s8": "¿De dónde viene esta información?",
       "ex.whyIntroduced": "¿Por qué se presentó?",
       "ex.beforeUnknown": "Las fuentes oficiales que revisó NewsLens no describen la regla anterior, así que no se resume aquí.",
-      "ex.checked": "Esta explicación se revisó con estas fuentes el {date}.",
+      "ex.checked": "Los datos de esta explicación se revisaron con estas fuentes el {date}.",
       "ex.official": "Leer el resumen oficial (en inglés)",
       "ex.liveStatus": "Registro oficial más reciente",
       "ex.officialTitle": "Título oficial",
       "ex.prev": "Anterior", "ex.next": "Siguiente", "ex.backBills": "Todos los proyectos de ley", "ex.backPolicy": "Todos los cambios de políticas",
       "ex.explained": "Explicado",
       "ex.disclaimer": "Esta explicación es información general para ayudarle a entender documentos oficiales. No es asesoría legal y puede no aplicarse a su situación. Para recibir consejo sobre su caso, hable con un abogado de inmigración o un representante acreditado por el Departamento de Justicia (DOJ).",
-      "ex.explainedCount": "{a} de {b} documentos tienen una explicación revisada en lenguaje sencillo. Los demás dicen \"pendiente de revisión\".",
+      "ex.explainedCount": "Explicaciones revisadas en lenguaje sencillo: {a} de {b} (situación legal sin confirmar: {u}). Todavía sin explicación: {n}. Pendientes de verificación de datos: {w}.",
       "about.doc": "Sobre este documento",
       "lk.bill": "Proyecto de ley · una propuesta", "lk.enacted_law": "Ley aprobada por el Congreso", "lk.proposed_rule": "Propuesta de regla · no está vigente",
       "lk.final_rule": "Regla final · reglamento de una agencia", "lk.interim_final_rule": "Regla final provisional · reglamento de una agencia",
@@ -1012,8 +1036,8 @@
       <h3>${esc(ex ? L(ex.headline) : d.title)}</h3>
       ${ex ? `<p class="official-title" lang="en">${esc(d.title)}</p>` : ""}
       <div class="card-meta"><span>${esc(agencyList(d.agencies))}</span><span>${esc(t("brief.published", { date: fmtDate(d.publication_date) }))}</span></div>
-      ${ex ? `<p class="simple-summary"><strong>${esc(t("brief.inSimpleTerms"))}:</strong> ${esc(firstSentences(L(ex.simple_terms)))}</p>`
-           : `<p>${awaitingChip()}</p><p class="simple-summary"><strong>${esc(t("about.doc"))}:</strong> ${esc(plainPolicy(d))}</p>`}
+      ${ex ? `${unconfirmed(d) ? `<p>${statusChip(d)}</p>` : ""}<p class="simple-summary"><strong>${esc(t("brief.inSimpleTerms"))}:</strong> ${esc(firstSentences(L(ex.simple_terms)))}</p>`
+           : `<p>${statusChip(d)}</p><p class="simple-summary"><strong>${esc(t("about.doc"))}:</strong> ${esc(plainPolicy(d))}</p>`}
       <p class="tiny muted">${esc(t("brief.lastChecked", { when: fmtDateTime(fetchedAt) }))}</p>
       <div class="card-actions"><a class="btn small primary" href="#/policy/${esc(d.id)}">${esc(ex ? t("ex.read") : t("common.readMore"))}</a>${ext(d.url, t("common.officialSource"))}</div>
     </article>`;
@@ -1458,7 +1482,7 @@
     const opt = (v, label, cur) => `<option value="${esc(v)}" ${String(cur) === String(v) ? "selected" : ""}>${esc(label)}</option>`;
     body.innerHTML = `
       ${freshnessLine("bills", d)}
-      ${bills.length ? `<p class="small muted">${esc(t("ex.explainedCount", { a: bills.filter(verified).length, b: bills.length }))}</p>` : ""}
+      ${bills.length ? `<p class="small muted">${esc(explainedCount(bills))}</p>` : ""}
       ${bills.length ? `<p class="small muted">${esc(t("congress.watchlist", { n: bills.filter((b) => b.curated).length }))}
         ${esc(d.discovery === "congress.gov" ? t("congress.discovered") : t("congress.keyHint"))}</p>` : ""}
       <form class="filters" data-form="bills" onsubmit="return false">
@@ -1473,9 +1497,43 @@
   }
 
   // ---- Explanation library: shared pieces ----
-  const verified = (item) => item && item.review_status === "verified" && item.explanation;
+  // An explanation is shown when its content was checked: "verified", or "status_unconfirmed"
+  // (content checked, current legal status not confirmed; shown with a warning).
+  const verified = (item) => item && ["verified", "status_unconfirmed"].includes(item.review_status) && item.explanation;
+  const unconfirmed = (item) => item && item.review_status === "status_unconfirmed";
   function legalKindChip(ex) { return ex ? `<span class="chip kind-chip">${esc(t(`lk.${ex.legal_kind}`))}</span>` : ""; }
-  function awaitingChip() { return `<span class="badge neutral">${esc(t("ex.awaiting"))}</span>`; }
+  // The label for an item, by state: no file / written but unchecked / legal status unconfirmed.
+  function statusChip(item) {
+    if (unconfirmed(item)) return `<span class="badge warn">${icon("alert")} ${esc(t("ex.unconfirmed"))}</span>`;
+    if (verified(item)) return "";
+    return `<span class="badge neutral">${esc(t(item && item.review_status === "awaiting_review" ? "ex.awaiting" : "ex.notWritten"))}</span>`;
+  }
+  function missingCallout(item) {
+    const key = item && item.review_status === "awaiting_review" ? "ex.awaiting" : "ex.notWritten";
+    return `<aside class="callout warn" role="note"><h3>${esc(t(key))}</h3><p>${esc(t(key + "Body"))}</p></aside>`;
+  }
+  function explainedCount(list) {
+    const n = (s) => list.filter((x) => x.review_status === s).length;
+    return t("ex.explainedCount", { a: list.filter(verified).length, b: list.length, u: n("status_unconfirmed"), n: n("not_written"), w: n("awaiting_review") });
+  }
+  function unconfirmedBanner(ex) {
+    const c = ex.legal_status_check || {};
+    return `<aside class="callout warn legal-unconfirmed" role="note">
+      <h3>${icon("alert")} ${esc(t("ex.unconfirmedTitle"))}</h3>
+      <p>${esc(t("ex.unconfirmedBody"))}</p>
+      ${c.uncertain ? `<p><strong>${esc(t("ex.uncertain"))}:</strong> ${esc(L(c.uncertain))}</p>` : ""}
+      ${c.needed ? `<p><strong>${esc(t("ex.needed"))}:</strong> ${esc(L(c.needed))}</p>` : ""}
+      ${c.records_through ? `<p class="small">${esc(t("ex.recordsThrough", { date: fmtDate(c.records_through), checked: fmtDate(c.checked_on) }))}</p>` : ""}
+    </aside>`;
+  }
+  function checkedNote(ex) {
+    const c = ex.legal_status_check;
+    const h = ex.human_legal_review;
+    return `<p class="tiny muted" style="margin-top:.75rem">${esc(t("ex.checked", { date: fmtDate(ex.review.checked_on) }))}</p>
+      ${c && c.result !== "unconfirmed" ? `<p class="tiny muted">${esc(t("ex.statusChecked", { checked: fmtDate(c.checked_on), date: fmtDate(c.records_through) }))}</p>` : ""}
+      <p class="tiny muted">${esc(t("ex.aiCheck"))}</p>
+      ${h ? `<p class="tiny muted">${esc(t("ex.humanReview", { who: h.reviewer, qual: h.qualification, date: fmtDate(h.date) }))}</p>` : ""}`;
+  }
   function firstSentences(text, n = 2) {
     const parts = String(text || "").match(/[^.!?]+[.!?]+(\s|$)/g) || [text || ""];
     return parts.slice(0, n).join("").trim();
@@ -1488,7 +1546,10 @@
     const sources = (ex.sources || []).map((s) => `<li><a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener noreferrer" lang="en">${esc(s.title)}</a>
         <div class="muted small" lang="en">${esc(s.publisher || "")}</div>
         <div class="tiny muted">${[s.published ? t("reader.published", { date: fmtDate(s.published) }) : "", s.accessed ? t("reader.accessed", { date: fmtDate(s.accessed) }) : ""].filter(Boolean).map(esc).join(" · ")}</div></li>`).join("");
+    const lsc = ex.legal_status_check;
+    const isUnconfirmed = lsc && lsc.result === "unconfirmed";
     return `
+      ${isUnconfirmed ? unconfirmedBanner(ex) : ""}
       ${ex.time_sensitive_note ? `<details class="ts-banner" role="note"><summary>${icon("alert")} <span><strong>${esc(t("reader.timeSensitive"))}.</strong> ${esc(t("ts.short"))} <u>${esc(t("ts.show"))}</u></span></summary><p>${esc(L(ex.time_sensitive_note))}</p></details>` : ""}
       ${sec(1, t("ex.s1"), `<p>${esc(L(ex.what_happened))}</p>`)}
       ${opts.isBill && ex.why_introduced ? `<aside class="callout"><h3>${esc(t("ex.whyIntroduced"))}</h3><p>${esc(L(ex.why_introduced))}</p></aside>` : ""}
@@ -1496,10 +1557,9 @@
       ${sec(3, t("ex.s3"), ex.before ? `<p>${esc(L(ex.before))}</p>` : `<p class="muted">${esc(t("ex.beforeUnknown"))}</p>`)}
       ${sec(4, done ? t("ex.s4done") : t("ex.s4"), `<ul class="ex-changes">${changes}</ul>`)}
       ${sec(5, t("ex.s5"), `<p>${esc(L(ex.who_affected))}</p>`)}
-      ${sec(6, t("ex.s6"), `<p>${esc(L(ex.status))}</p>${opts.liveStatus || ""}`)}
+      ${sec(6, t("ex.s6"), `${isUnconfirmed ? `<p><span class="badge warn">${icon("alert")} ${esc(t("ex.unconfirmed"))}</span></p>` : ""}<p>${esc(L(ex.status))}</p>${lsc ? `<p class="small"><strong>${esc(t("ex.statusCheck", { summary: "" }).trim())}</strong> ${esc(L(lsc.summary))}</p>` : ""}${opts.liveStatus || ""}`)}
       ${sec(7, t("ex.s7"), `<p>${esc(L(ex.why_it_matters))}</p>`)}
-      ${sec(8, t("ex.s8"), `<ul class="sources">${sources}</ul>
-        <p class="tiny muted" style="margin-top:.75rem">${esc(t("ex.checked", { date: fmtDate(ex.review.checked_on) }))}</p>`)}
+      ${sec(8, t("ex.s8"), `<ul class="sources">${sources}</ul>${checkedNote(ex)}`)}
       <p class="ex-disclaimer" role="note">${esc(t("ex.disclaimer"))}</p>`;
   }
   function itemNav(list, index, hrefOf, labelOf) {
@@ -1517,7 +1577,7 @@
       <h3>${esc(ex ? L(ex.headline) : b.title)}</h3>
       ${ex ? `<p class="official-title" lang="en">${esc(t("ex.officialTitle"))}: ${esc(b.title)}</p>` : (state.lang === "es" ? `<p class="lang-note">${esc(t("bill.officialTitle"))}</p>` : "")}
       ${stepper(b)}
-      ${ex ? `<p class="ex-lead">${esc(firstSentences(L(ex.simple_terms)))}</p>` : `<p>${awaitingChip()}</p>`}
+      ${ex ? `${unconfirmed(b) ? `<p>${statusChip(b)}</p>` : ""}<p class="ex-lead">${esc(firstSentences(L(ex.simple_terms)))}</p>` : `<p>${statusChip(b)}</p>`}
       <div class="card-meta">
         <span>${esc(t("bill.introduced"))}: ${esc(fmtDate(b.introduced))}</span>
         <span>${esc(t("bill.sponsor"))}: ${esc(b.sponsors[0]?.name || "—")}</span>
@@ -1616,7 +1676,7 @@
           ${bookmarkButton("bill", b.key, `${b.label} — ${b.title}`)}
         </div>
         ${ex ? explainerSections(ex, { isBill: true, liveStatus: live })
-             : `<aside class="callout warn" role="note"><h3>${esc(t("ex.awaiting"))}</h3><p>${esc(t("ex.awaitingBody"))}</p></aside>${live}`}
+             : `${missingCallout(b)}${live}`}
         ${crs}
         <section class="section"><h2>${esc(t("bill.timeline"))}</h2>
           ${state.lang === "es" ? `<p class="lang-note">${esc(t("common.englishOnly"))}</p>` : ""}
@@ -1655,7 +1715,7 @@
     body.innerHTML = `
       ${freshnessLine("policy", d)}
       <aside class="callout info"><p>${esc(t(group === "executive" ? "exec.intro" : "rules.intro"))}</p></aside>
-      <p class="small muted">${esc(t("ex.explainedCount", { a: docs.filter(verified).length, b: docs.length }))}</p>
+      <p class="small muted">${esc(explainedCount(docs))}</p>
       <aside class="callout warn" role="note"><p>${esc(t("policy.caveat"))}</p></aside>
       <form class="filters" data-form="policy" onsubmit="return false">
         <div class="field"><label for="p-q">${esc(t("filter.search"))}</label><input id="p-q" type="search" name="pq" value="${esc(filters.pq)}"></div>
@@ -1673,8 +1733,8 @@
       <h3>${esc(ex ? L(ex.headline) : doc.title)}</h3>
       ${ex ? `<p class="official-title" lang="en">${esc(t("ex.officialTitle"))}: ${esc(doc.title)}</p>` : ""}
       <div class="card-meta"><span>${esc(agencyList(doc.agencies))}</span><span>${esc(t("brief.published", { date: fmtDate(doc.publication_date) }))}</span></div>
-      ${ex ? `<p class="ex-lead">${esc(firstSentences(L(ex.simple_terms)))}</p>`
-           : `<p>${awaitingChip()}</p><p class="simple-summary"><strong>${esc(t("about.doc"))}:</strong> ${esc(plainPolicy(doc))}</p>`}
+      ${ex ? `${unconfirmed(doc) ? `<p>${statusChip(doc)}</p>` : ""}<p class="ex-lead">${esc(firstSentences(L(ex.simple_terms)))}</p>`
+           : `<p>${statusChip(doc)}</p><p class="simple-summary"><strong>${esc(t("about.doc"))}:</strong> ${esc(plainPolicy(doc))}</p>`}
       <div class="card-actions">
         <a class="btn small primary" href="#/policy/${esc(doc.id)}">${esc(ex ? t("ex.read") : t("bill.details"))} ${icon("arrowRight")}</a>
         ${ext(doc.url, t("fr.button"))}
@@ -1725,7 +1785,7 @@
         <div class="card-meta">${ex ? legalKindChip(ex) : `<span class="chip">${esc(docTypeLabel(doc.doc_type))}</span>`}${policyStateBadge(doc)}</div>
         <div class="card-actions" style="margin-bottom:1.5rem">${ext(doc.url, t("fr.button"), "btn small primary")}${bookmarkButton("policy", doc.id, doc.title)}</div>
         ${ex ? explainerSections(ex, { isBill: false, liveStatus: live })
-             : `<aside class="callout warn" role="note"><h3>${esc(t("ex.awaiting"))}</h3><p>${esc(t("ex.awaitingBody"))}</p></aside>
+             : `${missingCallout(doc)}
                 <p class="simple-summary"><strong>${esc(t("about.doc"))}:</strong> ${esc(plainPolicy(doc))}</p>${live}`}
         ${doc.abstract ? `<details class="official-box"><summary>${esc(t("ex.official"))}</summary><div class="official-text" lang="en">${esc(doc.abstract)}</div></details>` : ""}
         <aside class="callout warn" role="note"><p>${esc(t("policy.caveat"))}</p></aside>

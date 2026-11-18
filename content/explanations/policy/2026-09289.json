@@ -1,0 +1,104 @@
+{
+  "id": "2026-09289",
+  "kind": "policy",
+  "legal_kind": "interim_final_rule",
+  "headline": {
+    "en": "USCIS may deny, not just reject, a filing it later finds has an invalid signature",
+    "es": "USCIS puede negar, y no solo rechazar, un trámite en el que después encuentre una firma no válida"
+  },
+  "what_happened": {
+    "en": "The Department of Homeland Security (DHS) issued an interim final rule (a rule that takes effect right away, before the agency finishes taking public comments) about signatures on immigration requests. If U.S. Citizenship and Immigration Services (USCIS) accepts a request and later finds it was not validly signed, USCIS may now either reject it or deny it. A denial lets USCIS keep the filing fee. The rule applies to requests submitted on or after July 10, 2026, with an exception for applications for a certificate of citizenship.",
+    "es": "El Departamento de Seguridad Nacional (DHS) emitió una regla final provisional (una regla que entra en vigor de inmediato, antes de que la agencia termine de recibir comentarios del público) sobre las firmas en los trámites de inmigración. Si los Servicios de Ciudadanía e Inmigración de EE. UU. (USCIS) aceptan un trámite y después descubren que no tenía una firma válida, ahora USCIS puede rechazarlo o negarlo. Negarlo permite a USCIS quedarse con la tarifa. La regla se aplica a los trámites presentados a partir del 10 de julio de 2026, con una excepción para las solicitudes de certificado de ciudadanía."
+  },
+  "simple_terms": {
+    "en": "Immigration forms must be signed properly by the right person, by hand or through a USCIS online account. If a form is not signed properly, USCIS can send it back (a rejection) and return the fee. Sometimes USCIS notices the problem only after accepting the form. Now USCIS can deny the request instead. Then the fee is not returned, but the person can appeal in some cases or file again. DHS says signatures copied or pasted from another document, stamped, or signed by someone else, such as a lawyer or preparer, are not valid. A scanned or faxed copy of a form that was signed by hand is still acceptable.",
+    "es": "Los formularios de inmigración deben estar bien firmados por la persona correcta, a mano o mediante una cuenta en línea de USCIS. Si un formulario no está bien firmado, USCIS puede devolverlo (un rechazo) y devolver la tarifa. A veces USCIS nota el problema solo después de aceptar el formulario. Ahora USCIS puede negar el trámite en su lugar. En ese caso no se devuelve la tarifa, pero la persona puede apelar en algunos casos o volver a presentarlo. El DHS dice que las firmas copiadas o pegadas de otro documento, puestas con sello o hechas por otra persona, como un abogado o un preparador, no son válidas. Una copia escaneada o enviada por fax de un formulario firmado a mano sigue siendo aceptable."
+  },
+  "before": {
+    "en": "USCIS regulations said a request without a valid signature would be rejected. A rejected request is returned with its fee, keeps no filing date, and cannot be appealed. Since 2018, USCIS policy has said that if USCIS accepted a request and later found a deficient signature, it would deny the request. DHS says this policy was not applied consistently, and that people and officers did not clearly understand USCIS's authority.",
+    "es": "El reglamento de USCIS decía que un trámite sin firma válida sería rechazado. Un trámite rechazado se devuelve con su tarifa, no conserva fecha de presentación y no se puede apelar. Desde 2018, la política de USCIS decía que, si USCIS aceptaba un trámite y luego encontraba una firma deficiente, lo negaría. El DHS dice que esta política no se aplicaba de manera uniforme y que ni el público ni los oficiales entendían con claridad la autoridad de USCIS."
+  },
+  "what_changes": {
+    "en": [
+      "Every form, request or other document that requires a signature must be submitted with a valid signature.",
+      "If USCIS accepts a request and later finds it was not validly signed, USCIS may, in its discretion, reject it (return it with the fee) or deny it (keep the fee and find the person ineligible for the benefit).",
+      "A denial can be appealed for certain requests, and the person can generally file the request again. A rejection cannot be appealed.",
+      "DHS says USCIS will not let people fix (cure) an invalid signature after filing, but USCIS may still ask for evidence that a signature is valid or that the signer had authority.",
+      "Exception: an Application for Certificate of Citizenship (Form N-600) or Form N-600K may only be rejected, not denied, when the invalid signature is its only problem. DHS says this is because a person may generally file only one of these applications.",
+      "A correction published June 30, 2026 (FR Doc. C1-2026-09289) fixed a typing error in the rule's background section, changing 'p.m.' to 'PM' (policy memorandum) in seven places. It did not change the rule's regulatory text."
+    ],
+    "es": [
+      "Todo formulario, trámite u otro documento que requiera firma debe presentarse con una firma válida.",
+      "Si USCIS acepta un trámite y después encuentra que no tenía firma válida, USCIS puede, a su discreción, rechazarlo (devolverlo con la tarifa) o negarlo (quedarse con la tarifa y determinar que la persona no es elegible para el beneficio).",
+      "Una negación se puede apelar en ciertos trámites, y la persona en general puede volver a presentar el trámite. Un rechazo no se puede apelar.",
+      "El DHS dice que USCIS no permitirá corregir (subsanar) una firma no válida después de presentar el trámite, pero USCIS todavía puede pedir pruebas de que una firma es válida o de que quien firmó tenía autoridad para hacerlo.",
+      "Excepción: una Application for Certificate of Citizenship (solicitud de certificado de ciudadanía, Formulario N-600) o un Formulario N-600K solo se puede rechazar, no negar, cuando la firma no válida es su único problema. El DHS dice que esto se debe a que, en general, una persona solo puede presentar una de estas solicitudes.",
+      "Una corrección publicada el 30 de junio de 2026 (documento FR C1-2026-09289) arregló un error de escritura en la sección de antecedentes de la regla, cambiando 'p.m.' por 'PM' (memorando de política) en siete lugares. No cambió el texto reglamentario de la regla."
+    ]
+  },
+  "who_affected": {
+    "en": "Anyone who files a benefit request with USCIS, such as an application, petition, motion or appeal. DHS gives examples of invalid signatures it has seen, including a consulting firm that filed about 3,000 Form I-140 petitions with pasted signatures. The exception covers people applying for a certificate of citizenship on Forms N-600 and N-600K.",
+    "es": "Cualquier persona que presente un trámite de beneficios ante USCIS, como una solicitud, petición, moción o apelación. El DHS da ejemplos de firmas no válidas que ha visto, entre ellos una empresa de consultoría que presentó unas 3,000 peticiones con el Formulario I-140 con firmas pegadas. La excepción cubre a quienes solicitan un certificado de ciudadanía con los Formularios N-600 y N-600K."
+  },
+  "status": {
+    "en": "Interim final rule, published May 11, 2026 (91 FR 25479), effective July 10, 2026, for requests submitted on or after that date. Public comments were due July 10, 2026. A correction (FR Doc. C1-2026-09289, 91 FR 39382) was published June 30, 2026. The official online Code of Federal Regulations (eCFR, up to date as of November 13, 2026) shows the new text at 8 CFR 103.2(a)(7)(ii)(A). NewsLens found no later Federal Register document changing the rule.",
+    "es": "Regla final provisional, publicada el 11 de mayo de 2026 (91 FR 25479), vigente desde el 10 de julio de 2026 para los trámites presentados a partir de esa fecha. Los comentarios del público vencían el 10 de julio de 2026. El 30 de junio de 2026 se publicó una corrección (documento FR C1-2026-09289, 91 FR 39382). La versión oficial en línea del Código de Regulaciones Federales (eCFR, actualizada al 13 de noviembre de 2026) muestra el nuevo texto en 8 CFR 103.2(a)(7)(ii)(A). NewsLens no encontró ningún documento posterior en el Federal Register que cambie la regla."
+  },
+  "why_it_matters": {
+    "en": "When a request is denied instead of rejected, the person loses the filing fee and must pay again to appeal or refile. DHS says this can matter where deadlines, priority dates or visa limits apply, and that a denial also gives a right to appeal in some cases. DHS says the rule writes existing practice into the regulations and is meant to protect against fraud and against requests filed without a person's knowledge or consent.",
+    "es": "Cuando un trámite se niega en lugar de rechazarse, la persona pierde la tarifa y debe volver a pagar para apelar o presentarlo de nuevo. El DHS dice que esto puede importar cuando hay plazos, fechas de prioridad o límites de visas, y que una negación también da derecho a apelar en algunos casos. El DHS dice que la regla incorpora al reglamento una práctica ya existente y que busca proteger contra el fraude y contra trámites presentados sin el conocimiento o el consentimiento de una persona."
+  },
+  "sources": [
+    {
+      "title": "Signatures on Immigration Benefit Requests (Interim final rule, 91 FR 25479, FR Doc. 2026-09289)",
+      "publisher": "Federal Register / U.S. Department of Homeland Security",
+      "url": "https://www.federalregister.gov/documents/2026/05/11/2026-09289/signatures-on-immigration-benefit-requests",
+      "published": "2026-05-11",
+      "accessed": "2026-11-17",
+      "supports": "SUMMARY and DATES (effective July 10, 2026; comments due July 10, 2026); section II (applies to requests submitted on or after July 10, 2026; fee retained on denial; 2018 policy; inconsistent implementation); section III (rejection vs. denial, no appeal of rejection, valid signature types, 2010, 2016 and 2018 policies); section IV (invalid signature examples including about 3,000 Form I-140 petitions; no cure; evidence requests; N-600/N-600K exception; deadlines and priority dates; codifies existing procedures; fraud and consent concerns); regulatory text of 8 CFR 103.2(a)(7)(ii)(A)."
+    },
+    {
+      "title": "Signatures on Immigration Benefit Requests; Correction (91 FR 39382, FR Doc. C1-2026-09289)",
+      "publisher": "Federal Register / U.S. Department of Homeland Security",
+      "url": "https://www.federalregister.gov/documents/2026/06/30/C1-2026-09289/signatures-on-immigration-benefit-requests",
+      "published": "2026-06-30",
+      "accessed": "2026-11-17",
+      "supports": "The correction's seven changes replace 'p.m.' with 'PM' in the preamble background (pages 25481-25482); no change to regulatory text."
+    },
+    {
+      "title": "eCFR, 8 CFR 103.2, version up to date as of November 13, 2026",
+      "publisher": "Office of the Federal Register / Government Publishing Office (eCFR)",
+      "url": "https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-103/section-103.2",
+      "published": null,
+      "accessed": "2026-11-17",
+      "supports": "8 CFR 103.2(a)(7)(ii)(A)(1)-(3) shows the valid-signature requirement, 'may reject or deny', and the N-600/N-600K exception; version history shows a change effective 2026-07-10."
+    }
+  ],
+  "time_sensitive_note": null,
+  "legal_status_check": {
+    "result": "confirmed",
+    "checked_on": "2026-11-17",
+    "records_through": "2026-11-17",
+    "summary": {
+      "en": "Took effect July 10, 2026. A Federal Register search by its regulation identifier number (RIN 1615-AD17) found only this rule and its June 30, 2026 correction, which changed only 'p.m.' to 'PM' in seven places. The eCFR (up to date as of November 13, 2026) shows the new text at 8 CFR 103.2(a)(7)(ii)(A). Web searches found no lawsuit or court order about this rule; court dockets themselves could not be searched. No later change or court order was found in the records searched through November 17, 2026.",
+      "es": "Entró en vigor el 10 de julio de 2026. Una búsqueda en el Federal Register por su número de identificación de regulación (RIN 1615-AD17) encontró solo esta regla y su corrección del 30 de junio de 2026, que solo cambió 'p.m.' por 'PM' en siete lugares. El eCFR (actualizado al 13 de noviembre de 2026) muestra el nuevo texto en 8 CFR 103.2(a)(7)(ii)(A). Las búsquedas en internet no encontraron ninguna demanda ni orden judicial sobre esta regla; no se pudieron consultar directamente los expedientes judiciales. No se encontró ningún cambio posterior ni orden judicial en los registros revisados hasta el 17 de noviembre de 2026."
+    },
+    "sources_checked": [
+      "Federal Register API, documents with RIN 1615-AD17 (searched 2026-11-17): 2026-09289 and C1-2026-09289 only",
+      "Correction C1-2026-09289 (91 FR 39382, June 30, 2026), read in full",
+      "eCFR versioner API: 8 CFR 103.2 text as of 2026-11-13 and version history (versions 2026-05-11, 2026-07-10, 2026-08-31)",
+      "Web search for lawsuits against the signature rule (2026-11-17): none found; results were law-firm and news summaries",
+      "CourtListener docket search: not available (HTTP 403); not completed"
+    ]
+  },
+  "review": {
+    "status": "verified",
+    "method": "ai_source_check",
+    "written_by": "NewsLens writer agent (Claude), audit batch 2",
+    "written_on": "2026-11-17",
+    "checked_by": "independent checker (Claude subagent), audit batch 2",
+    "checked_on": "2026-11-17",
+    "notes": "The correction C1-2026-09289 was read in full: seven edits, all 'p.m.' to 'PM' in the background discussion of the 2016 and 2018 policy memoranda; it has no DATES section. The comment deadline in DATES equals the effective date (July 10, 2026). Legal status proposed as confirmed, with the limit that court databases could not be searched (CourtListener 403). Checker corrections (2026-11-17): every sentence checked against the IFR text, the correction and eCFR 8 CFR 103.2(a)(7)(ii)(A); removed 'including employers and people represented by lawyers' (not stated as such in the rule); attributed the list of invalid signature types to DHS and added, from the rule, that a scanned, copied or faxed version of a hand-signed form is acceptable, so 'copied' is not misread; replaced sources_checked with the searches actually done (writer's full-text search not re-run, removed)."
+  },
+  "human_legal_review": null
+}

@@ -1,0 +1,98 @@
+{
+  "id": "2026-18949",
+  "kind": "policy",
+  "legal_kind": "final_rule",
+  "headline": {
+    "en": "Correction puts back the document list for children of foreign government employees registering as permanent residents",
+    "es": "Una corrección restablece la lista de documentos para los hijos de empleados de gobiernos extranjeros que se registran como residentes permanentes"
+  },
+  "what_happened": {
+    "en": "The Department of Homeland Security (DHS) published a correction to its September 9, 2026 interim final rule (FR Doc. 2026-18345) about U.S.-born children of foreign government employees who are not U.S. citizens. That rule accidentally removed, from 8 CFR 264.2(c)(2), the list of documents these children must submit with Form I-485 to register as permanent residents. This correction puts the list back, with small changes so it fits children whose parent is a foreign government employee but not a diplomat.",
+    "es": "El Departamento de Seguridad Nacional (DHS) publicó una corrección a su regla final provisional del 9 de septiembre de 2026 (documento FR 2026-18345) sobre los hijos nacidos en EE. UU. de empleados de gobiernos extranjeros que no son ciudadanos estadounidenses. Esa regla eliminó por error, de 8 CFR 264.2(c)(2), la lista de documentos que estos niños deben presentar con el Formulario I-485 para registrarse como residentes permanentes. Esta corrección vuelve a poner la lista, con pequeños cambios para que se ajuste a los niños cuyo padre o madre es empleado de un gobierno extranjero pero no es diplomático."
+  },
+  "simple_terms": {
+    "en": "When DHS issued the rule, a mistake in its editing instructions deleted a list of required documents from the regulations. This correction adds the list back. It also says a waiver form that diplomats' children file is needed only when it applies, and it asks for proof of the parent's government job. DHS says the correction does not change the rule's policies.",
+    "es": "Cuando el DHS emitió la regla, un error en sus instrucciones de edición borró del reglamento una lista de documentos obligatorios. Esta corrección vuelve a agregar la lista. También dice que un formulario de renuncia que presentan los hijos de diplomáticos solo se exige cuando corresponde, y pide pruebas del empleo del padre o la madre en el gobierno. El DHS dice que la corrección no cambia las políticas de la regla."
+  },
+  "before": {
+    "en": "The September 9, 2026 rule was meant to change only the opening sentence of 8 CFR 264.2(c)(2) and keep the list below it. Because its instructions were not clear, the published regulations dropped the list of evidence. DHS says the evidence changes for children of foreign government employees had already been made in the Form I-485 information collection approved with the rule.",
+    "es": "La regla del 9 de septiembre de 2026 pretendía cambiar solo la oración inicial de 8 CFR 264.2(c)(2) y mantener la lista que la sigue. Como sus instrucciones no eran claras, el reglamento publicado quedó sin la lista de pruebas. El DHS dice que los cambios en las pruebas para los hijos de empleados de gobiernos extranjeros ya se habían hecho en la recopilación de información del Formulario I-485 aprobada junto con la regla."
+  },
+  "what_changes": {
+    "en": [
+      "Restores the list of what to submit: Form I-485 with the fee and required initial evidence, Form G-325A (biographic information), the applicant's birth certificate, a list of all arrivals in and departures from the United States, proof of continuous residence in the United States, and two photographs, which an officer may waive for just cause. (Under 8 CFR 264.2(c)(3), children under 14 do not submit Form G-325A.)",
+      "Form I-508, Waiver of Rights, Privileges, Exemptions, and Immunities, is now required only if applicable. DHS says children whose parent was a foreign government employee but not a foreign diplomatic officer may not need to file it.",
+      "Instead of proof of the parent's diplomatic classification, the applicant submits official confirmation of the parent's foreign government employment, including job title and, if applicable, diplomatic classification at the time of the child's birth.",
+      "Timing: the correction is effective September 16, 2026 and applies as of September 4, 2026, so DHS will apply the corrected rule to children born on or after September 4, 2026, the same as the original rule."
+    ],
+    "es": [
+      "Restablece la lista de lo que hay que presentar: el Formulario I-485 con la tarifa y las pruebas iniciales exigidas, el Formulario G-325A (información biográfica), el acta de nacimiento del solicitante, una lista de todas sus entradas y salidas de Estados Unidos, pruebas de residencia continua en Estados Unidos y dos fotografías, que un oficial puede dispensar por causa justificada. (Según 8 CFR 264.2(c)(3), los niños menores de 14 años no presentan el Formulario G-325A).",
+      "El Formulario I-508, Waiver of Rights, Privileges, Exemptions, and Immunities (renuncia a derechos, privilegios, exenciones e inmunidades), ahora solo se exige si corresponde. El DHS dice que los niños cuyo padre o madre era empleado de un gobierno extranjero pero no funcionario diplomático extranjero pueden no tener que presentarlo.",
+      "En lugar de pruebas de la categoría diplomática del padre o la madre, el solicitante presenta una confirmación oficial del empleo del padre o la madre en el gobierno extranjero, con su cargo y, si corresponde, su categoría diplomática en el momento del nacimiento del niño.",
+      "Fechas: la corrección entra en vigor el 16 de septiembre de 2026 y se aplica desde el 4 de septiembre de 2026, así que el DHS aplicará la regla corregida a los niños nacidos a partir del 4 de septiembre de 2026, igual que la regla original."
+    ]
+  },
+  "who_affected": {
+    "en": "Children born in the United States on or after September 4, 2026 to a foreign government employee, when neither parent is a U.S. citizen, who apply on Form I-485 to register as lawful permanent residents, and their parents.",
+    "es": "Los niños nacidos en Estados Unidos a partir del 4 de septiembre de 2026 de un empleado de un gobierno extranjero, cuando ninguno de los padres es ciudadano estadounidense, que solicitan con el Formulario I-485 registrarse como residentes permanentes legales, y sus padres."
+  },
+  "status": {
+    "en": "Correcting amendment (a technical fix to the text of an earlier rule), published September 16, 2026 (91 FR 58575). It is effective September 16, 2026 and applies as of September 4, 2026. DHS issued it without public comment, saying it corrects a technical error and does not change the policies in the interim final rule. Its practical effect depends on the interim final rule it corrects (FR Doc. 2026-18345). DHS has said it will not apply that rule to children protected by a court injunction in CASA, Inc. v. Trump unless the government obtains relief from it. A lawsuit filed September 28, 2026 (Nathan v. Trump, federal court in Washington, D.C.) asks a court to set aside that interim final rule.",
+    "es": "Enmienda de corrección (un arreglo técnico del texto de una regla anterior), publicada el 16 de septiembre de 2026 (91 FR 58575). Entra en vigor el 16 de septiembre de 2026 y se aplica desde el 4 de septiembre de 2026. El DHS la emitió sin comentarios del público, diciendo que corrige un error técnico y no cambia las políticas de la regla final provisional. Su efecto práctico depende de la regla final provisional que corrige (documento FR 2026-18345). El DHS ha dicho que no aplicará esa regla a los niños protegidos por una orden judicial en el caso CASA, Inc. v. Trump a menos que el gobierno obtenga que se levante. Una demanda presentada el 28 de septiembre de 2026 (caso Nathan v. Trump, tribunal federal de Washington, D.C.) pide a un tribunal que anule esa regla final provisional."
+  },
+  "why_it_matters": {
+    "en": "Without this correction, the regulations would not list the documents these children need to register as permanent residents. The correction also matches the regulations to the updated Form I-485, which already asked for proof of the parent's government employment rather than diplomatic status.",
+    "es": "Sin esta corrección, el reglamento no indicaría los documentos que estos niños necesitan para registrarse como residentes permanentes. La corrección también hace coincidir el reglamento con el Formulario I-485 actualizado, que ya pedía pruebas del empleo del padre o la madre en el gobierno y no de su estatus diplomático."
+  },
+  "sources": [
+    {
+      "title": "Registration of Lawful Permanent Residence for Children Born to Foreign Government Employees in the United States; Correction (Correcting amendment, 91 FR 58575, FR Doc. 2026-18949)",
+      "publisher": "Federal Register / U.S. Department of Homeland Security",
+      "url": "https://www.federalregister.gov/documents/2026/09/16/2026-18949/registration-of-lawful-permanent-residence-for-children-born-to-foreign-government-employees-in-the",
+      "published": "2026-09-16",
+      "accessed": "2026-11-17",
+      "supports": "All statements about the correction: SUMMARY, DATES (effective September 16, 2026, applicable as of September 4, 2026), section I (unclear amendatory instructions removed the evidentiary sub-paragraphs; Form I-508 'if applicable'; parent's foreign government employment instead of diplomatic classification; changes already made in the Form I-485 information collection; applies to children born on or after September 4, 2026), section II (no notice and comment; technical error, no substantive change), and the corrected text of 8 CFR 264.2(c)(2)."
+    },
+    {
+      "title": "Registration of Lawful Permanent Residence for Children Born to Foreign Government Employees in the United States (Interim final rule, 91 FR 57249, FR Doc. 2026-18345)",
+      "publisher": "Federal Register / U.S. Department of Homeland Security",
+      "url": "https://www.federalregister.gov/documents/2026/09/09/2026-18345/registration-of-lawful-permanent-residence-for-children-born-to-foreign-government-employees-in-the",
+      "published": "2026-09-09",
+      "accessed": "2026-11-17",
+      "supports": "The rule being corrected: who it covers (neither parent a U.S. citizen, at least one parent a foreign government employee), and DHS's statement that it will not implement the rule for CASA class members unless the government obtains relief from the injunction."
+    },
+    {
+      "title": "eCFR, 8 CFR 264.2, version up to date as of November 13, 2026, and its version history",
+      "publisher": "Office of the Federal Register / Government Publishing Office (eCFR)",
+      "url": "https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-264/section-264.2",
+      "published": null,
+      "accessed": "2026-11-17",
+      "supports": "The corrected evidence list, including 'Official confirmation of the applicant's parent's foreign government employment', appears in the current 8 CFR 264.2(c)(2); version history shows changes on 2026-09-09 and 2026-09-16."
+    }
+  ],
+  "time_sensitive_note": null,
+  "legal_status_check": {
+    "result": "not_applicable",
+    "checked_on": "2026-11-17",
+    "records_through": "2026-11-17",
+    "summary": {
+      "en": "This is a technical correction, so its status follows the interim final rule it corrects (FR Doc. 2026-18345), whose own legal status is checked separately and is unconfirmed because of pending court cases (CASA, Inc. v. Trump and Nathan v. Trump). A Federal Register search by RIN 1615-AD24 found no document after this correction. The eCFR (up to date as of November 13, 2026) shows the corrected text of 8 CFR 264.2(c)(2), including the restored evidence list.",
+      "es": "Es una corrección técnica, así que su situación depende de la regla final provisional que corrige (documento FR 2026-18345), cuya situación legal se revisa por separado y no está confirmada por casos judiciales pendientes (CASA, Inc. v. Trump y Nathan v. Trump). Una búsqueda en el Federal Register por el RIN 1615-AD24 no encontró ningún documento posterior a esta corrección. El eCFR (actualizado al 13 de noviembre de 2026) muestra el texto corregido de 8 CFR 264.2(c)(2), incluida la lista de pruebas restablecida."
+    },
+    "sources_checked": [
+      "Federal Register API, documents with RIN 1615-AD24 (searched 2026-11-17): 2026-18345 and 2026-18949 only",
+      "eCFR versioner API: 8 CFR 264.2 text as of 2026-11-13 and version history (changes 2026-09-09 and 2026-09-16)",
+      "Legal status of the underlying interim final rule: see the separate check in 2026-18345 (unconfirmed; CASA, Inc. v. Trump ECF 182 and 193, Nathan v. Trump ECF 1 and 48 read)"
+    ]
+  },
+  "review": {
+    "status": "verified",
+    "method": "ai_source_check",
+    "written_by": "NewsLens writer agent (Claude), audit batch 2",
+    "written_on": "2026-11-17",
+    "checked_by": "independent checker (Claude subagent), audit batch 2",
+    "checked_on": "2026-11-17",
+    "notes": "Kept short, as requested, and linked to 2026-18345. The correction says the earlier regulations asked for evidence of the parent's diplomatic classification; the exact pre-September 2026 wording of 8 CFR 264.2(c)(2) was not separately read, so 'before' describes only what the correction itself says. The restored list cites Form G-325A, as printed in the correction (the interim final rule itself discusses Form G-325R for alien registration); a checker may want to confirm this is intentional. Form I-508's official title is kept in English in the Spanish text with a NewsLens translation. Checker corrections (2026-11-17): every statement checked against the correction's text and the current eCFR 8 CFR 264.2(c)(2); G-325A in the list is as printed in the correction and in the current eCFR, and the checker added the eCFR rule (264.2(c)(3)) that children under 14 do not submit it; added the Nathan v. Trump lawsuit against the underlying IFR (confirmed from the complaint, D.D.C. 1:26-cv-03377 ECF 1) to status and to the legal-status summary."
+  },
+  "human_legal_review": null
+}

@@ -1,0 +1,85 @@
+{
+  "id": "2026-17119",
+  "kind": "policy",
+  "legal_kind": "proposed_rule",
+  "headline": {
+    "en": "Proposal: USCIS's genealogy program would stop providing old immigration records once they move to the National Archives",
+    "es": "Propuesta: el programa de genealogía de USCIS dejaría de dar registros antiguos de inmigración cuando pasen al Archivo Nacional"
+  },
+  "what_happened": {
+    "en": "On August 21, 2026, the Department of Homeland Security (DHS) proposed to change the rules for the genealogy program of U.S. Citizenship and Immigration Services (USCIS). The program sells searches and copies of old immigration records to family historians and researchers. Under the proposal, USCIS would only provide historical records that have not yet been transferred to the National Archives and Records Administration (NARA). For records NARA already holds, USCIS would tell requesters to ask NARA directly. DHS says that over time all these records will move to NARA, so the program would gradually end.",
+    "es": "El 21 de agosto de 2026, el Departamento de Seguridad Nacional (DHS) propuso cambiar las reglas del programa de genealogía del Servicio de Ciudadanía e Inmigración de EE. UU. (USCIS). El programa vende búsquedas y copias de registros antiguos de inmigración a personas que investigan la historia de su familia y a otros investigadores. Con la propuesta, USCIS solo entregaría los registros históricos que todavía no se hayan transferido a la Administración Nacional de Archivos y Registros (NARA). Para los registros que ya tiene NARA, USCIS indicaría a los solicitantes que se los pidan directamente a NARA. El DHS dice que con el tiempo todos estos registros pasarán a NARA, así que el programa terminaría poco a poco."
+  },
+  "simple_terms": {
+    "en": "People researching an ancestor who immigrated long ago can ask USCIS for old files, such as naturalization records. The government is required to send these permanent records to the National Archives. This proposal says that once a file is at the National Archives, people would have to request it there instead of from USCIS. It is only a proposal. Nothing changes unless DHS publishes a final rule.",
+    "es": "Si una persona investiga a un antepasado que inmigró hace mucho tiempo, puede pedir a USCIS archivos antiguos, como registros de naturalización. El gobierno tiene la obligación de enviar estos registros permanentes al Archivo Nacional. Esta propuesta dice que, una vez que un archivo esté en el Archivo Nacional, habría que pedirlo allí y no a USCIS. Es solo una propuesta. Nada cambia a menos que el DHS publique una regla final."
+  },
+  "before": {
+    "en": "The genealogy program was created by a 2008 rule as a fee-for-service program. Its rules are in sections 103.38 to 103.40 of title 8 of the Code of Federal Regulations (8 CFR). It covers \"historical records\" such as naturalization certificate files from September 27, 1906 to April 1, 1956, visa files (from July 1, 1924) and registry files (from March 2, 1929) up to March 31, 1944, and alien files numbered below 8 million with documents dated before May 1, 1951. The current rules do not explain that NARA has found these records permanent, so they must be transferred to NARA. USCIS charges $80 for a paper request and $30 for an online request. Since May 17, 2024, USCIS no longer processes requests for 1940 to 1944 alien registration forms, which are available through NARA.",
+    "es": "El programa de genealogía se creó con una regla de 2008 como un programa de servicios con tarifa. Sus reglas están en las secciones 103.38 a 103.40 del título 8 del Código de Reglamentos Federales (8 CFR). Abarca \"registros históricos\" como los expedientes de certificados de naturalización del 27 de septiembre de 1906 al 1 de abril de 1956, los expedientes de visas (desde el 1 de julio de 1924) y de registro (desde el 2 de marzo de 1929) hasta el 31 de marzo de 1944, y los expedientes de extranjeros con número menor a 8 millones con documentos fechados antes del 1 de mayo de 1951. Las reglas actuales no explican que NARA determinó que estos registros son permanentes, por lo que deben transferirse a NARA. USCIS cobra $80 por una solicitud en papel y $30 por una solicitud en línea. Desde el 17 de mayo de 2024, USCIS ya no tramita solicitudes de los formularios de registro de extranjeros de 1940 a 1944, que están disponibles a través de NARA."
+  },
+  "what_changes": {
+    "en": [
+      "USCIS would produce only historical records that have not been transferred to NARA under published records schedules, the official timetables for moving records (proposed 8 CFR 103.38(a)).",
+      "The definitions of historical records and records requests would exclude files, forms and documents whose legal custody has moved to NARA (proposed 8 CFR 103.39 and 103.40).",
+      "If someone asks USCIS for a record already transferred, USCIS would search and then tell them to request it from NARA. USCIS would post notices on its genealogy web page about which records have moved.",
+      "DHS does not plan to add new records to the program, so it expects the genealogy program to end over time as all historical records move to NARA."
+    ],
+    "es": [
+      "USCIS solo entregaría registros históricos que no se hayan transferido a NARA según los calendarios de registros publicados, es decir, los plazos oficiales para trasladar registros (8 CFR 103.38(a) propuesto).",
+      "Las definiciones de registros históricos y de solicitudes de registros excluirían los expedientes, formularios y documentos cuya custodia legal haya pasado a NARA (8 CFR 103.39 y 103.40 propuestos).",
+      "Si alguien pide a USCIS un registro ya transferido, USCIS lo buscaría y luego le indicaría que lo pida a NARA. USCIS publicaría avisos en su página web de genealogía sobre qué registros se han transferido.",
+      "El DHS no planea agregar registros nuevos al programa, así que espera que el programa de genealogía termine con el tiempo a medida que todos los registros históricos pasen a NARA."
+    ]
+  },
+  "who_affected": {
+    "en": "People who use Form G-1041 to search USCIS historical indexes and Form G-1041A to get copies of historical records, such as genealogists and historians. DHS says it received about 8,953 index search requests and 5,790 records requests a year on average from fiscal years 2020 to 2024. DHS says more than 95 percent were filed online.",
+    "es": "Personas que usan el Formulario G-1041 para buscar en los índices históricos de USCIS y el Formulario G-1041A para obtener copias de registros históricos, como genealogistas e historiadores. El DHS dice que recibió en promedio unas 8,953 solicitudes de búsqueda en índices y 5,790 solicitudes de registros al año entre los años fiscales 2020 y 2024. El DHS dice que más del 95 por ciento se presentaron en línea."
+  },
+  "status": {
+    "en": "Proposed rule, published August 21, 2026 (volume 91 of the Federal Register, page 54252). A proposed rule is a proposal the agency publishes for public comment; it does not change the rules unless the agency later publishes a final rule. Comments were due October 20, 2026. In Federal Register searches covering documents published through November 17, 2026, NewsLens found no final rule and no withdrawal.",
+    "es": "Propuesta de regla, publicada el 21 de agosto de 2026 (volumen 91 del Federal Register, página 54252). Una propuesta de regla es una propuesta que la agencia publica para recibir comentarios del público; no cambia las reglas a menos que la agencia publique después una regla final. El plazo para comentarios venció el 20 de octubre de 2026. En búsquedas en el Federal Register que abarcan documentos publicados hasta el 17 de noviembre de 2026, NewsLens no encontró una regla final ni un retiro."
+  },
+  "why_it_matters": {
+    "en": "For family historians, this changes where old immigration files can be requested, not whether they exist. DHS says the change would align the program with federal records law, reduce USCIS's workload and storage needs, and make clearer how USCIS handles copies. DHS expects work and fees to shift from USCIS to NARA and acknowledges there could be an adjustment period while people learn to request records from NARA.",
+    "es": "Para quienes investigan la historia de su familia, esto cambia dónde se pueden pedir los archivos antiguos de inmigración, no si existen. El DHS dice que el cambio alinearía el programa con la ley federal de registros, reduciría el trabajo y las necesidades de almacenamiento de USCIS y aclararía cómo USCIS maneja las copias. El DHS espera que el trabajo y las tarifas pasen de USCIS a NARA y reconoce que podría haber un periodo de ajuste mientras las personas aprenden a pedir registros a NARA."
+  },
+  "sources": [
+    {
+      "title": "Genealogy Program Regulations To Clarify the Impact of Federal Records Requirements (Proposed rule, 91 FR 54252, FR Doc. 2026-17119)",
+      "publisher": "Federal Register / U.S. Department of Homeland Security",
+      "url": "https://www.federalregister.gov/documents/2026/08/21/2026-17119/genealogy-program-regulations-to-clarify-the-impact-of-federal-records-requirements",
+      "published": "2026-08-21",
+      "accessed": "2026-11-18",
+      "supports": "All content statements: SUMMARY, DATES, Background and Purpose (2008 rule, 8 CFR 103.38-103.40, definition of historical records and date ranges, NARA permanent records and transfer, AR-2 transfer as of May 17, 2024, notices on USCIS genealogy page, no new historical records, eventual end of the program), Discussion of Proposed Changes (proposed 8 CFR 103.38(a), (c), 103.39, 103.40), regulatory analysis (Forms G-1041 and G-1041A, 8,953 and 5,790 average annual receipts FY 2020-2024, mostly online, $80 paper and $30 online fees, transfer of work and fees to NARA, benefits, adjustment period)."
+    }
+  ],
+  "time_sensitive_note": {
+    "en": "This is a proposal. If DHS publishes a final rule, this explanation will need to be updated.",
+    "es": "Esto es una propuesta. Si el DHS publica una regla final, habrá que actualizar esta explicación."
+  },
+  "legal_status_check": {
+    "result": "confirmed",
+    "checked_on": "2026-11-18",
+    "records_through": "2026-11-17",
+    "summary": {
+      "en": "Still a proposal: no final rule or withdrawal was found in Federal Register searches covering documents published through November 17, 2026. A search by its regulation identifier number (RIN 1615-AD21) found only this document. The current genealogy program regulation (8 CFR 103.38, as of November 16, 2026) does not contain the proposed limit to records not yet transferred to NARA.",
+      "es": "Sigue siendo una propuesta: no se encontró una regla final ni un retiro en búsquedas en el Federal Register que abarcan documentos publicados hasta el 17 de noviembre de 2026. Una búsqueda por su número de identificación de regulación (RIN 1615-AD21) encontró solo este documento. El reglamento vigente del programa de genealogía (8 CFR 103.38, al 16 de noviembre de 2026) no contiene el límite propuesto a los registros aún no transferidos a NARA."
+    },
+    "sources_checked": [
+      "Federal Register API, documents with RIN 1615-AD21 (searched 2026-11-18; records through 2026-11-17): only 2026-17119",
+      "Federal Register API, keyword search genealogy program in documents published since 2025-01-01 (searched 2026-11-18): 14 results; only 2026-17119 is a genealogy program rulemaking (others are unrelated or mention genealogy in passing)",
+      "eCFR renderer API, title 8 text as of 2026-11-16 (eCFR up to date as of 2026-11-16): 8 CFR 103.38 read; proposed NARA limit not present"
+    ]
+  },
+  "human_legal_review": null,
+  "review": {
+    "status": "verified",
+    "method": "ai_source_check",
+    "written_by": "NewsLens writer agent (Claude), audit batch 3",
+    "written_on": "2026-11-18",
+    "checked_by": "independent checker (Claude subagent), audit batch 3",
+    "checked_on": "2026-11-18",
+    "notes": "The whole proposal (about 7,000 words) was read. The 'unrelated electronic-filing rule' (2026-16313) was identified only by title in the keyword search; it was not read to see how it mentions genealogy requests. The list of historical records in 'before' omits the 1940-1944 alien registration forms because USCIS says they have already moved to NARA (mentioned separately). The NARA and USCIS genealogy web pages were not checked. Written and status-checked on 2026-11-18 after a usage-limit pause; the document was read on 2026-11-17. Checker corrections (2026-11-18): Added the August 21, 2026 date; neutral wording instead of 'you'; spelled out 8 CFR; added the start dates for visa and registry files; explained records schedules; replaced 'mostly online' with DHS's 'more than 95 percent'; changed 'through November 18' to records through November 17, 2026."
+  }
+}

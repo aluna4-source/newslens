@@ -341,3 +341,99 @@ Checked and **left unchanged**: the Immigration Courts chapter says the February
 - Green cards ("Adjustment vs. consular processing"): public charge litigation status now stated from court records.
 
 **Open:** a PACER check for 2026-16403; a lawyer's review; a Spanish speaker's review of the news summaries.
+
+# Part E: audit of every "awaiting review" item (November 17–18, 2026)
+
+**Why:** 38 Federal Register items showed "Plain-language explanation awaiting review": 37 had no explanation at all, and 1 (the birthright citizenship order) had one whose current legal status couldn't be confirmed. All 12 bills already had checked explanations.
+
+**How each item was reviewed** (rules: `content/explanations/EXPLANATION_GUIDE.md`; per-item log: `content/explanations/AUDIT_PROGRESS.md`):
+1. **Identity check:** all 38 document numbers, titles, types and dates re-checked against the Federal Register API. All matched.
+2. **Writer** (a Claude agent) drafted each explanation from the Federal Register text, in English and Spanish.
+3. **Independent checker** (a different, fresh Claude agent) re-read every source, corrected the text in both languages, and re-did the legal-status check separately.
+4. **Main session spot-check** of each item's key claim against the primary text (fees, dates, counts, court documents).
+
+**Two separate checks are recorded for every item.** The *content check* confirms what the document says. The *legal-status check* asks whether it is in effect today, using later Federal Register documents (searched by RIN), the eCFR, court records, and agency pages. Publication alone was never treated as proof that something is enforceable.
+
+**These are automated AI source checks, not legal review.** No item has been reviewed by a lawyer; every page says so, and the `human_legal_review` field is empty for all of them.
+
+## Results: 40 explanations (38 audited + 2 re-checked)
+
+| Legal status | Count | Shown on the site as |
+|---|---|---|
+| Confirmed | 23 | the explanation, with the check dates |
+| Not applicable (replaced proposals, corrections, ratifications, extensions, notices that change no rule) | 10 | the explanation, with the check dates |
+| **Unconfirmed** | **7** | the explanation under a "Legal status unconfirmed" warning |
+
+| Document | Headline (English) | Legal status | Records through | Evidence |
+|---|---|---|---|---|
+| 2026-16403 | Executive order tells agencies not to recognize citizenship for certain U.S.-born children… | **Unconfirmed** | 2026-10-20 | 13 sources; 11 searches recorded |
+| 2026-20186 | Two immigration enforcement fees set by the 2025 budget law rise to $5,300 from October 16,… | **Unconfirmed** | 2026-11-17 | 3 sources; 4 searches recorded |
+| 2026-20185 | Parole fee rises to $1,050 and two travel-authorization fees go up slightly from October… | Confirmed | 2026-11-17 | 2 sources; 3 searches recorded |
+| 2026-20016 | USCIS sets new fees for EB-5 immigrant investor filings, scheduled to start November 30, 2026 | **Unconfirmed** | 2026-11-17 | 5 sources; 5 searches recorded |
+| 2026-19841 | Immigration courts list the fiscal year 2027 extra fees for four DHS forms, including… | Confirmed | 2026-11-17 | 4 sources; 5 searches recorded |
+| 2026-19642 | Justice Department turns down 10 requests for new rules, including 8 on asylum, detention… | Not applicable | 2026-11-17 | 1 sources; 4 searches recorded |
+| 2026-18949 | Correction puts back the document list for children of foreign government employees… | Not applicable | 2026-11-17 | 3 sources; 3 searches recorded |
+| 2026-18345 | DHS says some U.S.-born children of foreign government employees are not citizens, and lets… | **Unconfirmed** | 2026-11-17 | 5 sources; 7 searches recorded |
+| 2026-17146 | Immigration court appeal, motion and application fees rise with inflation from October 1, 2026 | Confirmed | 2026-11-17 | 4 sources; 6 searches recorded |
+| 2026-17119 | Proposal: USCIS's genealogy program would stop providing old immigration records once they… | Confirmed | 2026-11-17 | 1 sources; 3 searches recorded |
+| 2026-16313 | USCIS may now make some immigration forms online-only, with a paid waiver for people who… | Confirmed | 2026-11-17 | 5 sources; 6 searches recorded |
+| 2026-16252 | DHS edits its immigration bond regulation to remove form numbers and old job titles,… | Confirmed | 2026-11-16 | 3 sources; 3 searches recorded |
+| 2026-14698 | Correction restores USCIS's 30-day deadline to decide first work permit applications from… | Not applicable | 2026-11-16 | 4 sources; 3 searches recorded |
+| 2026-14560 | ICE gave the public 30 more days to comment on renewing a form used to bill "Space… | Not applicable | 2026-11-17 | 2 sources; 1 searches recorded |
+| 2026-13392 | Proposal to rewrite EB-5 investor visa rules to match the 2022 reform law, with new… | Confirmed | 2026-11-17 | 2 sources; 4 searches recorded |
+| 2026-10082 | Proposal to raise the fee for people ordered removed in absentia and later arrested by ICE… | Confirmed | 2026-11-17 | 2 sources; 4 searches recorded |
+| 2026-09289 | USCIS may deny, not just reject, a filing it later finds has an invalid signature | Confirmed | 2026-11-17 | 3 sources; 5 searches recorded |
+| 2026-09007 | Proposal to raise the fee to ask ICE to delay a deportation (Form I-246) from $155 to $755 | Confirmed | 2026-11-17 | 2 sources; 3 searches recorded |
+| 2026-04136 | Lawyers and government agencies must now file online in immigration-related employment… | Confirmed | 2026-11-17 | 2 sources; 3 searches recorded |
+| 2026-03932 | Comment period on the Board of Immigration Appeals rule was extended to April 8, 2026; a… | Not applicable | 2026-11-17 | 2 sources; 1 searches recorded |
+| 2026-02131 | Up to 64,716 extra H-2B temporary worker visas for fiscal year 2026, for employers facing… | Confirmed | 2026-11-17 | 4 sources; 5 searches recorded |
+| 2026-01868 | The new Gordie Howe International Bridge between Detroit and Windsor is made an official… | Confirmed | 2026-11-16 | 3 sources; 4 searches recorded |
+| 2026-00964 | Homeland Security Secretary re-approves the 2020 "Security Bars" asylum rule to address… | Not applicable | 2026-11-17 | 2 sources; 3 searches recorded |
+| 2026-00830 | R-1 religious workers no longer have to spend a year abroad before returning after their… | Confirmed | 2026-11-17 | 3 sources; 6 searches recorded |
+| 2026-00321 | USCIS premium processing fees rise by 5.72 percent for inflation starting March 1, 2026 | Confirmed | 2026-11-17 | 3 sources; 6 searches recorded |
+| 2025-23970 | After five delays, the 2020 rule letting certain public health risks bar asylum takes… | Confirmed | 2026-11-17 | 4 sources; 4 searches recorded |
+| 2025-23853 | H-1B lottery now gives higher-paid jobs more chances to be picked | Confirmed | 2026-11-17 | 4 sources; 9 searches recorded |
+| 2025-20295 | Homeland Security Secretary re-approves the 2020 "Global Asylum" rule, while acknowledging… | **Unconfirmed** | 2026-11-17 | 4 sources; 8 searches recorded |
+| 2025-20278 | Proposal to repeal the 2022 public charge rule, later adopted as a final rule in July 2026 | Not applicable | 2026-11-17 | 2 sources; 3 searches recorded |
+| 2025-19983 | CBP makes permanent the 2022 switch from paper to electronic passenger and crew lists for… | Confirmed | 2026-11-17 | 3 sources; 4 searches recorded |
+| 2025-19747 | Proposal: USCIS could require fingerprints, photos and other biometrics, including DNA in… | Confirmed | 2026-11-17 | 2 sources; 4 searches recorded |
+| 2025-19702 | Interim rule ended automatic extensions of work permits for renewals filed on or after… | **Unconfirmed** | 2026-11-17 | 4 sources; 8 searches recorded |
+| 2025-19655 | CBP may photograph all noncitizens when they enter or leave the United States | Confirmed | 2026-11-17 | 2 sources; 6 searches recorded |
+| 2025-19642 | Proposal to reset fees for EB-5 investor filings, replaced by a final rule with different… | Not applicable | 2026-11-17 | 2 sources; 3 searches recorded |
+| 2025-19235 | Farm employers filing H-2A petitions online can file before the Labor Department finishes… | Confirmed | 2026-11-17 | 2 sources; 6 searches recorded |
+| 2025-18473 | Proposal to favor higher-paid workers in the H-1B selection, later adopted as a final rule… | Not applicable | 2026-11-17 | 2 sources; 3 searches recorded |
+| 2025-17526 | Justice Department drops 54 planned or proposed rules, including immigration court plans on… | Not applicable | 2026-11-17 | 1 sources; 2 searches recorded |
+| 2025-16978 | USCIS officers can be authorized to make arrests, execute warrants and carry firearms | Confirmed | 2026-11-17 | 1 sources; 6 searches recorded |
+| 2026-02326 (re-check) | Justice Department rule tried to make most immigration appeals end in quick dismissal; a… | Confirmed | 2026-11-17 | 13 sources; 5 searches recorded |
+| 2026-20955 (re-check) | Final rule ends automatic extensions of work permits while a renewal is pending | **Unconfirmed** | 2026-11-17 | 3 sources; 6 searches recorded |
+
+Each file lists its sources (with access dates and what each supports) and, under `legal_status_check.sources_checked`, exactly what was searched.
+
+## The 7 items with an unconfirmed legal status, and what would resolve each
+
+| Item | Why unconfirmed | What's needed |
+|---|---|---|
+| 2026-16403 birthright citizenship order (EO 14418) | A Maryland court blocked it Sept 2, 2026 for a certified class (CASA v. Trump); the government's motion to lift or pause that block was undecided in records through Oct 20, 2026; Nathan v. Trump (D.D.C.) and Blanca v. Trump (D. Md.) are pending. The Supreme Court affirmed in Trump v. Barbara on June 30, 2026 (docket read). | PACER dockets for CASA (after Doc. 194), any Fourth Circuit appeal, Nathan (after Nov 12), Blanca (after Oct 22); current State/SSA/USCIS guidance; an immigration attorney's review |
+| 2026-18345 green-card registration for children of foreign-government employees | Nathan v. Trump asks the court to set it aside (complaint read); tied to the CASA injunction | Same dockets as above |
+| 2026-20016 EB-5 fee rule | Effective date (Nov 30, 2026) not yet reached; a court paused the earlier EB-5 fees (Moody v. Noem, Nov 12, 2025) | A docket search after Nov 30, 2026; USCIS's fee page after that date |
+| 2025-19702 / 2026-20955 end of automatic EAD extensions | Two cases ended without a ruling (D.D.C. dismissed Jun 2; W.D.N.C. dismissed Jul 2, 2026, Dkt. 6 read); a reported C.D. Cal. ruling (No. 8:26-cv-00060) for named plaintiffs only could not be confirmed from court records | The C.D. Cal. docket and order; a PACER search for other cases |
+| 2025-20295 asylum-procedures ratification | The ratification itself says the remaining provisions can't be implemented while the Pangea injunction (N.D. Cal., Jan 8, 2021) is in effect; the current docket couldn't be read | The Pangea docket (3:20-cv-09253) |
+| 2026-20186 ICE enforcement fees ($5,300) | A class action (E.R. v. Mullin, D. Md., filed Aug 31, 2026) challenging how the apprehension fee is applied is known only from plaintiffs' lawyers' pages | That docket |
+
+## The most important corrections made by checkers and the main session
+
+- **Birthright order:** "blocked for a large group" → "for one certified group" (no source for "large"); the order's conditions now quoted accurately ("alien enemy", "commercial transaction"); an unsupported claim about how people prove citizenship replaced with what the government's own filing says; Blanca v. Trump confirmed from court documents.
+- **Lawsuits the writers missed:** Nathan v. Trump against the foreign-government-employee rule (2026-18345); the W.D.N.C. dismissal (2025-19702).
+- **Lawsuits that turned out not to apply:** the Chamber of Commerce brief says the H-1B weighted selection rule is "not at issue here"; the Civitas EB-5 case concerned the 2024 fees; a Colorado case only cites the USCIS law-enforcement rule.
+- **Proposed vs. current fees kept apart:** Form I-246 is $155 now ($755 only proposed); the in-absentia fee is $5,300 now ($18,000 only proposed).
+- **Tense and overstatement:** "takes effect" → "took effect" for past dates; "fixed the procedural problem" → the agency's own claim; "brings back" → "is set to" for a Dec 17, 2026 date; "open to all travelers" removed from the bridge headline.
+- **Labels:** two DOJ documents filed as "Proposed Rule" but proposing nothing now show "Agency notice".
+- **Already-verified items made outdated:** 2026-02326 (BIA appeals) updated for the Nov 17, 2026 final rule; 2026-20955 (EAD final rule) no longer says the interim rule "has been in effect".
+
+## What remains open
+
+- PACER docket checks for the 7 unconfirmed items (PACER requires an account and may charge per page; NewsLens didn't use it).
+- A qualified immigration attorney's review of all explanations (none has been done).
+- A fluent Spanish speaker's review of the new Spanish text.
+- The new BIA final rule (2026-23320, Nov 17, 2026) needs its own explanation once it appears in the feed.
+- Legal status can change at any time; every "confirmed" result means only "no change found in the records searched through the date shown".

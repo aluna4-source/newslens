@@ -1,0 +1,98 @@
+{
+  "id": "2026-16252",
+  "kind": "policy",
+  "legal_kind": "final_rule",
+  "headline": {
+    "en": "DHS edits its immigration bond regulation to remove form numbers and old job titles, without changing anyone's obligations",
+    "es": "El DHS edita su reglamento de fianzas de inmigración para quitar números de formularios y cargos antiguos, sin cambiar las obligaciones de nadie"
+  },
+  "what_happened": {
+    "en": "The Department of Homeland Security (DHS) published a technical amendment on August 10, 2026, effective August 6, 2026. A technical amendment is a rule that fixes or tidies the wording of a regulation without changing its substance. It edits 8 CFR 103.6, the regulation on immigration bonds (money or a guarantee posted to make sure a person meets conditions, such as appearing when required). DHS says the changes are editorial and impose no new requirements.",
+    "es": "El Departamento de Seguridad Nacional (DHS) publicó una enmienda técnica el 10 de agosto de 2026, vigente desde el 6 de agosto de 2026. Una enmienda técnica es una regla que corrige o ordena la redacción de un reglamento sin cambiar su contenido de fondo. Edita el 8 CFR 103.6, el reglamento sobre fianzas de inmigración (dinero o una garantía que se deposita para asegurar que una persona cumpla ciertas condiciones, como presentarse cuando se le pida). El DHS dice que los cambios son de redacción y no imponen requisitos nuevos."
+  },
+  "simple_terms": {
+    "en": "The rules about immigration bonds named specific form numbers and old job titles from the former Immigration and Naturalization Service. DHS replaced them with general wording, like \"a form designated by DHS\" and \"designated official,\" so it does not have to rewrite the rule every time a form or title changes. The rules for posting, canceling, or breaking a bond stay the same.",
+    "es": "Las reglas sobre fianzas de inmigración mencionaban números de formularios específicos y cargos antiguos del extinto Servicio de Inmigración y Naturalización. El DHS los reemplazó con una redacción general, como \"un formulario designado por el DHS\" y \"funcionario designado\", para no tener que reescribir la regla cada vez que cambie un formulario o un cargo. Las reglas para depositar, cancelar o incumplir una fianza siguen iguales."
+  },
+  "before": {
+    "en": "According to the rule, 8 CFR 103.6 listed specific form numbers (for example, Form I-352) and used the job titles \"district director,\" \"regional director,\" and \"Service officer,\" which not every DHS component uses.",
+    "es": "Según la regla, el 8 CFR 103.6 mencionaba números de formularios específicos (por ejemplo, el Formulario I-352) y usaba los cargos \"district director\", \"regional director\" y \"Service officer\", que no todas las dependencias del DHS usan."
+  },
+  "what_changes": {
+    "en": [
+      "Replaces specific form numbers with \"a form designated by DHS.\"",
+      "Replaces the old titles with \"designated official\" and \"immigration officer.\"",
+      "Clarifies that a person may ask to cancel a public charge bond using a form designated by DHS.",
+      "Updates the list of laws cited as authority for 8 CFR part 103. DHS says some citations had been removed by mistake."
+    ],
+    "es": [
+      "Reemplaza los números de formularios específicos con \"un formulario designado por el DHS\".",
+      "Reemplaza los cargos antiguos con \"funcionario designado\" y \"oficial de inmigración\".",
+      "Aclara que una persona puede pedir la cancelación de una fianza de carga pública usando un formulario designado por el DHS.",
+      "Actualiza la lista de leyes citadas como autoridad para la parte 103 del 8 CFR. El DHS dice que algunas citas se habían eliminado por error."
+    ]
+  },
+  "who_affected": {
+    "en": "People and companies that post immigration bonds or ask to cancel them, and the DHS offices that accept, monitor, and cancel bonds. DHS says the rule has no substantive impact on the public.",
+    "es": "Las personas y empresas que depositan fianzas de inmigración o piden cancelarlas, y las oficinas del DHS que aceptan, vigilan y cancelan las fianzas. El DHS dice que la regla no tiene efecto de fondo sobre el público."
+  },
+  "status": {
+    "en": "Final rule (technical amendment), published August 10, 2026 (91 FR 51359), effective August 6, 2026. DHS issued it without prior public comment, saying comment was unnecessary for technical changes. The public charge bond paragraph, 8 CFR 103.6(c)(1), was later rewritten by the separate public charge final rule (FR Doc. 2026-14539), effective September 18, 2026; the current eCFR text shows that later version.",
+    "es": "Regla final (enmienda técnica), publicada el 10 de agosto de 2026 (91 FR 51359), vigente desde el 6 de agosto de 2026. El DHS la emitió sin comentarios públicos previos, diciendo que no eran necesarios para cambios técnicos. El párrafo sobre fianzas de carga pública, el 8 CFR 103.6(c)(1), fue reescrito después por la regla final separada de carga pública (FR Doc. 2026-14539), vigente desde el 18 de septiembre de 2026; el texto actual del eCFR muestra esa versión posterior."
+  },
+  "why_it_matters": {
+    "en": "This is a housekeeping change. DHS says it avoids frequent amendments when form numbers and names change and removes confusing old titles. It does not change when a bond is cancelled or breached; that question was changed for public charge bonds by the separate public charge rule.",
+    "es": "Es un cambio de orden administrativo. El DHS dice que evita enmiendas frecuentes cuando cambian los números y nombres de formularios, y elimina cargos antiguos que confunden. No cambia cuándo se cancela o se incumple una fianza; eso cambió para las fianzas de carga pública con la regla separada de carga pública."
+  },
+  "sources": [
+    {
+      "title": "Immigration Bonds; Technical Amendment (91 FR 51359, FR Doc. 2026-16252)",
+      "publisher": "Federal Register / Department of Homeland Security",
+      "url": "https://www.federalregister.gov/documents/2026/08/10/2026-16252/immigration-bonds-technical-amendment",
+      "published": "2026-08-10",
+      "accessed": "2026-11-18",
+      "supports": "All statements about this rule: dates, editorial nature, form numbers and Form I-352, old titles and replacements, public charge bond cancellation form, authority citation update, no notice and comment and DHS's reasons."
+    },
+    {
+      "title": "Public Charge Ground of Inadmissibility (91 FR 45324, FR Doc. 2026-14539), final rule",
+      "publisher": "Federal Register / Department of Homeland Security",
+      "url": "https://www.federalregister.gov/documents/2026/07/20/2026-14539/public-charge-ground-of-inadmissibility",
+      "published": "2026-07-20",
+      "accessed": "2026-11-18",
+      "supports": "Separate rule effective September 18, 2026 that revises public charge bond breach rules in 8 CFR 103.6(c)(1)."
+    },
+    {
+      "title": "eCFR, 8 CFR 103.6 (Immigration bonds), as of 2026-11-16",
+      "publisher": "Electronic Code of Federal Regulations (Office of the Federal Register)",
+      "url": "https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-103/subpart-A/section-103.6",
+      "published": null,
+      "accessed": "2026-11-18",
+      "supports": "Current text uses 'form designated by DHS' and 'designated official', and paragraph (c)(1) shows the public charge bond breach rules that distinguish bonds submitted before and on or after September 18, 2026."
+    }
+  ],
+  "time_sensitive_note": null,
+  "legal_status_check": {
+    "result": "confirmed",
+    "checked_on": "2026-11-18",
+    "records_through": "2026-11-16",
+    "summary": {
+      "en": "The rule took effect August 6, 2026. The current eCFR text of 8 CFR 103.6 (up to date as of November 16, 2026) uses the new wording. Its public charge bond paragraph shows the later version from the public charge rule effective September 18, 2026. A Federal Register search for \"immigration bonds\" since August 1, 2026 found no document changing this technical amendment. No lawsuit about it appeared in the sources reviewed; court dockets were not searched.",
+      "es": "La regla entró en vigor el 6 de agosto de 2026. El texto actual del eCFR del 8 CFR 103.6 (actualizado al 16 de noviembre de 2026) usa la nueva redacción. Su párrafo sobre fianzas de carga pública muestra la versión posterior de la regla de carga pública vigente desde el 18 de septiembre de 2026. Una búsqueda de \"immigration bonds\" en el Federal Register desde el 1 de agosto de 2026 no encontró ningún documento que cambie esta enmienda técnica. En las fuentes revisadas no apareció ninguna demanda sobre ella; no se buscaron expedientes judiciales."
+    },
+    "sources_checked": [
+      "Federal Register API, term search \"immigration bonds\" published since 2026-08-01 (searched 2026-11-18): 2026-15726, 2026-16252, 2026-19853, 2026-20375; none amends this rule",
+      "eCFR 8 CFR 103.6, current text (title 8 up to date as of 2026-11-16)",
+      "Public charge final rule 2026-14539 (RIN 1615-AD06; amends 8 CFR 103.6(c)(1); effective 2026-09-18)"
+    ]
+  },
+  "human_legal_review": null,
+  "review": {
+    "status": "verified",
+    "method": "ai_source_check",
+    "written_by": "NewsLens writer agent (Claude), audit batch 4",
+    "written_on": "2026-11-18",
+    "checked_by": "independent checker (Claude subagent), audit batch 4",
+    "checked_on": "2026-11-18",
+    "notes": "Written from the full rule text. The rule has no RIN. Note: the rule was published August 10, 2026 but lists an effective date of August 6, 2026 (the date it was filed for public inspection); reported as stated. The (c)(1) text in this amendment still used the older cash-assistance breach standard; the public charge rule replaced it from September 18, 2026 (confirmed in eCFR). Checker corrections (2026-11-18): who_affected corrected: the rule says DHS components accept, monitor, and cancel bonds, so 'monitor' now refers to DHS, not to people posting bonds; legal-status summary no longer claims a court search was done. Public charge rule's rewrite of 103.6(c)(1) confirmed in 2026-14539 and the current eCFR."
+  }
+}

@@ -103,10 +103,13 @@ def get_policy():
 
 @app.get("/api/explanations/status")
 def explanations_status():
-    """Counts of verified and awaiting-review explanations (for the README and tests)."""
+    """Which explanations are verified, shown with a legal-status warning, or not shown (for the README and tests)."""
     explained, problems = load_explanations(EXPLANATIONS_DIR)
-    verified = sorted(k for k, v in explained.items() if v["review"]["status"] == "verified")
-    return jsonify(verified=verified, not_verified=sorted(set(explained) - set(verified)), problems=problems)
+    states = {k: public_view(v)["review_status"] for k, v in explained.items()}
+    verified = sorted(k for k, s in states.items() if s == "verified")
+    unconfirmed = sorted(k for k, s in states.items() if s == "status_unconfirmed")
+    return jsonify(verified=verified, status_unconfirmed=unconfirmed,
+                   not_verified=sorted(set(explained) - set(verified) - set(unconfirmed)), problems=problems)
 
 
 @app.get("/api/daily-news")
