@@ -362,7 +362,7 @@ Checked and **left unchanged**: the Immigration Courts chapter says the February
 |---|---|---|
 | Confirmed | 23 | the explanation, with the check dates |
 | Not applicable (replaced proposals, corrections, ratifications, extensions, notices that change no rule) | 10 | the explanation, with the check dates |
-| **Unconfirmed** | **7** | the explanation under a "Legal status unconfirmed" warning |
+| **Unconfirmed** | **7** | the explanation under a "Legal status unconfirmed" warning (on the site: **6** in the *Agency rules & notices* tab + **1**, the birthright citizenship order, in the *Executive actions* tab) |
 
 | Document | Headline (English) | Legal status | Records through | Evidence |
 |---|---|---|---|---|
