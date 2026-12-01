@@ -1,0 +1,1158 @@
+{
+ "_about": "Explain It Simply knowledge base. Text is in static/i18n/<lang>.json under gl.<id>.term/.aliases/.meaning/.how/.example/.why. Every entry lists official sources; explanations are general education, not legal advice.",
+ "sources": {
+  "uscis_glossary": {
+   "title": "USCIS Glossary",
+   "url": "https://www.uscis.gov/tools/glossary"
+  },
+  "congress_process": {
+   "title": "Congress.gov: The Legislative Process",
+   "url": "https://www.congress.gov/legislative-process"
+  },
+  "usa_branches": {
+   "title": "USA.gov: Branches of the U.S. government",
+   "url": "https://www.usa.gov/branches-of-government"
+  },
+  "house": {
+   "title": "U.S. House of Representatives: The House Explained",
+   "url": "https://www.house.gov/the-house-explained"
+  },
+  "senate": {
+   "title": "U.S. Senate: About the Senate",
+   "url": "https://www.senate.gov/about.htm"
+  },
+  "constitution": {
+   "title": "National Archives: The Constitution",
+   "url": "https://www.archives.gov/founding-docs/constitution"
+  },
+  "uscode": {
+   "title": "United States Code (Office of the Law Revision Counsel)",
+   "url": "https://uscode.house.gov/"
+  },
+  "fedreg": {
+   "title": "Federal Register: Reader Aids",
+   "url": "https://www.federalregister.gov/reader-aids"
+  },
+  "eo": {
+   "title": "Federal Register: Executive Orders",
+   "url": "https://www.federalregister.gov/presidential-documents/executive-orders"
+  },
+  "scotus": {
+   "title": "Supreme Court of the United States: About the Court",
+   "url": "https://www.supremecourt.gov/about/about.aspx"
+  },
+  "uscourts": {
+   "title": "U.S. Courts: About Federal Courts",
+   "url": "https://www.uscourts.gov/about-federal-courts"
+  },
+  "dhs": {
+   "title": "Department of Homeland Security: About DHS",
+   "url": "https://www.dhs.gov/about-dhs"
+  },
+  "uscis_about": {
+   "title": "USCIS: About Us",
+   "url": "https://www.uscis.gov/about-us"
+  },
+  "travel": {
+   "title": "U.S. Department of State: U.S. Visas",
+   "url": "https://travel.state.gov/content/travel/en/us-visas.html"
+  },
+  "visa_dir": {
+   "title": "U.S. Department of State: Directory of Visa Categories",
+   "url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/all-visa-categories.html"
+  },
+  "iv_process": {
+   "title": "U.S. Department of State: The Immigrant Visa Process",
+   "url": "https://travel.state.gov/content/travel/en/us-visas/immigrate/the-immigrant-visa-process.html"
+  },
+  "bulletin": {
+   "title": "U.S. Department of State: Visa Bulletin",
+   "url": "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin.html"
+  },
+  "adminproc": {
+   "title": "U.S. Department of State: Administrative Processing Information",
+   "url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/administrative-processing-information.html"
+  },
+  "cbp": {
+   "title": "U.S. Customs and Border Protection: About CBP",
+   "url": "https://www.cbp.gov/about"
+  },
+  "ice": {
+   "title": "U.S. Immigration and Customs Enforcement: About ICE",
+   "url": "https://www.ice.gov/about-ice"
+  },
+  "eoir": {
+   "title": "Executive Office for Immigration Review",
+   "url": "https://www.justice.gov/eoir"
+  },
+  "asylum": {
+   "title": "USCIS: Asylum",
+   "url": "https://www.uscis.gov/humanitarian/refugees-and-asylum/asylum"
+  },
+  "refugees": {
+   "title": "USCIS: Refugees",
+   "url": "https://www.uscis.gov/humanitarian/refugees-and-asylum/refugees"
+  },
+  "greencard": {
+   "title": "USCIS: Green Card",
+   "url": "https://www.uscis.gov/green-card"
+  },
+  "citizenship": {
+   "title": "USCIS: Citizenship",
+   "url": "https://www.uscis.gov/citizenship"
+  },
+  "i485": {
+   "title": "USCIS: Form I-485",
+   "url": "https://www.uscis.gov/i-485"
+  },
+  "i130": {
+   "title": "USCIS: Form I-130",
+   "url": "https://www.uscis.gov/i-130"
+  },
+  "i765": {
+   "title": "USCIS: Form I-765",
+   "url": "https://www.uscis.gov/i-765"
+  },
+  "i131": {
+   "title": "USCIS: Form I-131",
+   "url": "https://www.uscis.gov/i-131"
+  },
+  "i601": {
+   "title": "USCIS: Form I-601",
+   "url": "https://www.uscis.gov/i-601"
+  },
+  "n400": {
+   "title": "USCIS: Form N-400",
+   "url": "https://www.uscis.gov/n-400"
+  },
+  "daca": {
+   "title": "USCIS: DACA",
+   "url": "https://www.uscis.gov/DACA"
+  },
+  "tps": {
+   "title": "USCIS: Temporary Protected Status",
+   "url": "https://www.uscis.gov/humanitarian/temporary-protected-status"
+  },
+  "parole": {
+   "title": "USCIS: Humanitarian Parole",
+   "url": "https://www.uscis.gov/humanitarian/humanitarian-parole"
+  },
+  "times": {
+   "title": "USCIS: Check Case Processing Times",
+   "url": "https://egov.uscis.gov/processing-times"
+  },
+  "status": {
+   "title": "USCIS: Case Status Online",
+   "url": "https://egov.uscis.gov/casestatus/"
+  },
+  "erequest": {
+   "title": "USCIS: e-Request (case inquiries)",
+   "url": "https://egov.uscis.gov/e-request/"
+  },
+  "nvc_times": {
+   "title": "U.S. Department of State: NVC Timeframes",
+   "url": "https://travel.state.gov/content/travel/en/us-visas/immigrate/nvc-timeframes.html"
+  },
+  "dol": {
+   "title": "Department of Labor: FLAG processing times",
+   "url": "https://flag.dol.gov/processingtimes"
+  },
+  "i94": {
+   "title": "CBP: I-94 Official Website",
+   "url": "https://i94.cbp.dhs.gov/"
+  }
+ },
+ "popular": [
+  "congress",
+  "senate",
+  "bill",
+  "uscis",
+  "priority_date",
+  "administrative_processing",
+  "green_card",
+  "asylum",
+  "delays"
+ ],
+ "terms": [
+  {
+   "id": "congress",
+   "cat": "government",
+   "chapters": [
+    "immigration-legislation/where-immigration-law-comes-from",
+    "immigration-legislation/how-a-bill-becomes-law"
+   ],
+   "sources": [
+    "congress_process",
+    "usa_branches"
+   ],
+   "related": [
+    "senate",
+    "house",
+    "bill"
+   ]
+  },
+  {
+   "id": "senate",
+   "cat": "government",
+   "chapters": [
+    "immigration-legislation/how-a-bill-becomes-law"
+   ],
+   "sources": [
+    "senate",
+    "congress_process"
+   ],
+   "related": [
+    "congress",
+    "house"
+   ]
+  },
+  {
+   "id": "house",
+   "cat": "government",
+   "chapters": [
+    "immigration-legislation/how-a-bill-becomes-law"
+   ],
+   "sources": [
+    "house",
+    "congress_process"
+   ],
+   "related": [
+    "congress",
+    "senate",
+    "bill_passes_house"
+   ]
+  },
+  {
+   "id": "bill",
+   "cat": "government",
+   "chapters": [
+    "immigration-legislation/how-a-bill-becomes-law",
+    "immigration-legislation/reading-a-bill-page"
+   ],
+   "sources": [
+    "congress_process"
+   ],
+   "related": [
+    "law",
+    "committee",
+    "veto"
+   ]
+  },
+  {
+   "id": "bill_passes_house",
+   "cat": "government",
+   "chapters": [
+    "immigration-legislation/how-a-bill-becomes-law"
+   ],
+   "sources": [
+    "congress_process"
+   ],
+   "related": [
+    "bill",
+    "senate"
+   ]
+  },
+  {
+   "id": "law",
+   "cat": "government",
+   "chapters": [
+    "immigration-legislation/where-immigration-law-comes-from"
+   ],
+   "sources": [
+    "uscode",
+    "congress_process"
+   ],
+   "related": [
+    "bill",
+    "regulation"
+   ]
+  },
+  {
+   "id": "committee",
+   "cat": "government",
+   "chapters": [
+    "immigration-legislation/how-a-bill-becomes-law"
+   ],
+   "sources": [
+    "congress_process"
+   ],
+   "related": [
+    "bill",
+    "congress"
+   ]
+  },
+  {
+   "id": "veto",
+   "cat": "government",
+   "chapters": [
+    "immigration-legislation/how-a-bill-becomes-law"
+   ],
+   "sources": [
+    "congress_process"
+   ],
+   "related": [
+    "bill",
+    "president"
+   ]
+  },
+  {
+   "id": "president",
+   "cat": "government",
+   "chapters": [
+    "immigration-legislation/where-immigration-law-comes-from"
+   ],
+   "sources": [
+    "usa_branches"
+   ],
+   "related": [
+    "executive_order",
+    "veto"
+   ]
+  },
+  {
+   "id": "executive_order",
+   "cat": "government",
+   "chapters": [
+    "immigration-legislation/where-immigration-law-comes-from"
+   ],
+   "sources": [
+    "eo",
+    "fedreg"
+   ],
+   "related": [
+    "president",
+    "federal_register"
+   ]
+  },
+  {
+   "id": "regulation",
+   "cat": "government",
+   "chapters": [
+    "immigration-legislation/where-immigration-law-comes-from"
+   ],
+   "sources": [
+    "fedreg"
+   ],
+   "related": [
+    "proposed_rule",
+    "federal_register",
+    "law"
+   ]
+  },
+  {
+   "id": "proposed_rule",
+   "cat": "government",
+   "chapters": [],
+   "sources": [
+    "fedreg"
+   ],
+   "related": [
+    "regulation",
+    "federal_register"
+   ]
+  },
+  {
+   "id": "federal_register",
+   "cat": "government",
+   "chapters": [],
+   "sources": [
+    "fedreg"
+   ],
+   "related": [
+    "regulation",
+    "executive_order"
+   ]
+  },
+  {
+   "id": "constitution",
+   "cat": "government",
+   "chapters": [
+    "know-your-rights/constitutional-rights"
+   ],
+   "sources": [
+    "constitution"
+   ],
+   "related": [
+    "supreme_court"
+   ]
+  },
+  {
+   "id": "supreme_court",
+   "cat": "courts",
+   "chapters": [],
+   "sources": [
+    "scotus",
+    "uscourts"
+   ],
+   "related": [
+    "federal_court",
+    "certiorari"
+   ]
+  },
+  {
+   "id": "certiorari",
+   "cat": "courts",
+   "chapters": [],
+   "sources": [
+    "scotus"
+   ],
+   "related": [
+    "supreme_court"
+   ]
+  },
+  {
+   "id": "federal_court",
+   "cat": "courts",
+   "chapters": [],
+   "sources": [
+    "uscourts"
+   ],
+   "related": [
+    "supreme_court",
+    "immigration_court",
+    "injunction"
+   ]
+  },
+  {
+   "id": "injunction",
+   "cat": "courts",
+   "chapters": [],
+   "sources": [
+    "uscourts"
+   ],
+   "related": [
+    "federal_court"
+   ]
+  },
+  {
+   "id": "jurisdiction",
+   "cat": "courts",
+   "chapters": [
+    "immigration-courts/what-is-immigration-court"
+   ],
+   "sources": [
+    "uscis_glossary"
+   ],
+   "related": [
+    "immigration_court",
+    "uscis"
+   ]
+  },
+  {
+   "id": "agency",
+   "cat": "government",
+   "chapters": [],
+   "sources": [
+    "usa_branches"
+   ],
+   "related": [
+    "dhs",
+    "uscis",
+    "state_dept"
+   ]
+  },
+  {
+   "id": "dhs",
+   "cat": "government",
+   "chapters": [],
+   "sources": [
+    "dhs"
+   ],
+   "related": [
+    "uscis",
+    "cbp",
+    "ice"
+   ]
+  },
+  {
+   "id": "uscis",
+   "cat": "government",
+   "chapters": [],
+   "sources": [
+    "uscis_about",
+    "times"
+   ],
+   "related": [
+    "dhs",
+    "receipt_notice",
+    "processing_time"
+   ]
+  },
+  {
+   "id": "state_dept",
+   "cat": "government",
+   "chapters": [],
+   "sources": [
+    "travel",
+    "visa_dir"
+   ],
+   "related": [
+    "embassy",
+    "nvc",
+    "visa_bulletin"
+   ]
+  },
+  {
+   "id": "embassy",
+   "cat": "government",
+   "chapters": [],
+   "sources": [
+    "travel",
+    "iv_process"
+   ],
+   "related": [
+    "state_dept",
+    "interview"
+   ]
+  },
+  {
+   "id": "cbp",
+   "cat": "government",
+   "chapters": [],
+   "sources": [
+    "cbp"
+   ],
+   "related": [
+    "dhs",
+    "i94",
+    "visa"
+   ]
+  },
+  {
+   "id": "ice",
+   "cat": "government",
+   "chapters": [
+    "know-your-rights/officers-at-your-home",
+    "know-your-rights/stopped-or-detained"
+   ],
+   "sources": [
+    "ice"
+   ],
+   "related": [
+    "deportation",
+    "dhs"
+   ]
+  },
+  {
+   "id": "immigration_court",
+   "cat": "courts",
+   "chapters": [
+    "immigration-courts/what-is-immigration-court",
+    "immigration-courts/notices-to-appear-and-hearings"
+   ],
+   "sources": [
+    "eoir"
+   ],
+   "related": [
+    "notice_to_appear",
+    "deportation",
+    "appeal"
+   ]
+  },
+  {
+   "id": "government_shutdown",
+   "cat": "government",
+   "chapters": [],
+   "sources": [
+    "usa_branches"
+   ],
+   "related": [
+    "congress",
+    "delays"
+   ]
+  },
+  {
+   "id": "visa",
+   "cat": "process",
+   "chapters": [
+    "visas/visas-status-admission",
+    "visas/common-visa-categories"
+   ],
+   "sources": [
+    "travel",
+    "visa_dir"
+   ],
+   "related": [
+    "status",
+    "nonimmigrant",
+    "immigrant_visa"
+   ]
+  },
+  {
+   "id": "nonimmigrant",
+   "cat": "process",
+   "chapters": [
+    "visas/common-visa-categories"
+   ],
+   "sources": [
+    "visa_dir"
+   ],
+   "related": [
+    "visa",
+    "immigrant_visa"
+   ]
+  },
+  {
+   "id": "immigrant_visa",
+   "cat": "process",
+   "chapters": [
+    "green-cards/adjustment-vs-consular-processing"
+   ],
+   "sources": [
+    "iv_process"
+   ],
+   "related": [
+    "green_card",
+    "nvc",
+    "consular_processing"
+   ]
+  },
+  {
+   "id": "status",
+   "cat": "process",
+   "chapters": [
+    "visas/visas-status-admission"
+   ],
+   "sources": [
+    "uscis_glossary"
+   ],
+   "related": [
+    "visa",
+    "i94"
+   ]
+  },
+  {
+   "id": "petition",
+   "cat": "process",
+   "chapters": [
+    "green-cards/ways-to-get-a-green-card"
+   ],
+   "sources": [
+    "i130",
+    "uscis_glossary"
+   ],
+   "related": [
+    "beneficiary",
+    "application"
+   ]
+  },
+  {
+   "id": "application",
+   "cat": "process",
+   "chapters": [],
+   "sources": [
+    "uscis_glossary"
+   ],
+   "related": [
+    "petition"
+   ]
+  },
+  {
+   "id": "beneficiary",
+   "cat": "process",
+   "chapters": [],
+   "sources": [
+    "uscis_glossary"
+   ],
+   "related": [
+    "petition",
+    "sponsor"
+   ]
+  },
+  {
+   "id": "sponsor",
+   "cat": "process",
+   "chapters": [],
+   "sources": [
+    "uscis_glossary"
+   ],
+   "related": [
+    "petition",
+    "beneficiary"
+   ]
+  },
+  {
+   "id": "green_card",
+   "cat": "process",
+   "chapters": [
+    "green-cards/what-is-a-green-card",
+    "green-cards/ways-to-get-a-green-card"
+   ],
+   "sources": [
+    "greencard"
+   ],
+   "related": [
+    "adjustment_of_status",
+    "citizenship"
+   ]
+  },
+  {
+   "id": "adjustment_of_status",
+   "cat": "process",
+   "chapters": [
+    "green-cards/adjustment-vs-consular-processing"
+   ],
+   "sources": [
+    "i485"
+   ],
+   "related": [
+    "green_card",
+    "consular_processing"
+   ]
+  },
+  {
+   "id": "consular_processing",
+   "cat": "process",
+   "chapters": [
+    "green-cards/adjustment-vs-consular-processing"
+   ],
+   "sources": [
+    "iv_process"
+   ],
+   "related": [
+    "nvc",
+    "immigrant_visa",
+    "embassy"
+   ]
+  },
+  {
+   "id": "nvc",
+   "cat": "process",
+   "chapters": [
+    "green-cards/adjustment-vs-consular-processing"
+   ],
+   "sources": [
+    "iv_process",
+    "nvc_times"
+   ],
+   "related": [
+    "consular_processing",
+    "embassy"
+   ]
+  },
+  {
+   "id": "priority_date",
+   "cat": "process",
+   "chapters": [
+    "green-cards/ways-to-get-a-green-card"
+   ],
+   "sources": [
+    "bulletin"
+   ],
+   "related": [
+    "visa_bulletin",
+    "retrogression",
+    "preference_category"
+   ]
+  },
+  {
+   "id": "visa_bulletin",
+   "cat": "process",
+   "chapters": [],
+   "sources": [
+    "bulletin"
+   ],
+   "related": [
+    "priority_date",
+    "retrogression",
+    "chargeability"
+   ]
+  },
+  {
+   "id": "retrogression",
+   "cat": "process",
+   "chapters": [],
+   "sources": [
+    "bulletin"
+   ],
+   "related": [
+    "visa_bulletin",
+    "priority_date"
+   ]
+  },
+  {
+   "id": "chargeability",
+   "cat": "process",
+   "chapters": [],
+   "sources": [
+    "bulletin"
+   ],
+   "related": [
+    "visa_bulletin",
+    "priority_date"
+   ]
+  },
+  {
+   "id": "preference_category",
+   "cat": "process",
+   "chapters": [
+    "green-cards/ways-to-get-a-green-card"
+   ],
+   "sources": [
+    "bulletin"
+   ],
+   "related": [
+    "immediate_relative",
+    "priority_date"
+   ]
+  },
+  {
+   "id": "immediate_relative",
+   "cat": "process",
+   "chapters": [
+    "green-cards/ways-to-get-a-green-card"
+   ],
+   "sources": [
+    "greencard"
+   ],
+   "related": [
+    "preference_category",
+    "petition"
+   ]
+  },
+  {
+   "id": "derivative",
+   "cat": "process",
+   "chapters": [],
+   "sources": [
+    "uscis_glossary"
+   ],
+   "related": [
+    "beneficiary"
+   ]
+  },
+  {
+   "id": "administrative_processing",
+   "cat": "process",
+   "chapters": [],
+   "sources": [
+    "adminproc"
+   ],
+   "related": [
+    "interview",
+    "delays"
+   ]
+  },
+  {
+   "id": "rfe",
+   "cat": "process",
+   "chapters": [],
+   "sources": [
+    "uscis_glossary"
+   ],
+   "related": [
+    "delays"
+   ]
+  },
+  {
+   "id": "biometrics",
+   "cat": "process",
+   "chapters": [],
+   "sources": [
+    "uscis_glossary"
+   ],
+   "related": [
+    "uscis"
+   ]
+  },
+  {
+   "id": "receipt_notice",
+   "cat": "process",
+   "chapters": [],
+   "sources": [
+    "status"
+   ],
+   "related": [
+    "uscis",
+    "processing_time"
+   ]
+  },
+  {
+   "id": "processing_time",
+   "cat": "process",
+   "chapters": [],
+   "sources": [
+    "times"
+   ],
+   "related": [
+    "case_inquiry",
+    "delays"
+   ]
+  },
+  {
+   "id": "case_inquiry",
+   "cat": "process",
+   "chapters": [],
+   "sources": [
+    "erequest",
+    "times"
+   ],
+   "related": [
+    "processing_time"
+   ]
+  },
+  {
+   "id": "interview",
+   "cat": "process",
+   "chapters": [],
+   "sources": [
+    "travel",
+    "uscis_glossary"
+   ],
+   "related": [
+    "embassy",
+    "administrative_processing"
+   ]
+  },
+  {
+   "id": "backlog",
+   "cat": "process",
+   "chapters": [],
+   "sources": [
+    "times"
+   ],
+   "related": [
+    "processing_time",
+    "delays"
+   ]
+  },
+  {
+   "id": "delays",
+   "cat": "process",
+   "chapters": [],
+   "sources": [
+    "times",
+    "erequest",
+    "bulletin"
+   ],
+   "related": [
+    "processing_time",
+    "backlog",
+    "administrative_processing",
+    "case_inquiry"
+   ]
+  },
+  {
+   "id": "i94",
+   "cat": "process",
+   "chapters": [
+    "visas/visas-status-admission"
+   ],
+   "sources": [
+    "i94"
+   ],
+   "related": [
+    "status",
+    "cbp"
+   ]
+  },
+  {
+   "id": "labor_certification",
+   "cat": "process",
+   "chapters": [],
+   "sources": [
+    "dol"
+   ],
+   "related": [
+    "petition",
+    "priority_date"
+   ]
+  },
+  {
+   "id": "ead",
+   "cat": "process",
+   "chapters": [],
+   "sources": [
+    "i765"
+   ],
+   "related": [
+    "application",
+    "status"
+   ]
+  },
+  {
+   "id": "advance_parole",
+   "cat": "process",
+   "chapters": [],
+   "sources": [
+    "i131"
+   ],
+   "related": [
+    "parole",
+    "adjustment_of_status"
+   ]
+  },
+  {
+   "id": "parole",
+   "cat": "process",
+   "chapters": [],
+   "sources": [
+    "parole"
+   ],
+   "related": [
+    "advance_parole",
+    "status"
+   ]
+  },
+  {
+   "id": "asylum",
+   "cat": "process",
+   "chapters": [
+    "asylum/what-is-asylum",
+    "asylum/who-may-qualify",
+    "asylum/application-process"
+   ],
+   "sources": [
+    "asylum"
+   ],
+   "related": [
+    "refugee",
+    "immigration_court"
+   ]
+  },
+  {
+   "id": "refugee",
+   "cat": "process",
+   "chapters": [
+    "asylum/what-is-asylum"
+   ],
+   "sources": [
+    "refugees"
+   ],
+   "related": [
+    "asylum"
+   ]
+  },
+  {
+   "id": "deportation",
+   "cat": "process",
+   "chapters": [
+    "deportation-removal/what-is-removal",
+    "deportation-removal/relief-and-voluntary-departure"
+   ],
+   "sources": [
+    "eoir"
+   ],
+   "related": [
+    "immigration_court",
+    "notice_to_appear"
+   ]
+  },
+  {
+   "id": "notice_to_appear",
+   "cat": "courts",
+   "chapters": [
+    "immigration-courts/notices-to-appear-and-hearings"
+   ],
+   "sources": [
+    "eoir"
+   ],
+   "related": [
+    "immigration_court",
+    "deportation"
+   ]
+  },
+  {
+   "id": "appeal",
+   "cat": "courts",
+   "chapters": [
+    "immigration-courts/lawyers-representatives-appeals"
+   ],
+   "sources": [
+    "eoir"
+   ],
+   "related": [
+    "immigration_court"
+   ]
+  },
+  {
+   "id": "lawyer",
+   "cat": "courts",
+   "chapters": [
+    "immigration-courts/lawyers-representatives-appeals"
+   ],
+   "sources": [
+    "eoir"
+   ],
+   "related": [
+    "immigration_court"
+   ]
+  },
+  {
+   "id": "daca",
+   "cat": "process",
+   "chapters": [
+    "daca/what-is-daca",
+    "daca/daca-today"
+   ],
+   "sources": [
+    "daca"
+   ],
+   "related": [
+    "ead"
+   ]
+  },
+  {
+   "id": "tps",
+   "cat": "process",
+   "chapters": [],
+   "sources": [
+    "tps"
+   ],
+   "related": [
+    "ead",
+    "status"
+   ]
+  },
+  {
+   "id": "waiver",
+   "cat": "process",
+   "chapters": [],
+   "sources": [
+    "i601"
+   ],
+   "related": [
+    "inadmissibility"
+   ]
+  },
+  {
+   "id": "inadmissibility",
+   "cat": "process",
+   "chapters": [],
+   "sources": [
+    "uscis_glossary"
+   ],
+   "related": [
+    "waiver"
+   ]
+  },
+  {
+   "id": "citizenship",
+   "cat": "process",
+   "chapters": [
+    "citizenship/ways-to-become-a-citizen"
+   ],
+   "sources": [
+    "citizenship"
+   ],
+   "related": [
+    "naturalization",
+    "green_card"
+   ]
+  },
+  {
+   "id": "naturalization",
+   "cat": "process",
+   "chapters": [
+    "citizenship/who-can-apply-to-naturalize",
+    "citizenship/the-naturalization-process"
+   ],
+   "sources": [
+    "n400"
+   ],
+   "related": [
+    "citizenship"
+   ]
+  }
+ ]
+}

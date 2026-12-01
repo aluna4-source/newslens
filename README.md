@@ -1,10 +1,14 @@
 # NewsLens: Immigration, explained
 
-NewsLens is a free, bilingual (English / Español) website that explains U.S. immigration law and policy in plain language. It works like a reading app:
+NewsLens is a free website that explains U.S. immigration law and policy in plain language, with the interface in **12 languages** (English, 简体中文, हिन्दी, Español, العربية, Français, বাংলা, Português, Bahasa Indonesia, اردو, Русский, Deutsch). It works like a reading app:
 
-- a **Library** of short books and chapters, each in three reading levels;
+- a **Library** of short books and chapters, each in three reading levels (Simple is the default);
+- **Track My Process**: follow your own immigration process like a flight or package tracker, and see what may explain a delay;
+- **Explain It Simply**: type any word or question ("Congress", "What is a priority date?") and get a short, sourced, simple explanation;
 - **Congress & Policy** pages that follow immigration bills and official policy changes;
 - **My Library**, where you can save chapters, highlight text, and track your reading progress.
+
+No account, no ads, no tracking, no paid service. Everything personal stays in your browser.
 
 > NewsLens gives general educational information, **not legal advice**. Laws and policies change. Every page links to its official sources and shows when it was last checked.
 
@@ -19,7 +23,13 @@ NewsLens is a free, bilingual (English / Español) website that explains U.S. im
    ```bash
    .venv/bin/python app.py
    ```
-4. Open **http://127.0.0.1:5050** in your browser.
+4. Open **http://127.0.0.1:5050** in your browser (Safari, Chrome, or Firefox).
+
+To try it without downloading anything new from the government websites (uses the saved copy in `data/cache`):
+
+```bash
+NEWSLENS_OFFLINE=1 .venv/bin/python app.py
+```
 
 To stop NewsLens, click the Terminal window and press **Control-C**.
 
@@ -44,7 +54,36 @@ Nothing needs to be installed or paid for. The project's Python environment (`.v
 | **Congress & Policy → Agency news** | USCIS press releases from its official news feed, labeled as the agency's own announcements |
 | **My Library** | Saved items, highlights, reading progress, and history |
 | **Search** | A word search across chapters, key terms, bills, and policy documents |
-| **Settings** (Aa button) | Text size, reading level, and light / dark mode |
+| **Settings** (Aa button) | Text size, reading level, light / dark mode, language, private mode, and **Clear my data** |
+| **Language** (globe button) | 12 languages, each shown in its own writing system (no flags). Arabic and Urdu switch the whole page to right-to-left. Your choice is remembered after a refresh. |
+| **Track My Process** (`#/track`) | A searchable list of 96 immigration processes in 10 groups (visitor, student, temporary work, family, work-based green cards, green card applications, citizenship, humanitarian, diplomatic, other). Each is labeled as what it really is: a temporary visa, an immigrant visa, a petition, an application, a request, a status, a program, a court process, or a processing step. After you pick one, NewsLens asks only the optional questions that apply (filing date, citizenship, country of chargeability, USCIS office, embassy or consulate, priority date, inside or outside the U.S.). You can follow several processes (for you, your spouse, a parent…). |
+| **Process dashboard** (`#/track/j/…`) | A flight-status board (status, how long you have waited, next step, office); a package-tracker timeline you mark yourself; processing time (the official estimate you copy from the official tool, how long you have waited, whether you are past the estimate); links to the official tracking tools; **"Why is my application taking so long?"** (see below); and your answers, which you can edit or delete. |
+| **Explain It Simply** (`#/explain`, and on the home page) | 73 checked explanations of government, court, and immigration words. Each has: What does it mean? · How does it work? · An everyday example · Why should I care? · Learn more (library chapters and official sources). Understands spelling mistakes, abbreviations, synonyms, and questions like "What does it mean when a bill passes the House?". Underlined words across the site (Congress, petition, priority date, USCIS…) open a small explanation without leaving the page. |
+| **Privacy** (`#/privacy`) | What NewsLens never asks for, what stays in your browser, the limits of anonymity (hosting logs, internet provider), private mode, and Clear my data. |
+
+### "Why is my application taking so long?"
+
+Like an airport board that says a flight is late because of weather, NewsLens shows what may be affecting a process, in three separate groups, and never claims a development caused your delay without direct evidence:
+
+1. **Confirmed disruptions that match your answers.** Only items in `static/data/disruptions.json`, each written from an official source and checked by a second reviewer (today: the CDC entry suspension for people recently in the DR Congo, Uganda, or South Sudan, which matches only when your answers point to those countries). If none match, the page says exactly: "No verified explanation for your specific delay is currently available. The following developments may provide relevant context."
+2. **Developments that may be related.** The official data NewsLens already downloads (Federal Register rules and presidential documents, USCIS news, bills in Congress, and the checked Daily Immigration News), matched to your process by its form numbers, visa codes, and keywords, then tagged by type of delay (backlog, regulation, court decision, entry restriction, staffing, fees, policy…). Each answers 8 questions: what happened, when, which categories (and why NewsLens matched it), who is affected, how it could affect processing times, whether it is ongoing, the original source, and when it was last verified. Filters: last 24 hours / 7 / 30 / 90 days / custom dates, government vs. independent journalism, agency, and type of delay. Criminal-enforcement press releases are left out because they are not about processing.
+3. **Background reading:** related library chapters and Explain It Simply words.
+
+If a source could not be loaded, the page says so and does not claim that nothing happened. A **Check for updates** button downloads the official sources again (on the local server).
+
+### Processing times and official tools: what is automatic and what is not
+
+USCIS processing times, Case Status Online, the Visa Bulletin, NVC timeframes, the immigrant-visa scheduling tool, and CEAC have **no free public data service that allows automatic downloads**, and their websites block automated requests (checked December 1, 2026: they return HTTP 403 to scripts). NewsLens therefore **does not copy their data or work around those blocks**. It links to each tool, explains what it shows, and lets you type the official estimate (in months) you see there; NewsLens then shows whether you are within or past that estimate. It never predicts an approval date or a decision, and it says that waiting longer than the estimate does not always mean something is wrong. You type receipt numbers only on the government's own websites.
+
+Status labels: Within the published time · Past the published time · Documented disruption · Waiting for an appointment (your answer) · Visa line backlog (your answer) · Official time not available here · Not enough information.
+
+### Languages and translations
+
+- Interface text is in `static/i18n/<language>.json` (one file per language, about 1,400 strings including the process catalog, the timelines, and all 73 Explain It Simply entries). English is the original.
+- **Every language other than English is labeled honestly**: Spanish was written with AI help and has not been reviewed by a professional translator; the other 10 languages are **machine translations made with Claude subagents** and are **awaiting review by a person**. The footer and the language menu show this, and no translation is called "reviewed".
+- `tools/check_translation.py` (also run by the tests) checks every language file: no missing strings, every `{placeholder}` kept, and every form number, visa class, section number (221(g)), agency acronym, and number kept exactly as in English.
+- **Not translated yet (Phase 2):** the 27 library chapters, the bill and policy explanations, and the Daily Immigration News summaries exist in English and Spanish only. In other languages NewsLens shows the English original with a clear notice ("This text is not translated into … yet"). Official government documents always stay in their original language.
+- **Free local translation (optional, not installed):** open-source models that can run on a Mac for free include Argos Translate (`pip install argostranslate`, about 100 MB per language pair), Meta's NLLB-200 (distilled 600M) and Helsinki-NLP Opus-MT models (through the free `transformers` library). Any of them can produce a new `static/i18n/<code>.json`; the result must pass `tools/check_translation.py` and be labeled `machine_unreviewed`. Nothing is installed without your permission; the current files were produced once and are cached as plain files, so nothing is translated again at run time.
 
 ### Look and feel (Version 3.0 redesign, December 2026)
 
@@ -152,7 +191,7 @@ To rebuild without changing anything (for example, to fetch the latest official 
 ## How to test the main features yourself
 
 1. **Home:** **Daily Immigration News** shows the edition date and "5 of 5 daily summaries published" (or an honest note if fewer). Open a story: 6 numbered sections, sources, verified date. Click **Previous days** for the archive. **Congress & Policy Updates** shows publication and effective dates separately.
-2. **Library → Understanding Asylum → Chapter 1:** switch **Simple / Standard / Detailed** (the text changes), then **EN / ES**.
+2. **Library → Understanding Asylum → Chapter 1:** switch **Simple / Standard / Detailed** (the text changes), then use the **globe** button to switch language.
 3. **Highlight:** select a few words in the chapter and click **Highlight**. Then click the yellow text and **Remove highlight**.
 4. **Save:** click **Save**, then open **My Library**. The chapter is listed. Remove it there.
 5. **Progress:** scroll to the end of a chapter. "Chapter complete ✓" appears, and the chapter gets a check mark in its book.
@@ -161,11 +200,18 @@ To rebuild without changing anything (for example, to fetch the latest official 
 8. **Explainer pages:** in **Bills**, click **Read the explanation** on H.R. 1689; check the 8 numbered sections, the live status block, and the sources with "checked on" dates. Switch to **ES**. In **Agency rules & notices**, open the student-visa rule (2026-14439: "on hold by court order") the public charge rule (2026-14539, now verified, with its court status dated), and the birthright citizenship order (2026-16403), which must show the **Legal status unconfirmed** warning (what is uncertain, what would confirm it, records checked through Oct 20, 2026) above its explanation. The *Agency rules & notices* tab should say "Checked plain-language explanations: 56 of 56 (legal status unconfirmed: 6)" and the *Executive actions* tab "4 of 4 (legal status unconfirmed: 1)": 7 unconfirmed in total.
 9. **Search:** try the suggested questions.
 10. **Phone size:** make the browser window narrow (375 px). The bottom navigation bar appears, nothing is cut off, and there is no sideways scrolling. In a chapter, scroll down: the reading toolbar slides away; scroll up and it comes back.
+11. **Explain It Simply:** on the home page type "congres" (misspelled), "What does it mean when a bill passes the House?", "visa buletin", "RFE", and "pizza recipe" (should say there is no checked explanation). Click an underlined word in a chapter: a small explanation opens.
+12. **Track My Process:** search "I-130" or "H-1B" in the list, choose a process, add a filing date, and click **Start following**. Mark a step as done. In "Processing time", type an official estimate (for example 6 months) and see the status change. In "Why is my application taking so long?", try the date and source filters. Choose B-2 with citizenship "Congo - Kinshasa" to see a documented disruption.
+13. **Languages:** choose العربية or اردو (the page becomes right-to-left), then 中文, हिन्दी, বাংলা, Русский. Search Explain It Simply in that language. Refresh: the language stays.
+14. **Privacy:** Settings → Private mode, open a chapter and save it, turn private mode off: nothing was kept. Then **Clear my data**.
 
 ## Privacy
 
-- No account, no tracking, no AI service.
-- Bookmarks, highlights, progress, and settings are saved **only in your browser on this device** (in localStorage). They don't sync to other devices, and clearing your browser data deletes them. **My Library → Clear all my data** deletes them too.
+- No account, no name, email, phone, password, receipt number, A-number, passport number, Social Security number, or address is ever asked for. No cookies, analytics, ads, tracking scripts, or downloaded fonts.
+- Bookmarks, highlights, progress, settings, language, and followed processes are saved **only in your browser on this device** (in localStorage). They are never sent anywhere. **Settings → Clear my data** (or My Library → Clear all my data) erases them all.
+- **Private mode** (Settings or the Privacy page) saves nothing at all while it is on, and forgets everything done in it when it is turned off or the tab is closed.
+- Searches and Explain It Simply questions are answered on your device; they are not saved, not put in the page address, and not sent to any AI service.
+- The local server does not write a log line for each request (only warnings and errors). **Limits:** like any website, the host (GitHub Pages for the public site) can see visitors' IP addresses and which files they request, and an internet provider or employer may see that someone visited NewsLens. The Privacy page explains this in plain words.
 - The NewsLens server only listens on your own computer (127.0.0.1). When it downloads official data, it contacts govinfo.gov, federalregister.gov, and uscis.gov (and api.congress.gov if you added a key).
 
 ## Running the automated tests (free, no internet needed)
@@ -194,6 +240,11 @@ The tests check that every explanation file is complete, bilingual, sourced, and
 | `content/explanations/` | The explanation library (one file per bill or policy document) and `EXPLANATION_GUIDE.md` (how to write, check, and update one) |
 | `content/CONTENT_GUIDE.md` | Rules for writing or updating content (accuracy, levels, Spanish, format) |
 | `templates/index.html`, `static/` | The website (HTML, CSS, JavaScript; no outside libraries) |
+| `static/i18n/<language>.json` | All interface text, one file per language (12), each with an honest `_meta.status` (original / AI-written / machine translation awaiting review) |
+| `static/data/processes.json` | The Track My Process catalog: 96 processes, their type (visa, petition, application…), forms, agencies, timelines, which questions to ask, and the official tools |
+| `static/data/glossary.json` | The Explain It Simply knowledge base: 73 entries with related chapters and official sources (the wording is in the language files) |
+| `static/data/disruptions.json` | Documented disruptions, each from an official source and checked; the only items NewsLens may call "confirmed" |
+| `tools/check_translation.py` | Checks a language file against English (missing text, placeholders, form numbers, visa codes, numbers) |
 | `tests/` | Automated tests |
 | `PRODUCT_AUDIT.md` | Feature-by-feature audit: what was tested, what was fixed, what's still limited |
 | `CONTENT_REVIEW.md` | The fact-check of all 27 chapters, and the spot-checks for you |

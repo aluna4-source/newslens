@@ -13,540 +13,66 @@
     try { return JSON.parse(localStorage.getItem(STORE_KEY) || "{}") || {}; }
     catch { storageOk = false; return {}; }
   }
-  const state = Object.assign({
+  const DEFAULTS = () => ({
     lang: "en", level: "simple", theme: "system", fontScale: 1,
     bookmarks: [], highlights: [], progress: {}, history: [],
-  }, readStore());
-  if (!["en", "es"].includes(state.lang)) state.lang = "en";
+    journeys: [], lastVisit: null,
+  });
+  // Private mode: nothing is written to this browser's storage while it is on.
+  // The on/off switch itself lives only in this tab (sessionStorage) and ends when the tab closes.
+  let privateMode = false;
+  try { privateMode = sessionStorage.getItem("newslens.private") === "1"; } catch { /* storage blocked */ }
+  const state = Object.assign(DEFAULTS(), privateMode ? {} : readStore());
+  if (!["en", "zh", "hi", "es", "ar", "fr", "bn", "pt", "id", "ur", "ru", "de"].includes(state.lang)) state.lang = "en";
   if (!["simple", "standard", "detailed"].includes(state.level)) state.level = "simple";
+  if (!Array.isArray(state.journeys)) state.journeys = [];
   function save() {
+    if (privateMode) return;
     try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); storageOk = true; }
     catch { storageOk = false; }
   }
+  function clearMyData() {
+    try { localStorage.removeItem(STORE_KEY); sessionStorage.removeItem("newslens.private"); } catch { /* nothing stored */ }
+    // Language and appearance stay on screen for now, but nothing is written back to storage.
+    const keep = { lang: state.lang, theme: state.theme };
+    for (const k of Object.keys(state)) delete state[k];
+    Object.assign(state, DEFAULTS(), keep);
+    privateMode = false;
+  }
 
   // =====================================================================
-  // Interface text (English / Spanish)
+  // Interface text (12 languages)
   // =====================================================================
-  const T = {
-    en: {
-      skip: "Skip to main content",
-      "nav.home": "Home", "nav.homeShort": "Home", "nav.library": "Library", "nav.congress": "Congress & Policy",
-      "nav.congressShort": "Congress", "nav.my": "My Library", "nav.myShort": "Saved", "nav.search": "Search",
-      "settings.title": "Reading settings", "settings.textSize": "Text size", "settings.smaller": "Smaller text",
-      "settings.larger": "Larger text", "settings.level": "Reading level",
-      "settings.levelHelp": "Simple, Standard, and Detailed are separately written versions, not just bigger or smaller text.",
-      "settings.theme": "Appearance", "theme.system": "Automatic", "theme.light": "Light", "theme.dark": "Dark",
-      "common.close": "Close",
-      "footer.disclaimer": "NewsLens provides general educational information, not legal advice. Laws and policies change. Always check the official sources linked on each page, and talk to an immigration attorney or a DOJ-accredited representative about your own situation.",
-      "footer.free": "Free and open: no account, no ads, no AI service. Your bookmarks stay in this browser.",
-      "level.simple": "Simple", "level.standard": "Standard", "level.detailed": "Detailed",
-      "level.simple.note": "Simple: short sentences and everyday words.",
-      "level.standard.note": "Standard: more detail, still written for non-lawyers.",
-      "level.detailed.note": "Detailed: legal terms, exceptions, and citations.",
-      "greet.morning": "Good morning", "greet.afternoon": "Good afternoon", "greet.evening": "Good evening",
-      "home.todaysReading": "Today's Reading", "home.startReading": "Start reading", "home.continue": "Continue",
-      "home.minutes": "{n} min read", "home.updates": "Latest official updates",
-      "home.updatesSub": "Downloaded from the Federal Register and Congress's official bill records. These are official documents, not news stories.",
-      "home.continueReading": "Continue reading", "home.explore": "Explore topics",
-      "home.noHistory": "Chapters you open will appear here so you can pick up where you left off.",
-      "home.seeAll": "See all",
-      "home.yourReading": "Your reading", "home.progressNone": "Start with today's reading. Each chapter takes only a few minutes.",
-      "home.progressSome": "{a} of {b} chapters read · books started: {n}", "home.progressPct": "{n}% of the library read",
-      "home.updatesTitle": "Immigration updates", "home.howChecked": "How these updates are checked",
-      "home.tabNews": "News", "home.tabPolicy": "Policy", "home.tabBills": "Congress", "home.tabAgency": "USCIS",
-      "home.moreNews": "See all news", "home.morePolicy": "See all policy updates", "home.moreBills": "See all bills", "home.moreAgency": "See all agency news",
-      "home.shelf": "Browse the library", "home.updatesKinds": "Kinds of updates",
-      "reader.lang": "Language", "reader.pctRead": "{n}% read", "reader.toolbar": "Reading tools",
-      "theme.toggle": "Switch between light and dark appearance",
-      "kind.legend.proposed": "Proposed legislation", "kind.legend.law": "Enacted law", "kind.legend.rule": "Agency regulation",
-      "kind.legend.court": "Court decision", "kind.legend.exec": "Executive action", "kind.legend.agency": "Agency notice or news",
-      "common.readMore": "Read more", "common.officialSource": "Official source", "common.save": "Save", "common.saved": "Saved",
-      "common.remove": "Remove", "common.updated": "Updated {when}", "common.refresh": "Check for updates",
-      "common.loading": "Loading…", "common.officialSummary": "Official summary (not simplified)",
-      "common.englishOnly": "Official text, available in English only.", "common.newTab": "(opens in a new tab)",
-      "common.unavailable": "Not available right now",
-      "common.checking": "Checking the official sources… this can take up to a minute.",
-      "common.neverFetched": "NewsLens hasn't downloaded this yet. It needs an internet connection the first time.",
-      "common.lastError": "The last check failed ({when}). Showing the most recent saved copy.",
-      "common.chapters": "{n} chapters", "common.chapter": "Chapter {n}",
-      "common.of": "{a} of {b}", "common.allTopics": "All topics", "common.all": "All",
-      "library.title": "Immigration Library",
-      "library.sub": "Short, sourced readings in plain language. Pick a book and read one chapter at a time.",
-      "library.progress": "{a} of {b} chapters read", "library.contentNote": "Library content written from official sources; each chapter shows its sources and the date it was last checked.",
-      "book.chapters": "Chapters", "book.related": "Related bills in Congress", "book.relatedNone": "No bills on this topic are being followed yet.",
-      "book.start": "Start chapter 1", "book.resume": "Resume",
-      "reader.definitions": "Key terms", "reader.example": "Example", "reader.exampleNote": "This example is invented to explain the idea. It is not legal advice and not a real case.",
-      "reader.why": "Why this matters", "reader.sources": "Sources", "reader.lastVerified": "Last checked {date}",
-      "reader.timeSensitive": "Time-sensitive information",
-      "reader.timeSensitiveDefault": "Parts of this topic can change through new laws, rules, or court decisions. Check the official sources below for the latest.",
-      "reader.prev": "Previous", "reader.next": "Next", "reader.backToBook": "Back to the book",
-      "reader.complete": "Chapter complete", "reader.bookDone": "You finished this book.",
-      "reader.hlHelp": "Tip: select any words in the reading to highlight them.",
-      "reader.published": "Page date: {date}", "reader.accessed": "Accessed {date}", "reader.supports": "Supports: {text}",
-      "reader.notFound": "That chapter wasn't found.",
-      "hl.add": "Highlight", "hl.remove": "Remove highlight", "hl.added": "Highlighted", "hl.removed": "Highlight removed",
-      "bm.added": "Saved to My Library", "bm.removed": "Removed from My Library",
-      "congress.title": "Congress & Policy",
-      "congress.sub": "Follow immigration bills in Congress and official policy changes, each linked to the original record.",
-      "congress.tabBills": "Bills in Congress", "congress.tabPolicy": "Policy updates", "congress.tabCourts": "Court decisions",
-      "congress.kinds": "Congress writes bills. A bill becomes law only after both the House and the Senate pass it and the President signs it (or Congress overrides a veto). Executive actions and agency rules are separate, and courts can block or interpret all of them.",
-      "congress.watchlist": "Showing the {n} immigration bills NewsLens follows. Status, dates, and sponsors come from the official record, not from NewsLens.",
-      "congress.keyHint": "To also find other recently active immigration bills automatically, add a free Congress.gov API key (see the README).",
-      "congress.discovered": "Includes immigration bills found automatically with your Congress.gov API key.",
-      "congress.source": "Source: official bill records from GovInfo (U.S. Government Publishing Office / Library of Congress).",
-      "filter.topic": "Topic", "filter.status": "Status", "filter.session": "Congress", "filter.search": "Search",
-      "filter.category": "Type", "filter.state": "Status", "filter.searchBills": "Bill number or words…",
-      "filter.none": "No bills match these filters.", "filter.noneDocs": "No documents match these filters.",
-      "bill.introduced": "Introduced", "bill.sponsor": "Sponsor", "bill.cosponsors": "{n} cosponsors",
-      "bill.lastAction": "Last action", "bill.explain": "Explain in simple terms", "bill.hideExplain": "Hide explanation",
-      "bill.details": "Full details", "bill.congressGov": "Congress.gov", "bill.officialTitle": "Official title (English)",
-      "bill.q1": "What is this bill trying to do?", "bill.q2": "Why was it introduced?", "bill.q3": "Who could be affected?",
-      "bill.q4": "What would change if it became law?", "bill.q4law": "What changed when it became law?",
-      "bill.q5": "Is this already a law?", "bill.q6": "What happens next?",
-      "bill.noExplain": "NewsLens hasn't written a plain-language explanation for this bill yet. The official Congressional Research Service summary is below.",
-      "bill.impacts": "Possible effects if enacted (as described in the official summary)", "bill.impactsLaw": "Effects described in the official summary",
-      "bill.explainedFrom": "Explanation written from: {src}",
-      "bill.crs": "Official summary by the Congressional Research Service", "bill.crsVersion": "Version: {v} ({date})",
-      "bill.timeline": "Official actions", "bill.committees": "Committees", "bill.record": "Official record (XML)",
-      "bill.notFound": "That bill isn't in NewsLens's list.", "bill.congressN": "{n} Congress ({years})",
-      "bill.lawYes": "Yes. It became {law} on {date}.", "bill.lawYesNoDate": "Yes. It became {law}.",
-      "bill.lawNo": "No. Its current stage is “{stage}.”", "bill.lawOneChamber": "Passing one chamber is not the same as becoming law.",
-      "next.introduced": "The bill is waiting for action, usually in a committee. Committees can hold hearings, change the bill, and vote to send it to the full House or Senate. Many bills never move past this stage. If it isn't passed by both chambers and signed before this Congress ends on {end}, it dies and would have to be introduced again.",
-      "next.passed_house": "The Senate would also have to pass the same text. Then it would go to the President. If that doesn't happen before this Congress ends on {end}, the bill dies.",
-      "next.passed_senate": "The House would also have to pass the same text. Then it would go to the President. If that doesn't happen before this Congress ends on {end}, the bill dies.",
-      "next.passed_both": "Both chambers have passed it. If they passed the same text, it goes to the President next; if not, they must first agree on one version.",
-      "next.to_president": "The President can sign it into law or veto it. Under the Constitution, if the President does neither within 10 days (Sundays excepted) while Congress is in session, it becomes law without a signature.",
-      "next.vetoed": "Congress can override a veto with a two-thirds vote in both the House and the Senate. Otherwise, it does not become law.",
-      "next.law": "It is law now. Agencies may write rules to carry it out, and courts may be asked to review it. Check the official sources for how it is being put into practice.",
-      "next.did_not_become_law": "That Congress has ended without this bill becoming law, so it died. A similar bill could be introduced in a new Congress.",
-      "status.introduced": "Introduced", "status.in_committee": "In committee", "status.passed_house": "Passed House",
-      "status.passed_senate": "Passed Senate", "status.passed_both": "Passed both chambers", "status.to_president": "Sent to President",
-      "status.vetoed": "Vetoed", "status.became_law": "Became law", "status.signed_into_law": "Signed into law",
-      "status.did_not_become_law": "Did not become law",
-      "step.introduced": "Introduced", "step.in_committee": "Committee", "step.passed_house": "House",
-      "step.passed_senate": "Senate", "step.to_president": "President", "step.law": "Law",
-      "policy.sub": "Official documents from the Federal Register: presidential actions and rules and notices from USCIS, the immigration courts (EOIR), ICE, and CBP.",
-      "policy.caveat": "Status comes only from each document's own dates. NewsLens does not track later changes, lawsuits, or court orders that may delay or block a policy. Always open the official document.",
-      "cat.executive": "Executive action", "cat.agency_rule": "Agency rule", "cat.agency_notice": "Agency notice",
-      "pstate.proposed": "Proposed — not in effect", "pstate.scheduled": "Scheduled to take effect {date}",
-      "pstate.took_effect": "Federal Register effective date: {date}", "pstate.final_rule": "Final rule", "pstate.notice": "Notice",
-      "pstate.presidential": "Presidential document", "pstate.commentsOpen": "Public comments open until {date}",
-      "pstate.f.scheduled": "Scheduled to take effect", "pstate.f.took_effect": "Has an effective date",
-      "policy.explain": "What does this mean?", "policy.hide": "Hide",
-      "policy.q1": "What happened?", "policy.q2": "When did it happen?", "policy.q3": "What was the policy before?",
-      "policy.q4": "What changed?", "policy.q5": "Who could be affected?", "policy.q6": "When does it take effect?",
-      "policy.q7": "Is it in effect, proposed, delayed, or blocked?", "policy.q8": "Where can I read the official information?",
-      "policy.a1": "{agency} published this {type} in the Federal Register.",
-      "policy.a2pub": "Published on {date}.", "policy.a2sign": "Signed on {date}.",
-      "policy.a3": "Federal Register documents usually explain the earlier rules in their “Background” or “Supplementary Information” section. NewsLens doesn't summarize that automatically, so please read that part of the official document.",
-      "policy.a4": "Here is the official summary, word for word:", "policy.a4none": "This document has no official summary. Please read the document itself.",
-      "policy.a5": "NewsLens can't determine this automatically. The official document's summary and “Supplementary Information” describe who is covered.",
-      "policy.a6eff": "The document lists an effective date of {date}.", "policy.a6none": "No effective date is listed in the Federal Register's data.",
-      "policy.a6dates": "The document's own “Dates” section says: {text}",
-      "policy.a7": "Based on the document itself: {state}.", "policy.a7caveat": "Later actions or court orders could have changed this. NewsLens does not track them.",
-      "policy.a8": "Read the full document on the Federal Register:",
-      "policy.notFound": "That document isn't in the latest download.",
-      "courts.title": "Court decisions",
-      "courts.body": "Court decisions can interpret immigration laws or block policies. NewsLens doesn't track court cases automatically yet, because there is no free official data feed that covers them reliably. Use these official sources:",
-      "courts.scotus": "Supreme Court opinions", "courts.scotusD": "Decisions of the U.S. Supreme Court.",
-      "courts.bia": "Board of Immigration Appeals and Attorney General decisions", "courts.biaD": "Precedent decisions that immigration judges must follow (from the Department of Justice).",
-      "courts.uscourts": "Federal courts", "courts.uscourtsD": "How the federal court system works, and links to every court.",
-      "my.title": "My Library", "my.local": "Saved only in this browser on this device. It isn't sent anywhere and doesn't sync to your other devices. Clearing your browser data deletes it.",
-      "my.storageOff": "This browser is blocking storage (for example in private browsing), so saved items will disappear when you close the page.",
-      "my.tabSaved": "Saved", "my.tabHighlights": "Highlights", "my.tabProgress": "Progress & history",
-      "my.noSaved": "Nothing saved yet. Use the Save button on any chapter, bill, or policy.",
-      "my.noHl": "No highlights yet. Select words while reading a chapter, then tap “Highlight.”",
-      "my.noHistory": "You haven't opened any chapters yet.",
-      "my.chapters": "Chapters", "my.bills": "Bills", "my.policies": "Policy updates",
-      "my.statRead": "Chapters finished", "my.statSaved": "Saved items", "my.statHl": "Highlights", "my.statBooks": "Books finished",
-      "my.recent": "Recently opened", "my.clear": "Clear all my data", "my.clearConfirm": "Delete all bookmarks, highlights, and reading progress saved in this browser? This can't be undone.",
-      "my.cleared": "Your saved data was deleted.", "my.hlIn": "{level} · {lang}",
-      "search.title": "Search", "search.placeholder": "Search topics, chapters, bills…",
-      "search.note": "Searches NewsLens's own library, bills, and policy documents on this device. It is a word search, not a lawyer or an AI assistant.",
-      "search.try": "Try:", "search.none": "No results for “{q}”. Try fewer or simpler words.",
-      "search.chapters": "Library chapters", "search.terms": "Key terms", "search.bills": "Bills", "search.policies": "Policy documents",
-      "search.results": "{n} results",
-      "topic.enforcement": "Enforcement", "topic.border": "Border", "topic.work": "Work", "topic.general": "Immigration policy",
-      "kind.bill": "Bill in Congress",
-      "toast.refreshing": "Checking the official sources…",
-      "toast.staticRefresh": "Showing the newest copy published on this site. The public site re-checks the official sources automatically twice a day.",
-      "notfound.title": "Page not found", "notfound.body": "That page doesn't exist.", "notfound.home": "Go home",
-      "err.content": "The library couldn't be loaded. Is NewsLens still running in Terminal?",
-      // Version 2.1 additions
-      "dn.title": "Daily Immigration News",
-      "dn.sub": "Up to five plain-language summaries of new immigration developments each day. Each one is written from official sources and checked by a second reviewer before it appears. News is not law: each story says what kind of development it is.",
-      "dn.edition": "Edition of {date}",
-      "dn.count": "{n} of {target} daily summaries published",
-      "dn.noneToday": "No new edition has been published yet today ({date}). The latest edition is from {latest}.",
-      "dn.empty": "No verified news summaries have been published yet.",
-      "dn.notVerified": "{n} more summary(ies) for this day are still awaiting review and are not shown.",
-      "dn.read": "Read the summary",
-      "dn.previous": "Previous days",
-      "dn.archive": "News archive",
-      "dn.archiveSub": "Every edition of Daily Immigration News, newest first. Summaries are never re-dated or recycled.",
-      "dn.source": "Source",
-      "dn.published": "Published {date}",
-      "dn.verifiedOn": "Verified {date}",
-      "dn.verifiedBadge": "Verified summary",
-      "dn.s1": "What happened?", "dn.s2": "Why does it matter?", "dn.s3": "Who may be affected?",
-      "dn.s4": "Background", "dn.s5": "What kind of development is this?", "dn.s6": "Sources",
-      "dn.kind.official": "Official source", "dn.kind.court": "Court record", "dn.kind.reporting": "News reporting (context only)",
-      "dn.checked": "This summary was checked against these sources on {date}.",
-      "dn.agencyUpdates": "New from official agencies",
-      "dn.agencyUpdatesSub": "The newest USCIS announcements and alerts, in the agency's own words (not summarized or verified by NewsLens).",
-      "dn.backArchive": "All news",
-      "dn.notFound": "This news summary isn't available.",
-      "dn.alert": "USCIS alert",
-      "ek.proposal": "Proposal (not law)", "ek.regulation": "Regulation", "ek.enacted_law": "Enacted law",
-      "ek.congressional_action": "Action in Congress", "ek.court_ruling": "Court ruling", "ek.executive_action": "Executive action",
-      "ek.agency_announcement": "Agency announcement", "ek.other": "Other development",
-      "cp.title": "Congress & Policy Updates",
-      "cp.sub": "Official rules, proposed rules, and executive actions from the Federal Register, with their legal status. Checked explanations come first, newest first; each card shows the publication date and, separately, any effective date.",
-      "cp.newest": "The newest immigration document in the Federal Register is from {date}.",
-      "cp.awaitingMore": "{n} other recent document(s) are awaiting a checked explanation.",
-      "brief.title": "Today's Immigration Brief",
-      "brief.today": "{n} official update(s) published today, {date}.",
-      "brief.noneToday": "No new official updates were published today ({date}). These are the most recent ones, with their real dates.",
-      "brief.sub": "From the Federal Register and USCIS. NewsLens explains what kind of document each one is; the official text is linked.",
-      "brief.lastChecked": "Last checked {when}",
-      "brief.published": "Published {date}",
-      "brief.inSimpleTerms": "In simple terms",
-      "brief.agencyWords": "In the agency's own words",
-      "brief.pressRelease": "Agency press release",
-      "brief.pressNote": "This is the agency's own announcement, not independent news.",
-      "home.featured": "Featured reading",
-      "home.congress": "Bills in Congress",
-      "home.congressSub": "Latest official actions on the immigration bills NewsLens follows.",
-      "home.congressNone": "Congress data isn't available right now.",
-      "fresh.stale": "Warning: this information is {hours} hours old because the last automatic check didn't finish. It may be out of date.",
-      "fresh.lastVerified": "Last verified with the official source: {when}",
-      "tab.bills": "Bills", "tab.laws": "Enacted laws", "tab.executive": "Executive actions", "tab.rules": "Agency rules & notices",
-      "tab.courts": "Court rulings", "tab.news": "Agency news",
-      "kinds.toggle": "How are bills, laws, rules, and court rulings different?",
-      "laws.intro": "These bills passed both the House and the Senate and became law. NewsLens lists only the immigration bills it follows; other laws with immigration provisions (for example, broad budget laws) may not appear here. Laws can still be challenged in court.",
-      "laws.none": "None of the bills NewsLens follows has become law yet.",
-      "exec.intro": "Presidential documents, such as executive orders and proclamations, published in the Federal Register. They direct federal agencies; they are not laws passed by Congress, and courts can review them.",
-      "rules.intro": "Rules, proposed rules, and notices from USCIS, the immigration courts (EOIR), ICE, and CBP, published in the Federal Register.",
-      "news.intro": "Press releases from USCIS's official news feed. They are the agency's own announcements and point of view, not independent news. NewsLens shows them word for word and does not rewrite them.",
-      "news.none": "No agency news is available right now.",
-      "news.official": "Official text, available in English only.",
-      "stage.label": "Stage {a} of {b}: {name}",
-      "doctype.Rule": "Final rule", "doctype.Proposed Rule": "Proposed rule", "doctype.Notice": "Notice", "doctype.Presidential Document": "Presidential document",
-      "fr.button": "Federal Register",
-      "pq.q1": "What happened?", "pq.q2": "What does it mean in simple terms?", "pq.q3": "Who could be affected?",
-      "pq.q4": "Is it a proposal or an active change?", "pq.q5": "When did it happen?", "pq.q6": "Where is the original source?",
-      "simple.proposed": "{agency} has proposed a change to its rules. It is only a proposal: it is not in effect, and it can change after the public comments.",
-      "simple.proposedComments": "Public comments are open until {date}.",
-      "simple.scheduled": "{agency} published a final rule. It is scheduled to take effect on {date}.",
-      "simple.tookEffect": "{agency} published a final rule. The effective date it gives is {date}.",
-      "simple.finalRule": "{agency} published a final rule. The official document says when it takes effect.",
-      "simple.notice": "{agency} published an official notice. Notices announce things such as fee updates, program designations, or procedures. Read the document to see exactly what it changes.",
-      "simple.presidential": "The President issued this document (for example, an executive order or a proclamation). It tells federal agencies what to do or sets policy. It is not a law passed by Congress, and courts can review it.",
-      "active.proposed": "A proposal. It is not in effect.",
-      "active.scheduled": "A final rule that is scheduled to take effect on {date}.",
-      "active.tookEffect": "A final rule with an effective date of {date}.",
-      "active.finalRule": "A final rule. Check the official document for its effective date.",
-      "active.notice": "An official notice. Check the document for any effective date.",
-      "active.presidential": "A presidential action, effective as the document states.",
-      "active.caveat": "NewsLens does not track later changes or court orders that may delay or block it.",
-      "overview": "Overview",
-      "ts.short": "Laws, rules, and court orders on this topic can change.",
-      "ts.show": "Read the latest details",
-      "reader.supportsEn": "(source notes in English)",
-      // Version 2.2: explanation library
-      "ex.read": "Read the explanation",
-      "ex.awaiting": "Explanation awaiting fact check",
-      "ex.awaitingBody": "A plain-language explanation has been written but its facts haven't been checked against the official sources yet, so it isn't shown. This page shows only the official facts. Read the official document for the details.",
-      "ex.notWritten": "No plain-language explanation yet",
-      "ex.notWrittenBody": "NewsLens hasn't written a plain-language explanation for this document yet. Everything below comes directly from the official record. Read the official document for the details.",
-      "ex.unconfirmed": "Legal status unconfirmed",
-      "ex.unconfirmedTitle": "We could not confirm whether this is in effect today",
-      "ex.unconfirmedBody": "The explanation below describes what the official document says; that part was checked. Whether it can be enforced right now could not be confirmed, so NewsLens does not say whether it is in effect.",
-      "ex.uncertain": "What is uncertain",
-      "ex.needed": "What would confirm it",
-      "ex.recordsThrough": "Records checked through {date} (checked on {checked}).",
-      "ex.statusCheck": "Legal status: {summary}",
-      "ex.statusChecked": "Legal status checked on {checked}, using records through {date}.",
-      "ex.aiCheck": "How this was checked: an automated AI source check (Claude agents) compared this explanation with the official sources listed. It was not reviewed by a lawyer.",
-      "ex.humanReview": "Reviewed by {who} ({qual}) on {date}.",
-      "ex.s1": "What happened?", "ex.s2": "What does this mean in simple terms?", "ex.s3": "What was the rule before?",
-      "ex.s4": "What would change?", "ex.s4done": "What changed?", "ex.s5": "Who could be affected?",
-      "ex.s6": "Is this already law?", "ex.s7": "Why does this matter?", "ex.s8": "Where does this information come from?",
-      "ex.whyIntroduced": "Why was it introduced?",
-      "ex.beforeUnknown": "The official sources NewsLens reviewed don't describe the earlier rule, so it isn't summarized here.",
-      "ex.checked": "The facts in this explanation were checked against these sources on {date}.",
-      "ex.official": "Read the official summary (English)",
-      "ex.liveStatus": "Latest official record",
-      "ex.officialTitle": "Official title",
-      "ex.prev": "Previous", "ex.next": "Next", "ex.backBills": "All bills", "ex.backPolicy": "All policy updates",
-      "ex.explained": "Explained",
-      "ex.disclaimer": "This explanation is general information to help you understand official documents. It is not legal advice and may not fit your situation. For advice about your case, talk to an immigration attorney or a DOJ-accredited representative.",
-      "ex.explainedCount": "Checked plain-language explanations: {a} of {b} (legal status unconfirmed: {u}). No explanation yet: {n}. Awaiting a fact check: {w}.",
-      "about.doc": "About this document",
-      "lk.bill": "Bill in Congress · a proposal", "lk.enacted_law": "Law passed by Congress", "lk.proposed_rule": "Proposed rule · not in effect",
-      "lk.final_rule": "Final rule · agency regulation", "lk.interim_final_rule": "Interim final rule · agency regulation",
-      "lk.presidential_action": "Presidential action", "lk.notice": "Agency notice",
-    },
-    es: {
-      skip: "Ir al contenido principal",
-      "nav.home": "Inicio", "nav.homeShort": "Inicio", "nav.library": "Biblioteca", "nav.congress": "Congreso y políticas",
-      "nav.congressShort": "Congreso", "nav.my": "Mi biblioteca", "nav.myShort": "Guardado", "nav.search": "Buscar",
-      "settings.title": "Ajustes de lectura", "settings.textSize": "Tamaño del texto", "settings.smaller": "Texto más pequeño",
-      "settings.larger": "Texto más grande", "settings.level": "Nivel de lectura",
-      "settings.levelHelp": "Sencillo, Estándar y Detallado son versiones escritas por separado, no solo texto más grande o más pequeño.",
-      "settings.theme": "Apariencia", "theme.system": "Automático", "theme.light": "Claro", "theme.dark": "Oscuro",
-      "common.close": "Cerrar",
-      "footer.disclaimer": "NewsLens ofrece información educativa general, no asesoría legal. Las leyes y políticas cambian. Consulte siempre las fuentes oficiales enlazadas en cada página y hable con un abogado de inmigración o un representante acreditado por el Departamento de Justicia sobre su situación.",
-      "footer.free": "Gratis y abierto: sin cuenta, sin anuncios, sin servicios de IA. Lo que guarde se queda en este navegador.",
-      "level.simple": "Sencillo", "level.standard": "Estándar", "level.detailed": "Detallado",
-      "level.simple.note": "Sencillo: oraciones cortas y palabras cotidianas.",
-      "level.standard.note": "Estándar: más detalle, escrito para personas que no son abogados.",
-      "level.detailed.note": "Detallado: términos legales, excepciones y citas.",
-      "greet.morning": "Buenos días", "greet.afternoon": "Buenas tardes", "greet.evening": "Buenas noches",
-      "home.todaysReading": "Lectura de hoy", "home.startReading": "Empezar a leer", "home.continue": "Continuar",
-      "home.minutes": "{n} min de lectura", "home.updates": "Últimas novedades oficiales",
-      "home.updatesSub": "Descargadas del Registro Federal (Federal Register) y de los registros oficiales de proyectos de ley del Congreso. Son documentos oficiales, no noticias.",
-      "home.continueReading": "Seguir leyendo", "home.explore": "Explorar temas",
-      "home.noHistory": "Los capítulos que abra aparecerán aquí para que pueda continuar donde se quedó.",
-      "home.seeAll": "Ver todo",
-      "home.yourReading": "Tu lectura", "home.progressNone": "Empieza con la lectura de hoy. Cada capítulo toma solo unos minutos.",
-      "home.progressSome": "{a} de {b} capítulos leídos · libros empezados: {n}", "home.progressPct": "{n}% de la biblioteca leído",
-      "home.updatesTitle": "Novedades de inmigración", "home.howChecked": "Cómo se verifican estas novedades",
-      "home.tabNews": "Noticias", "home.tabPolicy": "Políticas", "home.tabBills": "Congreso", "home.tabAgency": "USCIS",
-      "home.moreNews": "Ver todas las noticias", "home.morePolicy": "Ver todas las actualizaciones de políticas", "home.moreBills": "Ver todos los proyectos de ley", "home.moreAgency": "Ver todas las noticias de agencias",
-      "home.shelf": "Explora la biblioteca", "home.updatesKinds": "Tipos de novedades",
-      "reader.lang": "Idioma", "reader.pctRead": "{n}% leído", "reader.toolbar": "Herramientas de lectura",
-      "theme.toggle": "Cambiar entre apariencia clara y oscura",
-      "kind.legend.proposed": "Legislación propuesta", "kind.legend.law": "Ley promulgada", "kind.legend.rule": "Regulación de una agencia",
-      "kind.legend.court": "Decisión judicial", "kind.legend.exec": "Acción ejecutiva", "kind.legend.agency": "Aviso o noticia de una agencia",
-      "common.readMore": "Leer más", "common.officialSource": "Fuente oficial", "common.save": "Guardar", "common.saved": "Guardado",
-      "common.remove": "Quitar", "common.updated": "Actualizado {when}", "common.refresh": "Buscar actualizaciones",
-      "common.loading": "Cargando…", "common.officialSummary": "Resumen oficial (sin simplificar)",
-      "common.englishOnly": "Texto oficial, disponible solo en inglés.", "common.newTab": "(se abre en una pestaña nueva)",
-      "common.unavailable": "No disponible en este momento",
-      "common.checking": "Consultando las fuentes oficiales… puede tardar hasta un minuto.",
-      "common.neverFetched": "NewsLens todavía no ha descargado esta información. La primera vez necesita conexión a internet.",
-      "common.lastError": "La última consulta falló ({when}). Se muestra la copia guardada más reciente.",
-      "common.chapters": "{n} capítulos", "common.chapter": "Capítulo {n}",
-      "common.of": "{a} de {b}", "common.allTopics": "Todos los temas", "common.all": "Todos",
-      "library.title": "Biblioteca de inmigración",
-      "library.sub": "Lecturas breves, con fuentes y en lenguaje sencillo. Elija un libro y lea un capítulo a la vez.",
-      "library.progress": "{a} de {b} capítulos leídos", "library.contentNote": "El contenido de la biblioteca se escribió a partir de fuentes oficiales; cada capítulo muestra sus fuentes y la fecha en que se revisó por última vez.",
-      "book.chapters": "Capítulos", "book.related": "Proyectos de ley relacionados en el Congreso", "book.relatedNone": "Todavía no se sigue ningún proyecto de ley sobre este tema.",
-      "book.start": "Empezar el capítulo 1", "book.resume": "Continuar",
-      "reader.definitions": "Términos clave", "reader.example": "Ejemplo", "reader.exampleNote": "Este ejemplo es inventado para explicar la idea. No es asesoría legal ni un caso real.",
-      "reader.why": "Por qué es importante", "reader.sources": "Fuentes", "reader.lastVerified": "Revisado por última vez el {date}",
-      "reader.timeSensitive": "Información que puede cambiar",
-      "reader.timeSensitiveDefault": "Partes de este tema pueden cambiar por nuevas leyes, reglas o decisiones judiciales. Consulte las fuentes oficiales de abajo para ver lo más reciente.",
-      "reader.prev": "Anterior", "reader.next": "Siguiente", "reader.backToBook": "Volver al libro",
-      "reader.complete": "Capítulo terminado", "reader.bookDone": "Terminó este libro.",
-      "reader.hlHelp": "Consejo: seleccione cualquier palabra de la lectura para resaltarla.",
-      "reader.published": "Fecha de la página: {date}", "reader.accessed": "Consultada el {date}", "reader.supports": "Respalda: {text}",
-      "reader.notFound": "No se encontró ese capítulo.",
-      "hl.add": "Resaltar", "hl.remove": "Quitar resaltado", "hl.added": "Resaltado", "hl.removed": "Resaltado eliminado",
-      "bm.added": "Guardado en Mi biblioteca", "bm.removed": "Quitado de Mi biblioteca",
-      "congress.title": "Congreso y políticas",
-      "congress.sub": "Siga los proyectos de ley de inmigración en el Congreso y los cambios oficiales de políticas, cada uno enlazado al registro original.",
-      "congress.tabBills": "Proyectos de ley", "congress.tabPolicy": "Cambios de políticas", "congress.tabCourts": "Decisiones judiciales",
-      "congress.kinds": "El Congreso escribe proyectos de ley. Un proyecto se convierte en ley solo cuando lo aprueban la Cámara de Representantes y el Senado y el presidente lo firma (o el Congreso anula un veto). Las acciones ejecutivas y las reglas de las agencias son algo distinto, y los tribunales pueden bloquearlas o interpretarlas.",
-      "congress.watchlist": "Se muestran los {n} proyectos de ley de inmigración que sigue NewsLens. El estado, las fechas y los patrocinadores vienen del registro oficial, no de NewsLens.",
-      "congress.keyHint": "Para encontrar automáticamente otros proyectos de inmigración con actividad reciente, agregue una clave gratuita de la API de Congress.gov (vea el README).",
-      "congress.discovered": "Incluye proyectos de inmigración encontrados automáticamente con su clave de la API de Congress.gov.",
-      "congress.source": "Fuente: registros oficiales de GovInfo (Oficina de Publicaciones del Gobierno / Biblioteca del Congreso).",
-      "filter.topic": "Tema", "filter.status": "Estado", "filter.session": "Congreso", "filter.search": "Buscar",
-      "filter.category": "Tipo", "filter.state": "Estado", "filter.searchBills": "Número o palabras…",
-      "filter.none": "Ningún proyecto coincide con estos filtros.", "filter.noneDocs": "Ningún documento coincide con estos filtros.",
-      "bill.introduced": "Presentado", "bill.sponsor": "Patrocinador", "bill.cosponsors": "{n} copatrocinadores",
-      "bill.lastAction": "Última acción", "bill.explain": "Explicar en palabras sencillas", "bill.hideExplain": "Ocultar explicación",
-      "bill.details": "Todos los detalles", "bill.congressGov": "Congress.gov", "bill.officialTitle": "Título oficial (en inglés)",
-      "bill.q1": "¿Qué busca hacer este proyecto de ley?", "bill.q2": "¿Por qué se presentó?", "bill.q3": "¿A quién podría afectar?",
-      "bill.q4": "¿Qué cambiaría si se convirtiera en ley?", "bill.q4law": "¿Qué cambió al convertirse en ley?",
-      "bill.q5": "¿Ya es ley?", "bill.q6": "¿Qué pasa después?",
-      "bill.noExplain": "NewsLens todavía no ha escrito una explicación sencilla de este proyecto. Abajo está el resumen oficial del Servicio de Investigación del Congreso (en inglés).",
-      "bill.impacts": "Posibles efectos si se aprueba (según el resumen oficial)", "bill.impactsLaw": "Efectos descritos en el resumen oficial",
-      "bill.explainedFrom": "Explicación escrita a partir de: {src}",
-      "bill.crs": "Resumen oficial del Servicio de Investigación del Congreso (CRS)", "bill.crsVersion": "Versión: {v} ({date})",
-      "bill.timeline": "Acciones oficiales", "bill.committees": "Comités", "bill.record": "Registro oficial (XML)",
-      "bill.notFound": "Ese proyecto de ley no está en la lista de NewsLens.", "bill.congressN": "{n} Congreso ({years})",
-      "bill.lawYes": "Sí. Se convirtió en {law} el {date}.", "bill.lawYesNoDate": "Sí. Se convirtió en {law}.",
-      "bill.lawNo": "No. Su etapa actual es “{stage}”.", "bill.lawOneChamber": "Ser aprobado por una sola cámara no es lo mismo que convertirse en ley.",
-      "next.introduced": "El proyecto espera que se actúe sobre él, normalmente en un comité. Los comités pueden hacer audiencias, cambiar el proyecto y votar para enviarlo a la Cámara o al Senado en pleno. Muchos proyectos nunca pasan de esta etapa. Si no lo aprueban ambas cámaras y no se firma antes de que termine este Congreso el {end}, el proyecto muere y tendría que presentarse de nuevo.",
-      "next.passed_house": "El Senado también tendría que aprobar el mismo texto. Después iría al presidente. Si eso no ocurre antes de que termine este Congreso el {end}, el proyecto muere.",
-      "next.passed_senate": "La Cámara de Representantes también tendría que aprobar el mismo texto. Después iría al presidente. Si eso no ocurre antes de que termine este Congreso el {end}, el proyecto muere.",
-      "next.passed_both": "Ambas cámaras lo aprobaron. Si aprobaron el mismo texto, ahora va al presidente; si no, primero deben ponerse de acuerdo en una sola versión.",
-      "next.to_president": "El presidente puede firmarlo como ley o vetarlo. Según la Constitución, si el presidente no hace ninguna de las dos cosas en 10 días (sin contar los domingos) mientras el Congreso está en sesión, se convierte en ley sin su firma.",
-      "next.vetoed": "El Congreso puede anular un veto con el voto de dos tercios en la Cámara y en el Senado. Si no, no se convierte en ley.",
-      "next.law": "Ya es ley. Las agencias pueden escribir reglas para aplicarla y se puede pedir a los tribunales que la revisen. Consulte las fuentes oficiales para ver cómo se está aplicando.",
-      "next.did_not_become_law": "Ese Congreso terminó sin que este proyecto se convirtiera en ley, así que murió. Se podría presentar un proyecto parecido en un nuevo Congreso.",
-      "status.introduced": "Presentado", "status.in_committee": "En comité", "status.passed_house": "Aprobado por la Cámara",
-      "status.passed_senate": "Aprobado por el Senado", "status.passed_both": "Aprobado por ambas cámaras", "status.to_president": "Enviado al presidente",
-      "status.vetoed": "Vetado", "status.became_law": "Se convirtió en ley", "status.signed_into_law": "Firmado como ley",
-      "status.did_not_become_law": "No se convirtió en ley",
-      "step.introduced": "Presentado", "step.in_committee": "Comité", "step.passed_house": "Cámara",
-      "step.passed_senate": "Senado", "step.to_president": "Presidente", "step.law": "Ley",
-      "policy.sub": "Documentos oficiales del Registro Federal (Federal Register): acciones presidenciales y reglas y avisos de USCIS, las cortes de inmigración (EOIR), ICE y CBP.",
-      "policy.caveat": "El estado se basa solo en las fechas de cada documento. NewsLens no sigue cambios posteriores, demandas ni órdenes judiciales que puedan retrasar o bloquear una política. Abra siempre el documento oficial.",
-      "cat.executive": "Acción ejecutiva", "cat.agency_rule": "Regla de una agencia", "cat.agency_notice": "Aviso de una agencia",
-      "pstate.proposed": "Propuesta: no está vigente", "pstate.scheduled": "Entrará en vigor el {date}",
-      "pstate.took_effect": "Fecha de vigencia según el Registro Federal: {date}", "pstate.final_rule": "Regla final", "pstate.notice": "Aviso",
-      "pstate.presidential": "Documento presidencial", "pstate.commentsOpen": "Comentarios del público abiertos hasta el {date}",
-      "pstate.f.scheduled": "Entrará en vigor", "pstate.f.took_effect": "Tiene fecha de vigencia",
-      "policy.explain": "¿Qué significa esto?", "policy.hide": "Ocultar",
-      "policy.q1": "¿Qué pasó?", "policy.q2": "¿Cuándo pasó?", "policy.q3": "¿Cuál era la política antes?",
-      "policy.q4": "¿Qué cambió?", "policy.q5": "¿A quién podría afectar?", "policy.q6": "¿Cuándo entra en vigor?",
-      "policy.q7": "¿Está vigente, propuesta, retrasada o bloqueada?", "policy.q8": "¿Dónde puedo leer la información oficial?",
-      "policy.a1": "{agency} publicó este documento ({type}) en el Registro Federal.",
-      "policy.a2pub": "Se publicó el {date}.", "policy.a2sign": "Se firmó el {date}.",
-      "policy.a3": "Los documentos del Registro Federal suelen explicar las reglas anteriores en la sección “Background” o “Supplementary Information”. NewsLens no lo resume automáticamente; lea esa parte del documento oficial (en inglés).",
-      "policy.a4": "Este es el resumen oficial, palabra por palabra (en inglés):", "policy.a4none": "Este documento no tiene resumen oficial. Lea el documento completo.",
-      "policy.a5": "NewsLens no puede determinarlo automáticamente. El resumen y la sección “Supplementary Information” del documento oficial describen a quién se aplica.",
-      "policy.a6eff": "El documento indica una fecha de vigencia: {date}.", "policy.a6none": "Los datos del Registro Federal no indican una fecha de vigencia.",
-      "policy.a6dates": "La sección “Dates” del documento dice (en inglés): {text}",
-      "policy.a7": "Según el propio documento: {state}.", "policy.a7caveat": "Acciones posteriores u órdenes judiciales podrían haberlo cambiado. NewsLens no las sigue.",
-      "policy.a8": "Lea el documento completo en el Registro Federal:",
-      "policy.notFound": "Ese documento no está en la última descarga.",
-      "courts.title": "Decisiones judiciales",
-      "courts.body": "Las decisiones judiciales pueden interpretar las leyes de inmigración o bloquear políticas. NewsLens todavía no sigue casos judiciales automáticamente, porque no existe una fuente oficial gratuita de datos que los cubra de forma confiable. Use estas fuentes oficiales:",
-      "courts.scotus": "Opiniones de la Corte Suprema", "courts.scotusD": "Decisiones de la Corte Suprema de EE. UU.",
-      "courts.bia": "Decisiones de la Junta de Apelaciones de Inmigración (BIA) y del Fiscal General", "courts.biaD": "Decisiones precedentes que los jueces de inmigración deben seguir (del Departamento de Justicia).",
-      "courts.uscourts": "Tribunales federales", "courts.uscourtsD": "Cómo funciona el sistema de tribunales federales y enlaces a cada tribunal.",
-      "my.title": "Mi biblioteca", "my.local": "Se guarda solo en este navegador y en este dispositivo. No se envía a ningún lugar ni se sincroniza con sus otros dispositivos. Si borra los datos del navegador, se borra.",
-      "my.storageOff": "Este navegador está bloqueando el almacenamiento (por ejemplo, en navegación privada), así que lo guardado desaparecerá al cerrar la página.",
-      "my.tabSaved": "Guardado", "my.tabHighlights": "Resaltados", "my.tabProgress": "Progreso e historial",
-      "my.noSaved": "Todavía no hay nada guardado. Use el botón Guardar en cualquier capítulo, proyecto de ley o política.",
-      "my.noHl": "Todavía no hay resaltados. Seleccione palabras mientras lee un capítulo y toque “Resaltar”.",
-      "my.noHistory": "Todavía no ha abierto ningún capítulo.",
-      "my.chapters": "Capítulos", "my.bills": "Proyectos de ley", "my.policies": "Cambios de políticas",
-      "my.statRead": "Capítulos terminados", "my.statSaved": "Elementos guardados", "my.statHl": "Resaltados", "my.statBooks": "Libros terminados",
-      "my.recent": "Abiertos recientemente", "my.clear": "Borrar todos mis datos", "my.clearConfirm": "¿Borrar todos los elementos guardados, resaltados y el progreso de lectura de este navegador? No se puede deshacer.",
-      "my.cleared": "Se borraron sus datos guardados.", "my.hlIn": "{level} · {lang}",
-      "search.title": "Buscar", "search.placeholder": "Busque temas, capítulos, proyectos de ley…",
-      "search.note": "Busca en la biblioteca, los proyectos de ley y los documentos de políticas de NewsLens en este dispositivo. Es una búsqueda de palabras, no un abogado ni un asistente de IA.",
-      "search.try": "Pruebe:", "search.none": "No hay resultados para “{q}”. Pruebe con menos palabras o palabras más sencillas.",
-      "search.chapters": "Capítulos de la biblioteca", "search.terms": "Términos clave", "search.bills": "Proyectos de ley", "search.policies": "Documentos de políticas",
-      "search.results": "{n} resultados",
-      "topic.enforcement": "Aplicación de la ley", "topic.border": "Frontera", "topic.work": "Trabajo", "topic.general": "Política de inmigración",
-      "kind.bill": "Proyecto de ley",
-      "toast.refreshing": "Consultando las fuentes oficiales…",
-      "toast.staticRefresh": "Se muestra la copia más reciente publicada en este sitio. El sitio público vuelve a consultar las fuentes oficiales automáticamente dos veces al día.",
-      "notfound.title": "Página no encontrada", "notfound.body": "Esa página no existe.", "notfound.home": "Ir al inicio",
-      "err.content": "No se pudo cargar la biblioteca. ¿Sigue NewsLens abierto en la Terminal?",
-      // Versión 2.1
-      "dn.title": "Noticias migratorias del día",
-      "dn.sub": "Hasta cinco resúmenes en lenguaje sencillo de novedades migratorias cada día. Cada uno se escribe con fuentes oficiales y lo revisa una segunda persona antes de publicarse. Una noticia no es una ley: cada resumen indica qué tipo de novedad es.",
-      "dn.edition": "Edición del {date}",
-      "dn.count": "{n} de {target} resúmenes diarios publicados",
-      "dn.noneToday": "Todavía no se ha publicado una edición hoy ({date}). La edición más reciente es del {latest}.",
-      "dn.empty": "Todavía no se han publicado resúmenes de noticias revisados.",
-      "dn.notVerified": "{n} resumen(es) más de este día siguen pendientes de revisión y no se muestran.",
-      "dn.read": "Leer el resumen",
-      "dn.previous": "Días anteriores",
-      "dn.archive": "Archivo de noticias",
-      "dn.archiveSub": "Todas las ediciones de Noticias migratorias del día, de la más reciente a la más antigua. Los resúmenes nunca se cambian de fecha ni se reciclan.",
-      "dn.source": "Fuente",
-      "dn.published": "Publicado el {date}",
-      "dn.verifiedOn": "Revisado el {date}",
-      "dn.verifiedBadge": "Resumen revisado",
-      "dn.s1": "¿Qué pasó?", "dn.s2": "¿Por qué es importante?", "dn.s3": "¿A quién podría afectar?",
-      "dn.s4": "Contexto", "dn.s5": "¿Qué tipo de novedad es?", "dn.s6": "Fuentes",
-      "dn.kind.official": "Fuente oficial", "dn.kind.court": "Documento judicial", "dn.kind.reporting": "Noticia de prensa (solo como contexto)",
-      "dn.checked": "Este resumen se revisó con estas fuentes el {date}.",
-      "dn.agencyUpdates": "Novedades de agencias oficiales",
-      "dn.agencyUpdatesSub": "Los anuncios y alertas más recientes de USCIS, en palabras de la agencia (NewsLens no los resume ni los revisa).",
-      "dn.backArchive": "Todas las noticias",
-      "dn.notFound": "Este resumen de noticias no está disponible.",
-      "dn.alert": "Alerta de USCIS",
-      "ek.proposal": "Propuesta (no es ley)", "ek.regulation": "Reglamento", "ek.enacted_law": "Ley aprobada",
-      "ek.congressional_action": "Acción en el Congreso", "ek.court_ruling": "Decisión judicial", "ek.executive_action": "Acción ejecutiva",
-      "ek.agency_announcement": "Anuncio de una agencia", "ek.other": "Otra novedad",
-      "cp.title": "Novedades del Congreso y de políticas",
-      "cp.sub": "Reglas oficiales, propuestas de reglas y acciones ejecutivas del Registro Federal, con su situación legal. Primero aparecen las que tienen una explicación revisada, de la más reciente a la más antigua; cada tarjeta muestra la fecha de publicación y, por separado, la fecha de vigencia si la hay.",
-      "cp.newest": "El documento migratorio más reciente del Registro Federal es del {date}.",
-      "cp.awaitingMore": "Hay {n} documento(s) reciente(s) más pendientes de una explicación revisada.",
-      "brief.title": "Resumen migratorio de hoy",
-      "brief.today": "{n} novedad(es) oficial(es) publicada(s) hoy, {date}.",
-      "brief.noneToday": "Hoy ({date}) no se publicaron novedades oficiales nuevas. Estas son las más recientes, con sus fechas reales.",
-      "brief.sub": "Del Registro Federal (Federal Register) y de USCIS. NewsLens explica qué tipo de documento es cada uno; el texto oficial está enlazado.",
-      "brief.lastChecked": "Revisado por última vez: {when}",
-      "brief.published": "Publicado el {date}",
-      "brief.inSimpleTerms": "En palabras sencillas",
-      "brief.agencyWords": "En palabras de la agencia",
-      "brief.pressRelease": "Comunicado de prensa de una agencia",
-      "brief.pressNote": "Este es el anuncio de la propia agencia, no una noticia independiente.",
-      "home.featured": "Lectura destacada",
-      "home.congress": "Proyectos de ley en el Congreso",
-      "home.congressSub": "Las acciones oficiales más recientes sobre los proyectos de ley de inmigración que sigue NewsLens.",
-      "home.congressNone": "La información del Congreso no está disponible en este momento.",
-      "fresh.stale": "Atención: esta información tiene {hours} horas porque la última consulta automática no terminó. Puede estar desactualizada.",
-      "fresh.lastVerified": "Verificado por última vez con la fuente oficial: {when}",
-      "tab.bills": "Proyectos de ley", "tab.laws": "Leyes aprobadas", "tab.executive": "Acciones ejecutivas", "tab.rules": "Reglas y avisos de agencias",
-      "tab.courts": "Decisiones judiciales", "tab.news": "Noticias de agencias",
-      "kinds.toggle": "¿En qué se diferencian los proyectos de ley, las leyes, las reglas y las decisiones judiciales?",
-      "laws.intro": "Estos proyectos fueron aprobados por la Cámara de Representantes y el Senado y se convirtieron en ley. NewsLens muestra solo los proyectos de inmigración que sigue; otras leyes con disposiciones de inmigración (por ejemplo, leyes amplias de presupuesto) pueden no aparecer aquí. Las leyes todavía pueden impugnarse en los tribunales.",
-      "laws.none": "Ninguno de los proyectos que sigue NewsLens se ha convertido en ley todavía.",
-      "exec.intro": "Documentos presidenciales, como órdenes ejecutivas y proclamaciones, publicados en el Registro Federal. Dan instrucciones a las agencias federales; no son leyes aprobadas por el Congreso y los tribunales pueden revisarlos.",
-      "rules.intro": "Reglas, propuestas de reglas y avisos de USCIS, las cortes de inmigración (EOIR), ICE y CBP, publicados en el Registro Federal.",
-      "news.intro": "Comunicados de prensa del canal oficial de noticias de USCIS. Son anuncios y puntos de vista de la propia agencia, no noticias independientes. NewsLens los muestra tal como son y no los reescribe.",
-      "news.none": "No hay noticias de agencias disponibles en este momento.",
-      "news.official": "Texto oficial, disponible solo en inglés.",
-      "stage.label": "Etapa {a} de {b}: {name}",
-      "doctype.Rule": "Regla final", "doctype.Proposed Rule": "Propuesta de regla", "doctype.Notice": "Aviso", "doctype.Presidential Document": "Documento presidencial",
-      "fr.button": "Registro Federal",
-      "pq.q1": "¿Qué pasó?", "pq.q2": "¿Qué significa en palabras sencillas?", "pq.q3": "¿A quién podría afectar?",
-      "pq.q4": "¿Es una propuesta o un cambio vigente?", "pq.q5": "¿Cuándo pasó?", "pq.q6": "¿Dónde está la fuente original?",
-      "simple.proposed": "{agency} propuso un cambio a sus reglas. Es solo una propuesta: no está vigente y puede cambiar después de los comentarios del público.",
-      "simple.proposedComments": "Los comentarios del público están abiertos hasta el {date}.",
-      "simple.scheduled": "{agency} publicó una regla final. Está programada para entrar en vigor el {date}.",
-      "simple.tookEffect": "{agency} publicó una regla final. La fecha de vigencia que indica es el {date}.",
-      "simple.finalRule": "{agency} publicó una regla final. El documento oficial indica cuándo entra en vigor.",
-      "simple.notice": "{agency} publicó un aviso oficial. Los avisos anuncian cosas como cambios de tarifas, designaciones de programas o procedimientos. Lea el documento para ver exactamente qué cambia.",
-      "simple.presidential": "El presidente emitió este documento (por ejemplo, una orden ejecutiva o una proclamación). Indica a las agencias federales qué hacer o fija una política. No es una ley aprobada por el Congreso y los tribunales pueden revisarlo.",
-      "active.proposed": "Una propuesta. No está vigente.",
-      "active.scheduled": "Una regla final programada para entrar en vigor el {date}.",
-      "active.tookEffect": "Una regla final con fecha de vigencia el {date}.",
-      "active.finalRule": "Una regla final. Consulte el documento oficial para ver su fecha de vigencia.",
-      "active.notice": "Un aviso oficial. Consulte el documento para ver si indica una fecha de vigencia.",
-      "active.presidential": "Una acción presidencial, vigente según lo que indique el documento.",
-      "active.caveat": "NewsLens no sigue cambios posteriores ni órdenes judiciales que puedan retrasarla o bloquearla.",
-      "overview": "Resumen",
-      "ts.short": "Las leyes, las reglas y las órdenes judiciales sobre este tema pueden cambiar.",
-      "ts.show": "Leer los detalles más recientes",
-      "reader.supportsEn": "(notas de la fuente en inglés)",
-      // Versión 2.2: biblioteca de explicaciones
-      "ex.read": "Leer la explicación",
-      "ex.awaiting": "Explicación pendiente de verificación de datos",
-      "ex.awaitingBody": "Se escribió una explicación en lenguaje sencillo, pero sus datos todavía no se han comparado con las fuentes oficiales, así que no se muestra. Esta página muestra solo los datos oficiales. Lea el documento oficial para conocer los detalles.",
-      "ex.notWritten": "Todavía no hay explicación en lenguaje sencillo",
-      "ex.notWrittenBody": "NewsLens todavía no ha escrito una explicación en lenguaje sencillo para este documento. Todo lo que aparece abajo viene directamente del registro oficial. Lea el documento oficial para conocer los detalles.",
-      "ex.unconfirmed": "Situación legal sin confirmar",
-      "ex.unconfirmedTitle": "No pudimos confirmar si esto está vigente hoy",
-      "ex.unconfirmedBody": "La explicación de abajo describe lo que dice el documento oficial; esa parte se verificó. No se pudo confirmar si se puede aplicar en este momento, así que NewsLens no dice si está vigente.",
-      "ex.uncertain": "Qué no se sabe",
-      "ex.needed": "Qué haría falta para confirmarlo",
-      "ex.recordsThrough": "Registros revisados hasta el {date} (revisión del {checked}).",
-      "ex.statusCheck": "Situación legal: {summary}",
-      "ex.statusChecked": "Situación legal revisada el {checked}, con registros hasta el {date}.",
-      "ex.aiCheck": "Cómo se verificó: una revisión automática de fuentes con IA (agentes de Claude) comparó esta explicación con las fuentes oficiales indicadas. No la revisó un abogado.",
-      "ex.humanReview": "Revisado por {who} ({qual}) el {date}.",
-      "ex.s1": "¿Qué pasó?", "ex.s2": "¿Qué significa en palabras sencillas?", "ex.s3": "¿Cuál era la regla antes?",
-      "ex.s4": "¿Qué cambiaría?", "ex.s4done": "¿Qué cambió?", "ex.s5": "¿A quién podría afectar?",
-      "ex.s6": "¿Ya es ley?", "ex.s7": "¿Por qué es importante?", "ex.s8": "¿De dónde viene esta información?",
-      "ex.whyIntroduced": "¿Por qué se presentó?",
-      "ex.beforeUnknown": "Las fuentes oficiales que revisó NewsLens no describen la regla anterior, así que no se resume aquí.",
-      "ex.checked": "Los datos de esta explicación se revisaron con estas fuentes el {date}.",
-      "ex.official": "Leer el resumen oficial (en inglés)",
-      "ex.liveStatus": "Registro oficial más reciente",
-      "ex.officialTitle": "Título oficial",
-      "ex.prev": "Anterior", "ex.next": "Siguiente", "ex.backBills": "Todos los proyectos de ley", "ex.backPolicy": "Todos los cambios de políticas",
-      "ex.explained": "Explicado",
-      "ex.disclaimer": "Esta explicación es información general para ayudarle a entender documentos oficiales. No es asesoría legal y puede no aplicarse a su situación. Para recibir consejo sobre su caso, hable con un abogado de inmigración o un representante acreditado por el Departamento de Justicia (DOJ).",
-      "ex.explainedCount": "Explicaciones revisadas en lenguaje sencillo: {a} de {b} (situación legal sin confirmar: {u}). Todavía sin explicación: {n}. Pendientes de verificación de datos: {w}.",
-      "about.doc": "Sobre este documento",
-      "lk.bill": "Proyecto de ley · una propuesta", "lk.enacted_law": "Ley aprobada por el Congreso", "lk.proposed_rule": "Propuesta de regla · no está vigente",
-      "lk.final_rule": "Regla final · reglamento de una agencia", "lk.interim_final_rule": "Regla final provisional · reglamento de una agencia",
-      "lk.presidential_action": "Acción presidencial", "lk.notice": "Aviso de una agencia",
-    },
-  };
+  // Interface text lives in static/i18n/<language>.json (one file per language).
+  // English is always loaded as the fallback; other languages load when chosen.
+  const T = {};
+  const TMETA = {};
+  const LANGS = [
+    { code: "en", name: "English", en: "English", locale: "en-US", dir: "ltr" },
+    { code: "zh", name: "简体中文", en: "Chinese (Mandarin, Simplified)", locale: "zh-CN", dir: "ltr", html: "zh-Hans" },
+    { code: "hi", name: "हिन्दी", en: "Hindi", locale: "hi-IN", dir: "ltr" },
+    { code: "es", name: "Español", en: "Spanish", locale: "es-US", dir: "ltr" },
+    { code: "ar", name: "العربية", en: "Arabic", locale: "ar", dir: "rtl" },
+    { code: "fr", name: "Français", en: "French", locale: "fr-FR", dir: "ltr" },
+    { code: "bn", name: "বাংলা", en: "Bengali", locale: "bn-BD", dir: "ltr" },
+    { code: "pt", name: "Português", en: "Portuguese", locale: "pt-BR", dir: "ltr" },
+    { code: "id", name: "Bahasa Indonesia", en: "Indonesian", locale: "id-ID", dir: "ltr" },
+    { code: "ur", name: "اردو", en: "Urdu", locale: "ur-PK", dir: "rtl" },
+    { code: "ru", name: "Русский", en: "Russian", locale: "ru-RU", dir: "ltr" },
+    { code: "de", name: "Deutsch", en: "German", locale: "de-DE", dir: "ltr" },
+  ];
+  const langInfo = (code = state.lang) => LANGS.find((l) => l.code === code) || LANGS[0];
+  async function loadLang(code) {
+    if (T[code]) return true;
+    try {
+      const res = await fetch(`static/i18n/${code}.json`, { cache: "no-cache" });
+      if (!res.ok) throw new Error(String(res.status));
+      const json = await res.json();
+      T[code] = json.strings || {};
+      TMETA[code] = json._meta || {};
+      return true;
+    } catch { return false; }
+  }
   // Official agency names, with a Spanish explanation (the official English name stays visible).
   const AGENCY_ES = {
     "U.S. Citizenship and Immigration Services": "Servicio de Ciudadanía e Inmigración (USCIS)",
@@ -606,6 +132,8 @@
     megaphone: '<path d="M3 10v4h3l7 4V6l-7 4z"/><path d="M17 9a4 4 0 0 1 0 6"/><path d="M6 14l1.5 5h2.5l-1-5"/>',
     bulb: '<path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/>',
     quote: '<path d="M10 7H6a2 2 0 0 0-2 2v3h4v3a2 2 0 0 1-2 2"/><path d="M20 7h-4a2 2 0 0 0-2 2v3h4v3a2 2 0 0 1-2 2"/>',
+    globe: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z"/>',
+    route: '<circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="6" r="2.5"/><path d="M8.5 18H15a3 3 0 0 0 0-6H9a3 3 0 0 1 0-6h6.5"/>',
     star: '<path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/>',
   };
 
@@ -650,7 +178,7 @@
   }
   const kindTag = (kind, label) => `<span class="chip kind-chip ktag k-${kind}">${icon(KIND_ICON[kind] || "info")}${esc(label)}</span>`;
   const icon = (name, cls = "") =>
-    `<svg class="${cls}" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${P[name] || ""}</svg>`;
+    `<svg class="${cls} i-${name}" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${P[name] || ""}</svg>`;
 
   // =====================================================================
   // Helpers
@@ -658,7 +186,7 @@
   const $ = (sel, root = document) => root.querySelector(sel);
   const $$ = (sel, root = document) => Array.from(root.querySelectorAll(sel));
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-  const locale = () => (state.lang === "es" ? "es-US" : "en-US");
+  const locale = () => langInfo().locale;
   function fmtDate(iso) {
     if (!iso) return "";
     const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(iso);
@@ -676,7 +204,8 @@
   const ext = (url, label, cls = "btn small ghost") =>
     `<a class="${cls}" href="${esc(safeUrl(url))}" target="_blank" rel="noopener noreferrer">${esc(label)} ${icon("external")}<span class="sr-only"> ${esc(t("common.newTab"))}</span></a>`;
   function ordinal(n) {
-    if (state.lang === "es") return `${n}.º`;
+    if (state.lang === "es" || state.lang === "pt") return `${n}.º`;
+    if (state.lang !== "en") return String(n);
     const s = ["th", "st", "nd", "rd"], v = n % 100;
     return n + (s[(v - 20) % 10] || s[v] || s[0]);
   }
@@ -824,13 +353,16 @@
   // =====================================================================
   function applySettings() {
     const html = document.documentElement;
-    html.lang = state.lang;
+    html.lang = langInfo().html || state.lang;
+    html.dir = langInfo().dir;
     const dark = state.theme === "dark" || (state.theme === "system" && window.matchMedia("(prefers-color-scheme: dark)").matches);
     html.dataset.theme = dark ? "dark" : "light";
     $('meta[name="theme-color"]').content = dark ? "#0F151E" : "#203A5B";
     html.style.setProperty("--font-scale", String(state.fontScale));
     $("#font-value").textContent = `${Math.round(state.fontScale * 100)}%`;
-    $$(".lang-toggle button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.lang === state.lang)));
+    $$("[data-action=lang-open]").forEach((b) => { b.innerHTML = langButtonLabel(); b.setAttribute("aria-label", `${t("lang.choose")}: ${langInfo().name}`); });
+    const trn = $("#tr-footer"); if (trn) trn.textContent = state.lang === "en" ? "" : t(`tr.footer.${TR_STATUS[state.lang] || "machine"}`);
+    privateBanner();
     $$("[data-i18n]").forEach((el) => { el.textContent = t(el.dataset.i18n); });
     $$("[data-i18n-label]").forEach((el) => { el.setAttribute("aria-label", t(el.dataset.i18nLabel)); });
     renderSegmented($('.segmented[data-setting="level"]'), ["simple", "standard", "detailed"], state.level, (v) => t(`level.${v}`));
@@ -867,10 +399,13 @@
     if (a === "my") return { name: "my", tab: b || "saved", params };
     if (a === "search") return { name: "search", params };
     if (a === "news") return c ? { name: "story", date: b, slug: c, params } : { name: "news", date: b || null, params };
+    if (a === "track") return b === "j" && c ? { name: "track", jid: c, params } : { name: "track", pid: b === "add" ? c : null, params };
+    if (a === "explain") return { name: "explain", id: b || null, params };
+    if (a === "privacy") return { name: "privacy", params };
     return { name: "notfound", params };
   }
 
-  const navFor = { home: "home", library: "library", book: "library", read: "library", congress: "congress", bill: "congress", policy: "congress", my: "my", search: "search", news: "home", story: "home" };
+  const navFor = { home: "home", library: "library", book: "library", read: "library", congress: "congress", bill: "congress", policy: "congress", my: "my", search: "search", news: "home", story: "home", track: "track", explain: "home", privacy: "my" };
   let lastRouteKey = "";
   let renderCount = 0;
 
@@ -883,6 +418,7 @@
       if (a.dataset.nav === activeNav) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
     });
     hideHlPop();
+    hideTermPop();
     removeReadingProgress();
     const isNewPage = location.hash !== lastRouteKey;
     lastRouteKey = location.hash;
@@ -896,7 +432,7 @@
     }
     if (myRender !== renderCount) return;
     if (isNewPage) { view.classList.remove("enter"); void view.offsetWidth; view.classList.add("enter"); }
-    const renderers = { home: viewHome, library: viewLibrary, book: viewBook, read: viewReader, congress: viewCongress, bill: viewBill, policy: viewPolicy, news: viewNewsArchive, story: viewStory, my: viewMy, search: viewSearch, notfound: viewNotFound };
+    const renderers = { home: viewHome, library: viewLibrary, book: viewBook, read: viewReader, congress: viewCongress, bill: viewBill, policy: viewPolicy, news: viewNewsArchive, story: viewStory, my: viewMy, search: viewSearch, track: viewTrack, explain: viewExplain, privacy: viewPrivacy, notfound: viewNotFound };
     const done = renderers[route.name](view, route, () => myRender === renderCount);
     if (opts.keepScroll) window.scrollTo(0, scrollY);
     else if (isNewPage) window.scrollTo(0, 0);
@@ -909,6 +445,9 @@
     if (route.name === "read") { const ch = findChapter(route.key); return ch ? L(ch.title) : t("reader.notFound"); }
     if (route.name === "book") { const b = findBook(route.id); return b ? L(b.title) : t("library.title"); }
     if (route.name === "news" || route.name === "story") return t("dn.title");
+    if (route.name === "track") return t("nav.track");
+    if (route.name === "explain") return t("xp.title");
+    if (route.name === "privacy") return t("pv.title");
     return { home: t("nav.home"), library: t("library.title"), congress: t("congress.title"), bill: t("congress.tabBills"), policy: t("congress.tabPolicy"), my: t("my.title"), search: t("search.title"), notfound: t("notfound.title") }[route.name] || "NewsLens";
   }
 
@@ -1025,6 +564,8 @@
   const freshTiny = (d) => d && d.fetched_at ? `<p class="fresh-tiny">${icon("clock")} ${esc(t("fresh.lastVerified", { when: fmtDateTime(d.fetched_at) }))}</p>` : "";
 
   async function viewHome(view, route, alive) {
+    const featOk = await loadFeatures();
+    if (!alive()) return;
     const featured = data.chapters.length ? data.chapters[dayIndex() % data.chapters.length] : null;
     const continueItems = state.history
       .map((h) => findChapter(h.key)).filter(Boolean)
@@ -1034,6 +575,7 @@
 
     view.innerHTML = `
       <p class="greeting">${esc(greeting())}</p>
+      ${featOk ? explainBox({ compact: true }) : ""}
       ${featured ? `<section class="hero hero-feature cover-${esc(featured._book.id)}" aria-labelledby="featured-title">
         <div class="hero-text">
           <span class="eyebrow">${esc(t("home.featured"))} · ${esc(L(featured._book.title))}</span>
@@ -1064,6 +606,12 @@
         </div>
       </section>
 
+      <section class="section journey-home" aria-labelledby="journey-title">
+        <div class="section-head"><h2 id="journey-title">${esc(t("tr.myJourney"))}</h2><a href="#/track">${esc(state.journeys.length ? t("home.seeAll") : t("tr.start"))}</a></div>
+        <div id="home-journeys">${state.journeys.length ? `<div class="skeleton short"></div>` : `<a class="journey-cta" href="#/track">
+          <span class="jc-code">${icon("route")}</span><span><strong>${esc(t("tr.ctaTitle"))}</strong><span class="small muted">${esc(t("tr.ctaBody"))}</span></span>${icon("arrowRight", "jc-arrow")}</a>`}</div>
+      </section>
+
       <section class="section updates" aria-labelledby="updates-title">
         <div class="section-head"><h2 id="updates-title">${esc(t("home.updatesTitle"))}</h2></div>
         <div class="seg-tabs" role="tablist" aria-label="${esc(t("home.updatesTitle"))}">
@@ -1087,6 +635,12 @@
 
     const [policy, news, bills, daily] = await Promise.allSettled([loadLive("policy"), loadLive("news"), loadLive("bills"), loadLive("daily-news")]);
     if (!alive()) return;
+    // ---- Followed processes, with relevant developments that are new since the last visit ----
+    if (featOk && state.journeys.length) {
+      const devs = await loadDevelopments().catch(() => null);
+      const hj = $("#home-journeys");
+      if (hj && alive()) hj.innerHTML = `<div class="journey-list">${state.journeys.map((j) => journeyCard(j, devs)).join("")}</div>`;
+    }
     const fill = (id, html) => { const el = $(`#hp-${id} .panel-body`); if (el) el.innerHTML = html; };
     const none = (msg) => `<p class="empty-line">${icon("info")} ${esc(msg)}</p>`;
 
@@ -1140,7 +694,7 @@
       if (news.status === "fulfilled" && news.value.items.length) {
         const recent = [...news.value.items].sort((a, b) => (b.published || "").localeCompare(a.published || "")).slice(0, 3);
         fill("agency", `<p class="brief-status">${icon("megaphone")} ${esc(t("brief.pressNote"))}</p>
-          ${state.lang === "es" ? `<p class="lang-note">${esc(t("news.official"))}</p>` : ""}
+          ${state.lang !== "en" ? `<p class="lang-note">${esc(t("news.official"))}</p>` : ""}
           ${staleLine(news.value)}<ul class="urows">${recent.map(rowAgency).join("")}</ul>${freshTiny(news.value)}`);
       } else fill("agency", none(news.value && news.value.refreshing ? t("common.checking") : t("news.none")));
     }
@@ -1178,6 +732,7 @@
         <span class="eyebrow">${esc(t("nav.library"))}</span>
         <h1>${esc(t("library.title"))}</h1>
         <p class="lede">${esc(t("library.sub"))}</p>
+        ${data.books[0] ? fallbackNote(data.books[0].title) : ""}
       </header>
       <div class="book-grid">${data.books.map(bookCard).join("")}</div>
       <p class="tiny muted" style="margin-top:2rem">${esc(t("library.contentNote"))}</p>`;
@@ -1244,6 +799,7 @@
     }
     return out + esc(text.slice(pos));
   }
+  const chapterLang = (ch) => (ch.levels[state.level][state.lang] ? state.lang : "en");
   const chapterHighlights = (key, level, lang) =>
     state.highlights.filter((h) => h.key === key && h.level === level && h.lang === lang);
 
@@ -1253,8 +809,9 @@
     const book = ch._book;
     const prev = book.chapters[ch._index - 1];
     const next = book.chapters[ch._index + 1];
-    const paras = ch.levels[state.level][state.lang];
-    const hls = chapterHighlights(ch._key, state.level, state.lang);
+    const cLang = chapterLang(ch);
+    const paras = ch.levels[state.level][cLang];
+    const hls = chapterHighlights(ch._key, state.level, cLang);
     const p = chapterProgress(ch._key);
     recordOpen(ch._key);
 
@@ -1262,7 +819,7 @@
         <a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener noreferrer" lang="en">${esc(s.title)}<span class="sr-only"> ${esc(t("common.newTab"))}</span></a>
         <div class="muted small" lang="en">${esc(s.publisher || "")}</div>
         <div class="tiny muted">${[s.published ? t("reader.published", { date: fmtDate(s.published) }) : "", s.accessed ? t("reader.accessed", { date: fmtDate(s.accessed) }) : ""].filter(Boolean).map(esc).join(" · ")}</div>
-        ${s.supports ? `<div class="tiny muted"><span>${esc(t("reader.supports", { text: "" }))}</span><span lang="en">${esc(s.supports)}</span>${state.lang === "es" ? ` <span>${esc(t("reader.supportsEn"))}</span>` : ""}</div>` : ""}
+        ${s.supports ? `<div class="tiny muted"><span>${esc(t("reader.supports", { text: "" }))}</span><span lang="en">${esc(s.supports)}</span>${state.lang !== "en" ? ` <span>${esc(t("reader.supportsEn"))}</span>` : ""}</div>` : ""}
       </li>`).join("");
 
     const dark = document.documentElement.dataset.theme === "dark";
@@ -1289,9 +846,7 @@
             ${["simple", "standard", "detailed"].map((lv) => `<button type="button" role="radio" aria-checked="${lv === state.level}" data-value="${lv}">${esc(t(`level.${lv}`))}</button>`).join("")}
           </div>
           <div class="tb-group">
-            <div class="lang-toggle mini" role="group" aria-label="${esc(t("reader.lang"))}">
-              <button type="button" data-lang="en" aria-pressed="${state.lang === "en"}">EN</button><button type="button" data-lang="es" aria-pressed="${state.lang === "es"}">ES</button>
-            </div>
+            <button class="tb-btn lang-btn mini" type="button" data-action="lang-open" aria-haspopup="dialog" aria-label="${esc(t("lang.choose"))}: ${esc(langInfo().name)}">${langButtonLabel()}</button>
             <span class="tb-pair" role="group" aria-label="${esc(t("settings.textSize"))}">
               <button class="tb-btn" type="button" data-action="font-down" aria-label="${esc(t("settings.smaller"))}"><span aria-hidden="true" class="aa-s">A</span></button>
               <button class="tb-btn" type="button" data-action="font-up" aria-label="${esc(t("settings.larger"))}"><span aria-hidden="true" class="aa-l">A</span></button>
@@ -1309,7 +864,8 @@
           <summary>${icon("alert")} <span><strong>${esc(t("reader.timeSensitive"))}.</strong> ${esc(t("ts.short"))} <u>${esc(t("ts.show"))}</u></span></summary>
           <p>${esc(ch.time_sensitive_note ? L(ch.time_sensitive_note) : t("reader.timeSensitiveDefault"))}</p></details>` : ""}
 
-        <div class="reading-body" lang="${state.lang}">
+        ${cLang !== state.lang ? `<p class="tr-note fallback">${icon("info")} ${esc(t("tr.fallback", { lang: langInfo().name }))}</p>` : trNote()}
+        <div class="reading-body" lang="${cLang}">
           ${paras.map((text, i) => `<p data-p="${i}">${paragraphHtml(text, hls.filter((h) => h.p === i))}</p>`).join("")}
         </div>
 
@@ -1440,16 +996,16 @@
     if (!raw.trim()) { hideHlPop(); return; }
     // Trim spaces at the edges so the saved text matches exactly.
     const lead = raw.length - raw.trimStart().length, trail = raw.length - raw.trimEnd().length;
-    pendingSelection = { key: reader.dataset.key, p: +startP.dataset.p, start: start + lead, end: end - trail, text: raw.trim() };
+    pendingSelection = { key: reader.dataset.key, lang: startP.closest(".reading-body").getAttribute("lang"), p: +startP.dataset.p, start: start + lead, end: end - trail, text: raw.trim() };
     $("#hl-pop").dataset.mark = "";
     showPop(range.getBoundingClientRect(), `<button type="button" data-action="hl-add">${icon("highlighter")} ${esc(t("hl.add"))}</button>`);
   }
   function addHighlight() {
     if (!pendingSelection) return;
     const s = pendingSelection;
-    const overlaps = state.highlights.some((h) => h.key === s.key && h.level === state.level && h.lang === state.lang && h.p === s.p && h.start < s.end && s.start < h.end);
+    const overlaps = state.highlights.some((h) => h.key === s.key && h.level === state.level && h.lang === s.lang && h.p === s.p && h.start < s.end && s.start < h.end);
     if (!overlaps) {
-      state.highlights.unshift({ id: `h${Date.now().toString(36)}${Math.random().toString(36).slice(2, 6)}`, key: s.key, level: state.level, lang: state.lang, p: s.p, start: s.start, end: s.end, text: s.text, at: new Date().toISOString() });
+      state.highlights.unshift({ id: `h${Date.now().toString(36)}${Math.random().toString(36).slice(2, 6)}`, key: s.key, level: state.level, lang: s.lang, p: s.p, start: s.start, end: s.end, text: s.text, at: new Date().toISOString() });
       save();
       toast(t("hl.added"));
     }
@@ -1461,7 +1017,8 @@
     const ch = findChapter(key);
     const el = $(`.reading-body p[data-p="${i}"]`);
     if (!ch || !el) return;
-    el.innerHTML = paragraphHtml(ch.levels[state.level][state.lang][i], chapterHighlights(key, state.level, state.lang).filter((h) => h.p === i));
+    const cl = chapterLang(ch);
+    el.innerHTML = paragraphHtml(ch.levels[state.level][cl][i], chapterHighlights(key, state.level, cl).filter((h) => h.p === i));
   }
   function removeHighlight(id) {
     const h = state.highlights.find((x) => x.id === id);
@@ -1524,7 +1081,7 @@
     const d = data.news;
     body.innerHTML = `${freshnessLine("news", d)}
       <aside class="callout info"><p>${esc(t("news.intro"))}</p></aside>
-      ${state.lang === "es" ? `<p class="lang-note">${esc(t("news.official"))}</p>` : ""}
+      ${state.lang !== "en" ? `<p class="lang-note">${esc(t("news.official"))}</p>` : ""}
       <div class="grid" style="gap:1rem">${d.items.length ? d.items.map((n) => `<article class="card k-agency">
         <div class="card-meta">${kindTag("agency", n.feed === "alert" ? t("dn.alert") : t("brief.pressRelease"))}<span>${esc(agencyName(n.source))}</span><span>${esc(t("brief.published", { date: fmtDate(n.published) }))}</span></div>
         <h3 lang="en">${esc(n.title)}</h3>
@@ -1584,6 +1141,7 @@
       <article class="explainer article k-${kind}">
       <span class="eyebrow">${esc(s.primary_source.publisher)} · ${esc(t("dn.published", { date: fmtDate(s.primary_source.published) }))}</span>
       <h1>${esc(L(s.headline))}</h1>
+      ${fallbackNote(s.headline)}
       <div class="card-meta">${kindTag(kind, t(`ek.${s.event_kind}`))}<span class="badge ok">${icon("check")} ${esc(t("dn.verifiedBadge"))} · ${esc(fmtDate(s.review.checked_on))}</span></div>
       <div class="card-actions">${ext(s.primary_source.url, t("dn.source"), "btn small primary")}</div>
       ${sec(1, t("dn.s1"), p(s.what_happened))}
@@ -1709,7 +1267,7 @@
     return `<article class="card bill-card ex-card k-${kind}" id="bill-${esc(b.key)}">
       <div class="card-meta">${ex ? legalKindChip(ex) : kindTag(kind, kind === "law" ? t("lk.enacted_law") : t("lk.bill"))}<span class="bill-num">${esc(b.label)}</span>${statusBadge(b.status.status)}</div>
       <h3>${esc(ex ? L(ex.headline) : b.title)}</h3>
-      ${ex ? `<p class="official-title" lang="en">${esc(t("ex.officialTitle"))}: ${esc(b.title)}</p>` : (state.lang === "es" ? `<p class="lang-note">${esc(t("bill.officialTitle"))}</p>` : "")}
+      ${ex ? `<p class="official-title" lang="en">${esc(t("ex.officialTitle"))}: ${esc(b.title)}</p>` : (state.lang !== "en" ? `<p class="lang-note">${esc(t("bill.officialTitle"))}</p>` : "")}
       ${stepper(b)}
       ${ex ? `${unconfirmed(b) ? `<p>${statusChip(b)}</p>` : ""}<p class="ex-lead">${esc(firstSentences(L(ex.simple_terms)))}</p>` : `<p>${statusChip(b)}</p>`}
       <div class="card-meta">
@@ -1749,7 +1307,7 @@
     const crs = b.crs_summary;
     if (!ex) {
       const crsBlock = crs ? `<div class="explain-q"><h4>${esc(t("bill.crs"))}</h4>
-        <p class="tiny muted">${esc(t("bill.crsVersion", { v: crs.version, date: fmtDate(crs.date) }))}${state.lang === "es" ? " · " + esc(t("common.englishOnly")) : ""}</p>
+        <p class="tiny muted">${esc(t("bill.crsVersion", { v: crs.version, date: fmtDate(crs.date) }))}${state.lang !== "en" ? " · " + esc(t("common.englishOnly")) : ""}</p>
         <div class="official-text" lang="en">${esc(truncate(crs.text, 1800))}</div></div>` : "";
       return `<div class="explain"><p class="small">${esc(t("bill.noExplain"))}</p>
         ${q(5, t("bill.q5"), `<p>${esc(q5)}</p>`)}${q(6, t("bill.q6"), `<p>${esc(nextStepText(b))}</p>`)}${crsBlock}</div>`;
@@ -1798,6 +1356,7 @@
       <article class="reader explainer article k-${kindOfBill(b)}" style="margin-top:1rem">
         <span class="eyebrow">${esc(b.label)} · ${esc(congressLabel(b.congress))}</span>
         <h1>${esc(ex ? L(ex.headline) : b.title)}</h1>
+        ${ex ? fallbackNote(ex.headline) : ""}
         <p class="official-title" lang="en">${esc(t("ex.officialTitle"))}: ${esc(b.title)}</p>
         <div class="card-meta">${ex ? legalKindChip(ex) : kindTag(kindOfBill(b), isLaw ? t("lk.enacted_law") : t("lk.bill"))}${statusBadge(st)}</div>
         <div class="reader-meta">
@@ -1813,7 +1372,7 @@
              : `${missingCallout(b)}${live}`}
         ${crs}
         <section class="section"><h2>${esc(t("bill.timeline"))}</h2>
-          ${state.lang === "es" ? `<p class="lang-note">${esc(t("common.englishOnly"))}</p>` : ""}
+          ${state.lang !== "en" ? `<p class="lang-note">${esc(t("common.englishOnly"))}</p>` : ""}
           <ol class="timeline" lang="en">${b.timeline.map((a) => `<li><time datetime="${esc(a.date)}">${esc(fmtDate(a.date))}</time>${esc(a.text)}</li>`).join("")}</ol>
         </section>
         ${itemNav(list, idx, (x) => `#/bill/${esc(x.key)}`, (x) => `${x.label} — ${verified(x) ? L(x.explanation.headline) : x.title}`)}
@@ -1916,6 +1475,7 @@
       <article class="reader explainer article k-${kindOfDoc(doc)}" style="margin-top:1rem">
         <span class="eyebrow">${esc(agencyList(doc.agencies))} · ${esc(t("brief.published", { date: fmtDate(doc.publication_date) }))}</span>
         <h1>${esc(ex ? L(ex.headline) : doc.title)}</h1>
+        ${ex ? fallbackNote(ex.headline) : ""}
         <p class="official-title" lang="en">${esc(t("ex.officialTitle"))}: ${esc(doc.title)} (FR Doc. ${esc(doc.id)})</p>
         <div class="card-meta">${ex ? legalKindChip(ex) : kindTag(kindOfDoc(doc), docTypeLabel(doc.doc_type))}${policyStateBadge(doc)}</div>
         <div class="card-actions" style="margin-bottom:1.5rem">${ext(doc.url, t("fr.button"), "btn small primary")}${bookmarkButton("policy", doc.id, doc.title)}</div>
@@ -1939,6 +1499,816 @@
         ${link("https://www.justice.gov/eoir/ag-bia-decisions", t("courts.bia"), t("courts.biaD"))}
         ${link("https://www.uscourts.gov/about-federal-courts", t("courts.uscourts"), t("courts.uscourtsD"))}
       </div>`;
+  }
+
+  // =====================================================================
+  // Feature data: process catalog, glossary, verified disruptions
+  // (static/data/*.json; all wording is in static/i18n/<lang>.json)
+  // =====================================================================
+  const feat = { processes: null, glossary: null, disruptions: null, byId: {}, termById: {} };
+  async function loadFeatures() {
+    if (feat.processes) return true;
+    try {
+      const [p, g, d] = await Promise.all(["processes", "glossary", "disruptions"].map((n) =>
+        fetch(`static/data/${n}.json`, { cache: "no-cache" }).then((r) => { if (!r.ok) throw new Error(String(r.status)); return r.json(); })));
+      feat.processes = p; feat.glossary = g; feat.disruptions = d;
+      feat.byId = Object.fromEntries(p.processes.map((x) => [x.id, x]));
+      feat.termById = Object.fromEntries(g.terms.map((x) => [x.id, x]));
+      return true;
+    } catch { return false; }
+  }
+  const procName = (p) => t(`proc.${p.id}.name`);
+  const procLabel = (p) => (p.code ? `${p.code} · ${procName(p)}` : procName(p));
+  const glText = (id, part) => t(`gl.${id}.${part}`);
+
+  // ---- Text matching that works for every script (Latin, Cyrillic, Arabic, Devanagari, Bengali, Chinese) ----
+  const fold = (s) => String(s || "").normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase();
+  const toks = (s) => fold(s).split(/[^\p{L}\p{N}\p{M}]+/u).filter(Boolean);
+  const isCJK = (s) => /[㐀-鿿豈-﫿]/.test(s);
+  const escRe = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  function lev(a, b) {
+    if (Math.abs(a.length - b.length) > 2) return 9;
+    let prev = Array.from({ length: b.length + 1 }, (_, i) => i);
+    for (let i = 1; i <= a.length; i++) {
+      const cur = [i];
+      for (let j = 1; j <= b.length; j++) cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+      prev = cur;
+    }
+    return prev[b.length];
+  }
+  function hasPhrase(qt, nt) {
+    outer: for (let i = 0; i + nt.length <= qt.length; i++) {
+      for (let j = 0; j < nt.length; j++) if (qt[i + j] !== nt[j]) continue outer;
+      return true;
+    }
+    return false;
+  }
+  // Question words in the 12 languages, ignored when matching ("what is", "qué es", "что такое"...).
+  const QSTOP = new Set(("what whats is are a an the does do mean means meaning explain define definition about tell me of to my how why " +
+    "que qué es el la los las un una significa significado sobre como cómo por " +
+    "quest qu est ce c le les des une signifie veut dire " +
+    "o os as um uma é e significa " +
+    "apa itu arti adalah yang " +
+    "was ist sind der die das ein eine bedeutet heißt " +
+    "что такое это значит означает " +
+    "ما هو هي معنى ماذا يعني " +
+    "کیا ہے کا کی مطلب " +
+    "क्या है का की मतलब " +
+    "কী কি মানে হলো").split(" "));
+
+  // ---- Explain It Simply: local, sourced knowledge base (no AI service, nothing sent anywhere) ----
+  let gIndex = null;
+  function glossaryIndex() {
+    const langs = [...new Set([state.lang, "en"])].filter((l) => T[l]);
+    const key = langs.join(",");
+    if (gIndex && gIndex.key === key) return gIndex.items;
+    const items = feat.glossary.terms.map((g) => {
+      const names = [];
+      for (const l of langs) {
+        const term = T[l][`gl.${g.id}.term`];
+        const aliases = T[l][`gl.${g.id}.aliases`];
+        if (term) names.push(term, term.replace(/\s*\(.*?\)\s*/g, " ").trim());
+        const paren = term && /\(([^)]+)\)/.exec(term);
+        if (paren) names.push(paren[1]);
+        if (aliases) names.push(...aliases.split(/\s*[,،、，;]\s*/));
+      }
+      const uniq = [...new Set(names.map((n) => fold(n).trim()).filter((n) => n.replace(/[^\p{L}\p{N}]/gu, "").length >= 2))];
+      const mains = new Set(langs.map((l) => fold(T[l][`gl.${g.id}.term`] || "").replace(/\s*\(.*?\)\s*/g, " ").trim()));
+      return { g, names: uniq.map((n) => { const all = toks(n); const core = all.filter((w) => !QSTOP.has(w)); return { n, t: core.length ? core : all, cjk: isCJK(n), main: mains.has(n) }; }) };
+    });
+    gIndex = { key, items };
+    return items;
+  }
+  function nameScore(fq, qt, n, nt, cjk) {
+    if (fq === n || (nt.length && qt.join(" ") === nt.join(" "))) return 100;
+    if (cjk ? fq.includes(n) : (nt.length && hasPhrase(qt, nt))) return 40 + nt.length * 5 + n.length / 10;
+    if (fq.length >= 3 && n.startsWith(fq)) return 30;
+    // Word by word, allowing spelling mistakes (1 letter off for short words, 2 for long ones)
+    let hits = 0, typos = 0;
+    for (const x of nt) {
+      if (qt.includes(x)) { hits++; continue; }
+      if (x.length >= 4 && qt.some((w) => w.length >= 4 && lev(w, x) <= (x.length >= 8 ? 2 : 1))) { hits++; typos++; }
+    }
+    if (!hits || !nt.length) return 0;
+    if (hits === nt.length && (nt.length > 1 || typos)) return 40 + nt.length * 5 - typos * 2;
+    return (hits / nt.length) * 28;
+  }
+  function explainSearch(q) {
+    const fq = fold(q).trim();
+    if (!fq) return [];
+    const qt = toks(q).filter((w) => !QSTOP.has(w));
+    const out = [];
+    for (const it of glossaryIndex()) {
+      let score = 0;
+      for (const { n, t: nt, cjk, main } of it.names) {
+        // A match on the entry's own title wins a tie with a match on another entry's alias.
+        const s = nameScore(fq, qt, n, nt, cjk);
+        if (s > 0) score = Math.max(score, s + (main ? 3 : 0));
+      }
+      if (score >= 14) out.push({ g: it.g, score });
+    }
+    return out.sort((a, b) => b.score - a.score);
+  }
+  function explainCard(id) {
+    const g = feat.termById[id];
+    if (!g) return "";
+    const srcs = g.sources.map((s) => feat.glossary.sources[s]).filter(Boolean);
+    const chapters = g.chapters.map(findChapter).filter(Boolean);
+    const sec = (title, body, cls = "") => `<section class="xp-sec ${cls}"><h3>${esc(title)}</h3><p>${esc(body)}</p></section>`;
+    return `<article class="explain-card" aria-labelledby="xp-${esc(id)}">
+      <header><span class="eyebrow">${esc(t(`xp.cat.${g.cat}`))}</span>
+        <h2 id="xp-${esc(id)}">${esc(glText(id, "term"))}</h2>
+        <p class="tiny muted">${esc(t("xp.levelNote"))}</p></header>
+      ${sec(t("xp.meaning"), glText(id, "meaning"))}
+      ${sec(t("xp.how"), glText(id, "how"))}
+      <aside class="callout example"><h3>${icon("bulb")} ${esc(t("xp.example"))}</h3><p>${esc(glText(id, "example"))}</p></aside>
+      ${sec(t("xp.why"), glText(id, "why"))}
+      <section class="xp-sec"><h3>${esc(t("xp.learn"))}</h3>
+        ${chapters.length ? `<ul class="xp-links">${chapters.map((c) => `<li><a href="#/read/${esc(c._key)}">${icon("book")} ${esc(L(c.title))}</a> <span class="tiny muted">· ${esc(L(c._book.title))}</span></li>`).join("")}</ul>` : ""}
+        <ul class="xp-links">${srcs.map((s) => `<li>${ext(s.url, s.title, "xp-src")}</li>`).join("")}</ul>
+        ${g.related.length ? `<p class="xp-related"><span class="tiny muted">${esc(t("xp.related"))}</span> ${g.related.map((r) => `<a class="chip" href="#/explain/${esc(r)}">${esc(glText(r, "term"))}</a>`).join("")}</p>` : ""}
+      </section>
+      ${trNote()}
+      <p class="tiny muted">${esc(t("xp.notAdvice"))}</p>
+    </article>`;
+  }
+  function explainResults(q) {
+    const res = explainSearch(q);
+    if (!res.length) {
+      return `<div class="explain-card xp-none"><h3>${esc(t("xp.noneTitle"))}</h3><p>${esc(t("xp.noneBody"))}</p>
+        <p><button class="btn small" type="button" data-action="search-library" data-q="${esc(q)}">${icon("search")} ${esc(t("xp.searchLibrary"))}</button>
+        ${ext("https://www.uscis.gov/tools/glossary", t("xp.uscisGlossary"))}</p></div>`;
+    }
+    const [best, ...rest] = res;
+    return explainCard(best.g.id) + (rest.length ? `<p class="xp-also"><span class="tiny muted">${esc(t("xp.alsoMatches"))}</span> ${rest.slice(0, 5).map((r) =>
+      `<a class="chip" href="#/explain/${esc(r.g.id)}">${esc(glText(r.g.id, "term"))}</a>`).join("")}</p>` : "");
+  }
+  function explainBox(opts = {}) {
+    const pop = (feat.glossary?.popular || []).map((id) => `<button class="chip" type="button" data-action="xp-pick" data-id="${esc(id)}">${esc(glText(id, "term"))}</button>`).join("");
+    return `<section class="xp-box ${opts.compact ? "compact" : ""}" aria-labelledby="xp-title">
+      <div class="xp-head">
+        <h2 id="xp-title">${icon("bulb")} ${esc(t("xp.title"))}</h2>
+        <p>${esc(t("xp.sub"))}</p>
+        <form class="xp-form" data-form="explain" role="search" onsubmit="return false">
+          <label class="sr-only" for="xp-input">${esc(t("xp.title"))}</label>
+          ${icon("search")}<input id="xp-input" type="search" autocomplete="off" spellcheck="true" placeholder="${esc(t("xp.placeholder"))}">
+          <button class="btn primary small" type="submit">${esc(t("xp.go"))}</button>
+        </form>
+      </div>
+      <div class="xp-popular"><span class="tiny muted">${esc(t("xp.popular"))}</span>${pop}</div>
+      <div id="xp-out" aria-live="polite">${opts.id ? explainCard(opts.id) : ""}</div>
+      <p class="tiny muted xp-privacy">${icon("shield")} ${esc(t("xp.privacy"))}</p>
+    </section>`;
+  }
+  async function viewExplain(view, route) {
+    view.innerHTML = `<div class="skeleton"></div>`;
+    if (!(await loadFeatures())) { view.innerHTML = unavailableBox(); return; }
+    const id = route.id && feat.termById[route.id] ? route.id : null;
+    view.innerHTML = explainBox({ id }) + `<section class="section"><h2>${esc(t("xp.all"))}</h2>
+      <div class="xp-index">${["government", "courts", "process"].map((cat) => `<div><h3>${esc(t(`xp.cat.${cat}`))}</h3><p>${feat.glossary.terms
+        .filter((g) => g.cat === cat).map((g) => `<a class="chip" href="#/explain/${esc(g.id)}">${esc(glText(g.id, "term"))}</a>`).join(" ")}</p></div>`).join("")}</div></section>`;
+    if (!id) $("#xp-input")?.focus();
+  }
+
+  // ---- Clickable terms: complicated words open a small explanation without leaving the page ----
+  const LINKABLE = ["congress", "senate", "house", "bill", "veto", "committee", "executive_order", "regulation", "proposed_rule", "federal_register",
+    "certiorari", "injunction", "jurisdiction", "petition", "beneficiary", "sponsor", "adjustment_of_status", "consular_processing", "nvc",
+    "priority_date", "visa_bulletin", "retrogression", "chargeability", "preference_category", "immediate_relative", "derivative",
+    "administrative_processing", "rfe", "biometrics", "receipt_notice", "i94", "labor_certification", "ead", "advance_parole", "parole",
+    "asylum", "refugee", "deportation", "notice_to_appear", "daca", "tps", "waiver", "inadmissibility", "naturalization", "uscis", "dhs",
+    "cbp", "ice", "green_card", "supreme_court", "constitution", "immigration_court"];
+  const matcherCache = {};
+  function termMatchers(lang) {
+    if (matcherCache[lang]) return matcherCache[lang];
+    const dict = T[lang];
+    if (!dict || !feat.glossary) return [];
+    const list = [];
+    for (const id of LINKABLE) {
+      const term = dict[`gl.${id}.term`];
+      if (!term) continue;
+      const forms = [term.replace(/\s*\(.*?\)\s*/g, " ").trim()];
+      const paren = /\(([^)]+)\)/.exec(term);
+      if (paren && /^[A-Z0-9-]{2,}$/.test(paren[1])) forms.push(paren[1]);
+      for (const a of String(dict[`gl.${id}.aliases`] || "").split(/\s*[,،、，;]\s*/)) if (/^[A-Z][A-Z0-9-]{1,}$/.test(a) && a.length >= 3) forms.push(a);
+      for (const f of forms) {
+        if (f.length < 2) continue;
+        const cjk = isCJK(f);
+        const plural = lang === "en" && /[a-z]$/i.test(f) && !/^[A-Z0-9-]+$/.test(f) ? "(?:e?s)?" : "";
+        const re = cjk ? null : new RegExp(`(?<![\\p{L}\\p{N}])(${escRe(f)}${plural})(?![\\p{L}\\p{N}])`, /^[A-Z0-9-]+$/.test(f) ? "u" : "iu");
+        list.push({ id, f, re, cjk });
+      }
+    }
+    list.sort((a, b) => b.f.length - a.f.length);
+    return (matcherCache[lang] = list);
+  }
+  const GL_SKIP = "a, button, h1, h2, h3, h4, .gl, mark, input, textarea, select, label, .badge, .chip, .ktag, .official-text, .official-title, .eyebrow, .ex-num, .explain-card, .xp-box, .cover, svg, nav, summary, dt, .tb-group, .urow-meta, .bill-num, .no-gl, .stepper, .timeline, .tl-step, .masthead";
+  let glObserver = null, glTimer = null, glBusy = false;
+  function linkTerms() {
+    const view = $("#view");
+    if (!view || !feat.glossary || glBusy) return;
+    glBusy = true;
+    try {
+      const used = new Set($$(".gl", view).map((e) => e.dataset.term));
+      let budget = 30 - used.size;
+      const walker = document.createTreeWalker(view, NodeFilter.SHOW_TEXT, {
+        acceptNode: (n) => (n.nodeValue.trim().length > 3 && !n.parentElement.closest(GL_SKIP) ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT),
+      });
+      const nodes = [];
+      while (walker.nextNode()) nodes.push(walker.currentNode);
+      for (const node of nodes) {
+        if (budget <= 0) break;
+        const lang = (node.parentElement.closest("[lang]")?.getAttribute("lang") || state.lang).slice(0, 2);
+        const matchers = termMatchers(T[lang] ? lang : "en");
+        let best = null;
+        for (const m of matchers) {
+          if (used.has(m.id)) continue;
+          let idx = -1, len = 0;
+          if (m.cjk) { idx = node.nodeValue.indexOf(m.f); len = m.f.length; }
+          else { const r = m.re.exec(node.nodeValue); if (r) { idx = r.index; len = r[0].length; } }
+          if (idx >= 0 && (!best || idx < best.idx)) best = { idx, len, id: m.id };
+        }
+        if (!best) continue;
+        const after = node.splitText(best.idx);
+        after.splitText(best.len);
+        const span = document.createElement("span");
+        span.className = "gl";
+        span.dataset.term = best.id;
+        span.setAttribute("role", "button");
+        span.tabIndex = 0;
+        span.setAttribute("aria-label", `${after.nodeValue}: ${t("xp.tapToExplain")}`);
+        span.textContent = after.nodeValue;
+        after.replaceWith(span);
+        used.add(best.id);
+        budget--;
+      }
+    } finally { glBusy = false; }
+  }
+  function watchTerms() {
+    if (glObserver) return;
+    glObserver = new MutationObserver(() => { if (glBusy) return; clearTimeout(glTimer); glTimer = setTimeout(linkTerms, 150); });
+    glObserver.observe($("#view"), { childList: true, subtree: true });
+  }
+  function showTermPop(el) {
+    const id = el.dataset.term;
+    const pop = $("#gl-pop");
+    pop.innerHTML = `<div class="gl-head"><strong>${esc(glText(id, "term"))}</strong>
+        <button class="icon-btn" type="button" data-action="gl-close" aria-label="${esc(t("common.close"))}">${icon("close")}</button></div>
+      <p>${esc(glText(id, "meaning"))}</p>
+      <a class="btn small" href="#/explain/${esc(id)}">${esc(t("xp.learnMore"))} ${icon("arrowRight")}</a>`;
+    pop.hidden = false;
+    const r = el.getBoundingClientRect();
+    const w = pop.offsetWidth;
+    const left = Math.max(8, Math.min(window.scrollX + r.left + r.width / 2 - w / 2, window.scrollX + document.documentElement.clientWidth - w - 8));
+    const below = r.bottom + pop.offsetHeight + 12 < window.innerHeight;
+    pop.style.left = `${left}px`;
+    pop.style.top = `${window.scrollY + (below ? r.bottom + 8 : r.top - pop.offsetHeight - 8)}px`;
+    glReturn = el;
+    $("button", pop).focus();
+  }
+  let glReturn = null;
+  function hideTermPop(restore) { const pop = $("#gl-pop"); if (pop && !pop.hidden) { pop.hidden = true; if (restore) glReturn?.focus?.(); } }
+
+  // ---- Translation labels ----
+  const TR_STATUS = { en: "original", es: "ai" };
+  const trStatus = (code = state.lang) => TMETA[code]?.status || (TR_STATUS[code] || "machine");
+  function trNote() {
+    if (state.lang === "en") return "";
+    const st = trStatus();
+    return `<p class="tr-note">${icon("info")} ${esc(t(st === "ai_written_unreviewed" || st === "ai" ? "tr.ai" : "tr.machine"))}</p>`;
+  }
+  // Shown wherever content is not available in the chosen language: the English original appears instead.
+  function fallbackNote(obj) {
+    if (state.lang === "en" || !obj || typeof obj !== "object" || obj[state.lang]) return "";
+    return `<p class="tr-note fallback">${icon("info")} ${esc(t("tr.fallback", { lang: langInfo().name }))}</p>`;
+  }
+
+  // =====================================================================
+  // Track My Process
+  // =====================================================================
+  const WHO = ["me", "spouse", "parent", "child", "sibling", "other"];
+  const PRIVATE_NEVER = "names, receipt numbers, A-numbers, passport numbers, Social Security numbers";
+  void PRIVATE_NEVER;
+  const OFFICES = ["California Service Center", "Nebraska Service Center", "Texas Service Center", "Vermont Service Center", "Potomac Service Center",
+    "National Benefits Center", "Asylum Vetting Center", "Arlington Asylum Office", "Chicago Asylum Office", "Houston Asylum Office", "Los Angeles Asylum Office",
+    "Miami Asylum Office", "Newark Asylum Office", "New York Asylum Office", "San Francisco Asylum Office"];
+  const POSTS = ["Ciudad Juárez", "Mexico City", "Monterrey", "Guadalajara", "Tijuana", "Santo Domingo", "Port-au-Prince", "Havana", "Kingston", "San Salvador",
+    "Guatemala City", "Tegucigalpa", "Bogotá", "Lima", "Quito", "São Paulo", "Rio de Janeiro", "Manila", "Ho Chi Minh City", "Hanoi", "Guangzhou", "Beijing",
+    "Shanghai", "Mumbai", "New Delhi", "Chennai", "Hyderabad", "Kolkata", "Dhaka", "Islamabad", "Karachi", "Lagos", "Abuja", "Accra", "Nairobi",
+    "Addis Ababa", "Kinshasa", "Kampala", "Juba", "Cairo", "Amman", "Istanbul", "Ankara", "Frankfurt", "London", "Paris", "Madrid", "Moscow", "Warsaw",
+    "Jakarta", "Seoul", "Tokyo", "Bangkok", "Abu Dhabi", "Dubai", "Montreal", "Toronto", "Vancouver"];
+  const COUNTRIES = ("AF AL DZ AD AO AG AR AM AU AT AZ BS BH BD BB BY BE BZ BJ BT BO BA BW BR BN BG BF BI CV KH CM CA CF TD CL CN CO KM CG CD CR CI HR CU CY CZ " +
+    "DK DJ DM DO EC EG SV GQ ER EE SZ ET FJ FI FR GA GM GE DE GH GR GD GT GN GW GY HT HN HK HU IS IN ID IR IQ IE IL IT JM JP JO KZ KE KI XK KW KG LA LV LB LS LR LY " +
+    "LI LT LU MO MG MW MY MV ML MT MH MR MU MX FM MD MC MN ME MA MZ MM NA NR NP NL NZ NI NE NG KP MK NO OM PK PW PS PA PG PY PE PH PL PT QA RO RU RW KN LC VC WS SM " +
+    "ST SA SN RS SC SL SG SK SI SB SO ZA KR SS ES LK SD SR SE CH SY TW TJ TZ TH TL TG TO TT TN TR TM TV UG UA AE GB US UY UZ VU VA VE VN YE ZM ZW").split(" ");
+  const regionNames = {};
+  function countryName(code, lang = state.lang) {
+    if (!code) return "";
+    try {
+      regionNames[lang] = regionNames[lang] || new Intl.DisplayNames([langInfo(lang).locale, "en"], { type: "region" });
+      return regionNames[lang].of(code) || code;
+    } catch { return code; }
+  }
+  const findJourney = (id) => state.journeys.find((j) => j.id === id);
+  const todayDate = () => { const d = new Date(); d.setHours(0, 0, 0, 0); return d; };
+  const parseDay = (iso) => { const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso || ""); return m ? new Date(+m[1], +m[2] - 1, +m[3]) : null; };
+  function waited(iso) {
+    const from = parseDay(iso);
+    if (!from) return null;
+    const to = todayDate();
+    if (from > to) return { future: true };
+    let months = (to.getFullYear() - from.getFullYear()) * 12 + (to.getMonth() - from.getMonth());
+    let anchor = new Date(from.getFullYear(), from.getMonth() + months, from.getDate());
+    if (anchor > to) { months--; anchor = new Date(from.getFullYear(), from.getMonth() + months, from.getDate()); }
+    const days = Math.round((to - anchor) / 86400000);
+    return { months, days, totalMonths: months + days / 30.44 };
+  }
+  const waitedText = (w) => (!w ? "" : w.future ? t("tr.futureDate") : t("tr.waited", { m: w.months, d: w.days }));
+
+  // ---- Developments: official data NewsLens already downloads, tagged and matched to a process ----
+  const DELAY_TYPES = [
+    ["entry", /suspen\w* (of )?(the )?entry|entry (ban|suspension)|travel ban|suspend\w* .{0,40}entry/],
+    ["shutdown", /shutdown|lapse in appropriations/],
+    ["closure", /clos(ure|ed|ing) .{0,30}(embass|consulate|office)|suspend\w* .{0,30}visa services|pause\w* .{0,30}(visa|processing|applications)|hold on .{0,30}(applications|benefit)/],
+    ["appointments", /appointment|interview wait|scheduling/],
+    ["visa_availability", /visa bulletin|retrogress|priority date|annual (limit|cap)|visa numbers|numerical limit/],
+    ["screening", /screening|vetting|security check|social media|enhanced review|re-?review/],
+    ["staffing", /staffing|hiring freeze|workforce|furlough|layoffs?|reduction in force/],
+    ["outage", /outage|system (error|issue|down)|technical (issue|problem)/],
+    ["backlog", /backlog|pending (cases|applications)|processing times?|wait times?/],
+    ["court", /court|injunction|judge|certiorari|ruling|lawsuit/],
+    ["regulation", /final rule|interim final rule|proposed rule|regulation|federal register/],
+    ["fees", /\bfees?\b/],
+    ["policy", /policy|memorand|guidance|executive order|proclamation/],
+  ];
+  function delayType(text, kind) {
+    const s = fold(text);
+    for (const [k, re] of DELAY_TYPES) if (re.test(s)) return k;
+    return { court: "court", rule: "regulation", "proposed-rule": "regulation", exec: "policy" }[kind] || "other";
+  }
+  let devCache = null;
+  async function loadDevelopments(force = false) {
+    if (devCache && !force) return devCache;
+    const [policy, news, bills, daily] = await Promise.allSettled([loadLive("policy"), loadLive("news"), loadLive("bills"), loadLive("daily-news")]);
+    const devs = [];
+    const errors = [];
+    const val = (r, name) => { if (r.status === "fulfilled") return r.value; errors.push(name); return null; };
+    const dn = val(daily, "daily-news"), pol = val(policy, "policy"), nw = val(news, "news"), bl = val(bills, "bills");
+    for (const e of dn?.editions || []) for (const s of e.stories) {
+      devs.push({ id: `story:${s.id}`, src: "story", official: s.primary_source.official !== false, title: L(s.headline), titleLang: s.headline[state.lang] ? state.lang : "en",
+        date: s.primary_source.published, agency: s.primary_source.publisher, url: s.primary_source.url, href: `#/news/${s.edition}/${s.id.slice(s.edition.length + 1)}`,
+        text: [s.headline.en, s.what_happened.en, s.who_affected.en].join(" "), kind: kindOfEvent(s.event_kind), kindLabel: t(`ek.${s.event_kind}`),
+        what: L(s.what_happened), who: L(s.who_affected), stateText: L(s.status_note), checked: s.review.checked_on, reviewed: true, obj: s.headline });
+    }
+    for (const d of pol?.documents || []) {
+      const ex = verified(d) ? d.explanation : null;
+      devs.push({ id: `fr:${d.id}`, src: "policy", official: true, title: ex ? L(ex.headline) : d.title, titleLang: ex && ex.headline[state.lang] ? state.lang : "en",
+        date: d.publication_date, agency: agencyList(d.agencies), url: d.url, href: `#/policy/${d.id}`,
+        text: [d.title, d.abstract, ex ? ex.what_happened.en : ""].join(" "), kind: kindOfDoc(d), kindLabel: ex ? t(`lk.${ex.legal_kind}`) : docTypeLabel(d.doc_type),
+        what: ex ? L(ex.what_happened) : plainPolicy(d), who: ex ? L(ex.who_affected) : null, stateText: `${policyStateLabel(d)}. ${activeText(d)}`,
+        checked: ex ? ex.review.checked_on : null, fetched: pol.fetched_at, reviewed: !!ex, unconfirmed: unconfirmed(d), obj: ex ? ex.headline : null });
+    }
+    for (const n of nw?.items || []) {
+      devs.push({ id: `news:${n.id}`, src: "agency", official: true, title: n.title, titleLang: "en", date: n.published, agency: agencyName(n.source), url: n.url, href: null,
+        text: `${n.title} ${n.summary || ""}`, kind: "agency", kindLabel: n.feed === "alert" ? t("dn.alert") : t("brief.pressRelease"),
+        what: n.summary || n.title, whatLang: "en", who: null, stateText: t("brief.pressNote"), checked: null, fetched: nw.fetched_at, reviewed: false });
+    }
+    for (const b of bl?.bills || []) {
+      const ex = verified(b) ? b.explanation : null;
+      devs.push({ id: `bill:${b.key}`, src: "bill", official: true, title: ex ? L(ex.headline) : `${b.label} · ${b.title}`, titleLang: ex && ex.headline[state.lang] ? state.lang : "en",
+        date: b.latest_action.date, agency: "Congress", url: b.congress_gov_url, href: `#/bill/${b.key}`,
+        text: [b.title, b.explain ? b.explain.what.en : "", ex ? ex.what_happened.en : "", b.topics.join(" ")].join(" "), kind: kindOfBill(b),
+        kindLabel: kindOfBill(b) === "law" ? t("lk.enacted_law") : t("lk.bill"), what: ex ? L(ex.what_happened) : (b.explain ? L(b.explain.what) : null),
+        who: ex ? L(ex.who_affected) : null, stateText: t(`status.${b.status.status}`), checked: ex ? ex.review.checked_on : null, fetched: bl.fetched_at, reviewed: !!ex });
+    }
+    const seen = new Set();
+    devCache = { items: devs.filter((d) => { const k = d.url || d.id; if (seen.has(k)) return false; seen.add(k); return true; }), errors,
+      fetched: { policy: pol?.fetched_at, news: nw?.fetched_at, bills: bl?.fetched_at }, stale: [pol, nw, bl].some((x) => x && x.stale) };
+    for (const d of devCache.items) d.type = delayType(d.text, d.kind);
+    return devCache;
+  }
+  // Agency press releases about prosecutions or arrests describe enforcement, not how applications are processed.
+  const ENFORCEMENT = /\b(charged|convicted|sentenced|indicted|pleads? guilty|pleaded guilty|arrested|denaturali[sz]ed|fraud scheme|prison)\b/i;
+  function relevance(dev, j, p) {
+    if (dev.src === "agency" && ENFORCEMENT.test(dev.title)) return { score: 0, why: [] };
+    const text = fold(dev.text);
+    const has = (k) => { const f = fold(k); return f.length > 1 && new RegExp(`(?<![\\p{L}\\p{N}])${escRe(f)}(?![\\p{L}\\p{N}])`, "u").test(text); };
+    let score = 0;
+    const why = [];
+    for (const k of [p.code, ...p.forms]) if (k && /\d/.test(k) && has(k)) { score += 3; why.push(k); }
+    let kw = 0;
+    // Overlapping keywords ("visa" inside "visa interview") count once.
+    const overlaps = (k) => why.some((w) => fold(w).includes(fold(k)) || fold(k).includes(fold(w)));
+    for (const k of [...p.keys].sort((a, b) => b.length - a.length)) if (!overlaps(k) && has(k)) { kw++; why.push(k); }
+    score += Math.min(kw, 3);
+    // A country or consulate counts only together with a match on the process itself,
+    // so news that merely mentions a country is not shown to everyone from that country.
+    const f = j.f || {};
+    if (score > 0 && f.citizenship && has(countryName(f.citizenship, "en"))) { score += 2; why.push(countryName(f.citizenship)); }
+    if (score > 0 && f.consulate && f.consulate.length > 3 && has(f.consulate)) { score += 2; why.push(f.consulate); }
+    return { score, why: [...new Set(why)].slice(0, 5) };
+  }
+  function confirmedDisruptions(j, p) {
+    const f = j.f || {};
+    const out = [];
+    for (const d of feat.disruptions?.items || []) {
+      const m = d.match || {};
+      if (m.entry_processes && !p.entry) continue;
+      const countryHit = f.citizenship && (m.countries || []).includes(f.citizenship);
+      const postHit = f.consulate && (m.consulate_words || []).some((w) => fold(f.consulate).includes(fold(w)));
+      out.push({ d, matches: !!(countryHit || postHit) });
+    }
+    return out;
+  }
+  function disruptionState(d) {
+    const end = parseDay(d.end), today = todayDate();
+    if (end && today > end) return { key: "uncertain", text: t("dis.ended", { date: fmtDate(d.end) }) };
+    return { key: "ongoing", text: d.end ? t("dis.until", { date: fmtDate(d.end) }) : t("dis.ongoing") };
+  }
+  function journeyStatus(j, p, dis) {
+    const f = j.f || {};
+    const out = [];
+    if (dis.some((x) => x.matches && disruptionState(x.d).key === "ongoing")) out.push(["disruption", "bad"]);
+    if (f.bulletin === "no") out.push(["visa_backlog", "warn"]);
+    if (f.appt === "waiting") out.push(["appointment_backlog", "warn"]);
+    const w = waited(f.filed);
+    const max = Number(f.officialMax);
+    if (!f.filed || !w || w.future) out.push(["insufficient", "neutral"]);
+    else if (!max) out.push(["unavailable", "neutral"]);
+    else out.push(w.totalMonths > max ? ["exceeded", "warn"] : ["within", "ok"]);
+    return out;
+  }
+  const tsChip = ([key, tone]) => `<span class="badge ${tone} st-chip">${esc(t(`ts.${key}`))}</span>`;
+  function toolsFor(p) {
+    const tools = new Set();
+    for (const a of p.agency) for (const tl of feat.processes.agency_tools[a] || []) tools.add(tl);
+    if (p.agency.includes("DOS")) {
+      if (["immigrant_visa"].includes(p.kind) || ["consular_iv", "family_iv", "employment_gc", "eb5", "dv"].includes(p.timeline)) ["nvc_timeframes", "iv_scheduling", "ceac"].forEach((x) => tools.add(x));
+      else ["niv_wait", "ceac"].forEach((x) => tools.add(x));
+    }
+    if (p.fields.includes("priority")) tools.add("visa_bulletin");
+    return [...tools];
+  }
+  function relatedChapters(p) {
+    const byId = { asylum: ["asylum/what-is-asylum", "asylum/application-process"], refugee: ["asylum/what-is-asylum"], daca: ["daca/daca-today"],
+      court: ["immigration-courts/what-is-immigration-court", "immigration-courts/notices-to-appear-and-hearings"], appeals: ["immigration-courts/lawyers-representatives-appeals"] };
+    const byGroup = { visitor: ["visas/visas-status-admission", "visas/common-visa-categories"], student: ["visas/common-visa-categories"], work: ["visas/common-visa-categories"],
+      diplomatic: ["visas/common-visa-categories"], family: ["green-cards/ways-to-get-a-green-card", "green-cards/adjustment-vs-consular-processing"],
+      employment_gc: ["green-cards/ways-to-get-a-green-card"], greencard: ["green-cards/what-is-a-green-card", "green-cards/adjustment-vs-consular-processing"],
+      citizenship: ["citizenship/the-naturalization-process"], humanitarian: ["asylum/what-is-asylum"], other: ["visas/visas-status-admission"] };
+    return (byId[p.id] || byGroup[p.group] || []).map(findChapter).filter(Boolean);
+  }
+  function relatedTerms(p) {
+    const ids = ["delays", "processing_time", "backlog"];
+    if (p.fields.includes("priority")) ids.push("priority_date", "visa_bulletin", "retrogression");
+    if (p.fields.includes("chargeability")) ids.push("chargeability");
+    if (p.agency.includes("USCIS")) ids.push("rfe", "biometrics", "receipt_notice", "case_inquiry");
+    if (p.agency.includes("DOS")) ids.push("administrative_processing", "embassy");
+    if (["family_iv", "consular_iv", "employment_gc", "dv"].includes(p.timeline)) ids.push("nvc");
+    if (p.kind === "petition") ids.push("petition", "beneficiary");
+    return [...new Set(ids)].filter((id) => feat.termById[id]);
+  }
+
+  // ---- Searchable process picker (a combobox listing every process, grouped) ----
+  function processMatches(q) {
+    const fq = fold(q).trim();
+    const qt = toks(q);
+    return feat.processes.processes.filter((p) => {
+      if (!fq) return true;
+      const hay = fold(`${p.code} ${p.forms.join(" ")} ${procName(p)} ${T.en[`proc.${p.id}.name`]} ${p.keys.join(" ")} ${t(`pgroup.${p.group}`)}`);
+      return qt.every((w) => hay.includes(w)) || hay.includes(fq);
+    });
+  }
+  function pickerList(q) {
+    const list = processMatches(q);
+    if (!list.length) return `<p class="empty-line">${icon("info")} ${esc(t("tr.noProcess"))}</p>`;
+    return feat.processes.groups.map((g) => {
+      const items = list.filter((p) => p.group === g);
+      if (!items.length) return "";
+      return `<li role="presentation" class="pk-group">${esc(t(`pgroup.${g}`))}</li>${items.map((p) =>
+        `<li role="option" id="pk-${esc(p.id)}" tabindex="-1" aria-selected="false" data-action="pick-process" data-pid="${esc(p.id)}" class="pk-item">
+          <span class="pk-code">${esc(p.code || "·")}</span><span class="pk-name">${esc(procName(p))}<small>${esc(t(`pkind.${p.kind}`))}</small></span></li>`).join("")}`;
+    }).join("");
+  }
+
+  async function viewTrack(view, route, alive) {
+    view.innerHTML = `<div class="skeleton"></div>`;
+    if (!(await loadFeatures())) { view.innerHTML = unavailableBox(); return; }
+    if (!alive()) return;
+    if (route.jid) return viewJourney(view, route, alive);
+    const pre = route.pid && feat.byId[route.pid] ? route.pid : null;
+    const devs = state.journeys.length ? await loadDevelopments().catch(() => null) : null;
+    if (!alive()) return;
+    view.innerHTML = `
+      <header class="page-head track-head">
+        <span class="eyebrow">${esc(t("nav.track"))}</span>
+        <h1>${esc(t("tr.title"))}</h1>
+        <p class="lede">${esc(t("tr.sub"))}</p>
+      </header>
+      <p class="privacy-strip">${icon("shield")} ${esc(t("tr.privacy"))}</p>
+      ${state.journeys.length ? `<section class="section" aria-labelledby="my-journeys"><div class="section-head"><h2 id="my-journeys">${esc(t("tr.myJourney"))}</h2></div>
+        <div class="journey-list">${state.journeys.map((j) => journeyCard(j, devs)).join("")}</div></section>` : ""}
+      <section class="section add-process" aria-labelledby="add-title">
+        <h2 id="add-title">${esc(state.journeys.length ? t("tr.addAnother") : t("tr.start"))}</h2>
+        <p class="muted">${esc(t("tr.pickHelp"))}</p>
+        <div class="picker" id="picker">
+          <label class="sr-only" for="pk-input">${esc(t("tr.pickLabel"))}</label>
+          <div class="pk-box">${icon("search")}<input id="pk-input" type="text" role="combobox" aria-expanded="true" aria-controls="pk-list" aria-autocomplete="list"
+            autocomplete="off" placeholder="${esc(t("tr.pickPlaceholder"))}"></div>
+          <ul class="pk-list" id="pk-list" role="listbox" aria-label="${esc(t("tr.pickLabel"))}">${pickerList("")}</ul>
+        </div>
+        <div id="pk-form">${pre ? addForm(feat.byId[pre]) : ""}</div>
+      </section>
+      <section class="section"><details class="kinds"><summary>${icon("info")} ${esc(t("tr.kindsToggle"))}</summary>
+        ${feat.processes.kinds.map((k) => `<p><strong>${esc(t(`pkind.${k}`))}.</strong> ${esc(t(`pkind.${k}.help`))}</p>`).join("")}
+        <p class="tiny">${ext(feat.processes.tools.dos_categories, t("tr.dosDirectory"))} ${ext(feat.processes.tools.uscis_forms, t("tr.uscisForms"))}</p></details></section>`;
+    if (pre) $("#pk-form").scrollIntoView({ block: "start" });
+  }
+  function journeyCard(j, devs) {
+    const p = feat.byId[j.pid];
+    if (!p) return "";
+    const tl = feat.processes.timelines[p.timeline];
+    const done = tl.filter((s) => j.done?.[s]).length;
+    const st = journeyStatus(j, p, confirmedDisruptions(j, p));
+    const fresh = devs ? newSince(j, p, devs) : 0;
+    return `<a class="journey-card" href="#/track/j/${esc(j.id)}">
+      <span class="jc-code">${esc(p.code || "·")}</span>
+      <span class="jc-body"><strong>${esc(procName(p))}</strong>
+        <span class="tiny muted">${esc(t(`tr.who.${j.who || "me"}`))} · ${esc(t("tr.stepsDone", { a: done, b: tl.length }))}</span>
+        <span class="progress thin"><span style="width:${Math.round((done / tl.length) * 100)}%"></span></span>
+        <span class="jc-chips">${tsChip(st[0])}${fresh ? `<span class="badge info">${esc(t("tr.newSince", { n: fresh }))}</span>` : ""}</span></span>
+      ${icon("arrowRight", "jc-arrow")}</a>`;
+  }
+  function newSince(j, p, devs) {
+    const since = j.lastSeen || j.created;
+    return devs.items.filter((d) => d.date && since && d.date > since.slice(0, 10) && relevance(d, j, p).score >= 2).length;
+  }
+  function fieldInputs(p, f, prefix) {
+    const opt = (v, label, cur) => `<option value="${esc(v)}" ${String(cur ?? "") === String(v) ? "selected" : ""}>${esc(label)}</option>`;
+    const countries = (cur) => opt("", t("tr.notSay"), cur) + COUNTRIES.map((c) => [c, countryName(c)]).sort((a, b) => a[1].localeCompare(b[1], locale()))
+      .map(([c, n]) => opt(c, n, cur)).join("");
+    const fld = (id, label, input, help = "") => `<div class="field"><label for="${prefix}-${id}">${esc(label)}</label>${input}${help ? `<p class="tiny muted">${esc(help)}</p>` : ""}</div>`;
+    const rows = [];
+    rows.push(fld("who", t("tr.f.who"), `<select id="${prefix}-who" name="who">${WHO.map((w) => opt(w, t(`tr.who.${w}`), f.who || "me")).join("")}</select>`));
+    if (p.forms.length > 1) rows.push(fld("form", t("tr.f.form"), `<select id="${prefix}-form" name="form">${opt("", t("tr.notSure"), f.form)}${p.forms.map((x) => opt(x, x, f.form)).join("")}</select>`));
+    rows.push(fld("filed", t("tr.f.filed"), `<input id="${prefix}-filed" name="filed" type="date" value="${esc(f.filed || "")}" max="${todayISO()}">`, t("tr.f.filedHelp")));
+    rows.push(fld("citizenship", t("tr.f.citizenship"), `<select id="${prefix}-citizenship" name="citizenship">${countries(f.citizenship)}</select>`));
+    if (p.fields.includes("chargeability")) rows.push(fld("chargeability", t("tr.f.chargeability"), `<select id="${prefix}-chargeability" name="chargeability">${countries(f.chargeability)}</select>`, t("tr.f.chargeabilityHelp")));
+    if (p.fields.includes("location")) rows.push(fld("location", t("tr.f.location"), `<select id="${prefix}-location" name="location">${opt("", t("tr.notSay"), f.location)}${opt("inside", t("tr.inside"), f.location)}${opt("outside", t("tr.outside"), f.location)}</select>`));
+    if (p.fields.includes("office")) rows.push(fld("office", t("tr.f.office"), `<input id="${prefix}-office" name="office" type="text" list="dl-offices" maxlength="60" value="${esc(f.office || "")}">`, t("tr.f.officeHelp")));
+    if (p.fields.includes("consulate")) rows.push(fld("consulate", t("tr.f.consulate"), `<input id="${prefix}-consulate" name="consulate" type="text" list="dl-posts" maxlength="60" value="${esc(f.consulate || "")}">`));
+    if (p.fields.includes("priority")) {
+      rows.push(fld("priority", t("tr.f.priority"), `<input id="${prefix}-priority" name="priority" type="date" value="${esc(f.priority || "")}" max="${todayISO()}">`, t("tr.f.priorityHelp")));
+      rows.push(fld("bulletin", t("tr.f.bulletin"), `<select id="${prefix}-bulletin" name="bulletin">${opt("", t("tr.notSure"), f.bulletin)}${opt("yes", t("tr.yesCurrent"), f.bulletin)}${opt("no", t("tr.noNotCurrent"), f.bulletin)}</select>`, t("tr.f.bulletinHelp")));
+    }
+    if (p.fields.includes("consulate")) rows.push(fld("appt", t("tr.f.appt"), `<select id="${prefix}-appt" name="appt">${opt("", t("tr.notSure"), f.appt)}${opt("have", t("tr.apptHave"), f.appt)}${opt("waiting", t("tr.apptWaiting"), f.appt)}</select>`));
+    return rows.join("") + `<datalist id="dl-offices">${OFFICES.map((o) => `<option value="${esc(o)}">`).join("")}</datalist>
+      <datalist id="dl-posts">${POSTS.map((o) => `<option value="${esc(o)}">`).join("")}</datalist>`;
+  }
+  function addForm(p) {
+    return `<form class="add-form" data-form="add-journey" data-pid="${esc(p.id)}" onsubmit="return false">
+      <div class="pf-head"><span class="jc-code">${esc(p.code || "·")}</span><div><h3>${esc(procName(p))}</h3>
+        <p class="small muted">${esc(t(`proc.${p.id}.desc`))}</p><span class="chip">${esc(t(`pkind.${p.kind}`))}</span></div></div>
+      <p class="small">${esc(t("tr.optional"))}</p>
+      <div class="field-grid">${fieldInputs(p, {}, "af")}</div>
+      <p class="privacy-strip small">${icon("shield")} ${esc(t("tr.neverAsk"))}</p>
+      <div class="card-actions"><button class="btn primary" type="submit" data-action="add-journey">${icon("check")} ${esc(t("tr.follow"))}</button></div>
+    </form>`;
+  }
+  function readForm(form) {
+    const f = {};
+    for (const el of $$("select, input", form)) if (el.name) f[el.name] = el.value.trim().slice(0, 60);
+    return f;
+  }
+
+  const devFilter = { range: "all", from: "", to: "", source: "all", agency: "", type: "" };
+  async function viewJourney(view, route, alive) {
+    const j = findJourney(route.jid);
+    const p = j && feat.byId[j.pid];
+    if (!p) { view.innerHTML = `<a class="crumb" href="#/track">${icon("arrowLeft")} ${esc(t("nav.track"))}</a><div class="empty"><h3>${esc(t("tr.notFound"))}</h3></div>`; return; }
+    const f = j.f || (j.f = {});
+    const tl = feat.processes.timelines[p.timeline];
+    const optional = new Set(feat.processes.optional_stages);
+    const current = tl.find((s) => !j.done?.[s]);
+    const dis = confirmedDisruptions(j, p);
+    const st = journeyStatus(j, p, dis);
+    const w = waited(f.filed);
+    const max = Number(f.officialMax) || 0;
+    const tools = toolsFor(p);
+    view.innerHTML = `
+      <a class="crumb" href="#/track">${icon("arrowLeft")} ${esc(t("tr.myJourney"))}</a>
+      <section class="board" aria-labelledby="board-title">
+        <div class="board-top"><span class="board-code">${esc(p.code || "·")}</span>
+          <div><span class="eyebrow">${esc(t(`tr.who.${j.who || "me"}`))} · ${esc(t(`pkind.${p.kind}`))}</span>
+          <h1 id="board-title">${esc(procName(p))}</h1></div></div>
+        <div class="board-grid">
+          <div><small>${esc(t("tr.b.status"))}</small><div class="board-chips">${st.map(tsChip).join("")}</div></div>
+          <div><small>${esc(t("tr.b.waiting"))}</small><strong>${esc(w ? waitedText(w) : t("tr.b.noDate"))}</strong></div>
+          <div><small>${esc(t("tr.b.step"))}</small><strong>${esc(current ? t(`stage.${current}`) : t("tr.allDone"))}</strong></div>
+          <div><small>${esc(t("tr.b.place"))}</small><strong>${esc([f.office, f.consulate].filter(Boolean).join(" · ") || "—")}</strong></div>
+        </div>
+        <p class="board-note">${icon("info")} ${esc(t("tr.selfReported"))}</p>
+      </section>
+
+      <section class="section" aria-labelledby="tl-title">
+        <div class="section-head"><h2 id="tl-title">${esc(t("tr.timeline"))}</h2></div>
+        <p class="small muted">${esc(t("tr.timelineHelp"))}</p>
+        <ol class="track-line">${tl.map((s, i) => {
+          const isDone = !!j.done?.[s];
+          return `<li class="tl-step ${isDone ? "done" : ""} ${s === current ? "current" : ""}">
+            <span class="tl-dot" aria-hidden="true">${isDone ? icon("check") : i + 1}</span>
+            <span class="tl-text"><strong>${esc(t(`stage.${s}`))}</strong>${optional.has(s) ? `<small>${esc(t("tr.ifHappens"))}</small>` : ""}
+              ${s === current ? `<small class="tl-now">${esc(t("tr.youAreHere"))}</small>` : ""}</span>
+            <button class="btn small tl-btn ${isDone ? "" : "ghost"}" type="button" data-action="toggle-stage" data-jid="${esc(j.id)}" data-stage="${esc(s)}" aria-pressed="${isDone}">
+              ${icon("check")}<span class="tl-btn-label">${esc(isDone ? t("tr.marked") : t("tr.markDone"))}</span><span class="sr-only">: ${esc(t(`stage.${s}`))}</span></button></li>`;
+        }).join("")}</ol>
+      </section>
+
+      <section class="section" aria-labelledby="pt-title">
+        <h2 id="pt-title">${esc(t("tr.times"))}</h2>
+        <div class="pt-grid">
+          <div class="pt-card"><small>${esc(t("tr.pt.official"))}</small>
+            <strong>${esc(max ? t("tr.pt.upTo", { n: max }) : t("tr.pt.notAuto"))}</strong>
+            <p class="tiny muted">${esc(max ? t("tr.pt.youEntered", { date: f.officialUpdated ? fmtDate(f.officialUpdated) : t("tr.pt.noDate") }) : t("tr.pt.why"))}</p></div>
+          <div class="pt-card"><small>${esc(t("tr.b.waiting"))}</small><strong>${esc(w ? waitedText(w) : t("tr.b.noDate"))}</strong>
+            <p class="tiny muted">${esc(f.filed ? t("tr.pt.since", { date: fmtDate(f.filed) }) : t("tr.pt.addDate"))}</p></div>
+          <div class="pt-card"><small>${esc(t("tr.pt.history"))}</small><strong>${esc(t("tr.pt.historyNone"))}</strong>
+            <p class="tiny muted">${esc(t("tr.pt.historyWhy"))}</p></div>
+        </div>
+        <form class="pt-form" data-form="journey" data-jid="${esc(j.id)}" onsubmit="return false">
+          <div class="field"><label for="jf-officialMax">${esc(t("tr.pt.enterMax"))}</label>
+            <input id="jf-officialMax" name="officialMax" type="number" min="0" max="240" step="0.5" inputmode="decimal" value="${esc(f.officialMax || "")}"></div>
+          <div class="field"><label for="jf-officialUpdated">${esc(t("tr.pt.enterDate"))}</label>
+            <input id="jf-officialUpdated" name="officialUpdated" type="date" value="${esc(f.officialUpdated || "")}" max="${todayISO()}"></div>
+        </form>
+        <p class="callout info small">${esc(t("tr.pt.notWrong"))}</p>
+        ${p.agency.includes("USCIS") ? `<p class="small">${esc(t("tr.pt.inquiry"))} ${ext(feat.processes.tools.uscis_inquiry, t("tool.uscis_inquiry"))}</p>` : ""}
+        <h3 class="subhead">${esc(t("tr.tools"))}</h3>
+        <ul class="tool-list">${tools.map((k) => `<li>${ext(feat.processes.tools[k], t(`tool.${k}`), "tool-link")}<span class="tiny muted">${esc(t(`tool.${k}.help`))}</span></li>`).join("")}</ul>
+        <p class="tiny muted">${esc(t("tr.toolsNote"))}</p>
+      </section>
+
+      <section class="section why-slow" aria-labelledby="why-title">
+        <h2 id="why-title">${esc(t("tr.why"))}</h2>
+        <div id="why-body"><div class="skeleton short"></div></div>
+      </section>
+
+      <section class="section" aria-labelledby="ans-title">
+        <details class="answers"><summary><h2 id="ans-title">${esc(t("tr.answers"))}</h2></summary>
+          <form class="field-grid" data-form="journey" data-jid="${esc(j.id)}" onsubmit="return false">${fieldInputs(p, Object.assign({ who: j.who }, f), "jf")}</form>
+          <p class="privacy-strip small">${icon("shield")} ${esc(t("tr.neverAsk"))}</p>
+          <p><button class="btn small danger" type="button" data-action="remove-journey" data-jid="${esc(j.id)}">${icon("trash")} ${esc(t("tr.stop"))}</button></p>
+        </details>
+      </section>`;
+    const devs = await loadDevelopments().catch(() => null);
+    if (!alive()) return;
+    renderWhy(j, p, dis, devs);
+    j.lastSeen = new Date().toISOString(); save();
+  }
+  function devItem(d, rel, p) {
+    const official = d.official;
+    const q = (n, title, body) => `<div class="dq"><dt><span>${n}</span>${esc(title)}</dt><dd>${body}</dd></div>`;
+    const verifiedText = d.checked ? t("dev.checked", { date: fmtDate(d.checked) }) : (d.fetched ? t("dev.fetched", { when: fmtDateTime(d.fetched) }) : t("dev.notChecked"));
+    const bmId = d.href || d.url;
+    return `<li class="dev k-${esc(d.kind)}"><details>
+      <summary><span class="urow-top">${kindTag(d.kind, d.kindLabel)}<span class="badge ${official ? "info" : "neutral"}">${esc(official ? t("dev.gov") : t("dev.journalism"))}</span>
+        <span class="badge neutral">${esc(t(`dtype.${d.type}`))}</span>${d.unconfirmed ? `<span class="badge warn">${icon("alert")} ${esc(t("ex.unconfirmed"))}</span>` : ""}</span>
+        <strong class="urow-title" lang="${esc(d.titleLang)}">${esc(d.title)}</strong>
+        <span class="urow-meta"><span>${esc(d.agency)}</span><time datetime="${esc(d.date)}">${esc(fmtDate(d.date))}</time></span></summary>
+      <dl class="dqs">
+        ${q(1, t("dev.q1"), `<p${d.whatLang ? ` lang="${d.whatLang}"` : ""}>${esc(d.what || t("dev.seeSource"))}</p>`)}
+        ${q(2, t("dev.q2"), `<p>${esc(t("dev.published", { date: fmtDate(d.date) }))}</p>`)}
+        ${q(3, t("dev.q3"), `<p>${esc(t("dev.matched", { proc: procLabel(p), words: rel.why.join(", ") }))}</p>`)}
+        ${q(4, t("dev.q4"), `<p>${esc(d.who || t("dev.whoUnknown"))}</p>`)}
+        ${q(5, t("dev.q5"), `<p>${esc(t("dev.effectUnknown"))}</p>`)}
+        ${q(6, t("dev.q6"), `<p>${esc(d.stateText || t("dev.stateUnknown"))}</p>`)}
+        ${q(7, t("dev.q7"), `<p>${ext(d.url, d.agency || t("common.officialSource"), "xp-src")} ${d.href ? `<a class="btn small" href="${esc(d.href)}">${esc(t("dev.openNewsLens"))}</a>` : ""}</p>`)}
+        ${q(8, t("dev.q8"), `<p>${esc(verifiedText)}</p>`)}
+      </dl>
+      <p>${bookmarkButton("dev", bmId, d.title)}</p></details></li>`;
+  }
+  function disItem(x, p) {
+    const d = x.d;
+    const s = disruptionState(d);
+    const q = (n, title, body) => `<div class="dq"><dt><span>${n}</span>${esc(title)}</dt><dd><p>${esc(body)}</p></dd></div>`;
+    return `<li class="dev k-exec dis ${x.matches ? "match" : ""}"><details ${x.matches ? "open" : ""}>
+      <summary><span class="urow-top"><span class="badge ${x.matches ? "bad" : "warn"}">${icon("alert")} ${esc(x.matches ? t("dis.matches") : t("dis.mayApply"))}</span>
+        <span class="badge neutral">${esc(t(`dtype.${d.type === "entry_restriction" ? "entry" : d.type}`))}</span><span class="badge ${s.key === "ongoing" ? "info" : "warn"}">${esc(s.text)}</span></span>
+        <strong class="urow-title">${esc(t(`dis.${d.id}.title`))}</strong>
+        <span class="urow-meta"><span>${esc(d.source.publisher)}</span><time>${esc(fmtDate(d.published))}</time></span></summary>
+      <dl class="dqs">
+        ${q(1, t("dev.q1"), t(`dis.${d.id}.what`))}
+        ${q(2, t("dev.q2"), t(`dis.${d.id}.when`))}
+        ${q(3, t("dev.q3"), t(`dis.${d.id}.categories`))}
+        ${q(4, t("dev.q4"), t(`dis.${d.id}.who`))}
+        ${q(5, t("dev.q5"), t(`dis.${d.id}.effect`))}
+        ${q(6, t("dev.q6"), s.text)}
+        <div class="dq"><dt><span>7</span>${esc(t("dev.q7"))}</dt><dd><p>${ext(d.source.url, d.source.publisher, "xp-src")}</p></dd></div>
+        ${q(8, t("dev.q8"), t("dev.checked", { date: fmtDate(d.checked_on) }))}
+      </dl>
+      <p class="tiny muted">${esc(t("dis.notCause"))}</p></details></li>`;
+  }
+  function inRange(date) {
+    if (devFilter.range === "all") return true;
+    if (!date) return false;
+    const d = parseDay(date.slice(0, 10));
+    if (devFilter.range === "custom") {
+      const a = parseDay(devFilter.from), b = parseDay(devFilter.to);
+      return (!a || d >= a) && (!b || d <= b);
+    }
+    const days = { "24h": 1, "7d": 7, "30d": 30, "90d": 90 }[devFilter.range] || 0;
+    return (todayDate() - d) / 86400000 <= days;
+  }
+  function renderWhy(j, p, dis, devs) {
+    const box = $("#why-body");
+    if (!box) return;
+    const matched = dis.filter((x) => x.matches);
+    const general = dis.filter((x) => !x.matches);
+    let html = "";
+    if (!devs) html += `<p class="stale-warning" role="status">${icon("alert")} ${esc(t("dev.loadFailed"))}</p>`;
+    else {
+      if (devs.errors.length) html += `<p class="stale-warning" role="status">${icon("alert")} ${esc(t("dev.partial", { list: devs.errors.join(", ") }))}</p>`;
+      if (devs.stale) html += `<p class="stale-warning" role="status">${icon("alert")} ${esc(t("dev.stale"))}</p>`;
+    }
+    html += `<h3 class="tier-title">${icon("alert")} ${esc(t("tier.confirmed"))}</h3>`;
+    html += matched.length ? `<ul class="devs">${matched.map((x) => disItem(x, p)).join("")}</ul>`
+      : `<p class="no-explain">${esc(t("tier.none"))}</p>`;
+    const rel = devs ? devs.items.map((d) => ({ d, r: relevance(d, j, p) })).filter((x) => x.r.score >= 2)
+      .sort((a, b) => (b.d.date || "").localeCompare(a.d.date || "")) : [];
+    const agencies = [...new Set(rel.map((x) => x.d.agency))].sort();
+    const types = [...new Set(rel.map((x) => x.d.type))];
+    const shown = rel.filter(({ d }) => inRange(d.date) && (devFilter.source === "all" || (devFilter.source === "gov") === d.official) &&
+      (!devFilter.agency || d.agency === devFilter.agency) && (!devFilter.type || d.type === devFilter.type));
+    const opt = (v, label, cur) => `<option value="${esc(v)}" ${cur === v ? "selected" : ""}>${esc(label)}</option>`;
+    html += `<h3 class="tier-title">${icon("info")} ${esc(t("tier.possible"))}</h3>
+      <p class="small muted">${esc(t("tier.possibleHelp"))}</p>
+      <form class="filters dev-filters" data-form="devs" onsubmit="return false">
+        <div class="field"><label for="df-range">${esc(t("df.range"))}</label><select id="df-range" name="range">${["all", "24h", "7d", "30d", "90d", "custom"].map((r) => opt(r, t(`df.r.${r}`), devFilter.range)).join("")}</select></div>
+        ${devFilter.range === "custom" ? `<div class="field"><label for="df-from">${esc(t("df.from"))}</label><input id="df-from" name="from" type="date" value="${esc(devFilter.from)}"></div>
+          <div class="field"><label for="df-to">${esc(t("df.to"))}</label><input id="df-to" name="to" type="date" value="${esc(devFilter.to)}"></div>` : ""}
+        <div class="field"><label for="df-source">${esc(t("df.source"))}</label><select id="df-source" name="source">${opt("all", t("common.all"), devFilter.source)}${opt("gov", t("dev.gov"), devFilter.source)}${opt("journalism", t("dev.journalism"), devFilter.source)}</select></div>
+        <div class="field"><label for="df-agency">${esc(t("df.agency"))}</label><select id="df-agency" name="agency">${opt("", t("common.all"), devFilter.agency)}${agencies.map((a) => opt(a, a, devFilter.agency)).join("")}</select></div>
+        <div class="field"><label for="df-type">${esc(t("df.type"))}</label><select id="df-type" name="type">${opt("", t("common.all"), devFilter.type)}${types.map((x) => opt(x, t(`dtype.${x}`), devFilter.type)).join("")}</select></div>
+      </form>
+      ${devFilter.source === "journalism" ? `<p class="empty-line">${icon("info")} ${esc(t("df.noJournalism"))}</p>` : ""}
+      <p class="tiny muted" aria-live="polite">${esc(t("search.results", { n: shown.length }))}</p>
+      ${shown.length ? `<ul class="devs">${shown.slice(0, 25).map(({ d, r }) => devItem(d, r, p)).join("")}</ul>` : `<p class="empty-line">${icon("info")} ${esc(t("df.none"))}</p>`}
+      ${general.length ? `<ul class="devs">${general.map((x) => disItem(x, p)).join("")}</ul>` : ""}
+      ${devs ? `<p class="fresh-tiny">${icon("clock")} ${esc(t("dev.lastRefresh", { when: [devs.fetched.policy, devs.fetched.news, devs.fetched.bills].filter(Boolean).map(fmtDateTime).join(" · ") || "—" }))}</p>` : ""}
+      <p><button class="btn small" type="button" data-action="refresh-devs">${icon("refresh")} ${esc(t("common.refresh"))}</button></p>
+      <h3 class="tier-title">${icon("book")} ${esc(t("tier.background"))}</h3>
+      <ul class="xp-links">${relatedChapters(p).map((c) => `<li><a href="#/read/${esc(c._key)}">${icon("book")} ${esc(L(c.title))}</a></li>`).join("")}</ul>
+      <p class="xp-related">${relatedTerms(p).map((id) => `<a class="chip" href="#/explain/${esc(id)}">${esc(glText(id, "term"))}</a>`).join("")}</p>`;
+    box.innerHTML = html;
+    box.dataset.jid = j.id;
+  }
+
+  // =====================================================================
+  // Privacy
+  // =====================================================================
+  function viewPrivacy(view) {
+    const li = (k) => `<li>${esc(t(k))}</li>`;
+    view.innerHTML = `<header class="page-head"><span class="eyebrow">${esc(t("pv.eyebrow"))}</span><h1>${esc(t("pv.title"))}</h1><p class="lede">${esc(t("pv.sub"))}</p></header>
+      <section class="pv-sec"><h2>${icon("shield")} ${esc(t("pv.never"))}</h2><ul>${["pv.never1", "pv.never2", "pv.never3"].map(li).join("")}</ul></section>
+      <section class="pv-sec"><h2>${icon("bookmark")} ${esc(t("pv.local"))}</h2><ul>${["pv.local1", "pv.local2", "pv.local3"].map(li).join("")}</ul></section>
+      <section class="pv-sec"><h2>${icon("info")} ${esc(t("pv.limits"))}</h2><ul>${["pv.limits1", "pv.limits2", "pv.limits3", "pv.limits4"].map(li).join("")}</ul></section>
+      <section class="pv-sec"><h2>${icon("moon")} ${esc(t("pv.private"))}</h2><p>${esc(t("pv.privateBody"))}</p>
+        <p><button class="btn ${privateMode ? "" : "primary"}" type="button" data-action="private-toggle" aria-pressed="${privateMode}">${esc(privateMode ? t("pv.privateOff") : t("pv.privateOn"))}</button></p></section>
+      <section class="pv-sec"><h2>${icon("trash")} ${esc(t("pv.clear"))}</h2><p>${esc(t("pv.clearBody"))}</p>
+        <p><button class="btn danger" type="button" data-action="clear-all">${icon("trash")} ${esc(t("pv.clearBtn"))}</button></p></section>`;
+  }
+  function privateBanner() {
+    $$(".setting [data-action=private-toggle]").forEach((b) => b.setAttribute("aria-pressed", String(privateMode)));
+    let bar = $("#private-bar");
+    if (!privateMode) { bar?.remove(); return; }
+    if (!bar) { bar = document.createElement("div"); bar.id = "private-bar"; bar.className = "private-bar"; bar.setAttribute("role", "status"); $(".topbar").after(bar); }
+    bar.innerHTML = `${icon("moon")} <span>${esc(t("pv.bar"))}</span> <button class="btn small" type="button" data-action="private-toggle">${esc(t("pv.privateOff"))}</button>`;
+  }
+
+  // =====================================================================
+  // Language picker (12 languages, shown in their own scripts)
+  // =====================================================================
+  function langButtonLabel() { const l = langInfo(); return `${icon("globe")}<span class="lang-name">${esc(l.name)}</span>`; }
+  function openLangSheet() {
+    langReturn = document.activeElement;
+    const sheet = $("#lang-sheet");
+    $("#lang-list").innerHTML = LANGS.map((l) => `<li><button type="button" class="lang-opt" data-lang="${l.code}" lang="${l.html || l.code}" dir="${l.dir}" aria-pressed="${l.code === state.lang}">
+      <span class="lo-name">${esc(l.name)}</span><span class="lo-en" lang="en" dir="ltr">${esc(l.en)} · ${esc(t(`tr.status.${TR_STATUS[l.code] || "machine"}`))}</span>${l.code === state.lang ? icon("check") : ""}</button></li>`).join("");
+    sheet.hidden = false; $("#lang-backdrop").hidden = false;
+    $(".lang-opt[aria-pressed=true]", sheet)?.focus();
+  }
+  let langReturn = null;
+  function closeLangSheet() {
+    if ($("#lang-sheet").hidden) return;
+    $("#lang-sheet").hidden = true; $("#lang-backdrop").hidden = true;
+    langReturn?.focus?.();
+  }
+  async function setLanguage(code) {
+    closeLangSheet();
+    if (code === state.lang) return;
+    const ok = await loadLang(code);
+    if (!ok) { toast(t("tr.langFailed")); return; }
+    state.lang = code; save(); searchIndex = null; gIndex = null;
+    applySettings(); render({ keepScroll: true });
   }
 
   // =====================================================================
@@ -1982,7 +2352,8 @@
       };
       body.innerHTML = group("chapter", t("my.chapters"), (id) => `#/read/${esc(id)}`) +
         group("bill", t("my.bills"), (id) => `#/bill/${esc(id)}`) +
-        group("policy", t("my.policies"), (id) => `#/policy/${esc(id)}`);
+        group("policy", t("my.policies"), (id) => `#/policy/${esc(id)}`) +
+        group("dev", t("my.devs"), (id) => (id.startsWith("#/") ? esc(id) : esc(safeUrl(id))));
       return;
     }
     if (tab === "highlights") {
@@ -1992,7 +2363,7 @@
         return `<div class="card saved-item"><div style="flex:1">
           ${ch ? `<a href="#/read/${esc(h.key)}"><strong>${esc(L(ch.title))}</strong></a> <span class="tiny muted">· ${esc(L(ch._book.title))}</span>` : ""}
           <blockquote lang="${esc(h.lang)}">${esc(h.text)}</blockquote>
-          <div class="tiny muted" style="margin-top:.4rem">${esc(t("my.hlIn", { level: t(`level.${h.level}`), lang: h.lang === "es" ? "Español" : "English" }))} · ${esc(fmtDateTime(h.at))}</div></div>
+          <div class="tiny muted" style="margin-top:.4rem">${esc(t("my.hlIn", { level: t(`level.${h.level}`), lang: langInfo(h.lang).name }))} · ${esc(fmtDateTime(h.at))}</div></div>
           <button class="btn small" type="button" data-action="hl-remove-list" data-hid="${esc(h.id)}">${icon("trash")} ${esc(t("common.remove"))}</button></div>`;
       }).join("")}</div>`;
       return;
@@ -2052,6 +2423,16 @@
       docs.push({ kind: "policy", href: `#/policy/${d.id}`, title: () => d.title, sub: () => `${d.agencies.join(", ")} · ${fmtDate(d.publication_date)}`,
         snippet: () => d.abstract, tTitle: norm(d.title), tBody: norm(`${d.abstract} ${d.agencies.join(" ")} ${d.doc_type} policy politica`) });
     }
+    if (feat.glossary) for (const g of feat.glossary.terms) {
+      const langs = [...new Set([state.lang, "en"])];
+      docs.push({ kind: "explain", href: `#/explain/${g.id}`, title: () => glText(g.id, "term"), sub: () => t("xp.title"), snippet: () => glText(g.id, "meaning"),
+        tTitle: norm(langs.map((l) => `${T[l]?.[`gl.${g.id}.term`] || ""} ${T[l]?.[`gl.${g.id}.aliases`] || ""}`).join(" ")),
+        tBody: norm(langs.map((l) => `${T[l]?.[`gl.${g.id}.meaning`] || ""} ${T[l]?.[`gl.${g.id}.how`] || ""}`).join(" ")) });
+    }
+    if (feat.processes) for (const pr of feat.processes.processes) {
+      docs.push({ kind: "process", href: `#/track/add/${pr.id}`, title: () => procLabel(pr), sub: () => t(`pkind.${pr.kind}`), snippet: () => t(`proc.${pr.id}.desc`),
+        tTitle: norm(`${pr.code} ${pr.forms.join(" ")} ${procName(pr)} ${T.en[`proc.${pr.id}.name`]}`), tBody: norm(`${t(`proc.${pr.id}.desc`)} ${pr.keys.join(" ")}`) });
+    }
     for (const n of data.news?.items || []) {
       docs.push({ kind: "news", href: n.url, external: true, title: () => n.title, sub: () => `${agencyName(n.source)} · ${fmtDate(n.published)}`,
         snippet: () => n.summary, tTitle: norm(n.title), tBody: norm(`${n.summary} uscis news noticias`) });
@@ -2060,8 +2441,8 @@
   }
   const stemOf = (w) => (w.length > 5 ? w.slice(0, w.length - 2) : w);
   function searchFor(query) {
-    if (!searchIndex) searchIndex = buildIndex();
-    const tokens = norm(query).split(/[^a-z0-9ñ-]+/).filter((w) => w.length > 1 && !STOP.has(w));
+    if (!searchIndex || searchIndex.lang !== state.lang) { searchIndex = buildIndex(); searchIndex.lang = state.lang; }
+    const tokens = norm(query).split(/[^\p{L}\p{N}\p{M}ñ-]+/u).filter((w) => (w.length > 1 || isCJK(w)) && !STOP.has(w) && !QSTOP.has(w));
     if (!tokens.length) return { tokens, results: [] };
     const groups = tokens.map((w) => [w, ...(SYNONYMS[w] || []).map(norm)]);
     const results = [];
@@ -2107,12 +2488,11 @@
     }
     return html;
   }
-  const SUGGEST = {
-    en: ["How does asylum work?", "What is DACA?", "How do I become a citizen?", "What is Congress doing about immigration?", "What happens in immigration court?"],
-    es: ["¿Cómo funciona el asilo?", "¿Qué es DACA?", "¿Cómo me hago ciudadano?", "¿Qué está haciendo el Congreso sobre inmigración?", "¿Qué pasa en la corte de inmigración?"],
-  };
+  let pendingSearch = "";
   async function viewSearch(view, route, alive) {
-    const q = route.params.get("q") || "";
+    const q = pendingSearch || route.params.get("q") || "";
+    pendingSearch = "";
+    await loadFeatures();
     view.innerHTML = `
       <span class="eyebrow">${esc(t("search.title"))}</span>
       <h1>${esc(t("search.title"))}</h1>
@@ -2122,7 +2502,7 @@
         <input id="search-input" type="search" name="q" value="${esc(q)}" placeholder="${esc(t("search.placeholder"))}" autocomplete="off">
       </form>
       <p class="tiny muted" style="margin-top:.75rem">${esc(t("search.note"))}</p>
-      <div class="suggestions"><span class="small muted">${esc(t("search.try"))}</span>${SUGGEST[state.lang].map((s) => `<button class="chip" type="button" data-action="suggest" data-q="${esc(s)}">${esc(s)}</button>`).join("")}</div>
+      <div class="suggestions"><span class="small muted">${esc(t("search.try"))}</span>${t("search.suggest").split("|").map((s) => `<button class="chip" type="button" data-action="suggest" data-q="${esc(s)}">${esc(s)}</button>`).join("")}</div>
       <div id="search-results"></div>`;
     if (!q) $("#search-input").focus();
     renderResults(q);
@@ -2137,7 +2517,7 @@
     if (!q.trim()) { box.innerHTML = ""; return; }
     const { tokens, results } = searchFor(q);
     if (!results.length) { box.innerHTML = `<div class="empty" style="margin-top:2rem"><p>${esc(t("search.none", { q }))}</p></div>`; return; }
-    const kinds = [["chapter", "search.chapters"], ["term", "search.terms"], ["bill", "search.bills"], ["policy", "search.policies"], ["news", "tab.news"]];
+    const kinds = [["explain", "xp.title"], ["chapter", "search.chapters"], ["term", "search.terms"], ["process", "nav.track"], ["bill", "search.bills"], ["policy", "search.policies"], ["news", "tab.news"]];
     box.innerHTML = `<p class="tiny muted" style="margin-top:1.5rem" aria-live="polite">${esc(t("search.results", { n: results.length }))}</p>` +
       kinds.map(([kind, label]) => {
         const items = results.filter((r) => r.doc.kind === kind).slice(0, kind === "policy" || kind === "news" ? 5 : 8);
@@ -2157,6 +2537,9 @@
   // Events
   // =====================================================================
   document.addEventListener("click", (event) => {
+    const gl = event.target.closest(".gl");
+    if (gl) { showTermPop(gl); return; }
+    if (!event.target.closest("#gl-pop")) hideTermPop();
     const target = event.target.closest("[data-action], [data-lang], .segmented button, mark.hl");
     if (!target) {
       if (!event.target.closest("#hl-pop")) setTimeout(() => { const s = window.getSelection(); if (!s || s.isCollapsed) hideHlPop(); }, 0);
@@ -2169,10 +2552,7 @@
       $("#hl-pop button")?.focus();
       return;
     }
-    if (target.dataset.lang) {
-      if (state.lang !== target.dataset.lang) { state.lang = target.dataset.lang; save(); searchIndex = null; applySettings(); render({ keepScroll: true }); }
-      return;
-    }
+    if (target.dataset.lang) { setLanguage(target.dataset.lang); return; }
     const seg = target.closest(".segmented");
     if (seg && target.dataset.value) {
       const which = seg.dataset.setting;
@@ -2231,12 +2611,74 @@
         save(); applySettings();
         break;
       }
-      case "suggest": location.hash = `#/search?q=${encodeURIComponent(target.dataset.q)}`; break;
+      case "suggest": pendingSearch = target.dataset.q; if (location.hash === "#/search") render(); else location.hash = "#/search"; break;
+      case "search-library": pendingSearch = target.dataset.q; location.hash = "#/search"; break;
       case "clear-all":
         if (confirm(t("my.clearConfirm"))) {
-          state.bookmarks = []; state.highlights = []; state.progress = {}; state.history = [];
-          save(); toast(t("my.cleared")); render();
+          // Go to the home page afterwards: opening a chapter would start a new reading history.
+          clearMyData(); devCache = null; toast(t("my.cleared")); applySettings();
+          if (location.hash === "#/" || location.hash === "") render(); else location.hash = "#/";
         }
+        break;
+      case "lang-open": openLangSheet(); break;
+      case "lang-close": closeLangSheet(); break;
+      case "gl-close": hideTermPop(true); break;
+      case "xp-pick": {
+        const out = $("#xp-out");
+        if (out) { out.innerHTML = explainCard(target.dataset.id); out.scrollIntoView({ block: "nearest", behavior: "smooth" }); }
+        const input = $("#xp-input"); if (input) input.value = glText(target.dataset.id, "term");
+        break;
+      }
+      case "pick-process": {
+        const pf = $("#pk-form");
+        const proc = feat.byId[target.dataset.pid];
+        if (pf && proc) { pf.innerHTML = addForm(proc); pf.scrollIntoView({ block: "start", behavior: "smooth" }); $("select, input", pf)?.focus({ preventScroll: true }); }
+        break;
+      }
+      case "add-journey": {
+        const form = target.closest("form");
+        const f = readForm(form);
+        const who = f.who || "me"; delete f.who;
+        const j = { id: `j${Date.now().toString(36)}${Math.random().toString(36).slice(2, 5)}`, pid: form.dataset.pid, who, f, done: {}, created: new Date().toISOString() };
+        state.journeys.push(j); save();
+        toast(t("tr.added"));
+        location.hash = `#/track/j/${j.id}`;
+        break;
+      }
+      case "toggle-stage": {
+        const j = findJourney(target.dataset.jid);
+        if (!j) break;
+        j.done = j.done || {};
+        if (j.done[target.dataset.stage]) delete j.done[target.dataset.stage]; else j.done[target.dataset.stage] = true;
+        save(); render({ keepScroll: true });
+        break;
+      }
+      case "remove-journey":
+        if (confirm(t("tr.stopConfirm"))) {
+          state.journeys = state.journeys.filter((j) => j.id !== target.dataset.jid); save();
+          toast(t("tr.stopped")); location.hash = "#/track";
+        }
+        break;
+      case "refresh-devs": refreshDevelopments(); break;
+      case "private-toggle":
+        if (!privateMode) {
+          if (!confirm(t("pv.confirmOn"))) break;
+          privateMode = true;
+          try { sessionStorage.setItem("newslens.private", "1"); } catch { /* still private in memory */ }
+          toast(t("pv.onToast"));
+        } else {
+          // Leaving private mode: forget everything done while it was on and go back to what was saved before.
+          privateMode = false;
+          try { sessionStorage.removeItem("newslens.private"); } catch { /* nothing */ }
+          const stored = Object.assign(DEFAULTS(), readStore());
+          for (const k of Object.keys(state)) delete state[k];
+          Object.assign(state, stored);
+          devCache = null; searchIndex = null; gIndex = null;
+          toast(t("pv.offToast"));
+          loadLang(state.lang).then(() => { applySettings(); render({ keepScroll: true }); });
+          break;
+        }
+        applySettings(); render({ keepScroll: true });
         break;
     }
   });
@@ -2245,10 +2687,17 @@
   document.addEventListener("touchend", () => setTimeout(onSelectionEnd, 300));
   document.addEventListener("keyup", (e) => {
     if (e.shiftKey || e.key === "Shift") onSelectionEnd();
-    if (e.key === "Escape") { hideHlPop(); closeSettings(); }
+    if (e.key === "Escape") { hideHlPop(); closeSettings(); closeLangSheet(); hideTermPop(true); }
   });
   document.addEventListener("keydown", (e) => {
-    if ((e.key === "Enter" || e.key === " ") && e.target.matches?.("mark.hl")) { e.preventDefault(); e.target.click(); }
+    if ((e.key === "Enter" || e.key === " ") && e.target.matches?.("mark.hl, .gl, .pk-item")) { e.preventDefault(); e.target.click(); }
+    if ((e.key === "ArrowDown" || e.key === "ArrowUp") && e.target.matches?.("#pk-input, .pk-item")) {
+      e.preventDefault();
+      const items = $$(".pk-item");
+      const i = items.indexOf(e.target);
+      const next = e.key === "ArrowDown" ? items[Math.min(i + 1, items.length - 1)] : (i <= 0 ? $("#pk-input") : items[i - 1]);
+      next?.focus();
+    }
     if ((e.key === "ArrowRight" || e.key === "ArrowLeft") && e.target.matches?.('[role="tab"]')) {
       const tabs = $$('[role="tab"]', e.target.parentElement);
       const i = tabs.indexOf(e.target) + (e.key === "ArrowRight" ? 1 : -1);
@@ -2262,6 +2711,23 @@
   let filterTimer;
   document.addEventListener("input", (e) => {
     const form = e.target.closest("form[data-form]");
+    if (form && form.dataset.form === "journey") {
+      const j = findJourney(form.dataset.jid);
+      if (!j) return;
+      if (e.target.name === "who") j.who = e.target.value; else { j.f = j.f || {}; j.f[e.target.name] = e.target.value.trim().slice(0, 60); }
+      save();
+      clearTimeout(filterTimer);
+      filterTimer = setTimeout(() => { if (e.target.type !== "text" && e.target.type !== "number") render({ keepScroll: true }); }, 400);
+      return;
+    }
+    if (form && form.dataset.form === "devs") {
+      devFilter[e.target.name] = e.target.value;
+      const box = $("#why-body"); const j = box && findJourney(box.dataset.jid); const proc = j && feat.byId[j.pid];
+      if (proc) { const id = e.target.id; renderWhy(j, proc, confirmedDisruptions(j, proc), devCache); document.getElementById(id)?.focus(); }
+      return;
+    }
+    if (form && (form.dataset.form === "explain" || form.dataset.form === "add-journey")) return;
+    if (e.target.id === "pk-input") { const list = $("#pk-list"); if (list) list.innerHTML = pickerList(e.target.value); return; }
     if (form) {
       filters[e.target.name] = e.target.value;
       clearTimeout(filterTimer);
@@ -2279,14 +2745,28 @@
     if (e.target.id === "search-input") {
       clearTimeout(filterTimer);
       const value = e.target.value;
-      filterTimer = setTimeout(() => {
-        history.replaceState(null, "", `#/search${value ? "?q=" + encodeURIComponent(value) : ""}`);
-        lastRouteKey = location.hash;
-        renderResults(value);
-      }, 200);
+      // The search words are never put in the address bar or saved.
+      filterTimer = setTimeout(() => renderResults(value), 200);
     }
   });
-  document.addEventListener("submit", (e) => { if (e.target.id === "search-form") e.preventDefault(); });
+  document.addEventListener("submit", (e) => {
+    if (e.target.id === "search-form") e.preventDefault();
+    if (e.target.dataset.form === "explain") {
+      e.preventDefault();
+      const q = $("#xp-input", e.target)?.value || "";
+      const out = $("#xp-out");
+      if (out && q.trim()) out.innerHTML = explainResults(q);
+    }
+  });
+  async function refreshDevelopments() {
+    toast(t("toast.refreshing"));
+    for (const n of ["policy", "news", "bills", "daily-news"]) {
+      try { const res = await api(`/api/refresh/${n}`, { method: "POST" }); if (n === "policy" && res && !res.started && res.message) toast(res.message); } catch { /* shown below */ }
+      try { await loadLive(n, true); } catch { /* the page says which sources failed */ }
+    }
+    devCache = null;
+    render({ keepScroll: true });
+  }
 
   // Settings sheet
   let settingsReturn = null;
@@ -2321,6 +2801,12 @@
   $$("[data-icon]").forEach((el) => { el.innerHTML = icon(el.dataset.icon); });
 
   window.addEventListener("hashchange", () => render({ fromNav: true }));
-  applySettings();
-  render();
+  $("#lang-backdrop").addEventListener("click", closeLangSheet);
+  (async () => {
+    await loadLang("en");
+    if (state.lang !== "en" && !(await loadLang(state.lang))) state.lang = "en";
+    applySettings();
+    await render();
+    if (await loadFeatures()) { watchTerms(); linkTerms(); }
+  })();
 })();

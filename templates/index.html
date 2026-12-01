@@ -20,15 +20,13 @@
       <nav class="topnav" aria-label="Main">
         <a href="#/" data-nav="home" data-i18n="nav.home">Home</a>
         <a href="#/library" data-nav="library" data-i18n="nav.library">Library</a>
+        <a href="#/track" data-nav="track" data-i18n="nav.track">Track My Process</a>
         <a href="#/congress" data-nav="congress" data-i18n="nav.congress">Congress &amp; Policy</a>
         <a href="#/my" data-nav="my" data-i18n="nav.my">My Library</a>
       </nav>
       <div class="topbar-actions">
         <button class="icon-btn" id="search-open" type="button" aria-label="Search" data-i18n-label="nav.search"></button>
-        <div class="lang-toggle" role="group" aria-label="Language / Idioma">
-          <button type="button" data-lang="en" aria-pressed="true">EN</button>
-          <button type="button" data-lang="es" aria-pressed="false">ES</button>
-        </div>
+        <button class="lang-btn" type="button" data-action="lang-open" aria-haspopup="dialog" aria-label="Language">English</button>
         <button class="icon-btn" id="settings-open" type="button" aria-label="Reading settings" data-i18n-label="settings.title" aria-haspopup="dialog"></button>
       </div>
     </div>
@@ -41,12 +39,14 @@
   <footer class="site-footer">
     <p data-i18n="footer.disclaimer">NewsLens provides general educational information, not legal advice. Laws and policies change. Always check the official sources linked on each page, and talk to an immigration attorney or a DOJ-accredited representative about your own situation.</p>
     <p class="muted small" data-i18n="footer.free">Free and open: no account, no ads, no AI service. Your bookmarks stay in this browser.</p>
+    <p class="muted small footer-links"><a href="#/privacy" data-i18n="pv.title">Privacy</a> · <a href="#/explain" data-i18n="xp.title">Explain It Simply</a></p>
+    <p class="muted small" id="tr-footer" aria-live="polite"></p>
   </footer>
 
   <nav class="bottomnav" aria-label="Main">
     <a href="#/" data-nav="home"><span class="bn-icon" data-icon="home"></span><span data-i18n="nav.homeShort">Home</span></a>
     <a href="#/library" data-nav="library"><span class="bn-icon" data-icon="book"></span><span data-i18n="nav.library">Library</span></a>
-    <a href="#/search" data-nav="search"><span class="bn-icon" data-icon="search"></span><span data-i18n="nav.search">Search</span></a>
+    <a href="#/track" data-nav="track"><span class="bn-icon" data-icon="route"></span><span data-i18n="nav.trackShort">Track</span></a>
     <a href="#/congress" data-nav="congress"><span class="bn-icon" data-icon="capitol"></span><span data-i18n="nav.congressShort">Congress</span></a>
     <a href="#/my" data-nav="my"><span class="bn-icon" data-icon="bookmark"></span><span data-i18n="nav.myShort">Saved</span></a>
   </nav>
@@ -75,7 +75,33 @@
       <span class="setting-label" id="theme-label" data-i18n="settings.theme">Appearance</span>
       <div class="segmented" role="radiogroup" aria-labelledby="theme-label" data-setting="theme"></div>
     </div>
+    <div class="setting">
+      <span class="setting-label" data-i18n="lang.title">Language</span>
+      <button class="lang-btn wide" type="button" data-action="lang-open" aria-haspopup="dialog">English</button>
+    </div>
+    <div class="setting">
+      <span class="setting-label" data-i18n="pv.title">Privacy</span>
+      <div class="setting-row">
+        <button class="btn small" type="button" data-action="private-toggle" data-i18n="pv.privateMode">Private mode</button>
+        <button class="btn small danger" type="button" data-action="clear-all" data-i18n="pv.clearBtn">Clear my data</button>
+        <a class="btn small ghost" href="#/privacy" data-i18n="pv.learn">How privacy works</a>
+      </div>
+    </div>
   </section>
+
+  <!-- Language picker -->
+  <div class="sheet-backdrop" id="lang-backdrop" hidden></div>
+  <section class="sheet lang-sheet" id="lang-sheet" role="dialog" aria-modal="true" aria-labelledby="lang-heading" hidden>
+    <div class="sheet-head">
+      <h2 id="lang-heading" data-i18n="lang.title">Language</h2>
+      <button class="icon-btn" type="button" data-action="lang-close" aria-label="Close" data-i18n-label="common.close" data-icon="close"></button>
+    </div>
+    <ul class="lang-list" id="lang-list"></ul>
+    <p class="tiny muted" data-i18n="lang.note">Translations other than English are machine translations unless marked otherwise. Official documents stay in their original language.</p>
+  </section>
+
+  <!-- Glossary word explanation -->
+  <div class="gl-pop" id="gl-pop" role="dialog" aria-live="polite" hidden></div>
 
   <!-- Highlight popover -->
   <div class="hl-pop" id="hl-pop" role="toolbar" hidden></div>

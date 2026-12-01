@@ -12,6 +12,7 @@ network can reach it. Everything is free:
 No AI service is called by this website.
 """
 
+import logging
 import os
 from pathlib import Path
 
@@ -30,6 +31,11 @@ load_dotenv(PROJECT_DIR / ".env")
 
 app = Flask(__name__)
 app.config["MAX_CONTENT_LENGTH"] = 1_000_000
+
+# Privacy: don't write a log line for every page or file a visitor requests (IP address,
+# time, path). Only warnings and errors are printed. Nothing a visitor types into NewsLens
+# reaches the server anyway: searches and the process tracker run in the browser.
+logging.getLogger("werkzeug").setLevel(logging.WARNING)
 
 content_store = ContentStore(PROJECT_DIR / "content")
 data_store = DataStore(

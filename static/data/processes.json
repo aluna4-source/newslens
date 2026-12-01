@@ -1,0 +1,3140 @@
+{
+ "_about": "NewsLens process catalog. Names and descriptions are in static/i18n/<lang>.json under proc.<id>.name and proc.<id>.desc. Sources for the categories: U.S. Department of State visa directory and USCIS forms directory (see tools).",
+ "groups": [
+  "visitor",
+  "student",
+  "work",
+  "family",
+  "employment_gc",
+  "greencard",
+  "citizenship",
+  "humanitarian",
+  "diplomatic",
+  "other"
+ ],
+ "kinds": [
+  "nonimmigrant_visa",
+  "immigrant_visa",
+  "petition",
+  "application",
+  "request",
+  "status",
+  "program",
+  "proceeding",
+  "step"
+ ],
+ "timelines": {
+  "niv": [
+   "ds160",
+   "fee",
+   "appt_scheduled",
+   "interview",
+   "admin_processing",
+   "decision",
+   "visa_issued"
+  ],
+  "niv_petition": [
+   "petition_filed",
+   "uscis_processing",
+   "petition_approved",
+   "ds160",
+   "appt_scheduled",
+   "interview",
+   "decision",
+   "visa_issued"
+  ],
+  "k1": [
+   "petition_filed",
+   "uscis_processing",
+   "petition_approved",
+   "nvc",
+   "ds160",
+   "interview",
+   "decision",
+   "entry",
+   "marriage_90",
+   "aos_filed"
+  ],
+  "family_iv": [
+   "petition_filed",
+   "uscis_processing",
+   "petition_approved",
+   "nvc",
+   "docs_reviewed",
+   "visa_wait",
+   "interview_scheduled",
+   "interview",
+   "decision"
+  ],
+  "employment_gc": [
+   "labor_cert",
+   "petition_filed",
+   "uscis_processing",
+   "petition_approved",
+   "visa_wait",
+   "aos_or_nvc",
+   "biometrics",
+   "interview",
+   "decision"
+  ],
+  "eb5": [
+   "petition_filed",
+   "uscis_processing",
+   "petition_approved",
+   "visa_wait",
+   "aos_or_nvc",
+   "decision",
+   "conditional_gc",
+   "remove_conditions"
+  ],
+  "aos": [
+   "application_filed",
+   "receipt",
+   "biometrics",
+   "interview_scheduled",
+   "interview",
+   "decision",
+   "card_produced"
+  ],
+  "consular_iv": [
+   "selected_or_approved",
+   "nvc",
+   "docs_reviewed",
+   "interview_scheduled",
+   "interview",
+   "admin_processing",
+   "decision",
+   "visa_issued"
+  ],
+  "dv": [
+   "entry_submitted",
+   "selected",
+   "ds260",
+   "docs_reviewed",
+   "interview_scheduled",
+   "interview",
+   "decision"
+  ],
+  "uscis_simple": [
+   "application_filed",
+   "receipt",
+   "biometrics",
+   "uscis_processing",
+   "rfe",
+   "decision",
+   "document_delivered"
+  ],
+  "uscis_petition": [
+   "petition_filed",
+   "receipt",
+   "biometrics",
+   "uscis_processing",
+   "rfe",
+   "decision"
+  ],
+  "naturalization": [
+   "application_filed",
+   "receipt",
+   "biometrics",
+   "interview_scheduled",
+   "interview",
+   "decision",
+   "oath"
+  ],
+  "asylum": [
+   "application_filed",
+   "receipt",
+   "biometrics",
+   "interview_scheduled",
+   "interview",
+   "decision"
+  ],
+  "refugee": [
+   "referral",
+   "prescreening",
+   "uscis_interview",
+   "security_checks",
+   "travel_arranged",
+   "arrival"
+  ],
+  "parole": [
+   "request_filed",
+   "uscis_processing",
+   "decision",
+   "travel_document"
+  ],
+  "court": [
+   "nta",
+   "master_hearing",
+   "applications_filed",
+   "individual_hearing",
+   "decision",
+   "appeal_window"
+  ],
+  "appeal": [
+   "appeal_filed",
+   "briefing",
+   "review",
+   "decision"
+  ],
+  "admin": [
+   "interview",
+   "refused_221g",
+   "docs_requested",
+   "under_review",
+   "decision"
+  ],
+  "generic": [
+   "submitted",
+   "processing",
+   "more_steps",
+   "decision"
+  ]
+ },
+ "optional_stages": [
+  "admin_processing",
+  "rfe",
+  "visa_wait",
+  "labor_cert",
+  "docs_requested",
+  "biometrics"
+ ],
+ "tools": {
+  "uscis_times": "https://egov.uscis.gov/processing-times",
+  "uscis_status": "https://egov.uscis.gov/casestatus/",
+  "uscis_inquiry": "https://egov.uscis.gov/e-request/",
+  "uscis_forms": "https://www.uscis.gov/forms/all-forms",
+  "visa_bulletin": "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin.html",
+  "nvc_timeframes": "https://travel.state.gov/content/travel/en/us-visas/immigrate/nvc-timeframes.html",
+  "iv_scheduling": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/iv-wait-times.html",
+  "ceac": "https://ceac.state.gov/",
+  "dos_categories": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/all-visa-categories.html",
+  "niv_wait": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/global-visa-wait-times.html",
+  "cbp_esta": "https://www.cbp.gov/travel/international-visitors/esta",
+  "eoir_acis": "https://acis.eoir.justice.gov/",
+  "dol_flag": "https://flag.dol.gov/processingtimes"
+ },
+ "agency_tools": {
+  "USCIS": [
+   "uscis_times",
+   "uscis_status",
+   "uscis_inquiry",
+   "uscis_forms"
+  ],
+  "DOS": [
+   "dos_categories"
+  ],
+  "CBP": [
+   "cbp_esta"
+  ],
+  "EOIR": [
+   "eoir_acis"
+  ],
+  "DOL": [
+   "dol_flag"
+  ]
+ },
+ "processes": [
+  {
+   "id": "b1",
+   "code": "B-1",
+   "group": "visitor",
+   "kind": "nonimmigrant_visa",
+   "forms": [
+    "DS-160"
+   ],
+   "agency": [
+    "DOS"
+   ],
+   "timeline": "niv",
+   "fields": [
+    "consulate"
+   ],
+   "keys": [
+    "B-1",
+    "B1",
+    "business visitor",
+    "visitor visa",
+    "visa interview",
+    "visa appointment",
+    "consular",
+    "consulate",
+    "embassy",
+    "DS-160",
+    "nonimmigrant visa",
+    "visa processing"
+   ],
+   "entry": true
+  },
+  {
+   "id": "b2",
+   "code": "B-2",
+   "group": "visitor",
+   "kind": "nonimmigrant_visa",
+   "forms": [
+    "DS-160"
+   ],
+   "agency": [
+    "DOS"
+   ],
+   "timeline": "niv",
+   "fields": [
+    "consulate"
+   ],
+   "keys": [
+    "B-2",
+    "B2",
+    "tourist visa",
+    "tourism",
+    "visitor visa",
+    "visa interview",
+    "visa appointment",
+    "consular",
+    "consulate",
+    "embassy",
+    "DS-160",
+    "nonimmigrant visa",
+    "visa processing"
+   ],
+   "entry": true
+  },
+  {
+   "id": "b1b2",
+   "code": "B-1/B-2",
+   "group": "visitor",
+   "kind": "nonimmigrant_visa",
+   "forms": [
+    "DS-160"
+   ],
+   "agency": [
+    "DOS"
+   ],
+   "timeline": "niv",
+   "fields": [
+    "consulate"
+   ],
+   "keys": [
+    "B-1/B-2",
+    "B1/B2",
+    "visitor visa",
+    "tourist visa",
+    "visa interview",
+    "visa appointment",
+    "consular",
+    "consulate",
+    "embassy",
+    "DS-160",
+    "nonimmigrant visa",
+    "visa processing"
+   ],
+   "entry": true
+  },
+  {
+   "id": "c",
+   "code": "C",
+   "group": "visitor",
+   "kind": "nonimmigrant_visa",
+   "forms": [
+    "DS-160"
+   ],
+   "agency": [
+    "DOS"
+   ],
+   "timeline": "niv",
+   "fields": [
+    "consulate"
+   ],
+   "keys": [
+    "transit visa",
+    "C-1",
+    "visa interview",
+    "visa appointment",
+    "consular",
+    "consulate",
+    "embassy",
+    "DS-160",
+    "nonimmigrant visa",
+    "visa processing"
+   ],
+   "entry": true
+  },
+  {
+   "id": "d",
+   "code": "D (C-1/D)",
+   "group": "visitor",
+   "kind": "nonimmigrant_visa",
+   "forms": [
+    "DS-160"
+   ],
+   "agency": [
+    "DOS"
+   ],
+   "timeline": "niv",
+   "fields": [
+    "consulate"
+   ],
+   "keys": [
+    "crewmember",
+    "crew member",
+    "C-1/D",
+    "visa interview",
+    "visa appointment",
+    "consular",
+    "consulate",
+    "embassy",
+    "DS-160",
+    "nonimmigrant visa",
+    "visa processing"
+   ],
+   "entry": true
+  },
+  {
+   "id": "i_media",
+   "code": "I",
+   "group": "visitor",
+   "kind": "nonimmigrant_visa",
+   "forms": [
+    "DS-160"
+   ],
+   "agency": [
+    "DOS"
+   ],
+   "timeline": "niv",
+   "fields": [
+    "consulate"
+   ],
+   "keys": [
+    "media visa",
+    "journalist visa",
+    "I visa",
+    "visa interview",
+    "visa appointment",
+    "consular",
+    "consulate",
+    "embassy",
+    "DS-160",
+    "nonimmigrant visa",
+    "visa processing"
+   ],
+   "entry": true
+  },
+  {
+   "id": "esta",
+   "code": "ESTA",
+   "group": "visitor",
+   "kind": "program",
+   "forms": [
+    "ESTA"
+   ],
+   "agency": [
+    "CBP"
+   ],
+   "timeline": "generic",
+   "fields": [],
+   "keys": [
+    "ESTA",
+    "Visa Waiver Program",
+    "visa waiver"
+   ],
+   "entry": true
+  },
+  {
+   "id": "f1",
+   "code": "F-1",
+   "group": "student",
+   "kind": "nonimmigrant_visa",
+   "forms": [
+    "I-20",
+    "DS-160"
+   ],
+   "agency": [
+    "DOS"
+   ],
+   "timeline": "niv",
+   "fields": [
+    "consulate",
+    "office"
+   ],
+   "keys": [
+    "F-1",
+    "F1 visa",
+    "I-20",
+    "student visa",
+    "SEVIS",
+    "international student",
+    "visa interview",
+    "visa appointment",
+    "consular",
+    "consulate",
+    "embassy",
+    "DS-160",
+    "nonimmigrant visa",
+    "visa processing"
+   ],
+   "entry": true
+  },
+  {
+   "id": "f2",
+   "code": "F-2",
+   "group": "student",
+   "kind": "nonimmigrant_visa",
+   "forms": [
+    "I-20",
+    "DS-160"
+   ],
+   "agency": [
+    "DOS"
+   ],
+   "timeline": "niv",
+   "fields": [
+    "consulate"
+   ],
+   "keys": [
+    "F-2",
+    "F2 visa",
+    "student visa",
+    "SEVIS",
+    "international student",
+    "visa interview",
+    "visa appointment",
+    "consular",
+    "consulate",
+    "embassy",
+    "DS-160",
+    "nonimmigrant visa",
+    "visa processing"
+   ],
+   "entry": true
+  },
+  {
+   "id": "m1",
+   "code": "M-1",
+   "group": "student",
+   "kind": "nonimmigrant_visa",
+   "forms": [
+    "I-20",
+    "DS-160"
+   ],
+   "agency": [
+    "DOS"
+   ],
+   "timeline": "niv",
+   "fields": [
+    "consulate"
+   ],
+   "keys": [
+    "M-1",
+    "vocational student",
+    "student visa",
+    "SEVIS",
+    "international student",
+    "visa interview",
+    "visa appointment",
+    "consular",
+    "consulate",
+    "embassy",
+    "DS-160",
+    "nonimmigrant visa",
+    "visa processing"
+   ],
+   "entry": true
+  },
+  {
+   "id": "m2",
+   "code": "M-2",
+   "group": "student",
+   "kind": "nonimmigrant_visa",
+   "forms": [
+    "I-20",
+    "DS-160"
+   ],
+   "agency": [
+    "DOS"
+   ],
+   "timeline": "niv",
+   "fields": [
+    "consulate"
+   ],
+   "keys": [
+    "M-2",
+    "student visa",
+    "SEVIS",
+    "international student",
+    "visa interview",
+    "visa appointment",
+    "consular",
+    "consulate",
+    "embassy",
+    "DS-160",
+    "nonimmigrant visa",
+    "visa processing"
+   ],
+   "entry": true
+  },
+  {
+   "id": "j1",
+   "code": "J-1",
+   "group": "student",
+   "kind": "nonimmigrant_visa",
+   "forms": [
+    "DS-2019",
+    "DS-160"
+   ],
+   "agency": [
+    "DOS"
+   ],
+   "timeline": "niv",
+   "fields": [
+    "consulate"
+   ],
+   "keys": [
+    "J-1",
+    "J1 visa",
+    "exchange visitor",
+    "DS-2019",
+    "au pair",
+    "student visa",
+    "SEVIS",
+    "international student",
+    "visa interview",
+    "visa appointment",
+    "consular",
+    "consulate",
+    "embassy",
+    "DS-160",
+    "nonimmigrant visa",
+    "visa processing"
+   ],
+   "entry": true
+  },
+  {
+   "id": "j2",
+   "code": "J-2",
+   "group": "student",
+   "kind": "nonimmigrant_visa",
+   "forms": [
+    "DS-2019",
+    "DS-160"
+   ],
+   "agency": [
+    "DOS"
+   ],
+   "timeline": "niv",
+   "fields": [
+    "consulate"
+   ],
+   "keys": [
+    "J-2",
+    "exchange visitor",
+    "student visa",
+    "SEVIS",
+    "international student",
+    "visa interview",
+    "visa appointment",
+    "consular",
+    "consulate",
+    "embassy",
+    "DS-160",
+    "nonimmigrant visa",
+    "visa processing"
+   ],
+   "entry": true
+  },
+  {
+   "id": "h1b",
+   "code": "H-1B",
+   "group": "work",
+   "kind": "nonimmigrant_visa",
+   "forms": [
+    "I-129",
+    "DS-160"
+   ],
+   "agency": [
+    "USCIS",
+    "DOS"
+   ],
+   "timeline": "niv_petition",
+   "fields": [
+    "office",
+    "consulate",
+    "location"
+   ],
+   "keys": [
+    "H-1B",
+    "H1B",
+    "specialty occupation",
+    "cap",
+    "work visa",
+    "Form I-129",
+    "I-129",
+    "employer",
+    "visa interview",
+    "visa appointment",
+    "consular",
+    "consulate",
+    "embassy",
+    "DS-160",
+    "nonimmigrant visa",
+    "visa processing"
+   ],
+   "entry": true
+  },
+  {
+   "id": "h1b1",
+   "code": "H-1B1",
+   "group": "work",
+   "kind": "nonimmigrant_visa",
+   "forms": [
+    "DS-160"
+   ],
+   "agency": [
+    "DOS"
+   ],
+   "timeline": "niv",
+   "fields": [
+    "consulate"
+   ],
+   "keys": [
+    "H-1B1",
+    "Chile",
+    "Singapore",
+    "work visa",
+    "Form I-129",
+    "I-129",
+    "employer",
+    "visa interview",
+    "visa appointment",
+    "consular",
+    "consulate",
+    "embassy",
+    "DS-160",
+    "nonimmigrant visa",
+    "visa processing"
+   ],
+   "entry": true
+  },
+  {
+   "id": "h2a",
+   "code": "H-2A",
+   "group": "work",
+   "kind": "nonimmigrant_visa",
+   "forms": [
+    "I-129",
+    "DS-160"
+   ],
+   "agency": [
+    "USCIS",
+    "DOS"
+   ],
+   "timeline": "niv_petition",
+   "fields": [
+    "office",
+    "consulate"
+   ],
+   "keys": [
+    "H-2A",
+    "H2A",
+    "agricultural worker",
+    "farm worker",
+    "work visa",
+    "Form I-129",
+    "I-129",
+    "employer",
+    "visa interview",
+    "visa appointment",
+    "consular",
+    "consulate",
+    "embassy",
+    "DS-160",
+    "nonimmigrant visa",
+    "visa processing"
+   ],
+   "entry": true
+  },
+  {
+   "id": "h2b",
+   "code": "H-2B",
+   "group": "work",
+   "kind": "nonimmigrant_visa",
+   "forms": [
+    "I-129",
+    "DS-160"
+   ],
+   "agency": [
+    "USCIS",
+    "DOS"
+   ],
+   "timeline": "niv_petition",
+   "fields": [
+    "office",
+    "consulate"
+   ],
+   "keys": [
+    "H-2B",
+    "H2B",
+    "seasonal worker",
+    "nonagricultural",
+    "work visa",
+    "Form I-129",
+    "I-129",
+    "employer",
+    "visa interview",
+    "visa appointment",
+    "consular",
+    "consulate",
+    "embassy",
+    "DS-160",
+    "nonimmigrant visa",
+    "visa processing"
+   ],
+   "entry": true
+  },
+  {
+   "id": "h3",
+   "code": "H-3",
+   "group": "work",
+   "kind": "nonimmigrant_visa",
+   "forms": [
+    "I-129",
+    "DS-160"
+   ],
+   "agency": [
+    "USCIS",
+    "DOS"
+   ],
+   "timeline": "niv_petition",
+   "fields": [
+    "office",
+    "consulate"
+   ],
+   "keys": [
+    "H-3",
+    "trainee",
+    "work visa",
+    "Form I-129",
+    "I-129",
+    "employer",
+    "visa interview",
+    "visa appointment",
+    "consular",
+    "consulate",
+    "embassy",
+    "DS-160",
+    "nonimmigrant visa",
+    "visa processing"
+   ],
+   "entry": true
+  },
+  {
+   "id": "h4",
+   "code": "H-4",
+   "group": "work",
+   "kind": "nonimmigrant_visa",
+   "forms": [
+    "DS-160",
+    "I-539"
+   ],
+   "agency": [
+    "USCIS",
+    "DOS"
+   ],
+   "timeline": "niv",
+   "fields": [
+    "consulate",
+    "office",
+    "location"
+   ],
+   "keys": [
+    "H-4",
+    "H4",
+    "H-4 EAD",
+    "dependent",
+    "visa interview",
+    "visa appointment",
+    "consular",
+    "consulate",
+    "embassy",
+    "DS-160",
+    "nonimmigrant visa",
+    "visa processing"
+   ],
+   "entry": true
+  },
+  {
+   "id": "l1a",
+   "code": "L-1A",
+   "group": "work",
+   "kind": "nonimmigrant_visa",
+   "forms": [
+    "I-129",
+    "DS-160"
+   ],
+   "agency": [
+    "USCIS",
+    "DOS"
+   ],
+   "timeline": "niv_petition",
+   "fields": [
+    "office",
+    "consulate",
+    "location"
+   ],
+   "keys": [
+    "L-1A",
+    "L-1",
+    "L1",
+    "intracompany",
+    "manager",
+    "work visa",
+    "Form I-129",
+    "I-129",
+    "employer",
+    "visa interview",
+    "visa appointment",
+    "consular",
+    "consulate",
+    "embassy",
+    "DS-160",
+    "nonimmigrant visa",
+    "visa processing"
+   ],
+   "entry": true
+  },
+  {
+   "id": "l1b",
+   "code": "L-1B",
+   "group": "work",
+   "kind": "nonimmigrant_visa",
+   "forms": [
+    "I-129",
+    "DS-160"
+   ],
+   "agency": [
+    "USCIS",
+    "DOS"
+   ],
+   "timeline": "niv_petition",
+   "fields": [
+    "office",
+    "consulate",
+    "location"
+   ],
+   "keys": [
+    "L-1B",
+    "L-1",
+    "L1",
+    "specialized knowledge",
+    "work visa",
+    "Form I-129",
+    "I-129",
+    "employer",
+    "visa interview",
+    "visa appointment",
+    "consular",
+    "consulate",
+    "embassy",
+    "DS-160",
+    "nonimmigrant visa",
+    "visa processing"
+   ],
+   "entry": true
+  },
+  {
+   "id": "l2",
+   "code": "L-2",
+   "group": "work",
+   "kind": "nonimmigrant_visa",
+   "forms": [
+    "DS-160",
+    "I-539"
+   ],
+   "agency": [
+    "USCIS",
+    "DOS"
+   ],
+   "timeline": "niv",
+   "fields": [
+    "consulate",
+    "office",
+    "location"
+   ],
+   "keys": [
+    "L-2",
+    "L2",
+    "dependent",
+    "visa interview",
+    "visa appointment",
+    "consular",
+    "consulate",
+    "embassy",
+    "DS-160",
+    "nonimmigrant visa",
+    "visa processing"
+   ],
+   "entry": true
+  },
+  {
+   "id": "o1",
+   "code": "O-1",
+   "group": "work",
+   "kind": "nonimmigrant_visa",
+   "forms": [
+    "I-129",
+    "DS-160"
+   ],
+   "agency": [
+    "USCIS",
+    "DOS"
+   ],
+   "timeline": "niv_petition",
+   "fields": [
+    "office",
+    "consulate",
+    "location"
+   ],
+   "keys": [
+    "O-1",
+    "O1",
+    "extraordinary ability",
+    "work visa",
+    "Form I-129",
+    "I-129",
+    "employer",
+    "visa interview",
+    "visa appointment",
+    "consular",
+    "consulate",
+    "embassy",
+    "DS-160",
+    "nonimmigrant visa",
+    "visa processing"
+   ],
+   "entry": true
+  },
+  {
+   "id": "o2",
+   "code": "O-2",
+   "group": "work",
+   "kind": "nonimmigrant_visa",
+   "forms": [
+    "I-129",
+    "DS-160"
+   ],
+   "agency": [
+    "USCIS",
+    "DOS"
+   ],
+   "timeline": "niv_petition",
+   "fields": [
+    "office",
+    "consulate"
+   ],
+   "keys": [
+    "O-2",
+    "O2",
+    "work visa",
+    "Form I-129",
+    "I-129",
+    "employer",
+    "visa interview",
+    "visa appointment",
+    "consular",
+    "consulate",
+    "embassy",
+    "DS-160",
+    "nonimmigrant visa",
+    "visa processing"
+   ],
+   "entry": true
+  },
+  {
+   "id": "o3",
+   "code": "O-3",
+   "group": "work",
+   "kind": "nonimmigrant_visa",
+   "forms": [
+    "DS-160",
+    "I-539"
+   ],
+   "agency": [
+    "USCIS",
+    "DOS"
+   ],
+   "timeline": "niv",
+   "fields": [
+    "consulate",
+    "office"
+   ],
+   "keys": [
+    "O-3",
+    "dependent",
+    "visa interview",
+    "visa appointment",
+    "consular",
+    "consulate",
+    "embassy",
+    "DS-160",
+    "nonimmigrant visa",
+    "visa processing"
+   ],
+   "entry": true
+  },
+  {
+   "id": "p1",
+   "code": "P-1",
+   "group": "work",
+   "kind": "nonimmigrant_visa",
+   "forms": [
+    "I-129",
+    "DS-160"
+   ],
+   "agency": [
+    "USCIS",
+    "DOS"
+   ],
+   "timeline": "niv_petition",
+   "fields": [
+    "office",
+    "consulate"
+   ],
+   "keys": [
+    "P-1",
+    "athlete",
+    "entertainment group",
+    "work visa",
+    "Form I-129",
+    "I-129",
+    "employer",
+    "visa interview",
+    "visa appointment",
+    "consular",
+    "consulate",
+    "embassy",
+    "DS-160",
+    "nonimmigrant visa",
+    "visa processing"
+   ],
+   "entry": true
+  },
+  {
+   "id": "p2",
+   "code": "P-2",
+   "group": "work",
+   "kind": "nonimmigrant_visa",
+   "forms": [
+    "I-129",
+    "DS-160"
+   ],
+   "agency": [
+    "USCIS",
+    "DOS"
+   ],
+   "timeline": "niv_petition",
+   "fields": [
+    "office",
+    "consulate"
+   ],
+   "keys": [
+    "P-2",
+    "reciprocal exchange",
+    "work visa",
+    "Form I-129",
+    "I-129",
+    "employer",
+    "visa interview",
+    "visa appointment",
+    "consular",
+    "consulate",
+    "embassy",
+    "DS-160",
+    "nonimmigrant visa",
+    "visa processing"
+   ],
+   "entry": true
+  },
+  {
+   "id": "p3",
+   "code": "P-3",
+   "group": "work",
+   "kind": "nonimmigrant_visa",
+   "forms": [
+    "I-129",
+    "DS-160"
+   ],
+   "agency": [
+    "USCIS",
+    "DOS"
+   ],
+   "timeline": "niv_petition",
+   "fields": [
+    "office",
+    "consulate"
+   ],
+   "keys": [
+    "P-3",
+    "culturally unique",
+    "work visa",
+    "Form I-129",
+    "I-129",
+    "employer",
+    "visa interview",
+    "visa appointment",
+    "consular",
+    "consulate",
+    "embassy",
+    "DS-160",
+    "nonimmigrant visa",
+    "visa processing"
+   ],
+   "entry": true
+  },
+  {
+   "id": "p4",
+   "code": "P-4",
+   "group": "work",
+   "kind": "nonimmigrant_visa",
+   "forms": [
+    "DS-160",
+    "I-539"
+   ],
+   "agency": [
+    "USCIS",
+    "DOS"
+   ],
+   "timeline": "niv",
+   "fields": [
+    "consulate",
+    "office"
+   ],
+   "keys": [
+    "P-4",
+    "dependent",
+    "visa interview",
+    "visa appointment",
+    "consular",
+    "consulate",
+    "embassy",
+    "DS-160",
+    "nonimmigrant visa",
+    "visa processing"
+   ],
+   "entry": true
+  },
+  {
+   "id": "q1",
+   "code": "Q-1",
+   "group": "work",
+   "kind": "nonimmigrant_visa",
+   "forms": [
+    "I-129",
+    "DS-160"
+   ],
+   "agency": [
+    "USCIS",
+    "DOS"
+   ],
+   "timeline": "niv_petition",
+   "fields": [
+    "office",
+    "consulate"
+   ],
+   "keys": [
+    "Q-1",
+    "cultural exchange",
+    "work visa",
+    "Form I-129",
+    "I-129",
+    "employer",
+    "visa interview",
+    "visa appointment",
+    "consular",
+    "consulate",
+    "embassy",
+    "DS-160",
+    "nonimmigrant visa",
+    "visa processing"
+   ],
+   "entry": true
+  },
+  {
+   "id": "r1",
+   "code": "R-1",
+   "group": "work",
+   "kind": "nonimmigrant_visa",
+   "forms": [
+    "I-129",
+    "DS-160"
+   ],
+   "agency": [
+    "USCIS",
+    "DOS"
+   ],
+   "timeline": "niv_petition",
+   "fields": [
+    "office",
+    "consulate",
+    "location"
+   ],
+   "keys": [
+    "R-1",
+    "religious worker",
+    "work visa",
+    "Form I-129",
+    "I-129",
+    "employer",
+    "visa interview",
+    "visa appointment",
+    "consular",
+    "consulate",
+    "embassy",
+    "DS-160",
+    "nonimmigrant visa",
+    "visa processing"
+   ],
+   "entry": true
+  },
+  {
+   "id": "r2",
+   "code": "R-2",
+   "group": "work",
+   "kind": "nonimmigrant_visa",
+   "forms": [
+    "DS-160",
+    "I-539"
+   ],
+   "agency": [
+    "USCIS",
+    "DOS"
+   ],
+   "timeline": "niv",
+   "fields": [
+    "consulate",
+    "office"
+   ],
+   "keys": [
+    "R-2",
+    "dependent",
+    "visa interview",
+    "visa appointment",
+    "consular",
+    "consulate",
+    "embassy",
+    "DS-160",
+    "nonimmigrant visa",
+    "visa processing"
+   ],
+   "entry": true
+  },
+  {
+   "id": "tn",
+   "code": "TN",
+   "group": "work",
+   "kind": "status",
+   "forms": [
+    "DS-160",
+    "I-129"
+   ],
+   "agency": [
+    "CBP",
+    "DOS",
+    "USCIS"
+   ],
+   "timeline": "niv",
+   "fields": [
+    "consulate",
+    "location"
+   ],
+   "keys": [
+    "TN",
+    "USMCA",
+    "NAFTA",
+    "Canada",
+    "Mexico",
+    "visa interview",
+    "visa appointment",
+    "consular",
+    "consulate",
+    "embassy",
+    "DS-160",
+    "nonimmigrant visa",
+    "visa processing"
+   ],
+   "entry": true
+  },
+  {
+   "id": "td",
+   "code": "TD",
+   "group": "work",
+   "kind": "status",
+   "forms": [
+    "DS-160"
+   ],
+   "agency": [
+    "CBP",
+    "DOS"
+   ],
+   "timeline": "niv",
+   "fields": [
+    "consulate"
+   ],
+   "keys": [
+    "TD",
+    "USMCA",
+    "dependent",
+    "visa interview",
+    "visa appointment",
+    "consular",
+    "consulate",
+    "embassy",
+    "DS-160",
+    "nonimmigrant visa",
+    "visa processing"
+   ],
+   "entry": true
+  },
+  {
+   "id": "e1",
+   "code": "E-1",
+   "group": "work",
+   "kind": "nonimmigrant_visa",
+   "forms": [
+    "DS-160",
+    "DS-156E"
+   ],
+   "agency": [
+    "USCIS",
+    "DOS"
+   ],
+   "timeline": "niv",
+   "fields": [
+    "consulate",
+    "location"
+   ],
+   "keys": [
+    "E-1",
+    "treaty trader",
+    "visa interview",
+    "visa appointment",
+    "consular",
+    "consulate",
+    "embassy",
+    "DS-160",
+    "nonimmigrant visa",
+    "visa processing"
+   ],
+   "entry": true
+  },
+  {
+   "id": "e2",
+   "code": "E-2",
+   "group": "work",
+   "kind": "nonimmigrant_visa",
+   "forms": [
+    "DS-160",
+    "DS-156E"
+   ],
+   "agency": [
+    "USCIS",
+    "DOS"
+   ],
+   "timeline": "niv",
+   "fields": [
+    "consulate",
+    "location"
+   ],
+   "keys": [
+    "E-2",
+    "treaty investor",
+    "investor visa",
+    "visa interview",
+    "visa appointment",
+    "consular",
+    "consulate",
+    "embassy",
+    "DS-160",
+    "nonimmigrant visa",
+    "visa processing"
+   ],
+   "entry": true
+  },
+  {
+   "id": "e3",
+   "code": "E-3",
+   "group": "work",
+   "kind": "nonimmigrant_visa",
+   "forms": [
+    "DS-160"
+   ],
+   "agency": [
+    "USCIS",
+    "DOS"
+   ],
+   "timeline": "niv",
+   "fields": [
+    "consulate",
+    "location"
+   ],
+   "keys": [
+    "E-3",
+    "Australia",
+    "Australian",
+    "visa interview",
+    "visa appointment",
+    "consular",
+    "consulate",
+    "embassy",
+    "DS-160",
+    "nonimmigrant visa",
+    "visa processing"
+   ],
+   "entry": true
+  },
+  {
+   "id": "i539",
+   "code": "I-539",
+   "group": "work",
+   "kind": "application",
+   "forms": [
+    "I-539"
+   ],
+   "agency": [
+    "USCIS"
+   ],
+   "timeline": "uscis_simple",
+   "fields": [
+    "office"
+   ],
+   "keys": [
+    "I-539",
+    "extension of stay",
+    "change of status",
+    "extend my stay"
+   ],
+   "entry": false
+  },
+  {
+   "id": "k1",
+   "code": "K-1",
+   "group": "family",
+   "kind": "nonimmigrant_visa",
+   "forms": [
+    "I-129F",
+    "DS-160"
+   ],
+   "agency": [
+    "USCIS",
+    "DOS"
+   ],
+   "timeline": "k1",
+   "fields": [
+    "office",
+    "consulate"
+   ],
+   "keys": [
+    "K-1",
+    "K1",
+    "fiancé",
+    "fiance",
+    "fiancée",
+    "I-129F"
+   ],
+   "entry": true
+  },
+  {
+   "id": "k2",
+   "code": "K-2",
+   "group": "family",
+   "kind": "nonimmigrant_visa",
+   "forms": [
+    "I-129F",
+    "DS-160"
+   ],
+   "agency": [
+    "USCIS",
+    "DOS"
+   ],
+   "timeline": "k1",
+   "fields": [
+    "office",
+    "consulate"
+   ],
+   "keys": [
+    "K-2",
+    "fiancé",
+    "I-129F"
+   ],
+   "entry": true
+  },
+  {
+   "id": "k3",
+   "code": "K-3",
+   "group": "family",
+   "kind": "nonimmigrant_visa",
+   "forms": [
+    "I-129F",
+    "I-130",
+    "DS-160"
+   ],
+   "agency": [
+    "USCIS",
+    "DOS"
+   ],
+   "timeline": "k1",
+   "fields": [
+    "office",
+    "consulate"
+   ],
+   "keys": [
+    "K-3",
+    "spouse visa",
+    "I-129F"
+   ],
+   "entry": true
+  },
+  {
+   "id": "k4",
+   "code": "K-4",
+   "group": "family",
+   "kind": "nonimmigrant_visa",
+   "forms": [
+    "I-129F",
+    "DS-160"
+   ],
+   "agency": [
+    "USCIS",
+    "DOS"
+   ],
+   "timeline": "k1",
+   "fields": [
+    "office",
+    "consulate"
+   ],
+   "keys": [
+    "K-4"
+   ],
+   "entry": true
+  },
+  {
+   "id": "cr1",
+   "code": "CR-1",
+   "group": "family",
+   "kind": "immigrant_visa",
+   "forms": [
+    "I-130",
+    "DS-260"
+   ],
+   "agency": [
+    "USCIS",
+    "DOS"
+   ],
+   "timeline": "family_iv",
+   "fields": [
+    "office",
+    "consulate",
+    "location"
+   ],
+   "keys": [
+    "CR-1",
+    "CR1",
+    "spouse",
+    "marriage",
+    "conditional resident",
+    "family-based",
+    "family",
+    "I-130",
+    "relative",
+    "immigrant visa",
+    "National Visa Center",
+    "NVC"
+   ],
+   "entry": true
+  },
+  {
+   "id": "ir1",
+   "code": "IR-1",
+   "group": "family",
+   "kind": "immigrant_visa",
+   "forms": [
+    "I-130",
+    "DS-260"
+   ],
+   "agency": [
+    "USCIS",
+    "DOS"
+   ],
+   "timeline": "family_iv",
+   "fields": [
+    "office",
+    "consulate",
+    "location"
+   ],
+   "keys": [
+    "IR-1",
+    "IR1",
+    "spouse",
+    "marriage",
+    "immediate relative",
+    "family-based",
+    "family",
+    "I-130",
+    "relative",
+    "immigrant visa",
+    "National Visa Center",
+    "NVC"
+   ],
+   "entry": true
+  },
+  {
+   "id": "ir2",
+   "code": "IR-2",
+   "group": "family",
+   "kind": "immigrant_visa",
+   "forms": [
+    "I-130",
+    "DS-260"
+   ],
+   "agency": [
+    "USCIS",
+    "DOS"
+   ],
+   "timeline": "family_iv",
+   "fields": [
+    "office",
+    "consulate",
+    "location"
+   ],
+   "keys": [
+    "IR-2",
+    "child",
+    "immediate relative",
+    "family-based",
+    "family",
+    "I-130",
+    "relative",
+    "immigrant visa",
+    "National Visa Center",
+    "NVC"
+   ],
+   "entry": true
+  },
+  {
+   "id": "ir5",
+   "code": "IR-5",
+   "group": "family",
+   "kind": "immigrant_visa",
+   "forms": [
+    "I-130",
+    "DS-260"
+   ],
+   "agency": [
+    "USCIS",
+    "DOS"
+   ],
+   "timeline": "family_iv",
+   "fields": [
+    "office",
+    "consulate",
+    "location"
+   ],
+   "keys": [
+    "IR-5",
+    "parent",
+    "immediate relative",
+    "family-based",
+    "family",
+    "I-130",
+    "relative",
+    "immigrant visa",
+    "National Visa Center",
+    "NVC"
+   ],
+   "entry": true
+  },
+  {
+   "id": "f1_pref",
+   "code": "F1",
+   "group": "family",
+   "kind": "immigrant_visa",
+   "forms": [
+    "I-130",
+    "DS-260"
+   ],
+   "agency": [
+    "USCIS",
+    "DOS"
+   ],
+   "timeline": "family_iv",
+   "fields": [
+    "priority",
+    "chargeability",
+    "office",
+    "consulate",
+    "location"
+   ],
+   "keys": [
+    "F1",
+    "F-1 family",
+    "first preference",
+    "family-based",
+    "family",
+    "I-130",
+    "relative",
+    "immigrant visa",
+    "National Visa Center",
+    "NVC",
+    "Visa Bulletin",
+    "priority date",
+    "preference"
+   ],
+   "entry": true
+  },
+  {
+   "id": "f2a",
+   "code": "F2A",
+   "group": "family",
+   "kind": "immigrant_visa",
+   "forms": [
+    "I-130",
+    "DS-260"
+   ],
+   "agency": [
+    "USCIS",
+    "DOS"
+   ],
+   "timeline": "family_iv",
+   "fields": [
+    "priority",
+    "chargeability",
+    "office",
+    "consulate",
+    "location"
+   ],
+   "keys": [
+    "F2A",
+    "F-2A",
+    "green card holder",
+    "family-based",
+    "family",
+    "I-130",
+    "relative",
+    "immigrant visa",
+    "National Visa Center",
+    "NVC",
+    "Visa Bulletin",
+    "priority date",
+    "preference"
+   ],
+   "entry": true
+  },
+  {
+   "id": "f2b",
+   "code": "F2B",
+   "group": "family",
+   "kind": "immigrant_visa",
+   "forms": [
+    "I-130",
+    "DS-260"
+   ],
+   "agency": [
+    "USCIS",
+    "DOS"
+   ],
+   "timeline": "family_iv",
+   "fields": [
+    "priority",
+    "chargeability",
+    "office",
+    "consulate",
+    "location"
+   ],
+   "keys": [
+    "F2B",
+    "F-2B",
+    "family-based",
+    "family",
+    "I-130",
+    "relative",
+    "immigrant visa",
+    "National Visa Center",
+    "NVC",
+    "Visa Bulletin",
+    "priority date",
+    "preference"
+   ],
+   "entry": true
+  },
+  {
+   "id": "f3",
+   "code": "F3",
+   "group": "family",
+   "kind": "immigrant_visa",
+   "forms": [
+    "I-130",
+    "DS-260"
+   ],
+   "agency": [
+    "USCIS",
+    "DOS"
+   ],
+   "timeline": "family_iv",
+   "fields": [
+    "priority",
+    "chargeability",
+    "office",
+    "consulate",
+    "location"
+   ],
+   "keys": [
+    "F3",
+    "F-3",
+    "married son",
+    "married daughter",
+    "family-based",
+    "family",
+    "I-130",
+    "relative",
+    "immigrant visa",
+    "National Visa Center",
+    "NVC",
+    "Visa Bulletin",
+    "priority date",
+    "preference"
+   ],
+   "entry": true
+  },
+  {
+   "id": "f4",
+   "code": "F4",
+   "group": "family",
+   "kind": "immigrant_visa",
+   "forms": [
+    "I-130",
+    "DS-260"
+   ],
+   "agency": [
+    "USCIS",
+    "DOS"
+   ],
+   "timeline": "family_iv",
+   "fields": [
+    "priority",
+    "chargeability",
+    "office",
+    "consulate",
+    "location"
+   ],
+   "keys": [
+    "F4",
+    "F-4",
+    "sibling",
+    "brother",
+    "sister",
+    "family-based",
+    "family",
+    "I-130",
+    "relative",
+    "immigrant visa",
+    "National Visa Center",
+    "NVC",
+    "Visa Bulletin",
+    "priority date",
+    "preference"
+   ],
+   "entry": true
+  },
+  {
+   "id": "i130",
+   "code": "I-130",
+   "group": "family",
+   "kind": "petition",
+   "forms": [
+    "I-130"
+   ],
+   "agency": [
+    "USCIS"
+   ],
+   "timeline": "uscis_petition",
+   "fields": [
+    "office",
+    "priority"
+   ],
+   "keys": [
+    "I-130",
+    "petition for alien relative",
+    "relative petition",
+    "family-based",
+    "family",
+    "I-130",
+    "relative",
+    "immigrant visa",
+    "National Visa Center",
+    "NVC"
+   ],
+   "entry": false
+  },
+  {
+   "id": "i129f",
+   "code": "I-129F",
+   "group": "family",
+   "kind": "petition",
+   "forms": [
+    "I-129F"
+   ],
+   "agency": [
+    "USCIS"
+   ],
+   "timeline": "uscis_petition",
+   "fields": [
+    "office"
+   ],
+   "keys": [
+    "I-129F",
+    "fiancé petition",
+    "fiance"
+   ],
+   "entry": false
+  },
+  {
+   "id": "eb1",
+   "code": "EB-1",
+   "group": "employment_gc",
+   "kind": "immigrant_visa",
+   "forms": [
+    "I-140",
+    "I-485",
+    "DS-260"
+   ],
+   "agency": [
+    "USCIS",
+    "DOS"
+   ],
+   "timeline": "employment_gc",
+   "fields": [
+    "priority",
+    "chargeability",
+    "office",
+    "consulate",
+    "location"
+   ],
+   "keys": [
+    "EB-1",
+    "EB1",
+    "extraordinary ability",
+    "first preference",
+    "employment-based",
+    "green card",
+    "I-140",
+    "I-485",
+    "Visa Bulletin",
+    "priority date",
+    "immigrant visa"
+   ],
+   "entry": true
+  },
+  {
+   "id": "eb2",
+   "code": "EB-2",
+   "group": "employment_gc",
+   "kind": "immigrant_visa",
+   "forms": [
+    "I-140",
+    "I-485",
+    "DS-260"
+   ],
+   "agency": [
+    "USCIS",
+    "DOS"
+   ],
+   "timeline": "employment_gc",
+   "fields": [
+    "priority",
+    "chargeability",
+    "office",
+    "consulate",
+    "location"
+   ],
+   "keys": [
+    "EB-2",
+    "EB2",
+    "advanced degree",
+    "PERM",
+    "employment-based",
+    "green card",
+    "I-140",
+    "I-485",
+    "Visa Bulletin",
+    "priority date",
+    "immigrant visa"
+   ],
+   "entry": true
+  },
+  {
+   "id": "eb2niw",
+   "code": "EB-2 NIW",
+   "group": "employment_gc",
+   "kind": "immigrant_visa",
+   "forms": [
+    "I-140",
+    "I-485",
+    "DS-260"
+   ],
+   "agency": [
+    "USCIS",
+    "DOS"
+   ],
+   "timeline": "employment_gc",
+   "fields": [
+    "priority",
+    "chargeability",
+    "office",
+    "consulate",
+    "location"
+   ],
+   "keys": [
+    "NIW",
+    "national interest waiver",
+    "EB-2",
+    "employment-based",
+    "green card",
+    "I-140",
+    "I-485",
+    "Visa Bulletin",
+    "priority date",
+    "immigrant visa"
+   ],
+   "entry": true
+  },
+  {
+   "id": "eb3",
+   "code": "EB-3",
+   "group": "employment_gc",
+   "kind": "immigrant_visa",
+   "forms": [
+    "I-140",
+    "I-485",
+    "DS-260"
+   ],
+   "agency": [
+    "USCIS",
+    "DOS"
+   ],
+   "timeline": "employment_gc",
+   "fields": [
+    "priority",
+    "chargeability",
+    "office",
+    "consulate",
+    "location"
+   ],
+   "keys": [
+    "EB-3",
+    "EB3",
+    "skilled worker",
+    "PERM",
+    "employment-based",
+    "green card",
+    "I-140",
+    "I-485",
+    "Visa Bulletin",
+    "priority date",
+    "immigrant visa"
+   ],
+   "entry": true
+  },
+  {
+   "id": "eb4",
+   "code": "EB-4",
+   "group": "employment_gc",
+   "kind": "immigrant_visa",
+   "forms": [
+    "I-360",
+    "I-485",
+    "DS-260"
+   ],
+   "agency": [
+    "USCIS",
+    "DOS"
+   ],
+   "timeline": "employment_gc",
+   "fields": [
+    "priority",
+    "chargeability",
+    "office",
+    "consulate",
+    "location"
+   ],
+   "keys": [
+    "EB-4",
+    "EB4",
+    "special immigrant",
+    "I-360",
+    "employment-based",
+    "green card",
+    "I-140",
+    "I-485",
+    "Visa Bulletin",
+    "priority date",
+    "immigrant visa"
+   ],
+   "entry": true
+  },
+  {
+   "id": "eb5",
+   "code": "EB-5",
+   "group": "employment_gc",
+   "kind": "immigrant_visa",
+   "forms": [
+    "I-526E",
+    "I-526",
+    "I-485",
+    "DS-260"
+   ],
+   "agency": [
+    "USCIS",
+    "DOS"
+   ],
+   "timeline": "eb5",
+   "fields": [
+    "priority",
+    "chargeability",
+    "office",
+    "consulate",
+    "location"
+   ],
+   "keys": [
+    "EB-5",
+    "EB5",
+    "investor",
+    "I-526",
+    "I-526E",
+    "regional center",
+    "employment-based",
+    "green card",
+    "I-140",
+    "I-485",
+    "Visa Bulletin",
+    "priority date",
+    "immigrant visa"
+   ],
+   "entry": true
+  },
+  {
+   "id": "i140",
+   "code": "I-140",
+   "group": "employment_gc",
+   "kind": "petition",
+   "forms": [
+    "I-140"
+   ],
+   "agency": [
+    "USCIS"
+   ],
+   "timeline": "uscis_petition",
+   "fields": [
+    "office",
+    "priority"
+   ],
+   "keys": [
+    "I-140",
+    "immigrant petition",
+    "employment-based",
+    "green card",
+    "I-140",
+    "I-485",
+    "Visa Bulletin",
+    "priority date",
+    "immigrant visa"
+   ],
+   "entry": false
+  },
+  {
+   "id": "perm",
+   "code": "PERM",
+   "group": "employment_gc",
+   "kind": "step",
+   "forms": [
+    "ETA-9089"
+   ],
+   "agency": [
+    "DOL"
+   ],
+   "timeline": "generic",
+   "fields": [
+    "priority"
+   ],
+   "keys": [
+    "PERM",
+    "labor certification",
+    "ETA-9089",
+    "Department of Labor"
+   ],
+   "entry": false
+  },
+  {
+   "id": "aos",
+   "code": "I-485",
+   "group": "greencard",
+   "kind": "application",
+   "forms": [
+    "I-485"
+   ],
+   "agency": [
+    "USCIS"
+   ],
+   "timeline": "aos",
+   "fields": [
+    "office",
+    "priority",
+    "chargeability"
+   ],
+   "keys": [
+    "I-485",
+    "adjustment of status",
+    "adjust status",
+    "green card"
+   ],
+   "entry": false
+  },
+  {
+   "id": "cp",
+   "code": "DS-260",
+   "group": "greencard",
+   "kind": "step",
+   "forms": [
+    "DS-260"
+   ],
+   "agency": [
+    "DOS"
+   ],
+   "timeline": "consular_iv",
+   "fields": [
+    "consulate",
+    "priority",
+    "chargeability"
+   ],
+   "keys": [
+    "consular processing",
+    "DS-260",
+    "National Visa Center",
+    "NVC",
+    "immigrant visa interview",
+    "green card"
+   ],
+   "entry": true
+  },
+  {
+   "id": "i90renew",
+   "code": "I-90",
+   "group": "greencard",
+   "kind": "application",
+   "forms": [
+    "I-90"
+   ],
+   "agency": [
+    "USCIS"
+   ],
+   "timeline": "uscis_simple",
+   "fields": [
+    "office"
+   ],
+   "keys": [
+    "I-90",
+    "renew green card",
+    "green card renewal",
+    "green card"
+   ],
+   "entry": false
+  },
+  {
+   "id": "i90replace",
+   "code": "I-90",
+   "group": "greencard",
+   "kind": "application",
+   "forms": [
+    "I-90"
+   ],
+   "agency": [
+    "USCIS"
+   ],
+   "timeline": "uscis_simple",
+   "fields": [
+    "office"
+   ],
+   "keys": [
+    "I-90",
+    "replace green card",
+    "lost green card",
+    "green card"
+   ],
+   "entry": false
+  },
+  {
+   "id": "i751",
+   "code": "I-751",
+   "group": "greencard",
+   "kind": "petition",
+   "forms": [
+    "I-751"
+   ],
+   "agency": [
+    "USCIS"
+   ],
+   "timeline": "uscis_petition",
+   "fields": [
+    "office"
+   ],
+   "keys": [
+    "I-751",
+    "remove conditions",
+    "removal of conditions",
+    "conditional resident",
+    "green card"
+   ],
+   "entry": false
+  },
+  {
+   "id": "i829",
+   "code": "I-829",
+   "group": "greencard",
+   "kind": "petition",
+   "forms": [
+    "I-829"
+   ],
+   "agency": [
+    "USCIS"
+   ],
+   "timeline": "uscis_petition",
+   "fields": [
+    "office"
+   ],
+   "keys": [
+    "I-829",
+    "remove conditions",
+    "EB-5",
+    "green card"
+   ],
+   "entry": false
+  },
+  {
+   "id": "dv",
+   "code": "DV",
+   "group": "greencard",
+   "kind": "program",
+   "forms": [
+    "DS-260"
+   ],
+   "agency": [
+    "DOS"
+   ],
+   "timeline": "dv",
+   "fields": [
+    "consulate",
+    "location",
+    "chargeability"
+   ],
+   "keys": [
+    "Diversity Visa",
+    "DV lottery",
+    "green card lottery",
+    "DV-2027",
+    "DV-2026",
+    "green card"
+   ],
+   "entry": true
+  },
+  {
+   "id": "familygc",
+   "code": "",
+   "group": "greencard",
+   "kind": "immigrant_visa",
+   "forms": [
+    "I-130",
+    "I-485",
+    "DS-260"
+   ],
+   "agency": [
+    "USCIS",
+    "DOS"
+   ],
+   "timeline": "family_iv",
+   "fields": [
+    "priority",
+    "chargeability",
+    "office",
+    "consulate",
+    "location"
+   ],
+   "keys": [
+    "family-based",
+    "family",
+    "I-130",
+    "relative",
+    "immigrant visa",
+    "National Visa Center",
+    "NVC",
+    "green card",
+    "Visa Bulletin",
+    "priority date",
+    "preference"
+   ],
+   "entry": true
+  },
+  {
+   "id": "empgc",
+   "code": "",
+   "group": "greencard",
+   "kind": "immigrant_visa",
+   "forms": [
+    "I-140",
+    "I-485",
+    "DS-260"
+   ],
+   "agency": [
+    "USCIS",
+    "DOS"
+   ],
+   "timeline": "employment_gc",
+   "fields": [
+    "priority",
+    "chargeability",
+    "office",
+    "consulate",
+    "location"
+   ],
+   "keys": [
+    "employment-based",
+    "green card",
+    "I-140",
+    "I-485",
+    "Visa Bulletin",
+    "priority date",
+    "immigrant visa",
+    "green card"
+   ],
+   "entry": true
+  },
+  {
+   "id": "refadj",
+   "code": "I-485",
+   "group": "greencard",
+   "kind": "application",
+   "forms": [
+    "I-485"
+   ],
+   "agency": [
+    "USCIS"
+   ],
+   "timeline": "aos",
+   "fields": [
+    "office"
+   ],
+   "keys": [
+    "refugee",
+    "asylee",
+    "I-485",
+    "adjustment",
+    "green card"
+   ],
+   "entry": false
+  },
+  {
+   "id": "sb1",
+   "code": "SB-1",
+   "group": "greencard",
+   "kind": "immigrant_visa",
+   "forms": [
+    "DS-117"
+   ],
+   "agency": [
+    "DOS"
+   ],
+   "timeline": "consular_iv",
+   "fields": [
+    "consulate"
+   ],
+   "keys": [
+    "SB-1",
+    "returning resident",
+    "green card"
+   ],
+   "entry": true
+  },
+  {
+   "id": "n400",
+   "code": "N-400",
+   "group": "citizenship",
+   "kind": "application",
+   "forms": [
+    "N-400"
+   ],
+   "agency": [
+    "USCIS"
+   ],
+   "timeline": "naturalization",
+   "fields": [
+    "office"
+   ],
+   "keys": [
+    "N-400",
+    "naturalize",
+    "oath",
+    "civics test",
+    "citizenship",
+    "naturalization"
+   ],
+   "entry": false
+  },
+  {
+   "id": "n600",
+   "code": "N-600",
+   "group": "citizenship",
+   "kind": "application",
+   "forms": [
+    "N-600"
+   ],
+   "agency": [
+    "USCIS"
+   ],
+   "timeline": "uscis_simple",
+   "fields": [
+    "office"
+   ],
+   "keys": [
+    "N-600",
+    "certificate of citizenship",
+    "citizenship",
+    "naturalization"
+   ],
+   "entry": false
+  },
+  {
+   "id": "n600k",
+   "code": "N-600K",
+   "group": "citizenship",
+   "kind": "application",
+   "forms": [
+    "N-600K"
+   ],
+   "agency": [
+    "USCIS"
+   ],
+   "timeline": "uscis_simple",
+   "fields": [
+    "office"
+   ],
+   "keys": [
+    "N-600K",
+    "citizenship",
+    "naturalization"
+   ],
+   "entry": true
+  },
+  {
+   "id": "n565",
+   "code": "N-565",
+   "group": "citizenship",
+   "kind": "application",
+   "forms": [
+    "N-565"
+   ],
+   "agency": [
+    "USCIS"
+   ],
+   "timeline": "uscis_simple",
+   "fields": [
+    "office"
+   ],
+   "keys": [
+    "N-565",
+    "replace certificate",
+    "citizenship",
+    "naturalization"
+   ],
+   "entry": false
+  },
+  {
+   "id": "asylum",
+   "code": "I-589",
+   "group": "humanitarian",
+   "kind": "application",
+   "forms": [
+    "I-589"
+   ],
+   "agency": [
+    "USCIS",
+    "EOIR"
+   ],
+   "timeline": "asylum",
+   "fields": [
+    "office",
+    "location"
+   ],
+   "keys": [
+    "asylum",
+    "I-589",
+    "asylee",
+    "persecution",
+    "credible fear"
+   ],
+   "entry": false
+  },
+  {
+   "id": "refugee",
+   "code": "USRAP",
+   "group": "humanitarian",
+   "kind": "program",
+   "forms": [
+    "I-590"
+   ],
+   "agency": [
+    "USCIS",
+    "DOS"
+   ],
+   "timeline": "refugee",
+   "fields": [
+    "location"
+   ],
+   "keys": [
+    "refugee",
+    "refugee admissions",
+    "USRAP",
+    "resettlement"
+   ],
+   "entry": true
+  },
+  {
+   "id": "daca",
+   "code": "I-821D",
+   "group": "humanitarian",
+   "kind": "request",
+   "forms": [
+    "I-821D",
+    "I-765"
+   ],
+   "agency": [
+    "USCIS"
+   ],
+   "timeline": "uscis_simple",
+   "fields": [
+    "office"
+   ],
+   "keys": [
+    "DACA",
+    "I-821D",
+    "Dreamers",
+    "deferred action"
+   ],
+   "entry": false
+  },
+  {
+   "id": "tps",
+   "code": "I-821",
+   "group": "humanitarian",
+   "kind": "application",
+   "forms": [
+    "I-821",
+    "I-765"
+   ],
+   "agency": [
+    "USCIS"
+   ],
+   "timeline": "uscis_simple",
+   "fields": [
+    "office"
+   ],
+   "keys": [
+    "TPS",
+    "Temporary Protected Status",
+    "I-821",
+    "designation",
+    "re-registration"
+   ],
+   "entry": false
+  },
+  {
+   "id": "u",
+   "code": "I-918",
+   "group": "humanitarian",
+   "kind": "petition",
+   "forms": [
+    "I-918"
+   ],
+   "agency": [
+    "USCIS"
+   ],
+   "timeline": "uscis_petition",
+   "fields": [
+    "office"
+   ],
+   "keys": [
+    "U visa",
+    "U status",
+    "I-918",
+    "crime victim"
+   ],
+   "entry": false
+  },
+  {
+   "id": "t",
+   "code": "I-914",
+   "group": "humanitarian",
+   "kind": "application",
+   "forms": [
+    "I-914"
+   ],
+   "agency": [
+    "USCIS"
+   ],
+   "timeline": "uscis_simple",
+   "fields": [
+    "office"
+   ],
+   "keys": [
+    "T visa",
+    "T status",
+    "I-914",
+    "trafficking"
+   ],
+   "entry": false
+  },
+  {
+   "id": "vawa",
+   "code": "I-360",
+   "group": "humanitarian",
+   "kind": "petition",
+   "forms": [
+    "I-360"
+   ],
+   "agency": [
+    "USCIS"
+   ],
+   "timeline": "uscis_petition",
+   "fields": [
+    "office"
+   ],
+   "keys": [
+    "VAWA",
+    "I-360",
+    "abuse",
+    "self-petition"
+   ],
+   "entry": false
+  },
+  {
+   "id": "sijs",
+   "code": "I-360",
+   "group": "humanitarian",
+   "kind": "petition",
+   "forms": [
+    "I-360"
+   ],
+   "agency": [
+    "USCIS"
+   ],
+   "timeline": "uscis_petition",
+   "fields": [
+    "office",
+    "priority"
+   ],
+   "keys": [
+    "SIJS",
+    "special immigrant juvenile",
+    "I-360",
+    "juvenile"
+   ],
+   "entry": false
+  },
+  {
+   "id": "parole",
+   "code": "I-131",
+   "group": "humanitarian",
+   "kind": "request",
+   "forms": [
+    "I-131"
+   ],
+   "agency": [
+    "USCIS"
+   ],
+   "timeline": "parole",
+   "fields": [
+    "location"
+   ],
+   "keys": [
+    "humanitarian parole",
+    "parole",
+    "I-131",
+    "urgent humanitarian"
+   ],
+   "entry": true
+  },
+  {
+   "id": "a",
+   "code": "A-1, A-2, A-3",
+   "group": "diplomatic",
+   "kind": "nonimmigrant_visa",
+   "forms": [
+    "DS-160"
+   ],
+   "agency": [
+    "DOS"
+   ],
+   "timeline": "niv",
+   "fields": [
+    "consulate"
+   ],
+   "keys": [
+    "A-1",
+    "A-2",
+    "A-3",
+    "diplomatic visa",
+    "official visa"
+   ],
+   "entry": true
+  },
+  {
+   "id": "g",
+   "code": "G-1 to G-5",
+   "group": "diplomatic",
+   "kind": "nonimmigrant_visa",
+   "forms": [
+    "DS-160"
+   ],
+   "agency": [
+    "DOS"
+   ],
+   "timeline": "niv",
+   "fields": [
+    "consulate"
+   ],
+   "keys": [
+    "G-1",
+    "G-4",
+    "international organization"
+   ],
+   "entry": true
+  },
+  {
+   "id": "nato",
+   "code": "NATO-1 to NATO-7",
+   "group": "diplomatic",
+   "kind": "nonimmigrant_visa",
+   "forms": [
+    "DS-160"
+   ],
+   "agency": [
+    "DOS"
+   ],
+   "timeline": "niv",
+   "fields": [
+    "consulate"
+   ],
+   "keys": [
+    "NATO"
+   ],
+   "entry": true
+  },
+  {
+   "id": "ead",
+   "code": "I-765",
+   "group": "other",
+   "kind": "application",
+   "forms": [
+    "I-765"
+   ],
+   "agency": [
+    "USCIS"
+   ],
+   "timeline": "uscis_simple",
+   "fields": [
+    "office"
+   ],
+   "keys": [
+    "I-765",
+    "EAD",
+    "work permit",
+    "employment authorization"
+   ],
+   "entry": false
+  },
+  {
+   "id": "ap",
+   "code": "I-131",
+   "group": "other",
+   "kind": "application",
+   "forms": [
+    "I-131"
+   ],
+   "agency": [
+    "USCIS"
+   ],
+   "timeline": "uscis_simple",
+   "fields": [
+    "office"
+   ],
+   "keys": [
+    "advance parole",
+    "I-131",
+    "travel permission"
+   ],
+   "entry": true
+  },
+  {
+   "id": "traveldoc",
+   "code": "I-131",
+   "group": "other",
+   "kind": "application",
+   "forms": [
+    "I-131"
+   ],
+   "agency": [
+    "USCIS"
+   ],
+   "timeline": "uscis_simple",
+   "fields": [
+    "office"
+   ],
+   "keys": [
+    "refugee travel document",
+    "reentry permit",
+    "I-131",
+    "travel document"
+   ],
+   "entry": true
+  },
+  {
+   "id": "waiver",
+   "code": "I-601 / I-601A / I-212",
+   "group": "other",
+   "kind": "application",
+   "forms": [
+    "I-601",
+    "I-601A",
+    "I-212",
+    "I-192"
+   ],
+   "agency": [
+    "USCIS",
+    "DOS"
+   ],
+   "timeline": "uscis_simple",
+   "fields": [
+    "office",
+    "consulate"
+   ],
+   "keys": [
+    "waiver",
+    "I-601",
+    "I-601A",
+    "I-212",
+    "unlawful presence",
+    "inadmissibility"
+   ],
+   "entry": false
+  },
+  {
+   "id": "court",
+   "code": "EOIR",
+   "group": "other",
+   "kind": "proceeding",
+   "forms": [
+    "EOIR-42A",
+    "EOIR-42B",
+    "I-589"
+   ],
+   "agency": [
+    "EOIR"
+   ],
+   "timeline": "court",
+   "fields": [
+    "location"
+   ],
+   "keys": [
+    "immigration court",
+    "immigration judge",
+    "EOIR",
+    "removal proceedings",
+    "hearing",
+    "Notice to Appear"
+   ],
+   "entry": false
+  },
+  {
+   "id": "appeals",
+   "code": "BIA / AAO",
+   "group": "other",
+   "kind": "proceeding",
+   "forms": [
+    "EOIR-26",
+    "I-290B"
+   ],
+   "agency": [
+    "EOIR",
+    "USCIS"
+   ],
+   "timeline": "appeal",
+   "fields": [],
+   "keys": [
+    "appeal",
+    "Board of Immigration Appeals",
+    "BIA",
+    "AAO",
+    "I-290B",
+    "EOIR-26",
+    "motion to reopen"
+   ],
+   "entry": false
+  },
+  {
+   "id": "adminproc",
+   "code": "221(g)",
+   "group": "other",
+   "kind": "step",
+   "forms": [
+    "DS-160",
+    "DS-260"
+   ],
+   "agency": [
+    "DOS"
+   ],
+   "timeline": "admin",
+   "fields": [
+    "consulate"
+   ],
+   "keys": [
+    "administrative processing",
+    "221(g)",
+    "221g",
+    "security check",
+    "additional screening",
+    "visa interview",
+    "visa appointment",
+    "consular",
+    "consulate",
+    "embassy",
+    "DS-160",
+    "nonimmigrant visa",
+    "visa processing"
+   ],
+   "entry": true
+  },
+  {
+   "id": "otherproc",
+   "code": "",
+   "group": "other",
+   "kind": "step",
+   "forms": [],
+   "agency": [
+    "USCIS",
+    "DOS"
+   ],
+   "timeline": "generic",
+   "fields": [
+    "office",
+    "consulate",
+    "location"
+   ],
+   "keys": [],
+   "entry": true
+  }
+ ]
+}

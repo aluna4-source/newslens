@@ -27,8 +27,13 @@ def test_every_data_file_is_built(site):
         path = site / "api" / f"{name}.json"
         assert path.exists(), name
         json.loads(path.read_text(encoding="utf-8"))
-    for name in ("index.html", "404.html", ".nojekyll", "static/app.js", "static/style.css"):
+    for name in ("index.html", "404.html", ".nojekyll", "static/app.js", "static/style.css",
+                 "static/data/processes.json", "static/data/glossary.json", "static/data/disruptions.json",
+                 "static/i18n/en.json", "static/i18n/es.json"):
         assert (site / name).exists(), name
+    # Language and data files are fetched with relative paths, so they work under /<repository>/ too
+    app_js = (site / "static" / "app.js").read_text(encoding="utf-8")
+    assert "fetch(`static/i18n/${code}.json`" in app_js and "fetch(`static/data/${n}.json`" in app_js
 
 
 def test_page_works_from_a_subfolder(site):

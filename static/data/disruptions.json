@@ -1,0 +1,27 @@
+{
+ "_about": "Documented processing or travel disruptions for 'Why is my application taking so long?'. Only add an item when every fact comes from an official source that a second reviewer has checked. Text is in static/i18n/<lang>.json under dis.<id>.*. 'match' decides when NewsLens may call the item a confirmed disruption that matches a user's answers; otherwise it is shown only as possibly relevant.",
+ "items": [
+  {
+   "id": "cdc-ebola-entry-2026",
+   "type": "entry_restriction",
+   "based_on_story": "2026-11-15-cdc-ebola-entry-suspension-renewed",
+   "start": "2026-11-10",
+   "end": "2026-12-10",
+   "published": "2026-11-13",
+   "agency": "CDC",
+   "source": {
+    "title": "Order Under Sections 362 and 365 of the Public Health Service Act Continuing the Suspension of the Right To Introduce Certain Persons (Federal Register 2026-23114)",
+    "publisher": "Centers for Disease Control and Prevention, Federal Register",
+    "url": "https://www.federalregister.gov/documents/2026/11/13/2026-23114/order-under-sections-362-and-365-of-the-public-health-service-act-continuing-the-suspension-of-the",
+    "official": true
+   },
+   "checked_on": "2026-11-15",
+   "checked_by": "independent checker (Claude subagent), Daily Immigration News review of 2026-11-15",
+   "match": {
+    "entry_processes": true,
+    "countries": ["CD", "UG", "SS"],
+    "consulate_words": ["Kinshasa", "Kampala", "Juba"]
+   }
+  }
+ ]
+}
