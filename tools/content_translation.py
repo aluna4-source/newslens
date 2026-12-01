@@ -9,6 +9,8 @@ field inside what the website receives from /api/... . The browser loads these f
     .venv/bin/python tools/content_translation.py todo fr [library]      # writes chunk files tools/todo/content/fr/*.todo.json
     .venv/bin/python tools/content_translation.py merge fr               # checks and merges every *.out.json for fr
     .venv/bin/python tools/content_translation.py check fr               # re-checks everything already merged
+    .venv/bin/python tools/content_translation.py verify [fr]            # item-by-item completeness against the SOURCE
+                                                                         # (every article, chapter + reading level, explanation)
 
 A translator reads a .todo.json chunk ({"unit|path": English text or list of paragraphs}) and writes the same keys,
 translated, to the matching .out.json file. Lists must keep the same number of paragraphs.
@@ -78,9 +80,9 @@ def load_store(lang, part):
     return {}
 
 
-def save_store(lang, part, data):
+def save_store(lang, part, data, complete=False):
     (STORE / lang).mkdir(parents=True, exist_ok=True)
-    meta = {"language": lang, "status": "machine_unreviewed", "generator": "Claude (Anthropic) subagents",
+    meta = {"language": lang, "status": "machine_unreviewed", "generator": "Claude (Anthropic) subagents", "complete": complete,
             "note": "Machine translation of the English original. Not reviewed by a person or a professional translator."}
     data["_meta"] = meta
     (STORE / lang / f"{part}.json").write_text(json.dumps(data, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
@@ -180,10 +182,43 @@ def merge(lang):
     for part, data in stores.items():
         data.pop("_meta", None)
         if data:
-            save_store(lang, part, data)
+            save_store(lang, part, data, complete=not gaps(lang, part, units, data))
     print(f"{lang}: merged {added}, rejected {len(rejected)}")
     for r in rejected[:15]:
         print("  ", r)
+
+
+def item_name(part, unit, path):
+    """A readable name for one translatable item: an article, a chapter + reading level, an explanation field."""
+    bits = path.split(".")
+    if part == "library" and unit != "_topics" and len(bits) > 1 and bits[0] == "chapters":
+        level = f" level {bits[3]}" if len(bits) > 3 and bits[2] == "levels" else f" {bits[2]}" if len(bits) > 2 else ""
+        return f"book {unit}, chapter {int(bits[1]) + 1}{level}"
+    if part == "news":
+        return f"edition {unit}, story {int(bits[1]) + 1} {bits[2]}" if bits[0] == "stories" else f"edition {unit} {path}"
+    return f"{unit} {path}"
+
+
+def gaps(lang, part, units=None, store=None):
+    """Every source field of this part that has no translation (checked against the source, not the to-do files)."""
+    units = units or source_units()
+    store = store if store is not None else load_store(lang, part)
+    return [item_name(part, unit, path) for unit, fields in units[part].items() for path in fields
+            if path not in store.get(unit, {})]
+
+
+def verify(langs):
+    units = source_units()
+    all_ok = True
+    for lang in langs:
+        for part in PARTS:
+            missing_items = gaps(lang, part, units)
+            total = sum(len(f) for f in units[part].values())
+            print(f"{lang} {part}: {total - len(missing_items)}/{total}" + ("  COMPLETE" if not missing_items else ""))
+            for m in missing_items[:5]:
+                print("    missing:", m)
+            all_ok = all_ok and not missing_items
+    return all_ok
 
 
 def status():
@@ -230,6 +265,8 @@ if __name__ == "__main__":
     elif cmd == "merge":
         for lang in langs:
             merge(lang)
+    elif cmd == "verify":
+        sys.exit(0 if verify(langs) else 1)
     elif cmd == "check":
         sys.exit(1 if any([check(lang) for lang in langs]) else 0)
     else:

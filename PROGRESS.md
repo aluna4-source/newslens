@@ -18,7 +18,10 @@ Run `.venv/bin/python tools/check_translation.py --all` for the live numbers. Mi
 
 ## Phase 2 content translation status
 
-Run `.venv/bin/python tools/content_translation.py status` for the live numbers (chunks done per language).
+Run `.venv/bin/python tools/content_translation.py verify` for the authoritative numbers: it compares every news story,
+every chapter at every reading level, and every legal explanation field with the source (not with the to-do files).
+`status` gives a short summary. Each stored part records `_meta.complete`; the tests fail if a part marked complete has gaps,
+and `REQUIRE_ALL_CONTENT_TRANSLATED` in tests/test_v4_tracker_i18n.py is switched to True at release.
 
 ## Batch log
 
@@ -26,6 +29,10 @@ Run `.venv/bin/python tools/content_translation.py status` for the live numbers 
 - 2026-12-01: main search tolerates spelling mistakes; new news editions are queued for translation automatically
   (`tools/content_translation.py todo news`, documented in the daily-news skill). Content translation brief:
   `tools/CONTENT_TRANSLATOR_BRIEF.md`. Started content translation (fr first; at most 3 translators at a time, Sonnet).
+
+- 2026-12-01: completed batches so far: fr news+library, de news+library, pt news+half library, ru most of library.
+  News chunks had disappeared from some to-do lists; fixed by regenerating, and replaced reliance on to-do files with
+  `verify` (source-based completeness) plus a test.
 
 ## How to continue after an interruption
 

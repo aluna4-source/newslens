@@ -244,3 +244,18 @@ def test_new_news_edition_flows_through_translation_pipeline(tmp_path, monkeypat
     assert store["_meta"]["status"] == "machine_unreviewed"
     # 3. the rejected value is still missing, so it is handed out again
     assert list(ctr.missing("fr", units)["news"]) == ["2026-12-02|stories.0.what_happened"]
+
+
+# Completeness is checked item by item against the SOURCE content (every news story, every chapter at every
+# reading level, every legal explanation field), never against the generated to-do files.
+# Set to True once every language is finished: from then on, any untranslated item fails the tests.
+REQUIRE_ALL_CONTENT_TRANSLATED = False
+
+
+@pytest.mark.parametrize("code", content_translation.LANGS)
+@pytest.mark.parametrize("part", content_translation.PARTS)
+def test_content_marked_complete_really_is_complete(code, part):
+    meta = content_translation.load_store(code, part).get("_meta", {})
+    if not (meta.get("complete") or REQUIRE_ALL_CONTENT_TRANSLATED):
+        pytest.skip(f"{code} {part} still in progress (see PROGRESS.md)")
+    assert content_translation.gaps(code, part) == []
