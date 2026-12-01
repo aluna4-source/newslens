@@ -188,3 +188,30 @@ def test_server_does_not_log_every_request():
     import logging
     import app  # noqa: F401
     assert logging.getLogger("werkzeug").level >= logging.WARNING
+
+
+# ---------- Phase 2: long content translations ----------
+import content_translation  # noqa: E402
+
+
+def test_content_translation_rules():
+    p = content_translation.problem
+    assert p("File Form I-589 within 1 year.", "Déposez le formulaire I-589 dans un délai de 1 an.") == ""
+    assert "identifiers" in p("File Form I-589.", "Déposez le formulaire.")
+    assert p("Within 90 days.", "Dans les 30 jours.") == "numbers differ"
+    assert p(["a", "b"], ["x"]) == "paragraph count differs"
+    assert p("Text", "") == "empty"
+
+
+def test_content_units_cover_library_explanations_and_news():
+    units = content_translation.source_units()
+    assert len([u for u in units["library"] if u != "_topics"]) == 9
+    assert sum(1 for u in units["explanations"]) >= 65
+    paths = [p for u in units["library"].values() for p in u]
+    assert any(p.endswith("levels.simple") for p in paths) and any(p.endswith("levels.detailed") for p in paths)
+
+
+@pytest.mark.parametrize("code", content_translation.LANGS)
+def test_stored_content_translations_are_valid(code):
+    """Every merged translation still matches a current English field and keeps identifiers and numbers."""
+    assert content_translation.check(code) == []

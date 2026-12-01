@@ -277,8 +277,42 @@
   async function loadLive(name, force = false) {
     if (data[name] && !force) return data[name];
     data[name] = await api(`/api/${name}`);
+    overlayAll();
     if (data[name].refreshing) startPolling(name);
     return data[name];
+  }
+
+  // Phase 2: long content (library, legal explanations, news) in the 10 new languages.
+  // Stored separately in static/i18n/content/<lang>/<part>.json as {unit: {path: text}} and loaded only
+  // for the chosen language; the original English/Spanish content files are never changed.
+  const CT = {};
+  async function loadContentLang(lang) {
+    if (lang === "en" || lang === "es" || CT[lang]) return;
+    CT[lang] = {};
+    await Promise.all(["library", "explanations", "news"].map(async (part) => {
+      try {
+        const r = await fetch(`static/i18n/content/${lang}/${part}.json`, { cache: "no-cache" });
+        if (r.ok) CT[lang][part] = await r.json();
+      } catch { /* not translated yet: the English original is shown with a notice */ }
+    }));
+  }
+  function overlayUnit(root, fields, lang) {
+    if (!root || !fields) return;
+    for (const [path, value] of Object.entries(fields)) {
+      let o = root;
+      for (const k of path.split(".")) { if (o == null) break; o = o[k]; }
+      if (o && typeof o === "object" && "en" in o) o[lang] = value;
+    }
+  }
+  function overlayAll() {
+    const lang = state.lang, ct = CT[lang];
+    if (!ct) return;
+    const lib = ct.library || {}, ex = ct.explanations || {}, nw = ct.news || {};
+    for (const b of data.books || []) overlayUnit(b, lib[b.id], lang);
+    overlayUnit(data.topics, lib._topics, lang);
+    for (const b of data.bills?.bills || []) overlayUnit(b, ex[`bill:${b.key}`], lang);
+    for (const d of data.policy?.documents || []) overlayUnit(d, ex[`fr:${d.id}`], lang);
+    for (const e of data["daily-news"]?.editions || []) overlayUnit(e, nw[e.date], lang);
   }
   function startPolling(name) {
     if (pollers[name]) return;
@@ -426,6 +460,8 @@
 
     try {
       await loadContent();
+      await loadContentLang(state.lang);
+      overlayAll();
     } catch {
       view.innerHTML = `<div class="empty"><h3>${esc(t("common.unavailable"))}</h3><p>${esc(t("err.content"))}</p></div>`;
       return;
@@ -732,7 +768,7 @@
         <span class="eyebrow">${esc(t("nav.library"))}</span>
         <h1>${esc(t("library.title"))}</h1>
         <p class="lede">${esc(t("library.sub"))}</p>
-        ${data.books[0] ? fallbackNote(data.books[0].title) : ""}
+        ${data.books[0] ? langNote(data.books[0].title) : ""}
       </header>
       <div class="book-grid">${data.books.map(bookCard).join("")}</div>
       <p class="tiny muted" style="margin-top:2rem">${esc(t("library.contentNote"))}</p>`;
@@ -1141,7 +1177,7 @@
       <article class="explainer article k-${kind}">
       <span class="eyebrow">${esc(s.primary_source.publisher)} · ${esc(t("dn.published", { date: fmtDate(s.primary_source.published) }))}</span>
       <h1>${esc(L(s.headline))}</h1>
-      ${fallbackNote(s.headline)}
+      ${langNote(s.headline)}
       <div class="card-meta">${kindTag(kind, t(`ek.${s.event_kind}`))}<span class="badge ok">${icon("check")} ${esc(t("dn.verifiedBadge"))} · ${esc(fmtDate(s.review.checked_on))}</span></div>
       <div class="card-actions">${ext(s.primary_source.url, t("dn.source"), "btn small primary")}</div>
       ${sec(1, t("dn.s1"), p(s.what_happened))}
@@ -1356,7 +1392,7 @@
       <article class="reader explainer article k-${kindOfBill(b)}" style="margin-top:1rem">
         <span class="eyebrow">${esc(b.label)} · ${esc(congressLabel(b.congress))}</span>
         <h1>${esc(ex ? L(ex.headline) : b.title)}</h1>
-        ${ex ? fallbackNote(ex.headline) : ""}
+        ${ex ? langNote(ex.headline) : ""}
         <p class="official-title" lang="en">${esc(t("ex.officialTitle"))}: ${esc(b.title)}</p>
         <div class="card-meta">${ex ? legalKindChip(ex) : kindTag(kindOfBill(b), isLaw ? t("lk.enacted_law") : t("lk.bill"))}${statusBadge(st)}</div>
         <div class="reader-meta">
@@ -1475,7 +1511,7 @@
       <article class="reader explainer article k-${kindOfDoc(doc)}" style="margin-top:1rem">
         <span class="eyebrow">${esc(agencyList(doc.agencies))} · ${esc(t("brief.published", { date: fmtDate(doc.publication_date) }))}</span>
         <h1>${esc(ex ? L(ex.headline) : doc.title)}</h1>
-        ${ex ? fallbackNote(ex.headline) : ""}
+        ${ex ? langNote(ex.headline) : ""}
         <p class="official-title" lang="en">${esc(t("ex.officialTitle"))}: ${esc(doc.title)} (FR Doc. ${esc(doc.id)})</p>
         <div class="card-meta">${ex ? legalKindChip(ex) : kindTag(kindOfDoc(doc), docTypeLabel(doc.doc_type))}${policyStateBadge(doc)}</div>
         <div class="card-actions" style="margin-bottom:1.5rem">${ext(doc.url, t("fr.button"), "btn small primary")}${bookmarkButton("policy", doc.id, doc.title)}</div>
@@ -1776,6 +1812,8 @@
     const st = trStatus();
     return `<p class="tr-note">${icon("info")} ${esc(t(st === "ai_written_unreviewed" || st === "ai" ? "tr.ai" : "tr.machine"))}</p>`;
   }
+  // Under translated content: says how it was translated. Where it isn't translated yet: says the English original is shown.
+  const langNote = (obj) => fallbackNote(obj) || (state.lang !== "en" && obj && typeof obj === "object" && obj[state.lang] ? trNote() : "");
   // Shown wherever content is not available in the chosen language: the English original appears instead.
   function fallbackNote(obj) {
     if (state.lang === "en" || !obj || typeof obj !== "object" || obj[state.lang]) return "";
@@ -2401,11 +2439,11 @@
   function buildIndex() {
     const docs = [];
     for (const ch of data.chapters) {
-      const allText = ["simple", "standard", "detailed"].flatMap((lv) => ["en", "es"].flatMap((lg) => ch.levels[lv][lg])).join(" ");
+      const allText = ["simple", "standard", "detailed"].flatMap((lv) => [...new Set(["en", "es", state.lang])].flatMap((lg) => ch.levels[lv][lg] || [])).join(" ");
       docs.push({ kind: "chapter", href: `#/read/${ch._key}`,
         title: () => L(ch.title), sub: () => L(ch._book.title),
         snippet: () => ch.levels.standard[state.lang].join(" "),
-        tTitle: norm(`${ch.title.en} ${ch.title.es} ${ch._book.title.en} ${ch._book.title.es}`),
+        tTitle: norm(`${ch.title.en} ${ch.title.es} ${ch.title[state.lang] || ""} ${ch._book.title.en} ${ch._book.title.es} ${ch._book.title[state.lang] || ""}`),
         tBody: norm(`${ch.summary?.en} ${ch.summary?.es} ${allText} ${(ch.definitions || []).map((d) => `${d.term.en} ${d.term.es}`).join(" ")}`) });
       for (const d of ch.definitions || []) {
         docs.push({ kind: "term", href: `#/read/${ch._key}`,
