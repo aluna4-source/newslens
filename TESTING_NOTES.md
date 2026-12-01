@@ -404,3 +404,21 @@ The audit of every item that showed "Plain-language explanation awaiting review"
 | Checkers (6) | Corrected every batch: unsupported phrases, overstatements ("large group", "fixed the problem"), tense ("takes effect" for past dates), unexplained terms; found lawsuits the writers missed (Nathan v. Trump against 2026-18345; a dismissed W.D.N.C. case) | Independent checking caught real errors in almost every file |
 | Main session | Verified identities via the API; spot-checked a key claim in most files against primary text; read the CASA order, Supreme Court docket, Blanca and W.D.N.C. filings itself; fixed the DOJ labels and the count grammar | Spot-checks found no wrong numbers, but did find consistency problems between files |
 | Usage limit | Three agents stopped mid-work on Nov 17; resumed from saved files with no loss | Saving per-file progress made interruptions safe |
+
+## Part 2g: Version 3.0 visual redesign checks (2026-12-01)
+
+Backup tag `v2.5-pre-redesign` created before any change. Server: `.claude/launch.json` → `newslens-audit` (port 5056, `NEWSLENS_OFFLINE=1`, so the saved data in `data/cache` was not overwritten).
+
+| Check | How | Result |
+|---|---|---|
+| Automated tests | `.venv/bin/python -m pytest -q` | **286 passed** |
+| Public (GitHub Pages) build | `build_static.py --out <scratch folder>`, served locally | Built 9 books, 27 chapters, 12 bills, 60 policy documents, 65 verified explanations; `window.NEWSLENS_STATIC = true` injected before `static/app.js?v=…`; home, library, book, news, rules, 2026-16403 and My Library rendered; no console errors |
+| Every route at 375 px (Spanish, dark) | Script visited home, library, book, reader, all 6 Congress tabs, a bill page (S. 2), policy 2026-16403, news archive, search ("asylum"), My Library (saved, highlights, progress) | Page width 375 on every route (no sideways scrolling); no loading placeholders left; buttons ≥ 44 px after raising the EN/ES buttons from 36 px |
+| Desktop (1280 px), English, light and dark | Home, Congress (bills), news archive, library, book | New layouts render; dark mode tokens apply; no console errors |
+| Phone (375 px), English, light | Home (hero, Continue reading, updates panel, shelf), My Library progress | Render correctly; no sideways scrolling |
+| Home updates panel | Clicked News / Policy / Congress tabs | 3 items each; status labels, stale warning and last-verified time shown; "See all" buttons link to `#/news`, `#/congress/rules`, `#/congress/bills`, `#/congress/news` |
+| Reader toolbar | Dark toggle, ES, A+, Save, highlight a selection, scroll | Theme dark; language es; text 110 %; saved; 1 highlight; top progress bar 54 % mid-chapter; "Chapter complete" at the end; toolbar hides on scroll down and returns on scroll up |
+| Accuracy warnings | Policy 2026-16403 in ES | Unconfirmed banner and "Situación legal sin confirmar" badge shown; AI-check line ("…No la revisó un abogado."); disclaimer present |
+| Console | After every check | No errors |
+
+Not tested: a real iPhone, a screen reader, Firefox or Safari (only the Chromium-based preview browser).

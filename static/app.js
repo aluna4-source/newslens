@@ -50,6 +50,16 @@
       "home.continueReading": "Continue reading", "home.explore": "Explore topics",
       "home.noHistory": "Chapters you open will appear here so you can pick up where you left off.",
       "home.seeAll": "See all",
+      "home.yourReading": "Your reading", "home.progressNone": "Start with today's reading. Each chapter takes only a few minutes.",
+      "home.progressSome": "{a} of {b} chapters read · books started: {n}", "home.progressPct": "{n}% of the library read",
+      "home.updatesTitle": "Immigration updates", "home.howChecked": "How these updates are checked",
+      "home.tabNews": "News", "home.tabPolicy": "Policy", "home.tabBills": "Congress", "home.tabAgency": "USCIS",
+      "home.moreNews": "See all news", "home.morePolicy": "See all policy updates", "home.moreBills": "See all bills", "home.moreAgency": "See all agency news",
+      "home.shelf": "Browse the library", "home.updatesKinds": "Kinds of updates",
+      "reader.lang": "Language", "reader.pctRead": "{n}% read", "reader.toolbar": "Reading tools",
+      "theme.toggle": "Switch between light and dark appearance",
+      "kind.legend.proposed": "Proposed legislation", "kind.legend.law": "Enacted law", "kind.legend.rule": "Agency regulation",
+      "kind.legend.court": "Court decision", "kind.legend.exec": "Executive action", "kind.legend.agency": "Agency notice or news",
       "common.readMore": "Read more", "common.officialSource": "Official source", "common.save": "Save", "common.saved": "Saved",
       "common.remove": "Remove", "common.updated": "Updated {when}", "common.refresh": "Check for updates",
       "common.loading": "Loading…", "common.officialSummary": "Official summary (not simplified)",
@@ -299,6 +309,16 @@
       "home.continueReading": "Seguir leyendo", "home.explore": "Explorar temas",
       "home.noHistory": "Los capítulos que abra aparecerán aquí para que pueda continuar donde se quedó.",
       "home.seeAll": "Ver todo",
+      "home.yourReading": "Tu lectura", "home.progressNone": "Empieza con la lectura de hoy. Cada capítulo toma solo unos minutos.",
+      "home.progressSome": "{a} de {b} capítulos leídos · libros empezados: {n}", "home.progressPct": "{n}% de la biblioteca leído",
+      "home.updatesTitle": "Novedades de inmigración", "home.howChecked": "Cómo se verifican estas novedades",
+      "home.tabNews": "Noticias", "home.tabPolicy": "Políticas", "home.tabBills": "Congreso", "home.tabAgency": "USCIS",
+      "home.moreNews": "Ver todas las noticias", "home.morePolicy": "Ver todas las actualizaciones de políticas", "home.moreBills": "Ver todos los proyectos de ley", "home.moreAgency": "Ver todas las noticias de agencias",
+      "home.shelf": "Explora la biblioteca", "home.updatesKinds": "Tipos de novedades",
+      "reader.lang": "Idioma", "reader.pctRead": "{n}% leído", "reader.toolbar": "Herramientas de lectura",
+      "theme.toggle": "Cambiar entre apariencia clara y oscura",
+      "kind.legend.proposed": "Legislación propuesta", "kind.legend.law": "Ley promulgada", "kind.legend.rule": "Regulación de una agencia",
+      "kind.legend.court": "Decisión judicial", "kind.legend.exec": "Acción ejecutiva", "kind.legend.agency": "Aviso o noticia de una agencia",
       "common.readMore": "Leer más", "common.officialSource": "Fuente oficial", "common.save": "Guardar", "common.saved": "Guardado",
       "common.remove": "Quitar", "common.updated": "Actualizado {when}", "common.refresh": "Buscar actualizaciones",
       "common.loading": "Cargando…", "common.officialSummary": "Resumen oficial (sin simplificar)",
@@ -578,7 +598,57 @@
     trash: '<path d="M4 7h16"/><path d="M10 11v6M14 11v6"/><path d="M6 7l1 14h10l1-14"/><path d="M9 7V4h6v3"/>',
     alert: '<path d="M12 3 2 20h20z"/><path d="M12 10v4"/><path d="M12 17.5v.01"/>',
     info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 7.5v.01"/>',
+    sun: '<circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/>',
+    moon: '<path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/>',
+    doc: '<path d="M6 2.5h8l4 4v15H6z"/><path d="M14 2.5v4h4"/><path d="M9 11h6M9 14.5h6M9 18h4"/>',
+    seal: '<circle cx="12" cy="10" r="6.5"/><path d="m9.3 10 1.8 1.8 3.6-3.6"/><path d="m8.5 15.5-1.5 6 5-2.5 5 2.5-1.5-6"/>',
+    draft: '<path d="M6 2.5h8l4 4v15H6z" stroke-dasharray="2.5 2"/><path d="M9 12h6M9 15.5h4"/>',
+    megaphone: '<path d="M3 10v4h3l7 4V6l-7 4z"/><path d="M17 9a4 4 0 0 1 0 6"/><path d="M6 14l1.5 5h2.5l-1-5"/>',
+    bulb: '<path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/>',
+    quote: '<path d="M10 7H6a2 2 0 0 0-2 2v3h4v3a2 2 0 0 1-2 2"/><path d="M20 7h-4a2 2 0 0 0-2 2v3h4v3a2 2 0 0 1-2 2"/>',
+    star: '<path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/>',
   };
+
+  // =====================================================================
+  // Book covers: original line illustrations (drawn for NewsLens, no outside art)
+  // viewBox 0 0 120 160; drawn in the cover's accent color.
+  // =====================================================================
+  const COVER_ART = {
+    asylum: '<circle cx="60" cy="74" r="34" opacity=".22"/><path d="M60 24v9M36 33l5 7M84 33l-5 7"/><path d="M26 82 60 52l34 30"/><path d="M34 75v37h52V75"/><circle cx="52" cy="88" r="4.5"/><path d="M44 112c0-9 3.6-14 8-14s8 5 8 14"/><circle cx="70" cy="92" r="3.5"/><path d="M64 112c0-7 2.6-11 6-11s6 4 6 11"/>',
+    daca: '<path d="M28 60 60 45l32 15-32 15z"/><path d="M41 67v13c11 8 27 8 38 0V67"/><path d="M92 60v16"/><circle cx="92" cy="79" r="2.4"/><path d="M22 134h19v-10h19v-10h19v-10h19" opacity=".8"/><path d="m94 22 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z"/>',
+    visas: '<path d="M16 134C40 100 70 70 104 30" stroke-dasharray="2 5" opacity=".7"/><rect x="34" y="42" width="50" height="68" rx="5"/><circle cx="59" cy="70" r="13"/><path d="M46 70h26M59 57c-6 5-6 21 0 26M59 57c6 5 6 21 0 26"/><path d="M48 98h22"/><circle cx="88" cy="114" r="15" stroke-dasharray="3 3"/><circle cx="88" cy="114" r="9"/>',
+    "green-cards": '<rect x="24" y="48" width="72" height="48" rx="6"/><circle cx="43" cy="67" r="7"/><path d="M33 88c2-6 6-8.5 10-8.5s8 2.5 10 8.5"/><path d="M62 63h24M62 71h24M62 79h15"/><path d="M34 132c16-5 32-8 46-26"/><path d="M47 128c-3-6 1-11 6-11 0 5-2 10-6 11z"/><path d="M60 122c-2-6 2-10 7-10-.5 5-3 9-7 10z"/><path d="M72 114c0-6 4-9 9-9-1 5-4 9-9 9z"/>',
+    citizenship: '<path d="M38 30v104"/><path d="M28 134h20"/><path d="M38 36c12-7 23 7 35 0s17-4 19-2v36c-2-2-7-4-19 2s-23-7-35 0"/><path d="M50 48c8 1 15 4 23-1M50 58c8 1 15 4 23-1" opacity=".7"/><circle cx="44" cy="45" r="1.6"/><circle cx="44" cy="55" r="1.6"/><circle cx="44" cy="65" r="1.6"/><path d="M60 106c12 0 22 6 30 16M60 106c-8 0-14 2-18 6" opacity=".6"/>',
+    "deportation-removal": '<path d="M38 118V58a22 22 0 0 1 44 0v60"/><path d="M47 118V61a13 13 0 0 1 26 0v57"/><path d="M66 90h3"/><path d="M20 118h80"/><path d="M57 118 44 146M63 118l13 28" opacity=".55"/><path d="M60 22v10M44 28l4 7M76 28l-4 7" opacity=".7"/>',
+    "immigration-courts": '<path d="M24 60 60 38l36 22z"/><circle cx="60" cy="51" r="3.2"/><path d="M28 64h64M28 112h64M22 120h76"/><path d="M37 68v40M51 68v40M69 68v40M83 68v40"/><path d="M48 134h24" opacity=".7"/>',
+    "immigration-legislation": '<path d="M60 26v8M56 26h8"/><rect x="55" y="36" width="10" height="10" rx="2"/><path d="M43 64a17 17 0 0 1 34 0"/><path d="M39 64h42M42 68v18M51 68v18M60 68v18M69 68v18M78 68v18"/><path d="M28 90h64M24 96h72"/><path d="M38 112h42a6 6 0 0 1 0 12H38a6 6 0 0 1 0-12z"/><path d="M46 118h26" opacity=".6"/>',
+    "know-your-rights": '<circle cx="60" cy="32" r="3.2"/><path d="M60 35v58"/><path d="M34 46h52"/><path d="m34 46-10 22a10 10 0 0 0 20 0z"/><path d="m86 46-10 22a10 10 0 0 0 20 0z"/><path d="M47 93h26"/><path d="M28 110c11-4 21-4 32 2 11-6 21-6 32-2v22c-11-4-21-4-32 2-11-6-21-6-32-2z"/><path d="M60 112v22"/>',
+  };
+  const COVER_DEFAULT = '<circle cx="60" cy="74" r="30" opacity=".3"/><path d="M40 52h40v50H40z"/><path d="M48 66h24M48 76h24M48 86h16"/>';
+  const coverArt = (id, cls = "") =>
+    `<svg class="${cls}" viewBox="0 0 120 160" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${COVER_ART[id] || COVER_DEFAULT}</svg>`;
+  function bookCover(book, size = "") {
+    return `<span class="cover cover-${esc(book.id)} ${size}" aria-hidden="true">
+      <span class="cover-frame"></span>${coverArt(book.id, "cover-art")}
+      <span class="cover-title">${esc(L(book.title))}</span></span>`;
+  }
+
+  // =====================================================================
+  // Kinds of updates: each kind gets its own color and icon everywhere
+  // (proposed legislation, enacted law, agency regulation, court decision...).
+  // =====================================================================
+  const KIND_ICON = { proposed: "draft", law: "seal", rule: "doc", "proposed-rule": "draft", court: "gavel", exec: "flag", agency: "megaphone", other: "info" };
+  const kindOfLegal = (lk) => ({ bill: "proposed", enacted_law: "law", proposed_rule: "proposed-rule", final_rule: "rule", interim_final_rule: "rule", presidential_action: "exec", notice: "agency" }[lk] || "other");
+  const kindOfEvent = (ek) => ({ proposal: "proposed", congressional_action: "proposed", enacted_law: "law", regulation: "rule", court_ruling: "court", executive_action: "exec", agency_announcement: "agency" }[ek] || "other");
+  const kindOfBill = (b) => (["signed_into_law", "became_law"].includes(b.status.status) ? "law" : "proposed");
+  function kindOfDoc(d) {
+    if (verified(d)) return kindOfLegal(d.explanation.legal_kind);
+    if (d.category === "executive" || d.state === "presidential") return "exec";
+    if (d.state === "proposed") return "proposed-rule";
+    if (d.doc_type === "Rule") return "rule";
+    return "agency";
+  }
+  const kindTag = (kind, label) => `<span class="chip kind-chip ktag k-${kind}">${icon(KIND_ICON[kind] || "info")}${esc(label)}</span>`;
   const icon = (name, cls = "") =>
     `<svg class="${cls}" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${P[name] || ""}</svg>`;
 
@@ -757,7 +827,7 @@
     html.lang = state.lang;
     const dark = state.theme === "dark" || (state.theme === "system" && window.matchMedia("(prefers-color-scheme: dark)").matches);
     html.dataset.theme = dark ? "dark" : "light";
-    $('meta[name="theme-color"]').content = dark ? "#111823" : "#203A5B";
+    $('meta[name="theme-color"]').content = dark ? "#0F151E" : "#203A5B";
     html.style.setProperty("--font-scale", String(state.fontScale));
     $("#font-value").textContent = `${Math.round(state.fontScale * 100)}%`;
     $$(".lang-toggle button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.lang === state.lang)));
@@ -765,6 +835,7 @@
     $$("[data-i18n-label]").forEach((el) => { el.setAttribute("aria-label", t(el.dataset.i18nLabel)); });
     renderSegmented($('.segmented[data-setting="level"]'), ["simple", "standard", "detailed"], state.level, (v) => t(`level.${v}`));
     renderSegmented($('.segmented[data-setting="theme"]'), ["system", "light", "dark"], state.theme, (v) => t(`theme.${v}`));
+    $$('[data-action="theme-toggle"]').forEach((b) => { b.setAttribute("aria-pressed", String(dark)); b.innerHTML = icon(dark ? "sun" : "moon"); });
   }
   function renderSegmented(el, values, current, label) {
     if (!el) return;
@@ -824,6 +895,7 @@
       return;
     }
     if (myRender !== renderCount) return;
+    if (isNewPage) { view.classList.remove("enter"); void view.offsetWidth; view.classList.add("enter"); }
     const renderers = { home: viewHome, library: viewLibrary, book: viewBook, read: viewReader, congress: viewCongress, bill: viewBill, policy: viewPolicy, news: viewNewsArchive, story: viewStory, my: viewMy, search: viewSearch, notfound: viewNotFound };
     const done = renderers[route.name](view, route, () => myRender === renderCount);
     if (opts.keepScroll) window.scrollTo(0, scrollY);
@@ -869,14 +941,6 @@
       `<li class="${s.done ? "done" : ""}${!s.done && stop && s.id === "law" ? " stop" : ""}">${esc(t(`step.${s.id}`))}<span class="sr-only">: ${s.done ? "✓" : "—"}</span></li>`).join("")}</ol>
       <p class="stage-label">${esc(t("stage.label", { a: st.steps.filter((s) => s.done).length, b: st.steps.length, name: t(`status.${st.status}`) }))}</p>`;
   }
-  function topicCard(tp) {
-    const book = findBook(tp.book);
-    const prog = book ? bookProgress(book) : null;
-    return `<a class="card clickable topic-card" href="#/book/${esc(tp.book)}">
-      <span class="topic-icon">${icon(tp.icon)}</span>
-      <span style="flex:1"><h3>${esc(L(tp.title))}</h3><p>${esc(L(tp.blurb))}</p>
-      ${prog ? `<p class="tiny" style="margin-top:.4rem">${esc(t("library.progress", { a: prog.done, b: prog.total }))}</p>` : ""}</span></a>`;
-  }
   const unavailableBox = () => `<div class="empty"><h3>${esc(t("common.unavailable"))}</h3><p>${esc(t("err.content"))}</p></div>`;
 
   // =====================================================================
@@ -910,161 +974,181 @@
     return `${t(key, { date: fmtDate(doc.effective_on) })} ${t("active.caveat")}`;
   }
 
+  let homeTab = "news";
+  const HOME_TABS = [["news", "home.tabNews", "#/news", "home.moreNews"], ["policy", "home.tabPolicy", "#/congress/rules", "home.morePolicy"],
+    ["bills", "home.tabBills", "#/congress/bills", "home.moreBills"], ["agency", "home.tabAgency", "#/congress/news", "home.moreAgency"]];
+
+  function libraryProgress() {
+    const total = data.chapters.length;
+    const done = data.chapters.filter((c) => chapterProgress(c._key).done).length;
+    const books = data.books.filter((b) => b.chapters.some((c) => chapterProgress(`${b.id}/${c.id}`).done)).length;
+    return { done, total, books, pct: total ? Math.round((done / total) * 100) : 0 };
+  }
+  function progressRing(pct, label) {
+    const r = 26, c = 2 * Math.PI * r;
+    return `<span class="ring" role="img" aria-label="${esc(label)}"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+      <circle cx="32" cy="32" r="${r}" class="ring-track"/><circle cx="32" cy="32" r="${r}" class="ring-fill" stroke-dasharray="${c.toFixed(1)}" stroke-dashoffset="${(c * (1 - pct / 100)).toFixed(1)}"/></svg>
+      <strong>${pct}%</strong></span>`;
+  }
+  // Compact one-line update rows for the homepage (full details are one tap away).
+  function rowStory(s) {
+    const slug = s.id.slice(s.edition.length + 1);
+    const kind = kindOfEvent(s.event_kind);
+    return `<li class="urow k-${kind}"><a href="#/news/${esc(s.edition)}/${esc(slug)}">
+      <span class="urow-top">${kindTag(kind, t(`ek.${s.event_kind}`))}<span class="badge ok">${icon("check")} ${esc(t("dn.verifiedBadge"))}</span></span>
+      <strong class="urow-title">${esc(L(s.headline))}</strong>
+      <span class="urow-meta"><span>${esc(s.primary_source.publisher)}</span><time datetime="${esc(s.primary_source.published)}">${esc(t("dn.published", { date: fmtDate(s.primary_source.published) }))}</time></span></a></li>`;
+  }
+  function rowPolicy(d) {
+    const ex = verified(d) ? d.explanation : null;
+    const kind = kindOfDoc(d);
+    return `<li class="urow k-${kind}"><a href="#/policy/${esc(d.id)}">
+      <span class="urow-top">${kindTag(kind, ex ? t(`lk.${ex.legal_kind}`) : docTypeLabel(d.doc_type))}${policyStateBadge(d)}${statusChip(d)}</span>
+      <strong class="urow-title"${ex ? "" : ' lang="en"'}>${esc(ex ? L(ex.headline) : d.title)}</strong>
+      <span class="urow-meta"><span>${esc(agencyList(d.agencies))}</span><time datetime="${esc(d.publication_date)}">${esc(t("brief.published", { date: fmtDate(d.publication_date) }))}</time></span></a></li>`;
+  }
+  function rowBill(b) {
+    const ex = verified(b) ? b.explanation : null;
+    const kind = kindOfBill(b);
+    return `<li class="urow k-${kind}"><a href="#/bill/${esc(b.key)}">
+      <span class="urow-top">${kindTag(kind, ex ? t(`lk.${ex.legal_kind}`) : (kind === "law" ? t("lk.enacted_law") : t("lk.bill")))}<span class="bill-num">${esc(b.label)}</span>${statusBadge(b.status.status)}${statusChip(b)}</span>
+      <strong class="urow-title"${ex ? "" : ' lang="en"'}>${esc(ex ? L(ex.headline) : b.title)}</strong>
+      <span class="urow-meta"><time datetime="${esc(b.latest_action.date)}">${esc(t("bill.lastAction"))}: ${esc(fmtDate(b.latest_action.date))}</time></span></a></li>`;
+  }
+  function rowAgency(n) {
+    return `<li class="urow k-agency"><a href="${esc(safeUrl(n.url))}" target="_blank" rel="noopener noreferrer">
+      <span class="urow-top">${kindTag("agency", n.feed === "alert" ? t("dn.alert") : t("brief.pressRelease"))}</span>
+      <strong class="urow-title" lang="en">${esc(n.title)}</strong>
+      <span class="urow-meta"><span>${esc(agencyName(n.source))}</span><time datetime="${esc(n.published)}">${esc(t("brief.published", { date: fmtDate(n.published) }))}</time><span class="sr-only"> ${esc(t("common.newTab"))}</span></span></a></li>`;
+  }
+  const staleLine = (d) => d && d.stale && !d.refreshing ? `<p class="stale-warning" role="status">${icon("alert")} ${esc(t("fresh.stale", { hours: Math.round(d.age_hours) }))}</p>` : "";
+  const freshTiny = (d) => d && d.fetched_at ? `<p class="fresh-tiny">${icon("clock")} ${esc(t("fresh.lastVerified", { when: fmtDateTime(d.fetched_at) }))}</p>` : "";
+
   async function viewHome(view, route, alive) {
     const featured = data.chapters.length ? data.chapters[dayIndex() % data.chapters.length] : null;
     const continueItems = state.history
       .map((h) => findChapter(h.key)).filter(Boolean)
       .filter((c) => !chapterProgress(c._key).done).slice(0, 3);
+    const lp = libraryProgress();
+    const fp = featured ? Math.round(chapterProgress(featured._key).pct || 0) : 0;
 
     view.innerHTML = `
       <p class="greeting">${esc(greeting())}</p>
-      ${featured ? `<section class="hero" aria-labelledby="featured-title">
-        <span class="eyebrow">${esc(t("home.featured"))} · ${esc(L(featured._book.title))}</span>
-        <h1 id="featured-title">${esc(L(featured.title))}</h1>
-        <p>${esc(L(featured.summary))}</p>
-        <p class="meta">${esc(t("home.minutes", { n: featured.reading_minutes || 3 }))} · ${esc(t("reader.lastVerified", { date: fmtDate(featured.last_verified) }))}</p>
-        <a class="btn primary" href="#/read/${esc(featured._key)}">${esc(t("home.startReading"))} ${icon("arrowRight")}</a>
+      ${featured ? `<section class="hero hero-feature cover-${esc(featured._book.id)}" aria-labelledby="featured-title">
+        <div class="hero-text">
+          <span class="eyebrow">${esc(t("home.featured"))} · ${esc(L(featured._book.title))}</span>
+          <h1 id="featured-title">${esc(L(featured.title))}</h1>
+          <p class="hero-sum">${esc(firstSentences(L(featured.summary), 1))}</p>
+          <p class="meta">${icon("clock")} ${esc(t("home.minutes", { n: featured.reading_minutes || 3 }))} · ${esc(t("reader.lastVerified", { date: fmtDate(featured.last_verified) }))}</p>
+          <a class="btn primary" href="#/read/${esc(featured._key)}">${esc(fp > 0 && fp < 100 ? t("home.continue") : t("home.startReading"))} ${icon("arrowRight")}</a>
+        </div>
+        <div class="hero-art" aria-hidden="true"><span class="hero-orb"></span>${coverArt(featured._book.id, "hero-svg")}</div>
       </section>` : ""}
 
-      <section class="section" aria-labelledby="daily-title">
-        <div class="section-head"><h2 id="daily-title">${esc(t("dn.title"))}</h2>
-          <a href="#/news">${esc(t("dn.previous"))}</a></div>
-        <p class="muted small">${esc(t("dn.sub"))}</p>
-        <div id="home-daily"><div class="skeleton"></div></div>
-      </section>
-
-      <section class="section" aria-labelledby="brief-title">
-        <div class="section-head"><h2 id="brief-title">${esc(t("cp.title"))}</h2>
-          <a href="#/congress/rules">${esc(t("home.seeAll"))}</a></div>
-        <p class="muted small">${esc(t("cp.sub"))}</p>
-        <div id="home-brief"><div class="skeleton"></div></div>
-      </section>
-
-      <section class="section" aria-labelledby="hcongress-title">
-        <div class="section-head"><h2 id="hcongress-title">${esc(t("home.congress"))}</h2>
-          <a href="#/congress">${esc(t("home.seeAll"))}</a></div>
-        <p class="muted small">${esc(t("home.congressSub"))}</p>
-        <div id="home-congress"><div class="skeleton"></div></div>
-      </section>
-
-      <section class="section" aria-labelledby="continue-title">
+      <section class="section continue" aria-labelledby="continue-title">
         <div class="section-head"><h2 id="continue-title">${esc(t("home.continueReading"))}</h2></div>
-        ${continueItems.length ? `<div class="grid grid-3">${continueItems.map((c) => {
+        ${continueItems.length ? `<div class="continue-row">${continueItems.map((c) => {
           const pct = Math.round(chapterProgress(c._key).pct || 0);
-          return `<a class="card clickable" href="#/read/${esc(c._key)}">
-            <span class="eyebrow">${esc(L(c._book.title))}</span>
-            <h3>${esc(L(c.title))}</h3>
-            <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${pct}" aria-label="${esc(L(c.title))}"><span style="width:${pct}%"></span></div>
-            <p class="tiny muted" style="margin:.5rem 0 0">${esc(t("home.continue"))} →</p></a>`;
-        }).join("")}</div>` : `<div class="empty"><p>${esc(t("home.noHistory"))}</p></div>`}
+          return `<a class="cont-card" href="#/read/${esc(c._key)}">
+            ${bookCover(c._book, "cover-xs")}
+            <span class="cont-body"><span class="eyebrow">${esc(L(c._book.title))}</span>
+            <strong>${esc(L(c.title))}</strong>
+            <span class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${pct}" aria-label="${esc(L(c.title))}"><span style="width:${pct}%"></span></span>
+            <span class="tiny muted">${esc(t("reader.pctRead", { n: pct }))}</span></span></a>`;
+        }).join("")}</div>` : `<p class="empty-line">${icon("book")} ${esc(t("home.noHistory"))}</p>`}
+        <div class="my-progress">
+          ${progressRing(lp.pct, t("home.progressPct", { n: lp.pct }))}
+          <div><strong>${esc(t("home.yourReading"))}</strong>
+            <p>${esc(lp.done ? t("home.progressSome", { a: lp.done, b: lp.total, n: lp.books }) : t("home.progressNone"))}</p></div>
+          <a class="btn small" href="#/my/progress">${esc(t("my.tabProgress"))}</a>
+        </div>
+      </section>
+
+      <section class="section updates" aria-labelledby="updates-title">
+        <div class="section-head"><h2 id="updates-title">${esc(t("home.updatesTitle"))}</h2></div>
+        <div class="seg-tabs" role="tablist" aria-label="${esc(t("home.updatesTitle"))}">
+          ${HOME_TABS.map(([id, key]) => `<button type="button" role="tab" id="ht-${id}" aria-controls="hp-${id}" aria-selected="${id === homeTab}" data-action="home-tab" data-tab="${id}">${esc(t(key))}</button>`).join("")}
+        </div>
+        ${HOME_TABS.map(([id, , href, more]) => `<div class="tab-panel" role="tabpanel" id="hp-${id}" aria-labelledby="ht-${id}" ${id === homeTab ? "" : "hidden"}>
+          <div class="panel-body"><div class="skeleton short"></div></div>
+          <a class="btn more-btn" href="${href}">${esc(t(more))} ${icon("arrowRight")}</a></div>`).join("")}
+        <details class="about-line"><summary>${icon("info")} ${esc(t("home.howChecked"))}</summary>
+          <p>${esc(t("dn.sub"))}</p><p>${esc(t("cp.sub"))}</p><p>${esc(t("dn.agencyUpdatesSub"))}</p></details>
       </section>
 
       <section class="section" aria-labelledby="explore-title">
-        <div class="section-head"><h2 id="explore-title">${esc(t("home.explore"))}</h2><a href="#/library">${esc(t("home.seeAll"))}</a></div>
-        <div class="grid grid-3">${data.topics.filter((tp) => findBook(tp.book)).map(topicCard).join("")}</div>
+        <div class="section-head"><h2 id="explore-title">${esc(t("home.shelf"))}</h2><a href="#/library">${esc(t("home.seeAll"))}</a></div>
+        <div class="shelf">${data.books.map((b) => {
+          const p = bookProgress(b);
+          return `<a class="shelf-item" href="#/book/${esc(b.id)}">${bookCover(b, "cover-sm")}
+            <span class="shelf-label">${esc(L(b.title))}</span><span class="tiny muted">${esc(t("library.progress", { a: p.done, b: p.total }))}</span></a>`;
+        }).join("")}</div>
       </section>`;
 
     const [policy, news, bills, daily] = await Promise.allSettled([loadLive("policy"), loadLive("news"), loadLive("bills"), loadLive("daily-news")]);
     if (!alive()) return;
+    const fill = (id, html) => { const el = $(`#hp-${id} .panel-body`); if (el) el.innerHTML = html; };
+    const none = (msg) => `<p class="empty-line">${icon("info")} ${esc(msg)}</p>`;
 
-    // ---- Daily Immigration News (verified summaries) + newest agency announcements ----
-    const dbox = $("#home-daily");
-    if (dbox) {
+    // ---- News: the 3 newest verified Daily Immigration News summaries ----
+    {
       const editions = daily.status === "fulfilled" ? daily.value.editions.filter((e) => e.stories.length) : [];
       const latest = editions[0];
       const today = todayISO();
-      let html = "";
-      if (!latest) html += `<div class="empty"><p>${esc(t("dn.empty"))}</p></div>`;
+      if (!latest) fill("news", none(t("dn.empty")));
       else {
-        html += `<p class="brief-status">${icon(latest.date === today ? "check" : "info")} ${esc(latest.date === today
-          ? `${t("dn.edition", { date: fmtDate(latest.date) })} · ${t("dn.count", { n: latest.stories.length, target: latest.target })}`
-          : t("dn.noneToday", { date: fmtDate(today), latest: fmtDate(latest.date) }))}</p>
-          ${latest.note && latest.stories.length < latest.target ? `<p class="small muted">${esc(L(latest.note))}</p>` : ""}
-          <div class="grid grid-2">${latest.stories.map(storyCard).join("")}</div>`;
+        const stories = editions.flatMap((e) => e.stories).slice(0, 3);
+        fill("news", `<p class="brief-status">${icon(latest.date === today ? "check" : "info")} ${esc(latest.date === today
+            ? `${t("dn.edition", { date: fmtDate(latest.date) })} · ${t("dn.count", { n: latest.stories.length, target: latest.target })}`
+            : t("dn.noneToday", { date: fmtDate(today), latest: fmtDate(latest.date) }))}</p>
+          <ul class="urows">${stories.map(rowStory).join("")}</ul>`);
       }
-      if (news.status === "fulfilled" && news.value.items.length) {
-        const recent = [...news.value.items].sort((a, b) => (b.published || "").localeCompare(a.published || "")).slice(0, 2);
-        html += `<h3 class="subhead">${esc(t("dn.agencyUpdates"))}</h3><p class="small muted">${esc(t("dn.agencyUpdatesSub"))}</p>
-          <div class="grid grid-2">${recent.map((n) => briefCardNews(n, news.value.fetched_at)).join("")}</div>`;
-      }
-      dbox.innerHTML = html;
     }
-
-    // ---- Today's Immigration Brief ----
-    const brief = $("#home-brief");
-    if (brief) {
-      // Official legal documents only (news and agency announcements are in Daily Immigration News).
-      // Newest first by PUBLICATION date; documents with a checked explanation come first.
+    // ---- Policy: 3 recent Federal Register documents (checked explanations first, then newest) ----
+    {
       const docs = policy.status === "fulfilled" ? [...policy.value.documents].sort((a, b) => (b.publication_date || "").localeCompare(a.publication_date || "")) : [];
       const recent = docs.slice(0, 12);
-      const picked = [...recent.filter(verified).slice(0, 4)];
-      if (picked.length < 4) picked.push(...recent.filter((d) => !verified(d)).slice(0, 4 - picked.length));
-      const items = picked.map((d) => ({ date: d.publication_date, html: briefCardPolicy(d, policy.value.fetched_at) }));
+      const picked = [...recent.filter(verified).slice(0, 3)];
+      if (picked.length < 3) picked.push(...recent.filter((d) => !verified(d)).slice(0, 3 - picked.length));
+      picked.sort((a, b) => (b.publication_date || "").localeCompare(a.publication_date || ""));
       const awaitingMore = recent.filter((d) => !verified(d) && !picked.includes(d)).length;
-      if (!items.length) {
+      if (!picked.length) {
         const busy = [policy, news].some((r) => r.value && r.value.refreshing);
-        brief.innerHTML = `<div class="empty"><h3>${esc(busy ? t("common.loading") : t("common.unavailable"))}</h3><p>${esc(busy ? t("common.checking") : t("common.neverFetched"))}</p></div>`;
+        fill("policy", none(busy ? t("common.checking") : t("common.neverFetched")));
       } else {
         const today = todayISO();
-        const nToday = items.filter((i) => i.date === today).length;
-        const stale = [policy].map((r) => r.value).find((v) => v && v.stale);
-        brief.innerHTML = `<p class="brief-status">${icon(nToday ? "check" : "info")} ${esc(nToday ? t("brief.today", { n: nToday, date: fmtDate(today) }) : t("cp.newest", { date: fmtDate(docs[0].publication_date) }))}</p>
-          ${stale ? `<p class="stale-warning" role="status">${icon("alert")} ${esc(t("fresh.stale", { hours: Math.round(stale.age_hours) }))}</p>` : ""}
-          <div class="grid grid-2">${items.map((i) => i.html).join("")}</div>
-          ${awaitingMore ? `<p class="small muted" style="margin-top:.75rem"><a href="#/congress/rules">${esc(t("cp.awaitingMore", { n: awaitingMore }))}</a></p>` : ""}`;
+        const nToday = picked.filter((d) => d.publication_date === today).length;
+        fill("policy", `<p class="brief-status">${icon(nToday ? "check" : "info")} ${esc(nToday ? t("brief.today", { n: nToday, date: fmtDate(today) }) : t("cp.newest", { date: fmtDate(docs[0].publication_date) }))}</p>
+          ${staleLine(policy.value)}
+          <ul class="urows">${picked.map(rowPolicy).join("")}</ul>
+          ${freshTiny(policy.value)}
+          ${awaitingMore ? `<p class="fresh-tiny"><a href="#/congress/rules">${esc(t("cp.awaitingMore", { n: awaitingMore }))}</a></p>` : ""}`);
       }
     }
-
-    // ---- Congress updates ----
-    const cbox = $("#home-congress");
-    if (cbox) {
+    // ---- Congress: 3 bills with the newest official actions ----
+    {
       if (bills.status !== "fulfilled" || !bills.value.bills.length) {
-        cbox.innerHTML = `<div class="empty"><p>${esc(t("home.congressNone"))}</p>${bills.value && bills.value.refreshing ? `<p class="small">${esc(t("common.checking"))}</p>` : ""}</div>`;
+        fill("bills", none(t("home.congressNone")) + (bills.value && bills.value.refreshing ? `<p class="small">${esc(t("common.checking"))}</p>` : ""));
       } else {
         const d = bills.value;
         const sorted = [...d.bills].sort((a, b) => (b.latest_action.date || "").localeCompare(a.latest_action.date || ""));
-        cbox.innerHTML = `<p class="tiny muted">${esc(t("fresh.lastVerified", { when: fmtDateTime(d.fetched_at) }))}</p>
-          ${d.stale ? `<p class="stale-warning" role="status">${icon("alert")} ${esc(t("fresh.stale", { hours: Math.round(d.age_hours) }))}</p>` : ""}
-          <div class="grid grid-3">${sorted.slice(0, 3).map(congressMini).join("")}</div>`;
+        fill("bills", `${staleLine(d)}<ul class="urows">${sorted.slice(0, 3).map(rowBill).join("")}</ul>${freshTiny(d)}`);
       }
     }
-  }
-  function briefCardPolicy(d, fetchedAt) {
-    const ex = verified(d) ? d.explanation : null;
-    return `<article class="card brief-card">
-      <div class="card-meta">${ex ? legalKindChip(ex) : `<span class="chip">${esc(t(`cat.${d.category}`))}</span>`}${policyStateBadge(d)}</div>
-      <h3>${esc(ex ? L(ex.headline) : d.title)}</h3>
-      ${ex ? `<p class="official-title" lang="en">${esc(d.title)}</p>` : ""}
-      <div class="card-meta"><span>${esc(agencyList(d.agencies))}</span><span>${esc(t("brief.published", { date: fmtDate(d.publication_date) }))}</span></div>
-      ${ex ? `${unconfirmed(d) ? `<p>${statusChip(d)}</p>` : ""}<p class="simple-summary"><strong>${esc(t("brief.inSimpleTerms"))}:</strong> ${esc(firstSentences(L(ex.simple_terms)))}</p>`
-           : `<p>${statusChip(d)}</p><p class="simple-summary"><strong>${esc(t("about.doc"))}:</strong> ${esc(plainPolicy(d))}</p>`}
-      <p class="tiny muted">${esc(t("brief.lastChecked", { when: fmtDateTime(fetchedAt) }))}</p>
-      <div class="card-actions"><a class="btn small primary" href="#/policy/${esc(d.id)}">${esc(ex ? t("ex.read") : t("common.readMore"))}</a>${ext(d.url, t("common.officialSource"))}</div>
-    </article>`;
-  }
-  function briefCardNews(n, fetchedAt) {
-    return `<article class="card brief-card">
-      <div class="card-meta"><span class="chip">${esc(n.feed === "alert" ? t("dn.alert") : t("brief.pressRelease"))}</span></div>
-      <h3 lang="en">${esc(n.title)}</h3>
-      <div class="card-meta"><span>${esc(agencyName(n.source))}</span><span>${esc(t("brief.published", { date: fmtDate(n.published) }))}</span></div>
-      <p class="simple-summary"><strong>${esc(t("brief.inSimpleTerms"))}:</strong> ${esc(t("brief.pressNote"))}</p>
-      ${n.summary ? `<p class="small" lang="en"><span class="muted">${esc(t("brief.agencyWords"))}:</span> “${esc(truncate(n.summary, 200))}”</p>` : ""}
-      ${state.lang === "es" ? `<p class="lang-note">${esc(t("news.official"))}</p>` : ""}
-      <p class="tiny muted">${esc(t("brief.lastChecked", { when: fmtDateTime(fetchedAt) }))}</p>
-      <div class="card-actions">${ext(n.url, t("common.readMore"), "btn small primary")}</div>
-    </article>`;
-  }
-  function congressMini(b) {
-    return `<a class="card clickable bill-card" href="#/bill/${esc(b.key)}">
-      <div class="card-meta"><span class="bill-num">${esc(b.label)}</span>${statusBadge(b.status.status)}</div>
-      <h3 lang="en">${esc(b.title)}</h3>
-      <p class="small"><strong>${esc(t("bill.lastAction"))} (${esc(fmtDate(b.latest_action.date))}):</strong> <span lang="en">${esc(truncate(b.latest_action.text, 140))}</span></p>
-      <p class="tiny muted" style="margin:0">${esc(t("common.readMore"))} →</p></a>`;
+    // ---- USCIS: the agency's own newest announcements ----
+    {
+      if (news.status === "fulfilled" && news.value.items.length) {
+        const recent = [...news.value.items].sort((a, b) => (b.published || "").localeCompare(a.published || "")).slice(0, 3);
+        fill("agency", `<p class="brief-status">${icon("megaphone")} ${esc(t("brief.pressNote"))}</p>
+          ${state.lang === "es" ? `<p class="lang-note">${esc(t("news.official"))}</p>` : ""}
+          ${staleLine(news.value)}<ul class="urows">${recent.map(rowAgency).join("")}</ul>${freshTiny(news.value)}`);
+      } else fill("agency", none(news.value && news.value.refreshing ? t("common.checking") : t("news.none")));
+    }
   }
   function updateCardBill(b) {
     const what = b.explain ? L(b.explain.what) : truncate(b.crs_summary?.text || "", 220);
-    return `<article class="card bill-card">
-      <div class="card-meta"><span class="chip">${esc(t("kind.bill"))}</span><span class="chip">${esc(topicLabel(b.topics[0]))}</span>${statusBadge(b.status.status)}</div>
+    return `<article class="card bill-card k-${kindOfBill(b)}">
+      <div class="card-meta">${kindTag(kindOfBill(b), t("kind.bill"))}<span class="chip">${esc(topicLabel(b.topics[0]))}</span>${statusBadge(b.status.status)}</div>
       <span class="bill-num">${esc(b.label)}</span>
       <h3 lang="en">${esc(b.title)}</h3>
       <div class="card-meta"><span>${esc(t("bill.lastAction"))}: ${esc(fmtDate(b.latest_action.date))}</span></div>
@@ -1077,24 +1161,26 @@
   // Library and books
   // =====================================================================
   function bookCard(book) {
-    const tp = data.topics.find((x) => x.book === book.id);
     const prog = bookProgress(book);
     const pct = prog.total ? Math.round((prog.done / prog.total) * 100) : 0;
-    return `<a class="card clickable book-card" href="#/book/${esc(book.id)}">
-      <span class="book-spine">${icon(tp ? tp.icon : "book")}</span>
-      <span><h3>${esc(L(book.title))}</h3>
-        <p class="small muted" style="margin:0 0 .6rem">${esc(L(book.subtitle))}</p>
-        <span class="card-meta" style="margin-bottom:.4rem"><span>${esc(t("common.chapters", { n: book.chapters.length }))}</span><span>${esc(t("library.progress", { a: prog.done, b: prog.total }))}</span></span>
+    return `<a class="book-card" href="#/book/${esc(book.id)}">
+      ${bookCover(book)}
+      <span class="book-info"><h3>${esc(L(book.title))}</h3>
+        <p class="small muted book-sub">${esc(L(book.subtitle))}</p>
+        <span class="book-meta"><span>${esc(t("common.chapters", { n: book.chapters.length }))}</span>${pct === 100 ? `<span class="badge ok">${icon("check")} ${esc(t("reader.complete"))}</span>` : ""}</span>
         <span class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${pct}" aria-label="${esc(t("library.progress", { a: prog.done, b: prog.total }))}"><span style="width:${pct}%"></span></span>
+        <span class="tiny muted">${esc(t("library.progress", { a: prog.done, b: prog.total }))}</span>
       </span></a>`;
   }
   async function viewLibrary(view) {
     view.innerHTML = `
-      <span class="eyebrow">${esc(t("nav.library"))}</span>
-      <h1>${esc(t("library.title"))}</h1>
-      <p class="muted" style="max-width:62ch">${esc(t("library.sub"))}</p>
-      <div class="grid grid-2" style="margin-top:1.5rem">${data.books.map(bookCard).join("")}</div>
-      <p class="tiny muted" style="margin-top:1.5rem">${esc(t("library.contentNote"))}</p>`;
+      <header class="page-head">
+        <span class="eyebrow">${esc(t("nav.library"))}</span>
+        <h1>${esc(t("library.title"))}</h1>
+        <p class="lede">${esc(t("library.sub"))}</p>
+      </header>
+      <div class="book-grid">${data.books.map(bookCard).join("")}</div>
+      <p class="tiny muted" style="margin-top:2rem">${esc(t("library.contentNote"))}</p>`;
   }
   async function viewBook(view, route, alive) {
     const book = findBook(route.id);
@@ -1102,22 +1188,31 @@
     const tp = data.topics.find((x) => x.book === book.id);
     const prog = bookProgress(book);
     const next = book.chapters.find((c) => !chapterProgress(`${book.id}/${c.id}`).done) || book.chapters[0];
+    const pctBook = prog.total ? Math.round((prog.done / prog.total) * 100) : 0;
     view.innerHTML = `
       <a class="crumb" href="#/library">${icon("arrowLeft")} ${esc(t("library.title"))}</a>
-      <section class="hero" style="margin-top:1rem">
-        <span class="eyebrow">${esc(tp ? L(tp.title) : t("nav.library"))}</span>
-        <h1>${esc(L(book.title))}</h1>
-        <p>${esc(L(book.subtitle))}</p>
-        <p class="meta">${esc(t("common.chapters", { n: book.chapters.length }))} · ${esc(t("library.progress", { a: prog.done, b: prog.total }))}</p>
-        <a class="btn primary" href="#/read/${esc(book.id)}/${esc(next.id)}">${esc(prog.done ? t("book.resume") : t("book.start"))} ${icon("arrowRight")}</a>
+      <section class="book-hero cover-${esc(book.id)}">
+        ${bookCover(book, "cover-lg")}
+        <div class="book-hero-text">
+          <span class="eyebrow">${esc(tp ? L(tp.title) : t("nav.library"))}</span>
+          <h1>${esc(L(book.title))}</h1>
+          <p class="lede">${esc(L(book.subtitle))}</p>
+          <div class="book-hero-prog">
+            <span class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${pctBook}" aria-label="${esc(t("library.progress", { a: prog.done, b: prog.total }))}"><span style="width:${pctBook}%"></span></span>
+            <span class="small muted">${esc(t("common.chapters", { n: book.chapters.length }))} · ${esc(t("library.progress", { a: prog.done, b: prog.total }))}</span>
+          </div>
+          <a class="btn primary" href="#/read/${esc(book.id)}/${esc(next.id)}">${esc(prog.done ? t("book.resume") : t("book.start"))} ${icon("arrowRight")}</a>
+        </div>
       </section>
       <section class="section"><h2>${esc(t("book.chapters"))}</h2>
         <ol class="chapter-list">${book.chapters.map((c, i) => {
           const p = chapterProgress(`${book.id}/${c.id}`);
-          return `<li class="chapter-item ${p.done ? "done" : ""}"><a href="#/read/${esc(book.id)}/${esc(c.id)}">
+          const pct = p.done ? 100 : Math.round(p.pct || 0);
+          return `<li class="chapter-item ${p.done ? "done" : ""}${pct && !p.done ? " started" : ""}"><a href="#/read/${esc(book.id)}/${esc(c.id)}">
             <span class="chapter-num" aria-hidden="true">${p.done ? icon("check") : i + 1}</span>
-            <span><h3>${esc(L(c.title))}</h3><p>${esc(L(c.summary))}</p></span>
-            <span class="tiny muted">${c.time_sensitive ? `<span class="badge warn">${esc(t("reader.timeSensitive"))}</span>` : esc(t("home.minutes", { n: c.reading_minutes || 3 }))}</span>
+            <span class="chapter-text"><h3>${esc(L(c.title))}</h3><p>${esc(L(c.summary))}</p>
+              <span class="chapter-prog"><span class="progress thin" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${pct}" aria-label="${esc(t("reader.pctRead", { n: pct }))}"><span style="width:${pct}%"></span></span></span></span>
+            <span class="chapter-side tiny muted">${c.time_sensitive ? `<span class="badge warn">${esc(t("reader.timeSensitive"))}</span>` : ""}<span>${esc(t("home.minutes", { n: c.reading_minutes || 3 }))}</span></span>
           </a></li>`;
         }).join("")}</ol>
       </section>
@@ -1170,28 +1265,41 @@
         ${s.supports ? `<div class="tiny muted"><span>${esc(t("reader.supports", { text: "" }))}</span><span lang="en">${esc(s.supports)}</span>${state.lang === "es" ? ` <span>${esc(t("reader.supportsEn"))}</span>` : ""}</div>` : ""}
       </li>`).join("");
 
+    const dark = document.documentElement.dataset.theme === "dark";
     view.innerHTML = `
       <article class="reader" data-key="${esc(ch._key)}">
         <div class="reader-top">
           <a class="crumb" href="#/book/${esc(book.id)}">${icon("arrowLeft")} ${esc(L(book.title))}</a>
-          <span class="tiny muted">${esc(t("common.of", { a: ch._index + 1, b: book.chapters.length }))}</span>
+          <span class="ch-dots" aria-label="${esc(t("common.of", { a: ch._index + 1, b: book.chapters.length }))}" role="img">
+            ${book.chapters.map((c, i) => `<span class="${i === ch._index ? "on" : chapterProgress(`${book.id}/${c.id}`).done ? "done" : ""}"></span>`).join("")}
+            <span class="tiny muted" aria-hidden="true">${esc(t("common.of", { a: ch._index + 1, b: book.chapters.length }))}</span></span>
         </div>
-        <span class="eyebrow">${esc(t("common.chapter", { n: ch._index + 1 }))}</span>
-        <h1>${esc(L(ch.title))}</h1>
-        <div class="reader-meta">
-          <span>${esc(t("home.minutes", { n: ch.reading_minutes || 3 }))}</span>
-          <span>${esc(t("reader.lastVerified", { date: fmtDate(ch.last_verified) }))}</span>
-          ${p.done ? `<span class="badge ok">${esc(t("reader.complete"))}</span>` : ""}
-        </div>
+        <header class="reader-head">
+          <span class="eyebrow">${esc(t("common.chapter", { n: ch._index + 1 }))} · ${esc(L(book.title))}</span>
+          <h1>${esc(L(ch.title))}</h1>
+          <div class="reader-meta">
+            <span>${icon("clock")} ${esc(t("home.minutes", { n: ch.reading_minutes || 3 }))}</span>
+            <span>${icon("check")} ${esc(t("reader.lastVerified", { date: fmtDate(ch.last_verified) }))}</span>
+            ${p.done ? `<span class="badge ok">${esc(t("reader.complete"))}</span>` : ""}
+          </div>
+        </header>
 
-        <div class="reader-toolbar">
+        <div class="reader-toolbar" role="toolbar" aria-label="${esc(t("reader.toolbar"))}">
           <div class="segmented" role="radiogroup" aria-label="${esc(t("settings.level"))}" data-setting="level-inline">
             ${["simple", "standard", "detailed"].map((lv) => `<button type="button" role="radio" aria-checked="${lv === state.level}" data-value="${lv}">${esc(t(`level.${lv}`))}</button>`).join("")}
           </div>
-          <span style="display:flex;gap:.4rem">
+          <div class="tb-group">
+            <div class="lang-toggle mini" role="group" aria-label="${esc(t("reader.lang"))}">
+              <button type="button" data-lang="en" aria-pressed="${state.lang === "en"}">EN</button><button type="button" data-lang="es" aria-pressed="${state.lang === "es"}">ES</button>
+            </div>
+            <span class="tb-pair" role="group" aria-label="${esc(t("settings.textSize"))}">
+              <button class="tb-btn" type="button" data-action="font-down" aria-label="${esc(t("settings.smaller"))}"><span aria-hidden="true" class="aa-s">A</span></button>
+              <button class="tb-btn" type="button" data-action="font-up" aria-label="${esc(t("settings.larger"))}"><span aria-hidden="true" class="aa-l">A</span></button>
+            </span>
+            <button class="tb-btn" type="button" data-action="theme-toggle" aria-label="${esc(t("theme.toggle"))}" aria-pressed="${dark}">${icon(dark ? "sun" : "moon")}</button>
             ${bookmarkButton("chapter", ch._key, ch.title)}
-            <button class="btn small" type="button" data-action="settings" aria-label="${esc(t("settings.title"))}">${icon("settings")}</button>
-          </span>
+            <button class="tb-btn" type="button" data-action="settings" aria-label="${esc(t("settings.title"))}">${icon("settings")}</button>
+          </div>
         </div>
         <p class="level-note">${esc(t(`level.${state.level}.note`))} ${esc(t("reader.hlHelp"))}</p>
 
@@ -1205,13 +1313,13 @@
           ${paras.map((text, i) => `<p data-p="${i}">${paragraphHtml(text, hls.filter((h) => h.p === i))}</p>`).join("")}
         </div>
 
-        ${ch.definitions?.length ? `<section class="section" aria-labelledby="defs"><h2 id="defs">${esc(t("reader.definitions"))}</h2>
+        ${ch.definitions?.length ? `<section class="section glossary" aria-labelledby="defs"><h2 id="defs">${icon("book")} ${esc(t("reader.definitions"))}</h2>
           <dl class="definitions">${ch.definitions.map((d) => `<div><dt>${esc(L(d.term))}</dt><dd>${esc(L(d.definition))}</dd></div>`).join("")}</dl></section>` : ""}
 
-        ${ch.example ? `<aside class="callout example"><h3>${esc(t("reader.example"))}</h3><p>${esc(L(ch.example))}</p>
+        ${ch.example ? `<aside class="callout example"><h3>${icon("bulb")} ${esc(t("reader.example"))}</h3><p>${esc(L(ch.example))}</p>
           <p class="tiny muted">${esc(t("reader.exampleNote"))}</p></aside>` : ""}
 
-        ${ch.why_it_matters ? `<aside class="callout why"><h3>${esc(t("reader.why"))}</h3><p>${esc(L(ch.why_it_matters))}</p></aside>` : ""}
+        ${ch.why_it_matters ? `<aside class="callout why"><h3>${icon("star")} ${esc(t("reader.why"))}</h3><p>${esc(L(ch.why_it_matters))}</p></aside>` : ""}
 
         <section class="section" aria-labelledby="srcs"><h2 id="srcs">${esc(t("reader.sources"))}</h2>
           <ul class="sources">${sources}</ul>
@@ -1219,11 +1327,11 @@
         </section>
 
         <div id="end-sentinel" aria-hidden="true" style="height:1px"></div>
-        ${!next ? `<div class="done-banner"><h3>${esc(t("reader.bookDone"))}</h3><a class="btn" href="#/book/${esc(book.id)}">${esc(t("reader.backToBook"))}</a></div>` : ""}
+        ${!next ? `<div class="done-banner">${icon("seal")}<h3>${esc(t("reader.bookDone"))}</h3><a class="btn" href="#/book/${esc(book.id)}">${esc(t("reader.backToBook"))}</a></div>` : ""}
 
         <nav class="chapter-nav" aria-label="${esc(t("book.chapters"))}">
-          ${prev ? `<a class="prev" href="#/read/${esc(book.id)}/${esc(prev.id)}"><small>← ${esc(t("reader.prev"))}</small><strong>${esc(L(prev.title))}</strong></a>` : '<span aria-hidden="true"></span>'}
-          ${next ? `<a class="next" href="#/read/${esc(book.id)}/${esc(next.id)}"><small>${esc(t("reader.next"))} →</small><strong>${esc(L(next.title))}</strong></a>` : `<a class="next" href="#/book/${esc(book.id)}"><small>${esc(t("reader.backToBook"))}</small><strong>${esc(L(book.title))}</strong></a>`}
+          ${prev ? `<a class="prev" href="#/read/${esc(book.id)}/${esc(prev.id)}">${icon("arrowLeft", "cn-arrow")}<span><small>${esc(t("reader.prev"))}</small><strong>${esc(L(prev.title))}</strong></span></a>` : '<span aria-hidden="true"></span>'}
+          ${next ? `<a class="next" href="#/read/${esc(book.id)}/${esc(next.id)}"><span><small>${esc(t("reader.next"))}</small><strong>${esc(L(next.title))}</strong></span>${icon("arrowRight", "cn-arrow")}</a>` : `<a class="next" href="#/book/${esc(book.id)}"><span><small>${esc(t("reader.backToBook"))}</small><strong>${esc(L(book.title))}</strong></span>${icon("arrowRight", "cn-arrow")}</a>`}
         </nav>
       </article>`;
 
@@ -1244,10 +1352,20 @@
     bar.innerHTML = "<span></span>";
     bar.setAttribute("aria-hidden", "true");
     document.body.appendChild(bar);
-    let saveTimer;
+    let saveTimer, lastY = window.scrollY;
     progressHandler = () => {
       const body = $(".reading-body");
       if (!body) return;
+      // Distraction-free reading: the toolbar slides away while scrolling down
+      // and comes back on scroll up (or when it holds keyboard focus).
+      const tb = $(".reader-toolbar");
+      if (tb) {
+        const y = window.scrollY;
+        if (Math.abs(y - lastY) > 6) {
+          tb.classList.toggle("tb-hidden", y > lastY && y > 420 && !tb.contains(document.activeElement));
+          lastY = y;
+        }
+      }
       const rect = body.getBoundingClientRect();
       const total = rect.height - window.innerHeight * 0.5;
       const pct = Math.max(0, Math.min(100, ((window.innerHeight * 0.5 - rect.top) / Math.max(total, 1)) * 100));
@@ -1362,17 +1480,25 @@
   const openPolicy = new Set();
 
   const CTABS = [["bills", "tab.bills"], ["laws", "tab.laws"], ["executive", "tab.executive"], ["rules", "tab.rules"], ["courts", "tab.courts"], ["news", "tab.news"]];
+  const CTAB_ICON = { bills: "draft", laws: "seal", executive: "flag", rules: "doc", courts: "gavel", news: "megaphone" };
+  function kindLegend() {
+    return `<ul class="kind-legend" aria-label="${esc(t("home.updatesKinds"))}">${["proposed", "law", "rule", "court", "exec", "agency"].map((k) =>
+      `<li class="k-${k}">${icon(KIND_ICON[k])}${esc(t(`kind.legend.${k}`))}</li>`).join("")}</ul>`;
+  }
   let currentPolicyGroup = "rules";
   async function viewCongress(view, route, alive) {
     let tab = route.tab === "policy" ? "rules" : route.tab;
     if (!CTABS.some(([id]) => id === tab)) tab = "bills";
     view.innerHTML = `
-      <span class="eyebrow">${esc(t("nav.congress"))}</span>
-      <h1>${esc(t("congress.title"))}</h1>
-      <p class="muted" style="max-width:66ch">${esc(t("congress.sub"))}</p>
+      <header class="page-head">
+        <span class="eyebrow">${esc(t("nav.congress"))}</span>
+        <h1>${esc(t("congress.title"))}</h1>
+        <p class="lede">${esc(t("congress.sub"))}</p>
+      </header>
+      ${kindLegend()}
       <details class="kinds"><summary>${icon("info")} ${esc(t("kinds.toggle"))}</summary><p>${esc(t("congress.kinds"))}</p></details>
       <nav class="pill-tabs" aria-label="${esc(t("congress.title"))}">
-        ${CTABS.map(([id, key]) => `<a href="#/congress/${id}" ${id === tab ? 'aria-current="page"' : ""}>${esc(t(key))}</a>`).join("")}
+        ${CTABS.map(([id, key]) => `<a class="tab-${id}" href="#/congress/${id}" ${id === tab ? 'aria-current="page"' : ""}>${icon(CTAB_ICON[id])}${esc(t(key))}</a>`).join("")}
       </nav>
       <div id="tab-body"><div class="skeleton"></div></div>`;
     const body = $("#tab-body");
@@ -1399,8 +1525,8 @@
     body.innerHTML = `${freshnessLine("news", d)}
       <aside class="callout info"><p>${esc(t("news.intro"))}</p></aside>
       ${state.lang === "es" ? `<p class="lang-note">${esc(t("news.official"))}</p>` : ""}
-      <div class="grid" style="gap:1rem">${d.items.length ? d.items.map((n) => `<article class="card">
-        <div class="card-meta"><span class="chip">${esc(t("brief.pressRelease"))}</span><span>${esc(agencyName(n.source))}</span><span>${esc(t("brief.published", { date: fmtDate(n.published) }))}</span></div>
+      <div class="grid" style="gap:1rem">${d.items.length ? d.items.map((n) => `<article class="card k-agency">
+        <div class="card-meta">${kindTag("agency", n.feed === "alert" ? t("dn.alert") : t("brief.pressRelease"))}<span>${esc(agencyName(n.source))}</span><span>${esc(t("brief.published", { date: fmtDate(n.published) }))}</span></div>
         <h3 lang="en">${esc(n.title)}</h3>
         ${n.summary ? `<p class="small" lang="en">${esc(n.summary)}</p>` : ""}
         <div class="card-actions">${ext(n.url, t("common.readMore"), "btn small primary")}</div>
@@ -1411,9 +1537,10 @@
   function storyCard(s) {
     const [date] = [s.edition];
     const slug = s.id.slice(date.length + 1);
-    return `<article class="card brief-card">
-      <div class="card-meta"><span class="chip kind-chip">${esc(t(`ek.${s.event_kind}`))}</span><span class="badge ok">${icon("check")} ${esc(t("dn.verifiedBadge"))}</span></div>
-      <h3>${esc(L(s.headline))}</h3>
+    const kind = kindOfEvent(s.event_kind);
+    return `<article class="card brief-card story-card k-${kind}">
+      <div class="card-meta">${kindTag(kind, t(`ek.${s.event_kind}`))}<span class="badge ok">${icon("check")} ${esc(t("dn.verifiedBadge"))}</span></div>
+      <h3><a class="stretched" href="#/news/${esc(date)}/${esc(slug)}">${esc(L(s.headline))}</a></h3>
       <div class="card-meta"><span>${esc(s.primary_source.publisher)}</span><span>${esc(t("dn.published", { date: fmtDate(s.primary_source.published) }))}</span></div>
       <p class="simple-summary">${esc(truncate(L(s.what_happened), 230))}</p>
       <p class="tiny muted">${esc(t("dn.verifiedOn", { date: fmtDate(s.review.checked_on) }))}</p>
@@ -1426,13 +1553,18 @@
     try { d = await loadLive("daily-news"); } catch { view.innerHTML = `<div class="empty"><p>${esc(t("common.unavailable"))}</p></div>`; return; }
     if (!alive()) return;
     const editions = d.editions.filter((e) => e.stories.length && (!route.date || e.date === route.date));
-    view.innerHTML = `<span class="eyebrow">${esc(t("dn.title"))}</span><h1>${esc(route.date ? t("dn.edition", { date: fmtDate(route.date) }) : t("dn.archive"))}</h1>
-        <p class="muted" style="max-width:62ch">${esc(t("dn.archiveSub"))}</p>${route.date ? `<p><a href="#/news">← ${esc(t("dn.backArchive"))}</a></p>` : ""}
-      ${editions.length ? editions.map((e) => `<section class="section" aria-label="${esc(t("dn.edition", { date: fmtDate(e.date) }))}">
-        <div class="section-head"><h2><a href="#/news/${esc(e.date)}">${esc(t("dn.edition", { date: fmtDate(e.date) }))}</a></h2></div>
-        <p class="small muted">${esc(t("dn.count", { n: e.stories.length, target: e.target }))}${e.not_verified_count ? ` · ${esc(t("dn.notVerified", { n: e.not_verified_count }))}` : ""}</p>
-        ${e.note && e.stories.length < e.target ? `<p class="small">${esc(L(e.note))}</p>` : ""}
-        <div class="grid grid-2">${e.stories.map(storyCard).join("")}</div></section>`).join("")
+    view.innerHTML = `${route.date ? `<a class="crumb" href="#/news">${icon("arrowLeft")} ${esc(t("dn.backArchive"))}</a>` : ""}
+      <header class="masthead">
+        <span class="mh-kicker">${esc(t("dn.title"))}</span>
+        <h1>${esc(route.date ? t("dn.edition", { date: fmtDate(route.date) }) : t("dn.archive"))}</h1>
+        <p class="mh-sub">${esc(t("dn.archiveSub"))}</p>
+      </header>
+      ${kindLegend()}
+      ${editions.length ? editions.map((e) => `<section class="edition" aria-label="${esc(t("dn.edition", { date: fmtDate(e.date) }))}">
+        <div class="edition-head"><h2><a href="#/news/${esc(e.date)}">${esc(t("dn.edition", { date: fmtDate(e.date) }))}</a></h2>
+        <p class="small muted">${esc(t("dn.count", { n: e.stories.length, target: e.target }))}${e.not_verified_count ? ` · ${esc(t("dn.notVerified", { n: e.not_verified_count }))}` : ""}</p></div>
+        ${e.note && e.stories.length < e.target ? `<p class="small edition-note">${esc(L(e.note))}</p>` : ""}
+        <div class="news-grid">${e.stories.map(storyCard).join("")}</div></section>`).join("")
       : `<div class="empty"><p>${esc(t("dn.empty"))}</p></div>`}`;
   }
   async function viewStory(view, route, alive) {
@@ -1447,11 +1579,12 @@
     const p = (x) => `<p>${esc(L(x))}</p>`;
     const sources = s.sources.map((x) => `<li><a href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener noreferrer" lang="en">${esc(x.title)}<span class="sr-only"> ${esc(t("common.newTab"))}</span></a>
       <span class="tiny muted"> · ${esc(x.publisher || "")} · ${esc(t(`dn.kind.${x.kind}`))}${x.published ? ` · ${esc(t("dn.published", { date: fmtDate(x.published) }))}` : ""}</span></li>`).join("");
-    view.innerHTML = `<article class="explainer">
-      <p><a href="#/news/${esc(s.edition)}">← ${esc(t("dn.edition", { date: fmtDate(s.edition) }))}</a></p>
+    const kind = kindOfEvent(s.event_kind);
+    view.innerHTML = `<a class="crumb" href="#/news/${esc(s.edition)}">${icon("arrowLeft")} ${esc(t("dn.edition", { date: fmtDate(s.edition) }))}</a>
+      <article class="explainer article k-${kind}">
       <span class="eyebrow">${esc(s.primary_source.publisher)} · ${esc(t("dn.published", { date: fmtDate(s.primary_source.published) }))}</span>
       <h1>${esc(L(s.headline))}</h1>
-      <div class="card-meta"><span class="chip kind-chip">${esc(t(`ek.${s.event_kind}`))}</span><span class="badge ok">${icon("check")} ${esc(t("dn.verifiedBadge"))} · ${esc(fmtDate(s.review.checked_on))}</span></div>
+      <div class="card-meta">${kindTag(kind, t(`ek.${s.event_kind}`))}<span class="badge ok">${icon("check")} ${esc(t("dn.verifiedBadge"))} · ${esc(fmtDate(s.review.checked_on))}</span></div>
       <div class="card-actions">${ext(s.primary_source.url, t("dn.source"), "btn small primary")}</div>
       ${sec(1, t("dn.s1"), p(s.what_happened))}
       ${sec(2, t("dn.s2"), p(s.why_it_matters))}
@@ -1501,7 +1634,7 @@
   // (content checked, current legal status not confirmed; shown with a warning).
   const verified = (item) => item && ["verified", "status_unconfirmed"].includes(item.review_status) && item.explanation;
   const unconfirmed = (item) => item && item.review_status === "status_unconfirmed";
-  function legalKindChip(ex) { return ex ? `<span class="chip kind-chip">${esc(t(`lk.${ex.legal_kind}`))}</span>` : ""; }
+  function legalKindChip(ex) { return ex ? kindTag(kindOfLegal(ex.legal_kind), t(`lk.${ex.legal_kind}`)) : ""; }
   // The label for an item, by state: no file / written but unchecked / legal status unconfirmed.
   function statusChip(item) {
     if (unconfirmed(item)) return `<span class="badge warn">${icon("alert")} ${esc(t("ex.unconfirmed"))}</span>`;
@@ -1565,15 +1698,16 @@
   function itemNav(list, index, hrefOf, labelOf) {
     const prev = list[index - 1], next = list[index + 1];
     return `<nav class="chapter-nav" aria-label="${esc(t("ex.next"))}">
-      ${prev ? `<a class="prev" href="${hrefOf(prev)}"><small>← ${esc(t("ex.prev"))}</small><strong>${esc(labelOf(prev))}</strong></a>` : '<span aria-hidden="true"></span>'}
-      ${next ? `<a class="next" href="${hrefOf(next)}"><small>${esc(t("ex.next"))} →</small><strong>${esc(labelOf(next))}</strong></a>` : '<span aria-hidden="true"></span>'}
+      ${prev ? `<a class="prev" href="${hrefOf(prev)}">${icon("arrowLeft", "cn-arrow")}<span><small>${esc(t("ex.prev"))}</small><strong>${esc(labelOf(prev))}</strong></span></a>` : '<span aria-hidden="true"></span>'}
+      ${next ? `<a class="next" href="${hrefOf(next)}"><span><small>${esc(t("ex.next"))}</small><strong>${esc(labelOf(next))}</strong></span>${icon("arrowRight", "cn-arrow")}</a>` : '<span aria-hidden="true"></span>'}
     </nav>`;
   }
 
   function billCard(b) {
     const ex = verified(b) ? b.explanation : null;
-    return `<article class="card bill-card ex-card" id="bill-${esc(b.key)}">
-      <div class="card-meta"><span class="bill-num">${esc(b.label)}</span>${ex ? legalKindChip(ex) : ""}${statusBadge(b.status.status)}</div>
+    const kind = kindOfBill(b);
+    return `<article class="card bill-card ex-card k-${kind}" id="bill-${esc(b.key)}">
+      <div class="card-meta">${ex ? legalKindChip(ex) : kindTag(kind, kind === "law" ? t("lk.enacted_law") : t("lk.bill"))}<span class="bill-num">${esc(b.label)}</span>${statusBadge(b.status.status)}</div>
       <h3>${esc(ex ? L(ex.headline) : b.title)}</h3>
       ${ex ? `<p class="official-title" lang="en">${esc(t("ex.officialTitle"))}: ${esc(b.title)}</p>` : (state.lang === "es" ? `<p class="lang-note">${esc(t("bill.officialTitle"))}</p>` : "")}
       ${stepper(b)}
@@ -1661,11 +1795,11 @@
         <div class="official-text" lang="en">${esc(b.crs_summary.text)}</div></details>` : "";
     view.innerHTML = `
       <a class="crumb" href="#/congress/${isLaw ? "laws" : "bills"}">${icon("arrowLeft")} ${esc(t("ex.backBills"))}</a>
-      <article class="reader explainer" style="margin-top:1rem">
+      <article class="reader explainer article k-${kindOfBill(b)}" style="margin-top:1rem">
         <span class="eyebrow">${esc(b.label)} · ${esc(congressLabel(b.congress))}</span>
         <h1>${esc(ex ? L(ex.headline) : b.title)}</h1>
         <p class="official-title" lang="en">${esc(t("ex.officialTitle"))}: ${esc(b.title)}</p>
-        <div class="card-meta">${ex ? legalKindChip(ex) : ""}${statusBadge(st)}</div>
+        <div class="card-meta">${ex ? legalKindChip(ex) : kindTag(kindOfBill(b), isLaw ? t("lk.enacted_law") : t("lk.bill"))}${statusBadge(st)}</div>
         <div class="reader-meta">
           <span>${esc(t("bill.introduced"))}: ${esc(fmtDate(b.introduced))}</span>
           <span>${esc(t("bill.sponsor"))}: ${esc(b.sponsors.map((s) => s.name).join(", ") || "—")}</span>
@@ -1727,8 +1861,9 @@
   }
   function policyCard(doc) {
     const ex = verified(doc) ? doc.explanation : null;
-    return `<article class="card ex-card" id="policy-${esc(doc.id)}">
-      <div class="card-meta">${ex ? legalKindChip(ex) : `<span class="chip">${esc(docTypeLabel(doc.doc_type))}</span>`}${policyStateBadge(doc)}
+    const kind = kindOfDoc(doc);
+    return `<article class="card ex-card k-${kind}" id="policy-${esc(doc.id)}">
+      <div class="card-meta">${ex ? legalKindChip(ex) : kindTag(kind, docTypeLabel(doc.doc_type))}${policyStateBadge(doc)}
         ${doc.comments_open ? `<span class="badge info">${esc(t("pstate.commentsOpen", { date: fmtDate(doc.comments_close_on) }))}</span>` : ""}</div>
       <h3>${esc(ex ? L(ex.headline) : doc.title)}</h3>
       ${ex ? `<p class="official-title" lang="en">${esc(t("ex.officialTitle"))}: ${esc(doc.title)}</p>` : ""}
@@ -1778,11 +1913,11 @@
       <p class="tiny muted">${esc(t("fresh.lastVerified", { when: fmtDateTime(d.fetched_at) }))}</p></div>`;
     view.innerHTML = `
       <a class="crumb" href="#/congress/${group}">${icon("arrowLeft")} ${esc(t("ex.backPolicy"))}</a>
-      <article class="reader explainer" style="margin-top:1rem">
+      <article class="reader explainer article k-${kindOfDoc(doc)}" style="margin-top:1rem">
         <span class="eyebrow">${esc(agencyList(doc.agencies))} · ${esc(t("brief.published", { date: fmtDate(doc.publication_date) }))}</span>
         <h1>${esc(ex ? L(ex.headline) : doc.title)}</h1>
         <p class="official-title" lang="en">${esc(t("ex.officialTitle"))}: ${esc(doc.title)} (FR Doc. ${esc(doc.id)})</p>
-        <div class="card-meta">${ex ? legalKindChip(ex) : `<span class="chip">${esc(docTypeLabel(doc.doc_type))}</span>`}${policyStateBadge(doc)}</div>
+        <div class="card-meta">${ex ? legalKindChip(ex) : kindTag(kindOfDoc(doc), docTypeLabel(doc.doc_type))}${policyStateBadge(doc)}</div>
         <div class="card-actions" style="margin-bottom:1.5rem">${ext(doc.url, t("fr.button"), "btn small primary")}${bookmarkButton("policy", doc.id, doc.title)}</div>
         ${ex ? explainerSections(ex, { isBill: false, liveStatus: live })
              : `${missingCallout(doc)}
@@ -1794,7 +1929,7 @@
   }
 
   function renderCourts(body) {
-    const link = (url, title, desc) => `<a class="card clickable" href="${esc(url)}" target="_blank" rel="noopener noreferrer">
+    const link = (url, title, desc) => `<a class="card clickable k-court" href="${esc(url)}" target="_blank" rel="noopener noreferrer">
       <h3>${esc(title)}</h3><p class="small muted" style="margin:0">${esc(desc)}</p><p class="tiny muted" style="margin:.4rem 0 0">${esc(url.replace("https://", ""))} ↗</p></a>`;
     body.innerHTML = `
       <h2>${esc(t("courts.title"))}</h2>
@@ -1864,9 +1999,9 @@
     }
     const books = data.books.map((b) => {
       const p = bookProgress(b); const pct = p.total ? Math.round((p.done / p.total) * 100) : 0;
-      return `<a class="card clickable" href="#/book/${esc(b.id)}"><h3>${esc(L(b.title))}</h3>
-        <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${pct}"><span style="width:${pct}%"></span></div>
-        <p class="tiny muted" style="margin:.5rem 0 0">${esc(t("library.progress", { a: p.done, b: p.total }))}</p></a>`;
+      return `<a class="cont-card" href="#/book/${esc(b.id)}">${bookCover(b, "cover-xs")}<span class="cont-body"><strong>${esc(L(b.title))}</strong>
+        <span class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${pct}" aria-label="${esc(t("library.progress", { a: p.done, b: p.total }))}"><span style="width:${pct}%"></span></span>
+        <span class="tiny muted">${esc(t("library.progress", { a: p.done, b: p.total }))}</span></span></a>`;
     }).join("");
     const recent = state.history.map((h) => ({ h, ch: findChapter(h.key) })).filter((x) => x.ch).slice(0, 15);
     body.innerHTML = `<div class="grid grid-3">${books}</div>
@@ -2079,6 +2214,23 @@
         if (doc && card) { card.outerHTML = policyCard(doc); $(`[data-action="policy-explain"][data-id="${CSS.escape(id)}"]`)?.focus(); }
         break;
       }
+      case "home-tab": {
+        homeTab = target.dataset.tab;
+        $$('[data-action="home-tab"]').forEach((b) => b.setAttribute("aria-selected", String(b === target)));
+        $$(".updates .tab-panel").forEach((p) => { p.hidden = p.id !== `hp-${homeTab}`; });
+        break;
+      }
+      case "font-down": case "font-up": {
+        const step = target.dataset.action === "font-up" ? 0.1 : -0.1;
+        state.fontScale = Math.min(1.6, Math.max(0.85, Math.round((state.fontScale + step) * 100) / 100));
+        save(); applySettings(); toast(`${t("settings.textSize")}: ${Math.round(state.fontScale * 100)}%`);
+        break;
+      }
+      case "theme-toggle": {
+        state.theme = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+        save(); applySettings();
+        break;
+      }
       case "suggest": location.hash = `#/search?q=${encodeURIComponent(target.dataset.q)}`; break;
       case "clear-all":
         if (confirm(t("my.clearConfirm"))) {
@@ -2097,6 +2249,12 @@
   });
   document.addEventListener("keydown", (e) => {
     if ((e.key === "Enter" || e.key === " ") && e.target.matches?.("mark.hl")) { e.preventDefault(); e.target.click(); }
+    if ((e.key === "ArrowRight" || e.key === "ArrowLeft") && e.target.matches?.('[role="tab"]')) {
+      const tabs = $$('[role="tab"]', e.target.parentElement);
+      const i = tabs.indexOf(e.target) + (e.key === "ArrowRight" ? 1 : -1);
+      const nextTab = tabs[(i + tabs.length) % tabs.length];
+      nextTab.focus(); nextTab.click();
+    }
     if (e.key === "/" && !e.target.closest?.("input, textarea, select")) { e.preventDefault(); location.hash = "#/search"; }
   });
 

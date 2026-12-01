@@ -421,3 +421,23 @@ Browser (preview browser; static build served from `/newslens/` like GitHub Page
 2. **Daily editions need a person to run `/newslens-daily-news`** each day (or whenever wanted). No edition appears on days it isn't run; the homepage then says "No new edition has been published yet today" and shows the latest edition with its date.
 3. The CDC story's source has an internal inconsistency (signed Nov. 9 vs. issued Nov. 10; EDT vs. EST); the story avoids the conflicting details.
 4. No lawyer or professional translator has reviewed the explanations or news summaries.
+
+---
+
+## Version 3.0: visual redesign (December 1, 2026)
+
+**Goal:** a polished, App-Store-quality look (in the spirit of Apple Books / YouVersion) with its own identity, without changing any content, data, legal text, or warning. Backup before changing anything: git tag `v2.5-pre-redesign`. Only `static/style.css` and `static/app.js` (layout and labels for the new pieces) changed; no JSON content, explanations, sources or legal wording changed.
+
+| Area | What changed |
+|---|---|
+| Design system | Ivory / navy / gold tokens, stronger contrast and hierarchy, serif display type, softer shadows, page-change fade and gentle rise animations (turned off when the device asks for reduced motion). Dark mode redefines the tokens. |
+| Home | Featured reading has an original SVG illustration for its book's topic and the book's color; Continue reading is directly below it, with a personal progress ring ("1 of 27 chapters read · books started: 1"). Updates are one compact panel with four tabs (News, Policy, Congress, USCIS), **3 most recent items each**, plus a "See all" button. Long explanatory paragraphs moved into a "How these updates are checked" fold-out (text unchanged). The 9 book covers form a scrollable shelf. |
+| Daily Immigration News | Newspaper masthead (double rule, italic kicker), edition headers with a rule, the first story of each edition is a full-width lead. |
+| Congress & Policy | Each kind of update has its own color, icon and border style (proposed legislation dashed blue; enacted law solid green with a seal; agency regulation navy with a document icon; proposed rule dashed amber; court decision burgundy double border; executive action purple; agency notice dotted slate). A legend explains them. Freshness lines are compact pills; stale warnings keep their warning color and icon. |
+| Library | 9 distinct covers (colors coordinated with the palette, original line art: shelter, graduation cap, passport, green card, flag, doorway, courthouse, Capitol, scales). Chapter lists are one organized list with numbered circles, a gold ring for started chapters, a check for finished ones and a per-chapter progress bar. |
+| Reader | 1.24 rem serif text, 1.8 line height, about 66 characters per line; drop cap; hand-drawn-looking highlights; key terms as a glossary of cards with a gold top rule; examples in a dashed "story" box with an italic serif voice; "Why this matters" in a gold band; chapter dots at the top; previous/next cards with arrows. Toolbar: level, EN/ES, A−/A+, light/dark, save, settings; it hides while scrolling down. |
+| Phone | Native-style bottom bar with a gold pill on the active tab; all controls at least 44 px; no sideways scrolling at 375 px. |
+
+**Accuracy warnings kept (checked in the browser):** "Legal status unconfirmed" badge and banner (2026-16403, EN "Legal status unconfirmed" / ES "Situación legal sin confirmar"), "Explanation awaiting fact check", "No plain-language explanation yet", the "automated AI source check … not reviewed by a lawyer" line, the not-legal-advice disclaimer, stale-data warnings ("this information is 385 hours old…" in offline mode), and "Federal Register effective date" wording. These labels now also appear on the compact homepage rows.
+
+**Limitations of the redesign:** no web fonts are loaded (privacy and offline use), so the serif face depends on the device (Iowan Old Style on Apple devices, Palatino or Georgia elsewhere). Not tested on a real iPhone, with a screen reader, or in Firefox. Browser testing used the desktop app's preview browser (Chromium) with emulated sizes.

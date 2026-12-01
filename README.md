@@ -31,7 +31,7 @@ Nothing needs to be installed or paid for. The project's Python environment (`.v
 
 | Page | What you can do |
 |---|---|
-| **Home** | Featured reading (a different chapter each day); **Daily Immigration News** (up to five verified plain-language news summaries per day, plus the newest USCIS announcements labeled as the agency's own words); **Congress & Policy Updates** (Federal Register rules and executive actions with legal status, publication date and effective date shown separately, checked explanations first, newest first); **Bills in Congress**; Continue Reading; Explore Topics |
+| **Home** | Featured reading (a different chapter each day) with an original illustration for its topic; **Continue reading** directly below it, with your overall reading progress (a progress ring and "chapters read"); **Immigration updates**: a compact panel with four tabs (News · Policy · Congress · USCIS), each showing only the **3 most recent** items with their kind, date, source and status labels (including "Legal status unconfirmed" and "Explanation awaiting fact check"), the last-verified time, any stale-data warning, and a "See all" button; a shelf of the 9 book covers |
 | **Daily Immigration News archive** (`#/news`) | Every edition by date, newest first; each story has its own page with 6 sections: what happened, why it matters, who may be affected, background, what kind of development it is (proposal, regulation, court ruling, agency announcement…), and sources labeled as official, court record, or news reporting |
 | **Library** | 9 books and 27 chapters: Asylum, DACA, Visas, Green Cards, Citizenship, Deportation & Removal, Immigration Courts, How Immigration Law Is Made, and Know Your Rights |
 | **Reading a chapter** | Switch between **Simple**, **Standard**, and **Detailed** (separately written versions), and between English and Spanish. Select words to highlight them, save the chapter, and see key terms, an example, "Why this matters", and sources. The chapter is marked as read when you reach the end. |
@@ -45,6 +45,16 @@ Nothing needs to be installed or paid for. The project's Python environment (`.v
 | **My Library** | Saved items, highlights, reading progress, and history |
 | **Search** | A word search across chapters, key terms, bills, and policy documents |
 | **Settings** (Aa button) | Text size, reading level, and light / dark mode |
+
+### Look and feel (Version 3.0 redesign, December 2026)
+
+- **Palette:** warm ivory background (#F8F5EE), deep navy (#203A5B) for navigation, headings and buttons, muted gold (#C5A878) for accents. Every color is a token in `static/style.css`; dark mode redefines the tokens.
+- **Type:** serif headings and reading text (Iowan Old Style / Palatino / Georgia, already on the device: no web fonts are downloaded), system sans-serif for buttons and labels.
+- **Book covers:** each of the 9 books has its own cover color and an original line illustration drawn as inline SVG for NewsLens (no outside art or licenses).
+- **Kinds of updates:** proposed legislation, enacted laws, agency regulations, proposed rules, court decisions, executive actions and agency notices each have their own color, icon and border style (for example dashed for proposals, solid for laws, double for court decisions), with a legend on the Congress & Policy and News pages.
+- **Reader toolbar:** reading level, EN/ES, text size A−/A+, light/dark, save, and settings. On a phone it slides away while you scroll down and comes back when you scroll up.
+- **Phone:** bottom navigation bar, buttons at least 44 px tall, no sideways scrolling at 375 px.
+- The previous design is saved in git as the tag `v2.5-pre-redesign`.
 
 ## Where the information comes from
 
@@ -150,7 +160,7 @@ To rebuild without changing anything (for example, to fetch the latest official 
 7. **Congress & Policy → Bills:** click **Explain in simple terms** on a bill, and use the Status filter "Passed House". None of those should say "law".
 8. **Explainer pages:** in **Bills**, click **Read the explanation** on H.R. 1689; check the 8 numbered sections, the live status block, and the sources with "checked on" dates. Switch to **ES**. In **Agency rules & notices**, open the student-visa rule (2026-14439: "on hold by court order") the public charge rule (2026-14539, now verified, with its court status dated), and the birthright citizenship order (2026-16403), which must show the **Legal status unconfirmed** warning (what is uncertain, what would confirm it, records checked through Oct 20, 2026) above its explanation. The *Agency rules & notices* tab should say "Checked plain-language explanations: 56 of 56 (legal status unconfirmed: 6)" and the *Executive actions* tab "4 of 4 (legal status unconfirmed: 1)": 7 unconfirmed in total.
 9. **Search:** try the suggested questions.
-10. **Phone size:** make the browser window narrow. The bottom navigation bar appears, and nothing is cut off.
+10. **Phone size:** make the browser window narrow (375 px). The bottom navigation bar appears, nothing is cut off, and there is no sideways scrolling. In a chapter, scroll down: the reading toolbar slides away; scroll up and it comes back.
 
 ## Privacy
 
