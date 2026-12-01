@@ -38,6 +38,24 @@ def digits(text: str) -> list[str]:
     return sorted(re.sub(r"[,.]", "", n) for n in NUMBER.findall(text))
 
 
+MONTHS = ["jan(?:uary)?", "feb(?:ruary)?", "mar(?:ch)?", "apr(?:il)?", "may", "june?", "july?", "aug(?:ust)?", "sep(?:t(?:ember)?)?", "oct(?:ober)?", "nov(?:ember)?", "dec(?:ember)?"]
+
+
+def numbers_match(source: str, value: str) -> bool:
+    """Every number in the English must be kept. The only extra numbers allowed are month numbers for months the
+    English names (Chinese writes "11月" for "November")."""
+    from collections import Counter
+    want, got = Counter(digits(source)), Counter(digits(value))
+    if want - got:
+        return False
+    extra = got - want
+    if not extra:
+        return True
+    low = source.lower()
+    allowed = Counter(str(i + 1) for i, m in enumerate(MONTHS) for _ in range(len(re.findall(rf"\b{m}\b", low))))
+    return not (extra - allowed)
+
+
 def check(code: str) -> list[str]:
     path = I18N / f"{code}.json"
     if not path.exists():
@@ -65,7 +83,7 @@ def check(code: str) -> list[str]:
         missing = [i for i in set(IDENT.findall(source)) if i not in value]
         if missing and not key.endswith(".aliases"):
             problems.append(f"{code}: legal identifiers changed in {key}: {missing}")
-        if code != "en" and not key.endswith(".aliases") and digits(source) != digits(value):
+        if code != "en" and not key.endswith(".aliases") and not numbers_match(source, value):
             # Numbers (dates, amounts, ages, years) must be kept; Western digits are required.
             problems.append(f"{code}: numbers differ in {key}: {digits(source)} vs {digits(value)}")
     if strings.get("search.suggest", "").count("|") != 4:

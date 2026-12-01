@@ -51,7 +51,7 @@ def ok(key, source, value):
     if not key.endswith(".aliases"):
         if [i for i in set(ct.IDENT.findall(source)) if i not in value]:
             return "identifiers"
-        if ct.digits(source) != ct.digits(value):
+        if not ct.numbers_match(source, value):
             return "numbers"
     if key == "search.suggest" and value.count("|") != 4:
         return "suggest"

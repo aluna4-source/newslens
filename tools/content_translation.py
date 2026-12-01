@@ -103,7 +103,7 @@ def problem(source, value):
     lost = [i for i in set(ct.IDENT.findall(source)) if i not in value]
     if lost:
         return f"legal identifiers changed {lost}"
-    if ct.digits(source) != ct.digits(value):
+    if not ct.numbers_match(source, value):
         return "numbers differ"
     return ""
 
