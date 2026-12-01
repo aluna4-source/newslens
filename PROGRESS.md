@@ -7,7 +7,7 @@ This file is the single place that says what is finished and what is left, so wo
 
 - [x] **V3.0 redesign** (ivory / navy / gold, book covers, newspaper news, reader toolbar). Commit `45c1071`, backup tag `v2.5-pre-redesign`.
 - [x] **V4.0 Phase 1 code** (backup tag `v3.0-pre-tracker`): Track My Process (96 processes), dashboard, "Why is my application taking so long?", Explain It Simply (73 entries) and clickable words, 12-language picker with RTL, private mode, Clear my data, Privacy page, server logging reduced. Tests in `tests/test_v4_tracker_i18n.py`.
-- [ ] **Interface translations** (`static/i18n/<lang>.json`, about 1,403 strings each). A language is finished when `_meta.complete` is `true` and `.venv/bin/python tools/check_translation.py <lang>` prints 0 problems.
+- [~] **Interface translations** (done: zh, hi, es, fr, pt, id, ru, de; in progress: ar, bn, ur) (`static/i18n/<lang>.json`, about 1,403 strings each). A language is finished when `_meta.complete` is `true` and `.venv/bin/python tools/check_translation.py <lang>` prints 0 problems.
 - [ ] **Phase 2 content translations** (library chapters, legal explanations, news summaries) for the 10 new languages. See below.
 - [ ] Final testing in every language (RTL, keyboard, phone, dark mode), docs, commit.
 - [ ] Upload to GitHub (needs the owner's token; see README "How to update the public website").
@@ -19,6 +19,13 @@ Run `.venv/bin/python tools/check_translation.py --all` for the live numbers. Mi
 ## Phase 2 content translation status
 
 Run `.venv/bin/python tools/content_translation.py status` for the live numbers (chunks done per language).
+
+## Batch log
+
+- 2026-12-01: recovered partial interface translations from the interrupted run; Phase 1 commit `dcfd0c7`; pipeline `f2a931d`; interface batch `63bfce6`.
+- 2026-12-01: main search tolerates spelling mistakes; new news editions are queued for translation automatically
+  (`tools/content_translation.py todo news`, documented in the daily-news skill). Content translation brief:
+  `tools/CONTENT_TRANSLATOR_BRIEF.md`. Started content translation (fr first; at most 3 translators at a time, Sonnet).
 
 ## How to continue after an interruption
 

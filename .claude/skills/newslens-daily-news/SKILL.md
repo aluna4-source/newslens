@@ -32,3 +32,12 @@ recycle a story.
    then the user uploads (see README: "How to update the public website"). GitHub Actions
    rebuilds the site.
 7. Report: the stories published, those rejected and why, and anything left awaiting review.
+
+## After publishing: translate the new edition into the other 10 languages (repeatable)
+
+English and Spanish are written in the story files. The other languages are stored separately and are found automatically:
+
+1. `.venv/bin/python tools/content_translation.py todo news` writes, for every language, only the news fields that have no translation yet (`tools/todo/content/<lang>/news-*.todo.json`).
+2. Translate each chunk into the matching `.out.json` file (same keys; simple words at about a 4th–5th grade level; keep form numbers, visa codes, agency acronyms, dates and numbers exactly; never make a development sound more certain than the English). Use at most 2–3 translation subagents at a time, on a lower-cost model.
+3. `.venv/bin/python tools/content_translation.py merge` checks and merges them (it rejects lost form numbers, changed numbers, or a wrong paragraph count), then `.venv/bin/python -m pytest -q`.
+4. Until a language is merged, the website shows the English story with a notice. Translations are always labeled as machine translations awaiting review.

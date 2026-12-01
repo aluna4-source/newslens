@@ -2475,6 +2475,7 @@
       docs.push({ kind: "news", href: n.url, external: true, title: () => n.title, sub: () => `${agencyName(n.source)} · ${fmtDate(n.published)}`,
         snippet: () => n.summary, tTitle: norm(n.title), tBody: norm(`${n.summary} uscis news noticias`) });
     }
+    for (const d of docs) d.tWords = [...new Set(d.tTitle.split(/[^\p{L}\p{N}]+/u).filter(Boolean))];
     return docs;
   }
   const stemOf = (w) => (w.length > 5 ? w.slice(0, w.length - 2) : w);
@@ -2495,6 +2496,9 @@
           else if (doc.tBody.includes(stem)) {
             const count = doc.tBody.split(stem).length - 1;
             best = Math.max(best, (1 + Math.min(count, 6) * 0.3) * weight);
+          } else if (w.length >= 5 && !isCJK(w)) {
+            // Spelling mistakes: a title word one letter away (two for long words) still counts.
+            if (doc.tWords.some((x) => x.length >= 5 && lev(x, w) <= (w.length >= 9 ? 2 : 1))) best = Math.max(best, 3 * weight);
           }
         });
         if (best > 0) matched++;
