@@ -215,3 +215,32 @@ def test_content_units_cover_library_explanations_and_news():
 def test_stored_content_translations_are_valid(code):
     """Every merged translation still matches a current English field and keeps identifiers and numbers."""
     assert content_translation.check(code) == []
+
+
+def test_new_news_edition_flows_through_translation_pipeline(tmp_path, monkeypatch):
+    """End to end: a newly published edition is detected, chunked, translated, checked, merged, and stored
+    in the per-language file the website loads; bad translations are rejected."""
+    ctr = content_translation
+    monkeypatch.setattr(ctr, "STORE", tmp_path / "store")
+    monkeypatch.setattr(ctr, "TODO", tmp_path / "todo")
+    units = {"library": {}, "explanations": {},
+             "news": {"2026-12-02": {"stories.0.headline": "USCIS updates Form I-130 filing addresses",
+                                     "stories.0.what_happened": "On December 1, 2026, USCIS said 2 offices will accept Form I-130."}}}
+    monkeypatch.setattr(ctr, "source_units", lambda: units)
+    # 1. the new edition is found automatically
+    assert set(ctr.missing("fr", units)["news"]) == {"2026-12-02|stories.0.headline", "2026-12-02|stories.0.what_happened"}
+    ctr.todo("fr", "news")
+    todo_files = list((tmp_path / "todo" / "fr").glob("news-*.todo.json"))
+    assert len(todo_files) == 1
+    # 2. a translator writes the .out.json (one value deliberately loses the form number)
+    out = todo_files[0].with_name(todo_files[0].name.replace(".todo.", ".out."))
+    out.write_text(json.dumps({
+        "2026-12-02|stories.0.headline": "L'USCIS met à jour les adresses de dépôt du formulaire I-130",
+        "2026-12-02|stories.0.what_happened": "Le 1 décembre 2026, l'USCIS a dit que 2 bureaux accepteront le formulaire.",
+    }, ensure_ascii=False), encoding="utf-8")
+    ctr.merge("fr")
+    store = json.loads((tmp_path / "store" / "fr" / "news.json").read_text(encoding="utf-8"))
+    assert store["2026-12-02"] == {"stories.0.headline": "L'USCIS met à jour les adresses de dépôt du formulaire I-130"}
+    assert store["_meta"]["status"] == "machine_unreviewed"
+    # 3. the rejected value is still missing, so it is handed out again
+    assert list(ctr.missing("fr", units)["news"]) == ["2026-12-02|stories.0.what_happened"]
