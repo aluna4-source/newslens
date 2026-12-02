@@ -983,3 +983,8 @@ input[type="date"], input[type="number"] { font: inherit; color: var(--text); ba
 }
 .tl-btn:not([aria-pressed="true"]) svg { opacity: .35; }
 .tl-btn[aria-pressed="true"] { background: color-mix(in srgb, var(--gold) 22%, var(--surface)); border-color: var(--gold); }
+
+/* Automatic explanations: clearly set apart from reviewed ones */
+.auto-note { margin: .6rem 0; padding: .6rem .8rem; border-inline-start: 3px solid var(--gold); background: color-mix(in srgb, var(--gold) 10%, transparent); border-radius: 8px; }
+.auto-note p { margin: .3rem 0; }
+.auto-note q { quotes: "\201C" "\201D"; unicode-bidi: isolate; }

@@ -594,10 +594,14 @@
     return `<li class="urow k-agency"><a href="${esc(safeUrl(n.url))}" target="_blank" rel="noopener noreferrer">
       <span class="urow-top">${kindTag("agency", n.feed === "alert" ? t("dn.alert") : t("brief.pressRelease"))}</span>
       <strong class="urow-title" lang="en">${esc(n.title)}</strong>
-      <span class="urow-meta"><span>${esc(agencyName(n.source))}</span><time datetime="${esc(n.published)}">${esc(t("brief.published", { date: fmtDate(n.published) }))}</time><span class="sr-only"> ${esc(t("common.newTab"))}</span></span></a></li>`;
+      <span class="urow-meta"><span>${esc(agencyName(n.source))}</span><time datetime="${esc(n.published)}">${esc(t("brief.published", { date: fmtDate(n.published) }))}</time><span class="sr-only"> ${esc(t("common.newTab"))}</span></span></a>${autoNote(n.auto, n.first_seen)}</li>`;
   }
   const staleLine = (d) => d && d.stale && !d.refreshing ? `<p class="stale-warning" role="status">${icon("alert")} ${esc(t("fresh.stale", { hours: Math.round(d.age_hours) }))}</p>` : "";
-  const freshTiny = (d) => d && d.fetched_at ? `<p class="fresh-tiny">${icon("clock")} ${esc(t("fresh.lastVerified", { when: fmtDateTime(d.fetched_at) }))}</p>` : "";
+  // Tells apart "checked, nothing new" from "could not update (showing the last saved copy)".
+  const checkLine = (d) => d && d.last_check_status === "failed" && d.fetched_at
+    ? `<p class="stale-warning" role="status">${icon("alert")} ${esc(t("tpl.failed", { date: fmtDate(String(d.fetched_at).slice(0, 10)) }))}</p>`
+    : (d && d.last_check_status === "ok" && d.new_count === 0 && d.last_checked_at ? `<p class="fresh-tiny">${icon("clock")} ${esc(t("tpl.nothingNew", { date: fmtDate(String(d.last_checked_at).slice(0, 10)) }))}</p>` : "");
+  const freshTiny = (d) => d && d.fetched_at ? `<p class="fresh-tiny">${icon("clock")} ${esc(t("fresh.lastVerified", { when: fmtDateTime(d.fetched_at) }))}</p>${checkLine(d)}` : "";
 
   async function viewHome(view, route, alive) {
     const featOk = await loadFeatures();
@@ -1479,6 +1483,7 @@
       : t("policy.a2pub", { date: fmtDate(doc.publication_date) });
     const datesText = doc.dates_text ? `<p class="small">${esc(t("policy.a6dates", { text: "" }))}</p><div class="official-text" lang="en">${esc(doc.dates_text)}</div>` : "";
     return `<div class="explain">
+      ${doc.explanation ? "" : autoNote(doc.auto, doc.fetched_at)}
       ${q(1, t("pq.q1"), `<p>${esc(t("policy.a1", { agency: agencyList(doc.agencies), type: docTypeLabel(doc.doc_type).toLowerCase() }))}</p>${doc.abstract ? `<p class="small">${esc(t("policy.a4"))}</p><div class="official-text" lang="en">${esc(doc.abstract)}</div>` : `<p class="small">${esc(t("policy.a4none"))}</p>`}`)}
       ${q(2, t("pq.q2"), `<p>${esc(plainPolicy(doc))}</p>`)}
       ${q(3, t("pq.q3"), `<p>${esc(t("policy.a5"))}</p>`)}
@@ -1976,22 +1981,11 @@
   // Text of a disruption: translated strings when they exist, otherwise the item's own English text.
   const dtext = (d, part) => { const k = `dis.${d.id}.${part}`; return (T[state.lang] && T[state.lang][k]) ?? d.text?.en?.[part] ?? t(k); };
   // What kind of development this is, and how it was checked. English labels (no translations yet), always shown with lang="en".
-  const NATURE = {
-    processing_delay: ["Processing delay", "Cases are taking longer to decide."],
-    decision_hold: ["Pause on decisions", "Officers stopped making final decisions on some cases."],
-    policy_restriction: ["Policy restriction", "A rule about who may enter or get a benefit. It is not the same as a slow case."],
-    added_requirement: ["Added requirement", "An extra step or proof that applicants must give."],
-    service_interruption: ["Service interruption", "An office or system is closed or not working."],
-    policy_change: ["Policy change", "A rule or policy changed. It may change what you must do or how long you may wait."],
-  };
-  const VLEVEL = {
-    ai_single_check: "Checked once by an AI assistant. A person has not checked this.",
-    ai_second_check: "Checked by an AI assistant and then by a second AI check. A person has not checked this.",
-    human_verified: "Checked by a person.",
-  };
+  const NATURE = ["processing_delay", "decision_hold", "policy_restriction", "added_requirement", "service_interruption", "policy_change"];
+  const natureMeaning = (n) => ({ processing_delay: "tpl.disruption", decision_hold: "tpl.disruption", policy_change: "tpl.policyChange" })[n];
   function reviewOverdue(d) { const due = parseDay(d.review_due); return !!due && todayDate() > due; }
   function disruptionState(d) {
-    if (reviewOverdue(d)) return { key: "uncertain", text: `Review overdue since ${fmtDate(d.review_due)}. This may be out of date. Check the official source.` };
+    if (reviewOverdue(d)) return { key: "uncertain", text: t("tpl.outdated", { date: fmtDate(d.review_due) }) };
     if (d.status === "uncertain" || d.status === "resolved") return { key: d.status, text: dtext(d, "status") };
     const end = parseDay(d.end), today = todayDate();
     if (end && today > end) return { key: "uncertain", text: t("dis.ended", { date: fmtDate(d.end) }) };
@@ -2237,9 +2231,32 @@
     renderWhy(j, p, dis, devs);
     j.lastSeen = new Date().toISOString(); save();
   }
+  // Reusable translated templates (tpl.* in static/i18n): official facts are inserted into the sentence, nothing is invented.
+  const KIND_TPL = { proposed_rule: "proposed", final_rule: "final", notice: "notice", presidential: "presidential", agency_announcement: "announcement" };
+  const firstSentence = (s) => String(s).split(/[.。۔।]/)[0];
+  const quoteEn = (text) => `<q lang="en" dir="ltr">${esc(text)}</q>`;
+  function autoNote(a, fetched) {
+    if (!a || a.review === undefined) return "";
+    const f = a.facts || {};
+    const head = `<p class="tiny"><span class="badge neutral">${esc(firstSentence(t(a.review ? "tpl.review" : "tpl.autoLabel")))}</span></p>`;
+    const foot = `<p class="tiny muted">${esc(t("tpl.autoLabel"))}${state.lang !== "en" ? " " + esc(t("tpl.sourceEnglish")) : ""}</p>
+      <p class="tiny">${ext(a.source.url, t("tpl.source"), "xp-src")}${fetched ? " · " + esc(t("tpl.verifiedOn", { date: fmtDate(String(fetched).slice(0, 10)) })) : ""}</p>`;
+    if (a.review) return `<div class="auto-note" lang="${state.lang}">${head}<p>${esc(t("tpl.review"))}</p>${foot}</div>`;
+    if (!f.date) return `<div class="auto-note">${head}<p>${esc(t("tpl.unavailable"))}</p>${foot}</div>`;
+    const k = KIND_TPL[a.kind] || "notice";
+    const title = t("tpl.officialTitle", { title: "\u0001" }).split("\u0001");
+    const today = todayDate();
+    const dates = [];
+    if (f.effective) dates.push(t(parseDay(f.effective) <= today ? "tpl.date.started" : "tpl.date.starts", { date: fmtDate(f.effective) }));
+    if (f.comments_close) dates.push(t(parseDay(f.comments_close) < today ? "tpl.date.commentsClosed" : "tpl.date.commentsOpen", { date: fmtDate(f.comments_close) }));
+    const who = (f.named && f.named.length ? t("tpl.named", { names: f.named.join(", ") }) : t("tpl.unnamed")) + (f.exception ? " " + t("tpl.exception") : "");
+    return `<div class="auto-note">${head}
+      <p>${esc(t(`tpl.kind.${k}`, { agency: agencyList(f.agencies), date: fmtDate(f.date) }))} ${esc(title[0])}${quoteEn(f.title)}${esc(title[1] || "")}</p>
+      ${dates.length ? `<p>${esc(dates.join(" "))}</p>` : ""}<p>${esc(who)}</p>
+      <p>${esc(t(`tpl.matters.${k}`))} ${esc(t("tpl.notAboutYou"))}</p>${foot}</div>`;
+  }
   // Automatic notes (rules + official fields, no AI). Always labelled; items that may be complicated get no note at all.
-  const autoOk = (d) => !!(d.auto && !d.auto.review && !d.reviewed);
-  const autoBadge = (d) => d.auto && !d.reviewed ? `<span class="badge neutral" lang="en">${esc(d.auto.review ? "Needs a person to check" : "Automatic note")}</span>` : "";
+  const autoBadge = (d) => d.auto && !d.reviewed ? `<span class="badge neutral">${esc(firstSentence(t(d.auto.review ? "tpl.review" : "tpl.autoLabel")))}</span>` : "";
   function devItem(d, rel, p) {
     const official = d.official;
     const q = (n, title, body) => `<div class="dq"><dt><span>${n}</span>${esc(title)}</dt><dd>${body}</dd></div>`;
@@ -2251,16 +2268,16 @@
         <strong class="urow-title" lang="${esc(d.titleLang)}">${esc(d.title)}</strong>
         <span class="urow-meta"><span>${esc(d.agency)}</span><time datetime="${esc(d.date)}">${esc(fmtDate(d.date))}</time></span></summary>
       <dl class="dqs">
-        ${q(1, t("dev.q1"), autoOk(d) ? `<p lang="en">${esc(d.auto.what)} ${esc((d.auto.dates || []).join(" "))}</p>` : `<p${d.whatLang ? ` lang="${d.whatLang}"` : ""}>${esc(d.what || t("dev.seeSource"))}</p>`)}
+        ${q(1, t("dev.q1"), `<p${d.whatLang ? ` lang="${d.whatLang}"` : ""}>${esc(d.what || t("dev.seeSource"))}</p>`)}
         ${q(2, t("dev.q2"), `<p>${esc(t("dev.published", { date: fmtDate(d.date) }))}</p>`)}
         ${q(3, t("dev.q3"), `<p>${esc(t("dev.matched", { proc: procLabel(p), words: rel.why.join(", ") }))}</p>`)}
-        ${q(4, t("dev.q4"), autoOk(d) ? `<p lang="en">${esc(d.auto.who)}</p>` : `<p>${esc(d.who || t("dev.whoUnknown"))}</p>`)}
-        ${q(5, t("dev.q5"), autoOk(d) ? `<p lang="en">${esc(d.auto.matters)}</p>` : (d.auto?.review ? `<p lang="en">${esc(d.auto.review_note)}</p>` : `<p>${esc(t("dev.effectUnknown"))}</p>`))}
+        ${q(4, t("dev.q4"), `<p>${esc(d.who || t("dev.whoUnknown"))}</p>`)}
+        ${q(5, t("dev.q5"), `<p>${esc(t("dev.effectUnknown"))}</p>`)}
         ${q(6, t("dev.q6"), `<p>${esc(d.stateText || t("dev.stateUnknown"))}</p>`)}
         ${q(7, t("dev.q7"), `<p>${ext(d.url, d.agency || t("common.officialSource"), "xp-src")} ${d.href ? `<a class="btn small" href="${esc(d.href)}">${esc(t("dev.openNewsLens"))}</a>` : ""}</p>`)}
         ${q(8, t("dev.q8"), `<p>${esc(verifiedText)}</p>`)}
       </dl>
-      ${d.auto ? `<p class="tiny muted" lang="en">${esc(d.auto.label)}</p>` : ""}
+      ${d.reviewed ? "" : autoNote(d.auto, d.fetched)}
       <p>${bookmarkButton("dev", bmId, d.title)}</p></details></li>`;
   }
   function disItem(x, p) {
@@ -2269,7 +2286,7 @@
     const q = (n, title, body) => `<div class="dq"><dt><span>${n}</span>${esc(title)}</dt><dd><p>${esc(body)}</p></dd></div>`;
     return `<li class="dev k-exec dis ${x.matches ? "match" : ""}"><details ${x.matches ? "open" : ""}>
       <summary><span class="urow-top"><span class="badge ${x.matches ? "bad" : "warn"}">${icon("alert")} ${esc(x.matches ? t("dis.matches") : t("dis.mayApply"))}</span>
-        <span class="badge neutral">${esc(t(`dtype.${d.type === "entry_restriction" ? "entry" : d.type}`))}</span>${d.nature && NATURE[d.nature] ? `<span class="badge neutral" lang="en">${esc(NATURE[d.nature][0])}</span>` : ""}<span class="badge ${s.key === "ongoing" ? "info" : "warn"}">${esc(s.text)}</span></span>
+        <span class="badge neutral">${esc(t(`dtype.${d.type === "entry_restriction" ? "entry" : d.type}`))}</span>${NATURE.includes(d.nature) ? `<span class="badge neutral">${esc(t(`tpl.nature.${d.nature}`))}</span>` : ""}<span class="badge ${s.key === "ongoing" ? "info" : "warn"}">${esc(s.text)}</span></span>
         <strong class="urow-title">${esc(dtext(d, "title"))}</strong>
         <span class="urow-meta"><span>${esc(d.source.publisher)}</span><time>${esc(fmtDate(d.published))}</time></span></summary>
       <dl class="dqs">
@@ -2280,10 +2297,12 @@
         ${q(5, t("dev.q5"), dtext(d, "effect"))}
         ${q(6, t("dev.q6"), s.text)}
         <div class="dq"><dt><span>7</span>${esc(t("dev.q7"))}</dt><dd><p>${ext(d.source.url, d.source.publisher, "xp-src")}</p>${(d.more_sources || []).map((m) => `<p>${ext(m.url, m.title, "xp-src")}</p>`).join("")}</dd></div>
-        ${q(8, t("dev.q8"), t("dev.checked", { date: fmtDate(d.checked_on) }) + (d.verification_level ? ` ${VLEVEL[d.verification_level] || ""}` : "") + (d.review_due ? ` Next review due ${fmtDate(d.review_due)}.` : "") + (d.recheck_note ? ` ${d.recheck_note}` : ""))}
+        ${q(8, t("dev.q8"), t("dev.checked", { date: fmtDate(d.checked_on) }) + (T.en[`tpl.level.${d.verification_level}`] ? ` ${t(`tpl.level.${d.verification_level}`)}` : "") + (d.review_due ? ` ${t("tpl.reviewDue", { date: fmtDate(d.review_due) })}` : ""))}
       </dl>
-      ${d.nature && NATURE[d.nature] ? `<p class="tiny muted" lang="en"><strong>${esc(NATURE[d.nature][0])}:</strong> ${esc(NATURE[d.nature][1])}</p>` : ""}
-      <p class="tiny muted" lang="en"><strong>Confirmed:</strong> an official source says this government action is real. <strong>Not confirmed:</strong> that it is slowing your own case. NewsLens cannot see your case and only compares your answers.</p>
+      ${(d.match?.processes || []).length ? `<p class="tiny muted">${esc(t("tpl.affects", { processes: d.match.processes.map((id) => feat.byId[id]).filter(Boolean).map(procName).join(", ") }))}</p>` : ""}
+      ${natureMeaning(d.nature) ? `<p class="tiny muted">${esc(t(natureMeaning(d.nature)))}</p>` : ""}${d.type === "backlog" ? `<p class="tiny muted">${esc(t("tpl.backlog"))}</p>` : ""}
+      ${x.matches ? `<p class="tiny muted"><strong>${esc(t("tpl.confirmedAction"))}</strong> ${esc(t("tpl.notConfirmedEffect"))}</p>` : `<p class="tiny muted">${esc(t("tpl.confirmedAction"))} ${esc(t("tpl.notConfirmedEffect"))}</p>`}
+      ${d.recheck_note ? `<p class="tiny muted" lang="en" dir="ltr">${esc(d.recheck_note)}</p>${state.lang !== "en" ? `<p class="tiny muted">${esc(t("tpl.sourceEnglish"))}</p>` : ""}` : ""}
       <p class="tiny muted">${esc(t("dis.notCause"))}</p></details></li>`;
   }
   function inRange(date) {

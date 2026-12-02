@@ -323,7 +323,7 @@ def test_disruptions_have_nature_check_level_and_review_date():
         # a single AI check must never be described as independent or human verification
         if d["verification_level"] == "ai_single_check":
             assert "no second reviewer" in d["checked_by"], d["id"]
-    for key in ("reviewOverdue", "VLEVEL", "NATURE", "Not confirmed:"):
+    for key in ("reviewOverdue", "NATURE", "tpl.notConfirmedEffect", "tpl.level."):
         assert key in APP_JS
 
 
@@ -334,3 +334,39 @@ def test_build_report_flags_overdue_and_ai_only_entries():
     assert any("REVIEW OVERDUE" in x for x in out)
     soon = build_static.disruption_review_report(date(2026, 12, 5))
     assert any("review due" in x for x in soon) and any("not checked by a person" in x for x in soon)
+
+
+# ---------- Reusable multilingual explanation templates (tpl.*) ----------
+def _strings(code):
+    return json.loads((STATIC / "i18n" / f"{code}.json").read_text(encoding="utf-8"))["strings"]
+
+
+def test_templates_exist_in_all_12_languages_and_keep_placeholders():
+    en = {k: v for k, v in _strings("en").items() if k.startswith("tpl.")}
+    assert len(en) >= 40
+    for code in LANGS:
+        got = _strings(code)
+        for k, v in en.items():
+            assert got.get(k), (code, k)
+            assert sorted(re.findall(r"\{[a-zA-Z]+\}", got[k])) == sorted(re.findall(r"\{[a-zA-Z]+\}", v)), (code, k)
+    # the automatic label must say, in every language, that a person has not checked it
+    for code in LANGS:
+        assert _strings(code)["tpl.autoLabel"] != en["tpl.autoLabel"] or code == "en"
+
+
+def test_every_template_is_used_by_the_app_and_nothing_is_hardcoded_english_in_autonote():
+    used = set(re.findall(r'tpl\.[A-Za-z_.]+', APP_JS))
+    en = {k for k in _strings("en") if k.startswith("tpl.")}
+    covered = {k for k in en if k in used or any(u.endswith(".") and k.startswith(u) for u in used)}
+    assert en - covered <= set(), en - covered
+    body = APP_JS.split("function autoNote")[1].split("// Automatic notes (rules")[0]
+    assert "tpl.autoLabel" in body and "tpl.sourceEnglish" in body and "tpl.review" in body
+
+
+def test_auto_explanations_carry_copied_facts_only():
+    import autoexplain as ax
+    r = ax.explain_policy({"id": "x", "title": "Rule for Form I-765", "doc_type": "Proposed Rule", "agencies": ["Homeland Security Department"],
+                           "abstract": "The agency explains the work permit form I-765 and who should use it when they apply.",
+                           "publication_date": "2026-11-20", "comments_close_on": "2026-12-20", "url": "https://www.federalregister.gov/d/x"})
+    assert "I-765" in r["facts"]["named"] and r["facts"]["comments_close"] == "2026-12-20" and r["facts"]["agencies"]
+    assert ax.explain_policy({"id": "y", "doc_type": "Rule"})["review"] is True

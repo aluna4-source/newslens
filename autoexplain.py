@@ -103,12 +103,14 @@ def _cut(text: str, n: int) -> str:
 
 
 def _result(kind_key: str, *, review: list[str], what: str = "", who: str = "", matters: str = "",
-            dates: list[str] | None = None, source: dict) -> dict:
+            dates: list[str] | None = None, source: dict, facts: dict | None = None) -> dict:
     out = {"generated": True, "method": "rules", "kind": kind_key, "source": source}
     if review:
         out.update(review=True, review_reasons=review, review_note=REVIEW_NOTE, label=LABEL)
     else:
-        out.update(review=False, what=what, who=who, matters=f"{matters} {NOT_ABOUT_YOU}", dates=dates or [], label=LABEL)
+        # "facts" are only copied official values. The website fills them into translated sentence templates
+        # (static/i18n/<lang>.json, keys tpl.*); the English text above is the fallback and what the tests check.
+        out.update(review=False, what=what, who=who, matters=f"{matters} {NOT_ABOUT_YOU}", dates=dates or [], label=LABEL, facts=facts or {})
     return out
 
 
@@ -156,7 +158,9 @@ def explain_policy(doc: dict, today: date | None = None) -> dict:
            if names else "The official words do not name a visa type. Read the source to see who is affected.")
     if EXCEPTION_RE.search(abstract):
         who += " The official words also mention an exception. Read the source to see it."
-    return _result(kind_key, review=[], what=what, who=who, matters=matters, dates=dates, source=source)
+    facts = {"agencies": doc.get("agencies") or [], "date": published, "effective": effective, "comments_close": closes,
+             "title": title, "named": names, "exception": bool(EXCEPTION_RE.search(abstract))}
+    return _result(kind_key, review=[], what=what, who=who, matters=matters, dates=dates, source=source, facts=facts)
 
 
 def explain_news(item: dict) -> dict:
@@ -182,7 +186,9 @@ def explain_news(item: dict) -> dict:
            if names else "The official words do not name a visa type. Read the source to see who is affected.")
     if EXCEPTION_RE.search(summary):
         who += " The official words also mention an exception. Read the source to see it."
-    return _result("agency_announcement", review=[], what=what, who=who, matters=matters, source=source)
+    facts = {"agencies": [agency], "date": published, "effective": None, "comments_close": None, "title": title,
+             "named": names, "exception": bool(EXCEPTION_RE.search(summary))}
+    return _result("agency_announcement", review=[], what=what, who=who, matters=matters, source=source, facts=facts)
 
 
 def build_review_queue(policy_docs: list[dict], news_items: list[dict]) -> list[dict]:
