@@ -42,6 +42,7 @@ ENDPOINTS = {
     "news": "/api/news",
     "daily-news": "/api/daily-news",
     "explanations/status": "/api/explanations/status",
+    "review-queue": "/api/review-queue",
 }
 STATIC_FLAG = "<script>window.NEWSLENS_STATIC = true;</script>"
 
@@ -87,6 +88,12 @@ def build(out_dir: Path, refresh: bool = False) -> dict:
     (out_dir / "index.html").write_text(html, encoding="utf-8")
     (out_dir / "404.html").write_text(html, encoding="utf-8")
     (out_dir / ".nojekyll").write_text("", encoding="utf-8")  # serve files exactly as they are
+    queue = summary["review-queue"]["queue"]
+    note = f"Automatic explanations: {len(queue)} announcement(s) waiting for a person to review (api/review-queue.json)."
+    print(note)
+    if os.environ.get("GITHUB_STEP_SUMMARY"):  # shows on the workflow run page
+        with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:
+            f.write(f"### NewsLens review queue\n{note}\n\n" + "\n".join(f"- {q['date']} {q['title']} ({'; '.join(q['reasons'])})" for q in queue[:30]) + "\n")
     return summary
 
 

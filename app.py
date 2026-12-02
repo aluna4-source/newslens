@@ -12,6 +12,7 @@ network can reach it. Everything is free:
 No AI service is called by this website.
 """
 
+from autoexplain import build_review_queue, explain_news, explain_policy
 import logging
 import os
 from pathlib import Path
@@ -102,12 +103,35 @@ def get_bills():
     )
 
 
+def _policy_documents(data, explained):
+    """Saved documents + reviewed explanation (if any). Reviewed ones are never replaced;
+    the others get a clearly labelled automatic note, or a place in the review queue."""
+    documents = []
+    for doc in (data or {}).get("documents", []):
+        doc = {**doc, **public_view(explained.get(doc["id"]))}
+        if not doc.get("explanation"):
+            doc["auto"] = explain_policy(doc)
+        documents.append(doc)
+    return documents
+
+
+def _news_items(data):
+    return [{**i, "auto": explain_news(i)} for i in (data or {}).get("items", [])]
+
+
+@app.get("/api/review-queue")
+def get_review_queue():
+    """Announcements that were NOT explained automatically because they may be complicated. For the maintainer."""
+    explained, _ = load_explanations(EXPLANATIONS_DIR)
+    docs = _policy_documents(data_store.read("policy"), explained)
+    return jsonify(queue=build_review_queue(docs, _news_items(data_store.read("news"))))
+
+
 @app.get("/api/policy")
 def get_policy():
     data = data_store.read("policy")
     explained, _ = load_explanations(EXPLANATIONS_DIR)
-    documents = [{**doc, **public_view(explained.get(doc["id"]))} for doc in (data or {}).get("documents", [])]
-    return jsonify(documents=documents, **_freshness("policy", data))
+    return jsonify(documents=_policy_documents(data, explained), **_freshness("policy", data))
 
 
 @app.get("/api/explanations/status")
@@ -132,7 +156,7 @@ def get_daily_news():
 def get_news():
     """Official agency news releases (USCIS RSS feed), stored with fetch time."""
     data = data_store.read("news")
-    return jsonify(items=(data or {}).get("items", []), **_freshness("news", data))
+    return jsonify(items=_news_items(data), **_freshness("news", data))
 
 
 @app.post("/api/refresh/<name>")

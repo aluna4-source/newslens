@@ -1909,12 +1909,12 @@
         date: d.publication_date, agency: agencyList(d.agencies), url: d.url, href: `#/policy/${d.id}`,
         text: [d.title, d.abstract, ex ? ex.what_happened.en : ""].join(" "), kind: kindOfDoc(d), kindLabel: ex ? t(`lk.${ex.legal_kind}`) : docTypeLabel(d.doc_type),
         what: ex ? L(ex.what_happened) : plainPolicy(d), who: ex ? L(ex.who_affected) : null, stateText: `${policyStateLabel(d)}. ${activeText(d)}`,
-        checked: ex ? ex.review.checked_on : null, fetched: pol.fetched_at, reviewed: !!ex, unconfirmed: unconfirmed(d), obj: ex ? ex.headline : null });
+        checked: ex ? ex.review.checked_on : null, fetched: pol.fetched_at, reviewed: !!ex, unconfirmed: unconfirmed(d), obj: ex ? ex.headline : null, auto: ex ? null : d.auto });
     }
     for (const n of nw?.items || []) {
       devs.push({ id: `news:${n.id}`, src: "agency", official: true, title: n.title, titleLang: "en", date: n.published, agency: agencyName(n.source), url: n.url, href: null,
         text: `${n.title} ${n.summary || ""}`, kind: "agency", kindLabel: n.feed === "alert" ? t("dn.alert") : t("brief.pressRelease"),
-        what: n.summary || n.title, whatLang: "en", who: null, stateText: t("brief.pressNote"), checked: null, fetched: nw.fetched_at, reviewed: false });
+        what: n.summary || n.title, whatLang: "en", who: null, stateText: t("brief.pressNote"), checked: null, fetched: nw.fetched_at, reviewed: false, auto: n.auto });
     }
     for (const b of bl?.bills || []) {
       const ex = verified(b) ? b.explanation : null;
@@ -2217,6 +2217,9 @@
     renderWhy(j, p, dis, devs);
     j.lastSeen = new Date().toISOString(); save();
   }
+  // Automatic notes (rules + official fields, no AI). Always labelled; items that may be complicated get no note at all.
+  const autoOk = (d) => !!(d.auto && !d.auto.review && !d.reviewed);
+  const autoBadge = (d) => d.auto && !d.reviewed ? `<span class="badge neutral" lang="en">${esc(d.auto.review ? "Needs a person to check" : "Automatic note")}</span>` : "";
   function devItem(d, rel, p) {
     const official = d.official;
     const q = (n, title, body) => `<div class="dq"><dt><span>${n}</span>${esc(title)}</dt><dd>${body}</dd></div>`;
@@ -2224,19 +2227,20 @@
     const bmId = d.href || d.url;
     return `<li class="dev k-${esc(d.kind)}"><details>
       <summary><span class="urow-top">${kindTag(d.kind, d.kindLabel)}<span class="badge ${official ? "info" : "neutral"}">${esc(official ? t("dev.gov") : t("dev.journalism"))}</span>
-        <span class="badge neutral">${esc(t(`dtype.${d.type}`))}</span>${d.unconfirmed ? `<span class="badge warn">${icon("alert")} ${esc(t("ex.unconfirmed"))}</span>` : ""}</span>
+        <span class="badge neutral">${esc(t(`dtype.${d.type}`))}</span>${autoBadge(d)}${d.unconfirmed ? `<span class="badge warn">${icon("alert")} ${esc(t("ex.unconfirmed"))}</span>` : ""}</span>
         <strong class="urow-title" lang="${esc(d.titleLang)}">${esc(d.title)}</strong>
         <span class="urow-meta"><span>${esc(d.agency)}</span><time datetime="${esc(d.date)}">${esc(fmtDate(d.date))}</time></span></summary>
       <dl class="dqs">
-        ${q(1, t("dev.q1"), `<p${d.whatLang ? ` lang="${d.whatLang}"` : ""}>${esc(d.what || t("dev.seeSource"))}</p>`)}
+        ${q(1, t("dev.q1"), autoOk(d) ? `<p lang="en">${esc(d.auto.what)} ${esc((d.auto.dates || []).join(" "))}</p>` : `<p${d.whatLang ? ` lang="${d.whatLang}"` : ""}>${esc(d.what || t("dev.seeSource"))}</p>`)}
         ${q(2, t("dev.q2"), `<p>${esc(t("dev.published", { date: fmtDate(d.date) }))}</p>`)}
         ${q(3, t("dev.q3"), `<p>${esc(t("dev.matched", { proc: procLabel(p), words: rel.why.join(", ") }))}</p>`)}
-        ${q(4, t("dev.q4"), `<p>${esc(d.who || t("dev.whoUnknown"))}</p>`)}
-        ${q(5, t("dev.q5"), `<p>${esc(t("dev.effectUnknown"))}</p>`)}
+        ${q(4, t("dev.q4"), autoOk(d) ? `<p lang="en">${esc(d.auto.who)}</p>` : `<p>${esc(d.who || t("dev.whoUnknown"))}</p>`)}
+        ${q(5, t("dev.q5"), autoOk(d) ? `<p lang="en">${esc(d.auto.matters)}</p>` : (d.auto?.review ? `<p lang="en">${esc(d.auto.review_note)}</p>` : `<p>${esc(t("dev.effectUnknown"))}</p>`))}
         ${q(6, t("dev.q6"), `<p>${esc(d.stateText || t("dev.stateUnknown"))}</p>`)}
         ${q(7, t("dev.q7"), `<p>${ext(d.url, d.agency || t("common.officialSource"), "xp-src")} ${d.href ? `<a class="btn small" href="${esc(d.href)}">${esc(t("dev.openNewsLens"))}</a>` : ""}</p>`)}
         ${q(8, t("dev.q8"), `<p>${esc(verifiedText)}</p>`)}
       </dl>
+      ${d.auto ? `<p class="tiny muted" lang="en">${esc(d.auto.label)}</p>` : ""}
       <p>${bookmarkButton("dev", bmId, d.title)}</p></details></li>`;
   }
   function disItem(x, p) {

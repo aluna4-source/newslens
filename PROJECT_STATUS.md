@@ -36,6 +36,14 @@ _Updated 2026-12-01. Detailed batch log: `PROGRESS.md`._
 - Privacy page already says GitHub Pages can see IP address and requested files, that internet providers may see the visit, and that official sites have their own logs; it does not claim full anonymity. No text changed (no translations needed).
 - Not tested in a real browser (storage after Clear my data, private mode toggling).
 
+## Automatic plain-language notes (2026-12-01)
+- New `autoexplain.py` (rules + sentence templates, no AI, no network, no new storage). Runs inside the existing daily GitHub workflow because `build_static.py` builds `api/policy.json`, `api/news.json` and `api/review-queue.json` from it; no Claude or Mac needed.
+- Kind comes from the official type field (proposed rule / final rule / notice / presidential document / USCIS release). Dates, deadlines and agency are copied from official fields; visa and form names are only listed when the official words contain them; exceptions are flagged ("read the source"), not paraphrased. Every note links to its source and says it is automatic and unchecked.
+- Reviewed explanations always win (auto is not attached when one exists). Court, delay/closure, fee/ban/suspension wording, USCIS alerts, missing summary, unknown type, or a final rule without a start date go to the review queue with NO explanation (about half of the current items). The workflow run page lists the queue (GITHUB_STEP_SUMMARY).
+- Delay page shows "Automatic note" / "Needs a person to check" badges. Auto text is English only (`lang="en"`); no translations generated.
+- Limits: court decisions and processing delays cannot be told apart from structured data, so they are queued, not explained. Queue items still need a human (or a Claude session) to write verified explanations.
+- Not yet shown outside the delay page (policy pages/home still use the existing translated templates).
+
 ## Structure and important files
 - `app.py` (Flask API), `build_static.py` (GitHub Pages build), `templates/index.html`, `static/app.js` (single-page app), `static/style.css`.
 - `content/` (library, explanations, news — English/Spanish originals; do not edit unless asked).
