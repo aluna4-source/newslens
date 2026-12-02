@@ -30,6 +30,12 @@ _Updated 2026-12-01. Detailed batch log: `PROGRESS.md`._
 - Not automatic (cannot be, without a paid AI): plain-language summaries of daily news stories are still written and checked by Claude sessions; automatic items show the agency's own words and are labelled "possibly related", never "confirmed". Confirmed disruptions need a sourced, second-checked entry.
 - Risks: GitHub disables scheduled workflows after 60 days with no repository activity; the workflow runs the tests first, so a failing test blocks the daily refresh.
 
+## Privacy audit (2026-12-01)
+- Checked in code: no accounts or login; only `localStorage` key `newslens.v2` (+ `sessionStorage` private-mode switch); no cookies, beacons, XHR, analytics, or third-party scripts/fonts/images; every `fetch` is a relative file on the same site (so search words never leave the device); private mode blocks all writes and restores saved data when turned off; Clear my data removes both keys; all external links use `noopener noreferrer`; local server logs no requests.
+- Added: `<meta name="referrer" content="no-referrer">` (official sites are never told which NewsLens page you came from) and a test that fails if a third-party load, tracker call, or link without `noreferrer` appears.
+- Privacy page already says GitHub Pages can see IP address and requested files, that internet providers may see the visit, and that official sites have their own logs; it does not claim full anonymity. No text changed (no translations needed).
+- Not tested in a real browser (storage after Clear my data, private mode toggling).
+
 ## Structure and important files
 - `app.py` (Flask API), `build_static.py` (GitHub Pages build), `templates/index.html`, `static/app.js` (single-page app), `static/style.css`.
 - `content/` (library, explanations, news — English/Spanish originals; do not edit unless asked).

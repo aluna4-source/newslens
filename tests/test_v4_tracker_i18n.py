@@ -276,3 +276,16 @@ def test_explain_none_state_only_suggests_never_answers():
     assert "explainSearch(q, 1, 14)" in APP_JS  # weak matches become links, not an answer
     for id_ in ("backlog", "appeal", "processing_time", "federal_court"):
         assert f'"{id_}"' in APP_JS.split("const LINKABLE")[1].split("];")[0]
+
+
+def test_privacy_no_third_party_loads_and_links_hide_referrer():
+    html = (ROOT / "templates" / "index.html").read_text(encoding="utf-8")
+    assert 'name="referrer" content="no-referrer"' in html
+    # nothing is loaded from another company (scripts, styles, images, fonts, frames)
+    assert not re.search(r'<(?:script|link|img|iframe)[^>]+(?:src|href)="https?://', html)
+    css = (STATIC / "style.css").read_text(encoding="utf-8")
+    assert "http://" not in css and "https://" not in css.replace("https://www.w3.org", "")
+    for m in re.finditer(r'target="_blank"[^>]*', APP_JS):
+        assert "noopener noreferrer" in m.group(0), m.group(0)[:80]
+    for banned in ("sendBeacon", "gtag(", "ga(", "analytics", "XMLHttpRequest", "document.cookie"):
+        assert banned not in APP_JS, banned
