@@ -1968,11 +1968,15 @@
       const hasWho = (m.countries || []).length || (m.consulate_words || []).length;
       const countryHit = f.citizenship && (m.countries || []).includes(f.citizenship);
       const postHit = f.consulate && (m.consulate_words || []).some((w) => fold(f.consulate).includes(fold(w)));
-      out.push({ d, matches: hasWho ? !!(countryHit || postHit) : true });
+      // confirm:false = this development may apply, but NewsLens can never confirm it for one person from the answers alone.
+      out.push({ d, matches: m.confirm === false ? false : hasWho ? !!(countryHit || postHit) : true });
     }
     return out;
   }
+  // Text of a disruption: translated strings when they exist, otherwise the item's own English text.
+  const dtext = (d, part) => { const k = `dis.${d.id}.${part}`; return (T[state.lang] && T[state.lang][k]) ?? d.text?.en?.[part] ?? t(k); };
   function disruptionState(d) {
+    if (d.status === "uncertain" || d.status === "resolved") return { key: d.status, text: dtext(d, "status") };
     const end = parseDay(d.end), today = todayDate();
     if (end && today > end) return { key: "uncertain", text: t("dis.ended", { date: fmtDate(d.end) }) };
     return { key: "ongoing", text: d.end ? t("dis.until", { date: fmtDate(d.end) }) : t("dis.ongoing") };
@@ -2250,16 +2254,16 @@
     return `<li class="dev k-exec dis ${x.matches ? "match" : ""}"><details ${x.matches ? "open" : ""}>
       <summary><span class="urow-top"><span class="badge ${x.matches ? "bad" : "warn"}">${icon("alert")} ${esc(x.matches ? t("dis.matches") : t("dis.mayApply"))}</span>
         <span class="badge neutral">${esc(t(`dtype.${d.type === "entry_restriction" ? "entry" : d.type}`))}</span><span class="badge ${s.key === "ongoing" ? "info" : "warn"}">${esc(s.text)}</span></span>
-        <strong class="urow-title">${esc(t(`dis.${d.id}.title`))}</strong>
+        <strong class="urow-title">${esc(dtext(d, "title"))}</strong>
         <span class="urow-meta"><span>${esc(d.source.publisher)}</span><time>${esc(fmtDate(d.published))}</time></span></summary>
       <dl class="dqs">
-        ${q(1, t("dev.q1"), t(`dis.${d.id}.what`))}
-        ${q(2, t("dev.q2"), t(`dis.${d.id}.when`))}
-        ${q(3, t("dev.q3"), t(`dis.${d.id}.categories`))}
-        ${q(4, t("dev.q4"), t(`dis.${d.id}.who`))}
-        ${q(5, t("dev.q5"), t(`dis.${d.id}.effect`))}
+        ${q(1, t("dev.q1"), dtext(d, "what"))}
+        ${q(2, t("dev.q2"), dtext(d, "when"))}
+        ${q(3, t("dev.q3"), dtext(d, "categories"))}
+        ${q(4, t("dev.q4"), dtext(d, "who"))}
+        ${q(5, t("dev.q5"), dtext(d, "effect"))}
         ${q(6, t("dev.q6"), s.text)}
-        <div class="dq"><dt><span>7</span>${esc(t("dev.q7"))}</dt><dd><p>${ext(d.source.url, d.source.publisher, "xp-src")}</p></dd></div>
+        <div class="dq"><dt><span>7</span>${esc(t("dev.q7"))}</dt><dd><p>${ext(d.source.url, d.source.publisher, "xp-src")}</p>${(d.more_sources || []).map((m) => `<p>${ext(m.url, m.title, "xp-src")}</p>`).join("")}</dd></div>
         ${q(8, t("dev.q8"), t("dev.checked", { date: fmtDate(d.checked_on) }))}
       </dl>
       <p class="tiny muted">${esc(t("dis.notCause"))}</p></details></li>`;

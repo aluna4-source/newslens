@@ -116,7 +116,7 @@ def test_disruptions_are_sourced_and_checked():
         assert d["source"]["url"].startswith("https://") and d["source"]["official"] is True
         assert re.match(r"\d{4}-\d{2}-\d{2}$", d["checked_on"]) and d["checked_by"]
         for part in ("title", "what", "when", "categories", "who", "effect"):
-            assert EN.get(f"dis.{d['id']}.{part}"), (d["id"], part)
+            assert EN.get(f"dis.{d['id']}.{part}") or d.get("text", {}).get("en", {}).get(part), (d["id"], part)
 
 
 def test_disruption_match_rules_name_real_processes():
@@ -289,3 +289,26 @@ def test_privacy_no_third_party_loads_and_links_hide_referrer():
         assert "noopener noreferrer" in m.group(0), m.group(0)[:80]
     for banned in ("sendBeacon", "gtag(", "ga(", "analytics", "XMLHttpRequest", "document.cookie"):
         assert banned not in APP_JS, banned
+
+
+def test_every_disruption_has_the_required_facts():
+    cat = json.loads((STATIC / "data" / "processes.json").read_text(encoding="utf-8"))
+    countries = set(re.search(r'const COUNTRIES = \(([^)]*)\)', APP_JS).group(1).replace('"', " ").replace("+", " ").split())
+    timelines = {p["timeline"] for p in cat["processes"]}
+    assert len({d["id"] for d in DIS["items"]}) == len(DIS["items"])
+    for d in DIS["items"]:
+        assert d.get("status", "ongoing") in ("ongoing", "uncertain", "resolved"), d["id"]
+        assert d["agency"] and d["published"] and d["checked_by"]
+        for s in [d["source"], *d.get("more_sources", [])]:
+            assert s["official"] is True and re.match(r"https://[a-z.]*(?:gov)/", s["url"]), (d["id"], s["url"])
+        m = d["match"]
+        assert set(m.get("timelines", [])) <= timelines, d["id"]
+        assert set(m.get("countries", [])) <= countries, (d["id"], set(m.get("countries", [])) - countries)
+        for part in ("what", "when", "categories", "who", "effect", "status"):
+            txt = d.get("text", {}).get("en", {}).get(part)
+            if txt is None:
+                continue  # older items keep their text in the language files
+            assert 20 < len(txt) < 1500, (d["id"], part)
+            assert "caused your delay" not in txt.lower() and "is the reason for your" not in txt.lower().replace("does not prove that it is the reason for your", "")
+        if d.get("status") in ("uncertain", "resolved"):
+            assert d.get("text", {}).get("en", {}).get("status"), d["id"]

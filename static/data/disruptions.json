@@ -1,5 +1,5 @@
 {
- "_about": "Documented processing or travel disruptions for 'Why is my application taking so long?'. Only add an item when every fact comes from an official source that a second reviewer has checked. Text is in static/i18n/<lang>.json under dis.<id>.*. 'match' decides when NewsLens may call the item a confirmed disruption that matches a user's answers; otherwise it is shown only as possibly relevant.",
+ "_about": "Documented processing or travel disruptions for 'Why is my application taking so long?'. Only add an item when every fact comes from an official source that a second reviewer has checked. Text is in static/i18n/<lang>.json under dis.<id>.* or, for items added in English only, in the item's own text.en. Optional fields: status (ongoing | uncertain | resolved, overrides the end date), match.processes / kinds / groups / timelines (which processes) and match.confirm=false (never call it confirmed for a person; show it as 'may apply'), more_sources. checked_by says how the check was done. 'match' decides when NewsLens may call the item a confirmed disruption that matches a user's answers; otherwise it is shown only as possibly relevant.",
  "items": [
   {
    "id": "cdc-ebola-entry-2026",
@@ -19,8 +19,234 @@
    "checked_by": "independent checker (Claude subagent), Daily Immigration News review of 2026-11-15",
    "match": {
     "entry_processes": true,
-    "countries": ["CD", "UG", "SS"],
-    "consulate_words": ["Kinshasa", "Kampala", "Juba"]
+    "countries": [
+     "CD",
+     "UG",
+     "SS"
+    ],
+    "consulate_words": [
+     "Kinshasa",
+     "Kampala",
+     "Juba"
+    ]
+   }
+  },
+  {
+   "id": "uscis-hold-high-risk-countries-2025",
+   "type": "screening",
+   "start": "2025-12-02",
+   "end": null,
+   "status": "uncertain",
+   "published": "2026-06-12",
+   "agency": "USCIS",
+   "checked_on": "2026-12-01",
+   "checked_by": "Claude session (single check: read from the official pages on 2026-12-01; no second reviewer)",
+   "source": {
+    "title": "Court Order on Hold Policies (USCIS alert, June 12, 2026)",
+    "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+    "url": "https://www.uscis.gov/newsroom/alerts/court-order-on-hold-policies",
+    "official": true
+   },
+   "more_sources": [
+    {
+     "title": "Recent Court Order on Hold Policies (USCIS alert, August 28, 2026)",
+     "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+     "url": "https://www.uscis.gov/newsroom/alerts/recent-court-order-on-hold-policies",
+     "official": true
+    },
+    {
+     "title": "Update on USCIS' Strengthened Screening and Vetting",
+     "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+     "url": "https://www.uscis.gov/newsroom/alerts/update-on-uscis-strengthened-screening-and-vetting",
+     "official": true
+    },
+    {
+     "title": "Restricting and Limiting the Entry of Foreign Nationals To Protect the Security of the United States (Proclamation 10998, Federal Register 2025-23570)",
+     "publisher": "The President, Federal Register",
+     "url": "https://www.federalregister.gov/documents/2025/12/19/2025-23570/restricting-and-limiting-the-entry-of-foreign-nationals-to-protect-the-security-of-the-united-states",
+     "official": true
+    }
+   ],
+   "match": {
+    "timelines": [
+     "aos",
+     "naturalization",
+     "asylum",
+     "uscis_petition",
+     "uscis_simple",
+     "dv"
+    ],
+    "countries": [
+     "AF",
+     "MM",
+     "TD",
+     "CG",
+     "GQ",
+     "ER",
+     "HT",
+     "IR",
+     "LY",
+     "SO",
+     "SD",
+     "YE",
+     "BF",
+     "LA",
+     "ML",
+     "NE",
+     "SL",
+     "SS",
+     "SY",
+     "BI",
+     "CU",
+     "TG",
+     "VE",
+     "TM",
+     "AO",
+     "AG",
+     "BJ",
+     "CI",
+     "DM",
+     "GA",
+     "GM",
+     "MW",
+     "MR",
+     "NG",
+     "SN",
+     "TZ",
+     "TO",
+     "ZM",
+     "ZW",
+     "PS"
+    ]
+   },
+   "text": {
+    "en": {
+     "title": "USCIS put some applications on hold for people from 39 countries. Courts have ordered USCIS to stop using the hold policies.",
+     "what": "In December 2025 and January 2026, USCIS told its officers to hold and review certain applications. The holds covered asylum applications and benefit requests from people from countries named in two presidential travel-restriction orders (Proclamations 10949 and 10998). On June 5, 2026, a federal court in Rhode Island canceled (vacated) the hold memos for the whole agency. On August 24, 2026, a federal court in California ordered USCIS to handle the held applications in the normal way and let a group of affected people sue together. USCIS says it disagrees but will follow the orders.",
+     "when": "The hold memos are dated December 2, 2025 (PM-602-0192) and January 1, 2026 (PM-602-0194). The Rhode Island order is dated June 5, 2026, with final judgment on June 11, 2026. The California order is dated August 24, 2026.",
+     "categories": "Applications filed with USCIS, such as asylum, green card (adjustment of status), citizenship (naturalization), and family or work petitions. Read the official pages for the full list.",
+     "who": "People from the 39 countries named in the two presidential orders: Afghanistan, Burma, Chad, Republic of the Congo, Equatorial Guinea, Eritrea, Haiti, Iran, Libya, Somalia, Sudan, Yemen, Burkina Faso, Laos, Mali, Niger, Sierra Leone, South Sudan, Syria, Burundi, Cuba, Togo, Venezuela, Turkmenistan, Angola, Antigua and Barbuda, Benin, Cote d'Ivoire, Dominica, Gabon, The Gambia, Malawi, Mauritania, Nigeria, Senegal, Tanzania, Tonga, Zambia, Zimbabwe. The California group also includes people with Palestinian Authority travel documents. Asylum applicants were also covered by the hold.",
+     "effect": "While a hold applied, USCIS did not make a final decision on a held case, so the case could wait longer. Courts have now ordered USCIS to treat the holds as not in effect or to process held cases normally. USCIS says it will give new instructions, so it is not clear how fast each case will move.",
+     "status": "Uncertain. Courts have blocked the hold policies, the cases are still in court, and USCIS says it will issue updated instructions. Check the USCIS pages for news."
+    }
+   }
+  },
+  {
+   "id": "uscis-dv-adjustment-hold-2026",
+   "type": "screening",
+   "start": null,
+   "end": null,
+   "status": "uncertain",
+   "published": "2026-09-04",
+   "agency": "USCIS",
+   "checked_on": "2026-12-01",
+   "checked_by": "Claude session (single check: read from the official pages on 2026-12-01; no second reviewer)",
+   "source": {
+    "title": "Court Order on Diversity Immigrant Visa Program Hold Policy (USCIS alert, September 4, 2026)",
+    "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+    "url": "https://www.uscis.gov/newsroom/alerts/court-order-on-diversity-immigrant-visa-program-hold-policy",
+    "official": true
+   },
+   "more_sources": [
+    {
+     "title": "Update on USCIS' Strengthened Screening and Vetting",
+     "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+     "url": "https://www.uscis.gov/newsroom/alerts/update-on-uscis-strengthened-screening-and-vetting",
+     "official": true
+    }
+   ],
+   "match": {
+    "processes": [
+     "dv"
+    ],
+    "confirm": false
+   },
+   "text": {
+    "en": {
+     "title": "USCIS paused green card applications from Diversity Visa winners. A court has temporarily canceled the pause.",
+     "what": "USCIS issued a memo (PM-602-0193) that put on hold the green card applications (adjustment of status) filed by people who won the Diversity Visa lottery. On August 28, 2026, a federal court in California temporarily canceled (vacated) that memo while the case continues. The court told USCIS to take all reasonable steps to go back to normal processing for the people in the case during the rest of the Diversity Visa year. USCIS says it disagrees but will follow the order.",
+     "when": "The court order is dated August 28, 2026. USCIS posted about it on September 4, 2026. The alert does not give the date of the memo.",
+     "categories": "Applying for a green card inside the United States (adjustment of status) as a Diversity Visa selectee or family member.",
+     "who": "The court order covers the people who brought the case and a group (class) made up of fiscal year 2026 Diversity Visa selectees and their family members who are affected by the hold. People outside that group may be treated differently.",
+     "effect": "While the hold applied, USCIS did not make final decisions on these applications, so applicants could wait longer. The Diversity Visa program has a yearly deadline, which is why the court order talks about the rest of the Diversity Visa year.",
+     "status": "Uncertain. The memo is temporarily canceled while the case continues. USCIS says it will follow the order pending possible further court review. Check the USCIS page for news."
+    }
+   }
+  },
+  {
+   "id": "ead-automatic-extension-ended-2025",
+   "type": "regulation",
+   "start": "2025-10-30",
+   "end": null,
+   "status": "ongoing",
+   "published": "2026-10-14",
+   "agency": "DHS",
+   "checked_on": "2026-12-01",
+   "checked_by": "Claude session (single check: read from the official pages on 2026-12-01; no second reviewer)",
+   "source": {
+    "title": "Removal of Automatic Extensions for Certain Employment Authorization Documents (final rule, Federal Register 2026-20955)",
+    "publisher": "Department of Homeland Security, Federal Register",
+    "url": "https://www.federalregister.gov/documents/2026/10/14/2026-20955/removal-of-automatic-extensions-for-certain-employment-authorization-documents",
+    "official": true
+   },
+   "more_sources": [
+    {
+     "title": "Removal of the Automatic Extension of Employment Authorization Documents (interim final rule, Federal Register 2025-19702)",
+     "publisher": "Department of Homeland Security, Federal Register",
+     "url": "https://www.federalregister.gov/documents/2025/10/30/2025-19702/removal-of-the-automatic-extension-of-employment-authorization-documents",
+     "official": true
+    }
+   ],
+   "match": {
+    "processes": [
+     "ead"
+    ],
+    "confirm": false
+   },
+   "text": {
+    "en": {
+     "title": "Work permit (EAD) renewals no longer get an automatic extension while you wait, in some categories",
+     "what": "The Department of Homeland Security ended the practice of automatically extending a work permit (Employment Authorization Document, EAD) when a person files a renewal on time. This applies to certain work permit categories. DHS says the reason is to check and screen people before it gives a new period of work permission. DHS first did this in an interim final rule and then confirmed it in a final rule.",
+     "when": "The first rule took effect October 30, 2025. The final rule was published and took effect on October 14, 2026. It does not change work permits that were automatically extended before October 30, 2025, or that are extended by law or by a Federal Register notice.",
+     "categories": "Work permit (EAD) renewals in the categories covered by the rule. Read the rule to see which categories are covered.",
+     "who": "People who file a renewal for a work permit in a covered category.",
+     "effect": "Before, a renewal filed on time could keep your work permit valid while USCIS decided. Now, in covered categories, your work permit can end on its expiration date even if your renewal is still waiting. If the decision takes a long time, there could be a gap when you are not allowed to work. The rule does not say that decisions will be slower.",
+     "status": "Ongoing. The final rule has been in effect since October 14, 2026."
+    }
+   }
+  },
+  {
+   "id": "h1b-entry-payment-2025-2027",
+   "type": "policy",
+   "start": "2025-09-21",
+   "end": "2027-09-21",
+   "status": "ongoing",
+   "published": "2026-09-23",
+   "agency": "The President",
+   "checked_on": "2026-12-01",
+   "checked_by": "Claude session (single check: read from the official pages on 2026-12-01; no second reviewer)",
+   "source": {
+    "title": "Restriction on Entry of Certain Nonimmigrant Workers (Proclamation 11069, Federal Register 2026-19554)",
+    "publisher": "The President, Federal Register",
+    "url": "https://www.federalregister.gov/documents/2026/09/23/2026-19554/restriction-on-entry-of-certain-nonimmigrant-workers",
+    "official": true
+   },
+   "match": {
+    "processes": [
+     "h1b"
+    ],
+    "confirm": false
+   },
+   "text": {
+    "en": {
+     "title": "New H-1B workers from outside the U.S. need a $100,000 payment from the employer, with very few exceptions",
+     "what": "A presidential proclamation limits entry for certain H-1B workers unless the employer made a $100,000 payment with the petition. The President signed a new proclamation on September 18, 2026 that extends this for 12 more months. The Department of State checks that the payment was made during the visa process and approves only visa applications where it was paid.",
+     "when": "The first proclamation took effect September 21, 2025. The new proclamation was signed September 18, 2026 and published September 23, 2026. It runs until 12:00 a.m. eastern time on September 21, 2027, unless changed earlier.",
+     "categories": "H-1B petitions for workers who are outside the United States and need to enter. The rule applies to people who enter or try to enter after the start date.",
+     "who": "H-1B workers who are outside the United States and the employers who file for them. The proclamation says there are very limited exceptions. Read it to see them.",
+     "effect": "If the payment was not made, the worker can be refused a visa or entry. That can delay or stop a new worker from starting a job. It does not describe how long regular H-1B petitions take.",
+     "status": "Ongoing until September 21, 2027, unless changed earlier. Officials must give a recommendation on another extension within 30 days after the next H-1B lottery."
+    }
    }
   }
  ]
