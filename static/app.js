@@ -49,7 +49,7 @@
   const TMETA = {};
   const LANGS = [
     { code: "en", name: "English", en: "English", locale: "en-US", dir: "ltr" },
-    { code: "zh", name: "简体中文", en: "Chinese (Mandarin, Simplified)", locale: "zh-CN", dir: "ltr", html: "zh-Hans" },
+    { code: "zh", name: "简体中文", en: "Chinese", locale: "zh-CN", dir: "ltr", html: "zh-Hans" },
     { code: "hi", name: "हिन्दी", en: "Hindi", locale: "hi-IN", dir: "ltr" },
     { code: "es", name: "Español", en: "Spanish", locale: "es-US", dir: "ltr" },
     { code: "ar", name: "العربية", en: "Arabic", locale: "ar", dir: "rtl" },
@@ -395,7 +395,7 @@
     html.style.setProperty("--font-scale", String(state.fontScale));
     $("#font-value").textContent = `${Math.round(state.fontScale * 100)}%`;
     $$("[data-action=lang-open]").forEach((b) => { b.innerHTML = langButtonLabel(); b.setAttribute("aria-label", `${t("lang.choose")}: ${langInfo().name}`); });
-    const trn = $("#tr-footer"); if (trn) trn.textContent = state.lang === "en" ? "" : t(`tr.footer.${TR_STATUS[state.lang] || "machine"}`);
+    const trn = $("#tr-footer"); if (trn) trn.textContent = state.lang === "en" ? "" : t("lang.note");
     privateBanner();
     $$("[data-i18n]").forEach((el) => { el.textContent = t(el.dataset.i18n); });
     $$("[data-i18n-label]").forEach((el) => { el.setAttribute("aria-label", t(el.dataset.i18nLabel)); });
@@ -1845,11 +1845,7 @@
   // ---- Translation labels ----
   const TR_STATUS = { en: "original", es: "ai" };
   const trStatus = (code = state.lang) => TMETA[code]?.status || (TR_STATUS[code] || "machine");
-  function trNote() {
-    if (state.lang === "en") return "";
-    const st = trStatus();
-    return `<p class="tr-note">${icon("info")} ${esc(t(st === "ai_written_unreviewed" || st === "ai" ? "tr.ai" : "tr.machine"))}</p>`;
-  }
+  function trNote() { return ""; }  // one discreet disclaimer lives in the language list and footer (lang.note)
   // Under translated content: says how it was translated. Where it isn't translated yet: says the English original is shown.
   const langNote = (obj) => fallbackNote(obj) || (state.lang !== "en" && obj && typeof obj === "object" && obj[state.lang] ? trNote() : "");
   // Shown wherever content is not available in the chosen language: the English original appears instead.
@@ -2445,7 +2441,7 @@
     langReturn = document.activeElement;
     const sheet = $("#lang-sheet");
     $("#lang-list").innerHTML = LANGS.map((l) => `<li><button type="button" class="lang-opt" data-lang="${l.code}" lang="${l.html || l.code}" dir="${l.dir}" aria-pressed="${l.code === state.lang}">
-      <span class="lo-name">${esc(l.name)}</span><span class="lo-en" lang="en" dir="ltr">${esc(l.en)} · ${esc(t(`tr.status.${TR_STATUS[l.code] || "machine"}`))}</span>${l.code === state.lang ? icon("check") : ""}</button></li>`).join("");
+      <span class="lo-name">${esc(l.name)}${l.en === l.name ? "" : `<span class="lo-en" lang="en" dir="ltr"> — ${esc(l.en)}</span>`}</span>${l.code === state.lang ? icon("check") : ""}</button></li>`).join("");
     sheet.hidden = false; $("#lang-backdrop").hidden = false;
     $(".lang-opt[aria-pressed=true]", sheet)?.focus();
   }

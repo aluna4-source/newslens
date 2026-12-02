@@ -105,3 +105,8 @@ Priority (user, 2026-12-01): finish application functionality before the remaini
 - Future updates: simple items keep being published automatically by the existing rule-based validation (`autoexplain.py`); complicated ones (court, fees, delays, alerts, missing summary) still go to the review queue and show "no explanation yet". Reviews for new queue items are added to `content/news_reviews.json`.
 - Policy documents and bills (all already `verified`, `ai_source_check`) were not changed; their existing "AI check, not a lawyer" line remains. Tests: 443 passed, 21 skipped.
 - Not pushed. The earlier release commits are also still unpushed (GitHub sign-in needed). `data/cache/news.json` was refreshed by a local run and left uncommitted.
+
+## Language selector cleanup (2026-12-02)
+- Language list shows only "Native name — English name" (e.g. Español — Spanish). One disclaimer (`lang.note`, 12 languages): "Translations are AI-generated and may contain errors. Official documents remain in their original language." It appears at the bottom of the list and in the footer for non-English languages.
+- Removed the per-language and per-item "machine translation / AI-written, not reviewed" labels (`tr.status.*`, `tr.footer.*`, `tr.ai`, `tr.machine`). Kept: "not translated yet, English shown" notes, "translation may be out of date", and outdated-information warnings. Nothing claims professional review. `_meta.status` in each language file still records the true status (machine / AI, unreviewed).
+- Not pushed.

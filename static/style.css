@@ -996,3 +996,4 @@ input[type="date"], input[type="number"] { font: inherit; color: var(--text); ba
 [lang="en"][dir="ltr"] { unicode-bidi: isolate; }
 .auto-note .src-line { margin-top: .35rem; }
 .auto-note.ai-checked .tier-warning { margin: .5rem 0; font-weight: 500; }
+.lo-name > .lo-en { grid-column: auto; font-size: .8em; color: var(--muted); }
