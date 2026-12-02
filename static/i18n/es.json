@@ -1456,6 +1456,23 @@
   "chk.ai": "Verificado por IA con fuentes oficiales",
   "chk.auto": "Resumen automático del registro oficial",
   "chk.change": "Un caso judicial o una regla posterior puede cambiar esto. Consulte la fuente oficial.",
-  "chk.old": "Esto puede estar desactualizado. Consulte la fuente oficial."
+  "chk.old": "Esto puede estar desactualizado. Consulte la fuente oficial.",
+  "na.title": "Noticias sobre su solicitud",
+  "na.intro": "Noticias reales y anuncios del gobierno sobre {process} y temas relacionados. Su dispositivo las busca. No se envía nada sobre usted a ningún lugar. Son noticias generales. No son sobre su propio caso.",
+  "na.q1": "¿Qué pasó?",
+  "na.q2": "¿Cuándo?",
+  "na.q3": "¿Por qué podría importarle?",
+  "na.q4": "¿Podría cambiar su tiempo de espera?",
+  "na.q5": "¿Dónde puedo leer el original?",
+  "na.why": "Esta noticia menciona: {terms}. Esto está relacionado con {process}.",
+  "na.wait.maybe": "Podría. Noticias como esta pueden cambiar cuánto tardan algunas solicitudes. No podemos saber si cambia la suya.",
+  "na.wait.unclear": "Esto no trata del tiempo de espera por sí solo. Puede cambiar reglas, formularios o tarifas. No dice que su solicitud será más rápida o más lenta.",
+  "na.official": "Fuente oficial del gobierno",
+  "na.press": "Reporte de prensa independiente",
+  "na.pressNote": "Los reportes de prensa no son oficiales. Revise la fuente oficial antes de decidir algo.",
+  "na.none": "No encontramos noticias recientes sobre {process}. No mostramos historias sin relación. NewsLens busca novedades todos los días.",
+  "na.failed": "No se pudieron cargar las noticias ahora. Inténtelo más tarde.",
+  "na.read": "Leer el original",
+  "na.loading": "Buscando noticias…"
  }
 }

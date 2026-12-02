@@ -40,6 +40,7 @@ ENDPOINTS = {
     "bills": "/api/bills",
     "policy": "/api/policy",
     "news": "/api/news",
+    "press": "/api/press",
     "daily-news": "/api/daily-news",
     "explanations/status": "/api/explanations/status",
     "review-queue": "/api/review-queue",
@@ -55,7 +56,7 @@ def build(out_dir: Path, refresh: bool = False) -> dict:
 
     web.AUTO_REFRESH = False
     if refresh:
-        for name in ("bills", "policy", "news"):
+        for name in ("bills", "policy", "news", "press"):
             try:
                 getattr(web.data_store, f"refresh_{name}")()
                 print(f"Downloaded fresh official data: {name}")

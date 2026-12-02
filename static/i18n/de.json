@@ -1457,6 +1457,23 @@
   "chk.ai": "KI-geprüft anhand offizieller Quellen",
   "chk.auto": "Automatische Zusammenfassung aus dem offiziellen Eintrag",
   "chk.change": "Ein Gerichtsverfahren oder eine spätere Regel kann das ändern. Sehen Sie in der offiziellen Quelle nach.",
-  "chk.old": "Das kann veraltet sein. Sehen Sie in der offiziellen Quelle nach."
+  "chk.old": "Das kann veraltet sein. Sehen Sie in der offiziellen Quelle nach.",
+  "na.title": "Nachrichten zu Ihrem Antrag",
+  "na.intro": "Echte Nachrichten und Regierungsmitteilungen zu {process} und zu Themen, die dafür wichtig sind. Ihr Gerät findet sie. Nichts über Sie wird irgendwohin gesendet. Das sind allgemeine Nachrichten. Sie betreffen nicht Ihren eigenen Fall.",
+  "na.q1": "Was ist passiert?",
+  "na.q2": "Wann?",
+  "na.q3": "Warum könnte das für Sie wichtig sein?",
+  "na.q4": "Könnte das Ihre Wartezeit ändern?",
+  "na.q5": "Wo kann ich das Original lesen?",
+  "na.why": "Diese Nachricht erwähnt: {terms}. Das hängt mit {process} zusammen.",
+  "na.wait.maybe": "Vielleicht. Solche Nachrichten können ändern, wie lange manche Anträge dauern. Wir können nicht wissen, ob es Ihren ändert.",
+  "na.wait.unclear": "Hier geht es nicht um die Wartezeit selbst. Es kann Regeln, Formulare oder Gebühren ändern. Es sagt nicht, dass Ihr Antrag schneller oder langsamer wird.",
+  "na.official": "Offizielle Regierungsquelle",
+  "na.press": "Unabhängiger Nachrichtenbericht",
+  "na.pressNote": "Nachrichtenberichte sind nicht offiziell. Prüfen Sie die offizielle Quelle, bevor Sie etwas entscheiden.",
+  "na.none": "Wir haben keine aktuellen Nachrichten zu {process} gefunden. Wir zeigen keine Geschichten ohne Bezug. NewsLens sucht jeden Tag nach Neuem.",
+  "na.failed": "Die Nachrichten konnten gerade nicht geladen werden. Bitte versuchen Sie es später noch einmal.",
+  "na.read": "Original lesen",
+  "na.loading": "Suche nach Nachrichten…"
  }
 }

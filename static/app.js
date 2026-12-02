@@ -1922,11 +1922,11 @@
   let devCache = null;
   async function loadDevelopments(force = false) {
     if (devCache && !force) return devCache;
-    const [policy, news, bills, daily] = await Promise.allSettled([loadLive("policy"), loadLive("news"), loadLive("bills"), loadLive("daily-news")]);
+    const [policy, news, bills, daily, press] = await Promise.allSettled([loadLive("policy"), loadLive("news"), loadLive("bills"), loadLive("daily-news"), loadLive("press")]);
     const devs = [];
     const errors = [];
     const val = (r, name) => { if (r.status === "fulfilled") return r.value; errors.push(name); return null; };
-    const dn = val(daily, "daily-news"), pol = val(policy, "policy"), nw = val(news, "news"), bl = val(bills, "bills");
+    const dn = val(daily, "daily-news"), pol = val(policy, "policy"), nw = val(news, "news"), bl = val(bills, "bills"), pr = val(press, "press");
     // A failed refresh keeps the older saved items; say so (different from "checked, nothing new").
     for (const [n, d] of [["policy", pol], ["news", nw], ["bills", bl]]) if (d && d.last_error && !errors.includes(n)) errors.push(n);
     for (const e of dn?.editions || []) for (const s of e.stories) {
@@ -1947,6 +1947,12 @@
       devs.push({ id: `news:${n.id}`, src: "agency", official: true, title: n.title, titleLang: "en", date: n.published, agency: agencyName(n.source), url: n.url, href: null,
         text: `${n.title} ${n.summary || ""}`, kind: "agency", kindLabel: n.feed === "alert" ? t("dn.alert") : t("brief.pressRelease"),
         what: n.summary || n.title, whatLang: "en", who: null, stateText: t("brief.pressNote"), checked: null, fetched: nw.fetched_at, reviewed: false, auto: n.auto });
+    }
+    // Independent journalism (public RSS feed). Not an official source; shown with its own label.
+    for (const n of pr?.items || []) {
+      devs.push({ id: `press:${n.id}`, src: "press", official: false, title: n.title, titleLang: "en", date: n.published, agency: n.source, url: n.url, href: null,
+        text: `${n.title} ${n.summary || ""}`, kind: "press", kindLabel: t("na.press"), what: n.summary || n.title, whatLang: "en", who: null, stateText: t("na.pressNote"),
+        checked: null, fetched: pr.fetched_at, reviewed: false });
     }
     for (const b of bl?.bills || []) {
       const ex = verified(b) ? b.explanation : null;
@@ -1982,6 +1988,96 @@
     if (score > 0 && f.citizenship && has(countryName(f.citizenship, "en"))) { score += 2; why.push(countryName(f.citizenship)); }
     if (score > 0 && f.consulate && f.consulate.length > 3 && has(f.consulate)) { score += 2; why.push(f.consulate); }
     return { score, why: [...new Set(why)].slice(0, 5) };
+  }
+  // ---- News About Your Application: which saved news fits one immigration process (all matching happens in the browser) ----
+  // Words about a whole kind of process. Used together with each process's own keywords (processes.json).
+  const NA_TOPICS = {
+    visitor: ["visitor visa", "tourist visa", "visa waiver", "business visitor", "travel ban"],
+    student: ["student visa", "international student", "international students", "SEVIS", "optional practical training", "exchange visitor", "F-1", "OPT"],
+    work: ["work visa", "foreign workers", "temporary workers", "guest worker", "employment visa", "labor certification", "specialty occupation", "H-1B"],
+    family: ["family immigration", "family based", "spousal", "marriage based", "marriage green card", "I-130", "fiance", "spouses of"],
+    employment_gc: ["employment based", "green card backlog", "investor visa", "labor certification", "PERM", "I-140", "visa bulletin"],
+    greencard: ["green card", "adjustment of status", "I-485", "permanent resident", "visa bulletin", "public charge"],
+    citizenship: ["naturalization", "naturalize", "civics test", "citizenship test", "citizenship application", "oath ceremony", "become a citizen"],
+    humanitarian: ["asylum", "refugee", "refugees", "temporary protected status", "TPS", "DACA", "humanitarian parole"],
+  };
+  // Prosecutions and arrests describe enforcement, not how an application is handled.
+  const NA_ENFORCEMENT = /\b(charged|convicted|sentenced|indicted|pleads? guilty|pleaded guilty|admits|conspir\w*|smuggl\w*|arrested|denaturali[sz]ed|strip citizenship|fraud|voting|criminals?|prison)\b/i;
+  const NA_CODE = /\b(?:[a-z]-\d[a-z]?|i-\d{2,3}|n-\d{3}|ds-\d{3}|eb-\d)\b/gi;
+  let keyFreq = null;
+  function newsMatch(d, p) {
+    if ((d.src === "agency" || d.src === "press") && NA_ENFORCEMENT.test(d.title)) return { score: 0, why: [] };
+    if (!keyFreq) { keyFreq = {}; for (const q of feat.processes.processes) for (const k of new Set(q.keys)) keyFreq[fold(k)] = (keyFreq[fold(k)] || 0) + 1; }
+    // "Citizenship and Immigration Services" is the agency's name, not news about citizenship.
+    const raw = String(d.text || "").replace(/citizenship and immigration services/gi, "USCIS");
+    const text = fold(raw);
+    // Short all-capital names (TN, OPT, TPS) must be written in capitals, so "tn" inside other words or names never matches.
+    const has = (k) => {
+      if (k.length <= 4 && k === k.toUpperCase() && !/\d/.test(k)) return new RegExp(`(?<![\\p{L}\\p{N}])${escRe(k)}(?![\\p{L}\\p{N}])`, "u").test(raw);
+      const f = fold(k); return f.length > 1 && new RegExp(`(?<![\\p{L}\\p{N}])${escRe(f)}(?![\\p{L}\\p{N}])`, "u").test(text);
+    };
+    const overlap = (a, b) => fold(a).includes(fold(b)) || fold(b).includes(fold(a));
+    const code = [p.code, ...p.forms].filter((k) => k && /\d/.test(k) && has(k));
+    const birthright = /birthright/.test(text);
+    const weak = (k) => (keyFreq[fold(k)] || 0) > 4 || (fold(k) === "citizenship");
+    const spec = p.keys.filter((k) => !code.some((c) => overlap(c, k)) && !weak(k) && has(k) && !(birthright && fold(k) === "citizenship"));
+    const gen = p.keys.filter((k) => weak(k) && has(k) && !(birthright && fold(k) === "citizenship"));
+    const top = (NA_TOPICS[p.group] || []).filter((k) => has(k) && ![...code, ...spec].some((x) => overlap(x, k)));
+    if (!code.length && !spec.length && !top.length) {
+      // Only general words (embassy, visa interview...) match: needs two of them and must not be about another named visa or form.
+      const mine = [p.code, ...p.forms].map(fold);
+      const others = (raw.match(NA_CODE) || []).map(fold).filter((c) => !mine.includes(c));
+      if (gen.length < 2 || others.length) return { score: 0, why: [] };
+    }
+    let score = 3 * code.length + 2 * Math.min(spec.length, 2) + 2 * Math.min(top.length, 1) + Math.min(gen.length, 2);
+    return { score, why: [...new Set([...code, ...spec, ...top, ...gen])].slice(0, 4) };
+  }
+  const WAIT_MAYBE = new Set(["shutdown", "closure", "appointments", "backlog", "outage", "screening", "staffing", "court", "visa_availability", "entry"]);
+  function newsFor(devs, j, p) {
+    const today = todayDate();
+    const out = [];
+    for (const d of devs?.items || []) {
+      const day = parseDay(String(d.date || "").slice(0, 10));
+      if (!day || (today - day) / 86400000 > 450) continue;
+      const r = newsMatch(d, p);
+      if (r.score < 2) continue;
+      const age = (today - day) / 86400000;
+      out.push({ d, why: r.why, rank: r.score + (age <= 30 ? 2 : age <= 90 ? 1 : 0) });
+    }
+    return out.sort((a, b) => b.rank - a.rank || b.d.date.localeCompare(a.d.date)).slice(0, 6);
+  }
+  function naItem({ d, why }, p) {
+    const en = state.lang !== "en" && (d.whatLang === "en" || d.titleLang === "en");
+    const ea = en ? ' lang="en" dir="ltr"' : "";
+    const a = d.auto && d.auto.ai_checked ? d.auto : null;
+    // Up to two whole sentences (a full stop inside "(c)(5)" or "No. 1." must not cut the text).
+    const sentences = String(a ? a.what : (d.what || d.title)).replace(/\s+/g, " ").trim().split(/(?<=[.!?。])\s+(?=[A-Z"“(\p{Lu}])/u);
+    let what = sentences.slice(0, 2).join(" ");
+    if (what.length > 380) what = sentences[0].length > 380 ? sentences[0].slice(0, 377).replace(/\s+\S*$/, "") + " …" : sentences[0];
+    const terms = why.filter((w, i) => !why.some((o, k) => k !== i && fold(o).length > fold(w).length && fold(o).includes(fold(w))));
+    const pname = p.code && !procName(p).includes(p.code) ? `${p.code} (${procName(p)})` : procName(p);
+    const wait = WAIT_MAYBE.has(d.type) ? t("na.wait.maybe") : t("na.wait.unclear");
+    const q = (n, label, body, attrs = "") => `<div class="na-q"><dt>${esc(label)}</dt><dd${attrs}>${body}</dd></div>`;
+    return `<li class="na-item">
+      <h3 class="na-title"${ea}>${esc(d.title)}</h3>
+      <p class="tiny"><span class="badge ${d.official ? "neutral" : "warn"}">${esc(d.official ? t("na.official") : t("na.press"))}</span> ${esc(d.agency || "")}</p>
+      <dl class="na-qs">
+        ${q(1, t("na.q1"), esc(what), ea)}
+        ${q(2, t("na.q2"), `<time datetime="${esc(d.date)}">${esc(fmtDate(d.date))}</time>`)}
+        ${q(3, t("na.q3"), esc(t("na.why", { terms: terms.join(", "), process: pname })))}
+        ${q(4, t("na.q4"), esc(wait))}
+        ${q(5, t("na.q5"), `${ext(d.url, t("na.read"), "xp-src")}${d.official ? "" : `<br><small class="muted">${esc(t("na.pressNote"))}</small>`}`)}
+      </dl>
+      ${en ? `<p class="tr-note fallback">${icon("info")} ${esc(t("tr.fallback", { lang: langInfo().name }))}</p>` : ""}</li>`;
+  }
+  function renderNewsFor(j, p, devs) {
+    const el = $("#na-body");
+    if (!el) return;
+    if (!devs) { el.innerHTML = `<p class="empty-line">${icon("info")} ${esc(t("na.failed"))}</p>`; return; }
+    const items = newsFor(devs, j, p);
+    el.innerHTML = `<p class="small muted">${esc(t("na.intro", { process: procName(p) }))}</p>` +
+      (items.length ? `<ol class="na-list">${items.map((x) => naItem(x, p)).join("")}</ol>`
+        : `<p class="empty-line">${icon("info")} ${esc(t("na.none", { process: procName(p) }))}</p>`);
   }
   // A verified disruption can name the processes it touches (match.processes / kinds / groups / timelines; all that
   // are listed must fit) and, optionally, who it touches (countries / consulate_words). With no "who" rule, it applies
@@ -2226,6 +2322,11 @@
         }).join("")}</ol>
       </section>
 
+      <section class="section na-section" aria-labelledby="na-title">
+        <h2 id="na-title">${icon("info")} ${esc(t("na.title"))}</h2>
+        <div id="na-body"><p class="muted">${esc(t("na.loading"))}</p></div>
+      </section>
+
       <section class="section" aria-labelledby="pt-title">
         <h2 id="pt-title">${esc(t("tr.times"))}</h2>
         <div class="pt-grid">
@@ -2264,6 +2365,7 @@
       </section>`;
     const devs = await loadDevelopments().catch(() => null);
     if (!alive()) return;
+    renderNewsFor(j, p, devs);
     renderWhy(j, p, dis, devs);
     j.lastSeen = new Date().toISOString(); save();
   }
@@ -2913,7 +3015,7 @@
   });
   async function refreshDevelopments() {
     toast(t("toast.refreshing"));
-    for (const n of ["policy", "news", "bills", "daily-news"]) {
+    for (const n of ["policy", "news", "bills", "daily-news", "press"]) {
       try { const res = await api(`/api/refresh/${n}`, { method: "POST" }); if (n === "policy" && res && !res.started && res.message) toast(res.message); } catch { /* shown below */ }
       try { await loadLive(n, true); } catch { /* the page says which sources failed */ }
     }

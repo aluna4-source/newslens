@@ -39,6 +39,8 @@ FEDREG_API = "https://www.federalregister.gov/api/v1/documents.json"
 # USCIS's public "News Releases" RSS feed (free, official, no key).
 USCIS_NEWS_RSS = "https://www.uscis.gov/news/rss-feed/23269"
 USCIS_ALERTS_RSS = "https://www.uscis.gov/news/rss-feed/22984"
+# Independent journalism: The Guardian's free, public U.S. immigration feed (headline, date, short summary, link back to the article).
+PRESS_FEEDS = [("The Guardian", "https://www.theguardian.com/us-news/usimmigration/rss")]
 
 BILL_TYPES = {"hr": "H.R.", "s": "S.", "hjres": "H.J.Res.", "sjres": "S.J.Res."}
 CONGRESS_GOV_TYPE_SLUG = {
@@ -489,6 +491,23 @@ def fetch_agency_news() -> list[dict]:
     items.sort(key=lambda i: i.get("published") or "", reverse=True)
     return items
 
+def fetch_press() -> list[dict]:
+    """Recent independent news reports about U.S. immigration. Only headline, date, a short summary and the link are kept."""
+    items, errors = [], []
+    for name, url in PRESS_FEEDS:
+        try:
+            got = parse_rss(_get(url, accept="application/rss+xml"), name)[:40]
+            # News reporting only: opinion columns, videos, podcasts and live blogs are not news reports.
+            skip = ("/commentisfree/", "/video/", "/audio/", "/gallery/", "/live/", "/picture/", "/podcasts/")
+            items += [{**i, "summary": i["summary"][:300], "feed": "press"} for i in got if not any(x in i["url"] for x in skip)]
+        except (SourceError, ET.ParseError) as error:
+            errors.append(f"{name}: {error}")
+    if not items and errors:
+        raise SourceError("; ".join(errors))
+    items.sort(key=lambda i: i.get("published") or "", reverse=True)
+    return items
+
+
 def dedupe_items(items: list[dict]) -> list[dict]:
     """Removes repeats: same id, same link, or the same headline on the same day."""
     seen, out = set(), []
@@ -573,6 +592,8 @@ class DataStore:
                 self.refresh_policy()
             elif name == "news":
                 self.refresh_news()
+            elif name == "press":
+                self.refresh_press()
         finally:
             with self._lock:
                 self._running.discard(name)
@@ -669,6 +690,9 @@ class DataStore:
     def refresh_news(self) -> dict:
         return self._finish_refresh("news", "items", "USCIS News Releases and Alerts RSS feeds (uscis.gov)",
                                     fetch_agency_news, "published", 90)
+
+    def refresh_press(self) -> dict:
+        return self._finish_refresh("press", "items", "Independent news (The Guardian public RSS feed)", fetch_press, "published", 80)
 
     def age_hours(self, name: str) -> float | None:
         data = self.read(name)

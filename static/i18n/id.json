@@ -1457,6 +1457,23 @@
   "chk.ai": "Diperiksa AI dengan sumber resmi",
   "chk.auto": "Ringkasan otomatis dari catatan resmi",
   "chk.change": "Kasus pengadilan atau aturan berikutnya dapat mengubah hal ini. Lihat sumber resmi.",
-  "chk.old": "Ini mungkin sudah usang. Lihat sumber resmi."
+  "chk.old": "Ini mungkin sudah usang. Lihat sumber resmi.",
+  "na.title": "Berita tentang permohonan Anda",
+  "na.intro": "Berita nyata dan pengumuman pemerintah tentang {process} dan topik yang terkait. Perangkat Anda yang mencarinya. Tidak ada data tentang Anda yang dikirim ke mana pun. Ini berita umum, bukan tentang kasus Anda sendiri.",
+  "na.q1": "Apa yang terjadi?",
+  "na.q2": "Kapan?",
+  "na.q3": "Mengapa ini mungkin penting bagi Anda?",
+  "na.q4": "Apakah ini bisa mengubah waktu tunggu Anda?",
+  "na.q5": "Di mana saya bisa membaca aslinya?",
+  "na.why": "Berita ini menyebut: {terms}. Hal ini berkaitan dengan {process}.",
+  "na.wait.maybe": "Mungkin. Berita seperti ini bisa mengubah lama proses beberapa permohonan. Kami tidak bisa tahu apakah ini mengubah permohonan Anda.",
+  "na.wait.unclear": "Ini bukan tentang waktu tunggu itu sendiri. Ini bisa mengubah aturan, formulir, atau biaya. Ini tidak mengatakan permohonan Anda akan lebih cepat atau lebih lambat.",
+  "na.official": "Sumber resmi pemerintah",
+  "na.press": "Laporan berita independen",
+  "na.pressNote": "Laporan berita tidak resmi. Periksa sumber resmi sebelum Anda memutuskan apa pun.",
+  "na.none": "Kami tidak menemukan berita terbaru tentang {process}. Kami tidak menampilkan cerita yang tidak terkait. NewsLens mencari yang baru setiap hari.",
+  "na.failed": "Berita tidak dapat dimuat sekarang. Coba lagi nanti.",
+  "na.read": "Baca aslinya",
+  "na.loading": "Mencari berita…"
  }
 }

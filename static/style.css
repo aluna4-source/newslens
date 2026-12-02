@@ -997,3 +997,10 @@ input[type="date"], input[type="number"] { font: inherit; color: var(--text); ba
 .auto-note .src-line { margin-top: .35rem; }
 .auto-note.ai-checked .tier-warning { margin: .5rem 0; font-weight: 500; }
 .lo-name > .lo-en { grid-column: auto; font-size: .8em; color: var(--muted); }
+.na-section { border: 1px solid var(--gold); border-radius: 14px; padding: 1rem; background: color-mix(in srgb, var(--gold) 8%, var(--surface)); }
+.na-list { list-style: none; margin: 0; padding: 0; display: grid; gap: .8rem; }
+.na-item { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: .8rem .9rem; }
+.na-title { font-size: 1.05rem; margin: 0 0 .3rem; }
+.na-qs { margin: .5rem 0 0; display: grid; gap: .45rem; }
+.na-q dt { font-weight: 700; font-size: .85rem; color: var(--primary); }
+.na-q dd { margin: 0; }

@@ -184,9 +184,16 @@ def get_news():
     return jsonify(items=_news_items(data), **_freshness("news", data))
 
 
+@app.get("/api/press")
+def get_press():
+    """Independent journalism about immigration (public RSS), kept apart from official sources."""
+    data = data_store.read("press")
+    return jsonify(items=(data or {}).get("items", []), **_freshness("press", data))
+
+
 @app.post("/api/refresh/<name>")
 def refresh(name):
-    if name not in ("bills", "policy", "news"):
+    if name not in ("bills", "policy", "news", "press"):
         return jsonify(error="Unknown data set."), 404
     started = data_store.refresh_in_background(name, force=True)
     message = ("Checking the official sources now…" if started else

@@ -1457,6 +1457,23 @@
   "chk.ai": "Vérifié par IA avec les sources officielles",
   "chk.auto": "Résumé automatique du registre officiel",
   "chk.change": "Une affaire judiciaire ou une règle ultérieure peut changer cela. Consultez la source officielle.",
-  "chk.old": "Cela peut être dépassé. Consultez la source officielle."
+  "chk.old": "Cela peut être dépassé. Consultez la source officielle.",
+  "na.title": "Actualités sur votre demande",
+  "na.intro": "De vraies nouvelles et des annonces du gouvernement sur {process} et les sujets qui s'y rattachent. Votre appareil les trouve. Rien sur vous n'est envoyé nulle part. Ce sont des nouvelles générales. Elles ne concernent pas votre propre dossier.",
+  "na.q1": "Que s'est-il passé ?",
+  "na.q2": "Quand ?",
+  "na.q3": "Pourquoi cela peut-il compter pour vous ?",
+  "na.q4": "Cela peut-il changer votre délai d'attente ?",
+  "na.q5": "Où lire l'original ?",
+  "na.why": "Cette nouvelle mentionne : {terms}. Cela est lié à {process}.",
+  "na.wait.maybe": "Peut-être. Ce genre de nouvelle peut changer la durée de certaines demandes. Nous ne pouvons pas savoir si cela change la vôtre.",
+  "na.wait.unclear": "Cela ne concerne pas le délai d'attente en soi. Cela peut changer les règles, les formulaires ou les frais. Cela ne dit pas que votre demande sera plus rapide ou plus lente.",
+  "na.official": "Source officielle du gouvernement",
+  "na.press": "Reportage de presse indépendante",
+  "na.pressNote": "Les articles de presse ne sont pas officiels. Vérifiez la source officielle avant de décider quoi que ce soit.",
+  "na.none": "Nous n'avons pas trouvé de nouvelles récentes sur {process}. Nous n'affichons pas d'articles sans rapport. NewsLens cherche du nouveau chaque jour.",
+  "na.failed": "Les nouvelles n'ont pas pu être chargées. Réessayez plus tard.",
+  "na.read": "Lire l'original",
+  "na.loading": "Recherche de nouvelles…"
  }
 }

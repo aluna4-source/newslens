@@ -1454,6 +1454,23 @@
   "chk.ai": "AI-checked against official sources",
   "chk.auto": "Automatic summary from the official record",
   "chk.change": "A court case or a later rule may change this. Check the official source.",
-  "chk.old": "This may be out of date. Check the official source."
+  "chk.old": "This may be out of date. Check the official source.",
+  "na.title": "News About Your Application",
+  "na.intro": "Real news and government announcements about {process} and topics that matter for it. Your device finds them. Nothing about you is sent anywhere. This is general news. It is not about your own case.",
+  "na.q1": "What happened?",
+  "na.q2": "When?",
+  "na.q3": "Why might this matter to you?",
+  "na.q4": "Could this change your waiting time?",
+  "na.q5": "Where can I read the original?",
+  "na.why": "This news mentions: {terms}. These are connected to {process}.",
+  "na.wait.maybe": "It might. News like this can change how long some applications take. We cannot tell if it changes yours.",
+  "na.wait.unclear": "This is not about waiting time by itself. It may change rules, forms, or fees. It does not say your application will be faster or slower.",
+  "na.official": "Official government source",
+  "na.press": "Independent news report",
+  "na.pressNote": "News reports are not official. Check the official source before you decide anything.",
+  "na.none": "We did not find recent news about {process}. We do not show unrelated stories. NewsLens looks for new items every day.",
+  "na.failed": "News could not be loaded right now. Please try again later.",
+  "na.read": "Read the original",
+  "na.loading": "Looking for news…"
  }
 }
