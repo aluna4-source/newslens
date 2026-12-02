@@ -28,4 +28,10 @@ Project folder: /Users/alexaluna/Desktop/NewsLens_Agentic_Project. Do NOT run gi
   numbers, Federal Register document numbers, agency acronyms (USCIS, DHS, CBP, ICE, EOIR, NVC, DACA, TPS…), URLs, and
   every number with the same Western digits 0–9 (dates, ages, amounts like "$100,000", years). Do not add new numbers.
 - Official names of laws/agencies: use the usual name in your language and keep the English acronym.
+- **Write everything in your language's script.** Country and city names, diseases, government bodies ("House",
+  "Senate", "Federal Register", "Visa Bulletin", "Social Security number", "Public Housing"), and ordinary words must be
+  translated or written in your script. Only these may stay in English letters: form numbers, codes and acronyms (above),
+  case names (e.g. "Trump v. CASA"), names of private organizations, and quoted official document titles — and when
+  you keep an English name, put your language's explanation first and the English in parentheses,
+  e.g. "संघीय रजिस्टर (Federal Register)". Run `.venv/bin/python tools/untranslated_scan.py` to see flagged items.
 - Respectful tone (formal "you" where the language has one). No flags, no jokes.

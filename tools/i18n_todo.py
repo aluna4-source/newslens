@@ -3,6 +3,7 @@
     .venv/bin/python tools/i18n_todo.py todo fr        # writes tools/todo/ui_fr.todo.json  (English strings still missing)
     .venv/bin/python tools/i18n_todo.py merge fr       # merges tools/todo/ui_fr.out.json into static/i18n/fr.json
     .venv/bin/python tools/i18n_todo.py status         # strings done per language
+    .venv/bin/python tools/i18n_todo.py applyfix fr    # replaces strings with corrections from tools/todo/fix_fr.out.json
 
 A translator reads the .todo.json file ({key: English}) and writes the same keys, translated, to the .out.json file.
 `merge` only accepts strings that pass tools/check_translation.py rules, keeps existing strings, and marks the language
@@ -79,6 +80,26 @@ def merge(code):
     print(f"{code}: merged {added}, rejected {len(rejected)} {dict(list(rejected.items())[:8])}, still missing {len(missing)}")
 
 
+def applyfix(code):
+    """Replace existing strings with corrected ones from tools/todo/fix_<code>.out.json (same checks as merge)."""
+    out = TODO / f"fix_{code}.out.json"
+    new = json.loads(out.read_text(encoding="utf-8"))
+    en, data = english(), load(code)
+    fixed, rejected = 0, {}
+    for key, value in new.items():
+        if key not in en:
+            continue
+        why = ok(key, en[key], value)
+        if why:
+            rejected[key] = why
+            continue
+        if data["strings"].get(key) != value:
+            data["strings"][key] = value
+            fixed += 1
+    save(code, data)
+    print(f"{code}: fixed {fixed}, rejected {len(rejected)} {dict(list(rejected.items())[:8])}")
+
+
 def status():
     en = english()
     for code in LANGS:
@@ -91,6 +112,9 @@ if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "status"
     if cmd == "status":
         status()
+    elif cmd == "applyfix":
+        for code in sys.argv[2:]:
+            applyfix(code)
     elif cmd in ("todo", "merge"):
         for code in sys.argv[2:] or LANGS:
             (todo if cmd == "todo" else merge)(code)
