@@ -1451,8 +1451,8 @@
   "tpl.autoLabel": "自动解释。这是计算机程序根据官方记录写的。没有人检查过。请阅读官方来源。",
   "tpl.source": "官方来源",
   "tpl.verifiedOn": "最后核实日期：{date}",
-  "tpl.level.ai_single_check": "由人工智能助手检查过一次。没有人检查过。",
-  "tpl.level.ai_second_check": "由人工智能助手检查，再由第二次人工智能检查。没有人检查过。",
+  "tpl.level.ai_single_check": "已由 AI 对照官方来源核查。",
+  "tpl.level.ai_second_check": "已由 AI 对照官方来源核查两次。",
   "tpl.level.human_verified": "由人检查过。",
   "tpl.sourceEnglish": "来源的原文是英文，没有翻译。",
   "tpl.reviewDue": "下次复查日期：{date}",
@@ -1460,6 +1460,10 @@
   "home.intro": "NewsLens 用简单的语言解释移民和美国政府的词语。您可以跟踪自己的申请，查看官方等待时间，阅读可能解释延误的已核查新闻。无需账号。您的信息只保存在您的设备上。",
   "beta.badge": "公开测试版",
   "beta.note": "NewsLens 是公开测试版。它很新，可能有错误。它不是法律建议。请查看政府官方网站。",
-  "tpl.updatedEnglish": "英文内容已更新。这个翻译可能已经过时。"
+  "tpl.updatedEnglish": "英文内容已更新。这个翻译可能已经过时。",
+  "chk.ai": "已由 AI 对照官方来源核查",
+  "chk.auto": "根据官方记录自动生成的摘要",
+  "chk.change": "法院案件或之后的规定可能会改变这一点。请查看官方来源。",
+  "chk.old": "这可能已过时。请查看官方来源。"
  }
 }

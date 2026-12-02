@@ -994,3 +994,5 @@ input[type="date"], input[type="number"] { font: inherit; color: var(--text); ba
 .tier-warning { display: flex; gap: .5rem; align-items: flex-start; margin: 0 0 1rem; padding: .7rem .9rem; border-radius: 10px; border: 1px solid var(--gold); background: color-mix(in srgb, var(--gold) 14%, transparent); font-weight: 600; }
 .tier-warning svg { flex: none; width: 20px; height: 20px; margin-top: 2px; }
 [lang="en"][dir="ltr"] { unicode-bidi: isolate; }
+.auto-note .src-line { margin-top: .35rem; }
+.auto-note.ai-checked .tier-warning { margin: .5rem 0; font-weight: 500; }

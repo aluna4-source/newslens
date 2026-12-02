@@ -2278,9 +2278,19 @@
   function autoNote(a, fetched) {
     if (!a || a.review === undefined) return "";
     const f = a.facts || {};
-    const head = `<p class="tiny"><span class="badge neutral">${esc(firstSentence(t(a.review ? "tpl.review" : "tpl.autoLabel")))}</span></p>`;
-    const foot = `<p class="tiny muted">${esc(t("tpl.autoLabel"))}${state.lang !== "en" ? " " + esc(t("tpl.sourceEnglish")) : ""}</p>
-      <p class="tiny">${ext(a.source.url, t("tpl.source"), "xp-src")}${fetched ? " · " + esc(t("tpl.verifiedOn", { date: fmtDate(String(fetched).slice(0, 10)) })) : ""}</p>`;
+    // Only items nobody could explain get a visible "no explanation yet" badge. Checked items carry a quiet label next to the source link.
+    const head = a.review ? `<p class="tiny"><span class="badge neutral">${esc(firstSentence(t("tpl.review")))}</span></p>` : "";
+    const checkLabel = a.ai_checked ? t("chk.ai") : t("chk.auto");
+    const foot = `<p class="tiny muted src-line">${ext(a.source.url, t("tpl.source"), "xp-src")} · ${icon("check")} ${esc(checkLabel)}${a.checked_on ? " · " + esc(fmtDate(a.checked_on)) : (fetched ? " · " + esc(t("tpl.verifiedOn", { date: fmtDate(String(fetched).slice(0, 10)) })) : "")}${state.lang !== "en" && !a.ai_checked ? " · " + esc(t("tpl.sourceEnglish")) : ""}</p>`;
+    if (a.ai_checked) {
+      // Written in English by an AI reviewer from the official page; shown as English (left to right) in other languages.
+      const ea = state.lang !== "en" ? ' lang="en" dir="ltr"' : "";
+      const warn = a.status === "uncertain" ? t("chk.change") : a.status === "outdated" ? t("chk.old") : "";
+      return `<div class="auto-note ai-checked">
+        <div${ea}><p>${esc(a.what)}</p><p>${esc(a.who)}</p>${a.dates ? `<p>${esc(a.dates)}</p>` : ""}${a.careful ? `<p>${esc(a.careful)}</p>` : ""}</div>
+        ${state.lang !== "en" ? `<p class="tr-note fallback">${icon("info")} ${esc(t("tr.fallback", { lang: langInfo().name }))}</p>` : ""}
+        ${warn ? `<p class="tier-warning" role="note">${icon("alert")} ${esc(warn)}</p>` : ""}${foot}</div>`;
+    }
     if (a.review) return `<div class="auto-note" lang="${state.lang}">${head}<p>${esc(t("tpl.review"))}</p>${foot}</div>`;
     if (!f.date) return `<div class="auto-note">${head}<p>${esc(t("tpl.unavailable"))}</p>${foot}</div>`;
     const k = KIND_TPL[a.kind] || "notice";
@@ -2296,7 +2306,7 @@
       <p>${esc(t(`tpl.matters.${k}`))} ${esc(t("tpl.notAboutYou"))}</p>${foot}</div>`;
   }
   // Automatic notes (rules + official fields, no AI). Always labelled; items that may be complicated get no note at all.
-  const autoBadge = (d) => d.auto && !d.reviewed ? `<span class="badge neutral">${esc(firstSentence(t(d.auto.review ? "tpl.review" : "tpl.autoLabel")))}</span>` : "";
+  const autoBadge = (d) => d.auto && !d.reviewed && d.auto.review ? `<span class="badge neutral">${esc(firstSentence(t(d.auto.review ? "tpl.review" : "tpl.autoLabel")))}</span>` : "";
   function devItem(d, rel, p) {
     const official = d.official;
     const q = (n, title, body) => `<div class="dq"><dt><span>${n}</span>${esc(title)}</dt><dd>${body}</dd></div>`;

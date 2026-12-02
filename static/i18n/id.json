@@ -1451,8 +1451,8 @@
   "tpl.autoLabel": "Penjelasan otomatis. Sebuah program komputer menulisnya dari catatan resmi. Belum ada orang yang memeriksanya. Baca sumber resminya.",
   "tpl.source": "Sumber resmi",
   "tpl.verifiedOn": "Terakhir diverifikasi pada {date}",
-  "tpl.level.ai_single_check": "Diperiksa satu kali oleh asisten AI. Belum ada orang yang memeriksanya.",
-  "tpl.level.ai_second_check": "Diperiksa oleh asisten AI lalu oleh pemeriksaan AI kedua. Belum ada orang yang memeriksanya.",
+  "tpl.level.ai_single_check": "Diperiksa AI dengan sumber resmi.",
+  "tpl.level.ai_second_check": "Diperiksa dua kali oleh AI dengan sumber resmi.",
   "tpl.level.human_verified": "Diperiksa oleh seseorang.",
   "tpl.sourceEnglish": "Teks asli sumber ini berbahasa Inggris dan tidak diterjemahkan.",
   "tpl.reviewDue": "Tinjauan berikutnya: {date}",
@@ -1460,6 +1460,10 @@
   "home.intro": "NewsLens menjelaskan kata-kata imigrasi dan pemerintah AS dengan bahasa sederhana. Ikuti permohonan Anda sendiri, lihat waktu tunggu resmi, dan baca berita yang sudah diperiksa yang mungkin menjelaskan keterlambatan. Tanpa akun. Informasi Anda tetap di perangkat Anda.",
   "beta.badge": "Beta publik",
   "beta.note": "NewsLens adalah beta publik. Ini baru dan mungkin ada kesalahan. Ini bukan nasihat hukum. Periksa situs web resmi pemerintah.",
-  "tpl.updatedEnglish": "Teks bahasa Inggris sudah diperbarui. Terjemahan ini mungkin sudah usang."
+  "tpl.updatedEnglish": "Teks bahasa Inggris sudah diperbarui. Terjemahan ini mungkin sudah usang.",
+  "chk.ai": "Diperiksa AI dengan sumber resmi",
+  "chk.auto": "Ringkasan otomatis dari catatan resmi",
+  "chk.change": "Kasus pengadilan atau aturan berikutnya dapat mengubah hal ini. Lihat sumber resmi.",
+  "chk.old": "Ini mungkin sudah usang. Lihat sumber resmi."
  }
 }

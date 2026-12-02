@@ -1,0 +1,197 @@
+{
+ "_about": "AI source checks of USCIS alerts and news releases that were in the review queue. Written by Claude (an AI), not by a person or lawyer. Each item was read against the official page on the date below. Items are English only.",
+ "checked_on": "2026-12-02",
+ "checked_by": "Claude (AI assistant)",
+ "method": "ai_source_check",
+ "items": {
+  "fe1a960cbc89": {
+   "what": "A federal court in Massachusetts ordered a fee-free way to ask USCIS to look again at some denied cases. It is for people whose parole was ended by a mass email in April 2025.",
+   "who": "People in the court's \"Sileiri Doe\" group: they made their entry appointment with the CBP One app, were paroled in between May 16, 2023 and Jan. 19, 2025, had parole ended by an April 2025 email, and are still in the U.S. A person in removal (deportation) court must first have that case ended or dismissed by the judge, with few exceptions.",
+   "dates": "The court order is dated Sept. 28, 2026. The decision being challenged must have been made between April 1, 2025 and April 21, 2026. There is no deadline to ask. Requests to restore work permits based on parole are not included.",
+   "careful": "A request is reviewed case by case. It can be approved only if the person shows they qualify without counting the parole ending. USCIS says this is under a court order, so read the official page for the form to use.",
+   "status": "current"
+  },
+  "a96aba477d87": {
+   "what": "A former immigration lawyer in Rhode Island pleaded guilty to wire fraud and tax evasion. The U.S. Attorney's Office said he took about $98,000 from immigration clients for work he did not do.",
+   "who": "Clients of that lawyer. This is a news item about one court case, not a rule change.",
+   "dates": "The fraud happened between 2019 and 2023. He agreed to pay $83,265 back to victims.",
+   "careful": "A guilty plea is not the same as a final sentence. A judge decides the sentence later.",
+   "status": "current"
+  },
+  "201e5bf80a6f": {
+   "what": "USCIS opened a new asylum office in Charlotte, North Carolina.",
+   "who": "People who live in North Carolina or South Carolina and have filed, or are filing, for asylum with USCIS.",
+   "dates": "From Oct. 13, 2026, these cases fall under the Charlotte office and may be scheduled for interviews there.",
+   "careful": "Always read your own interview notice to see where to go. Interviews are by appointment only. Walk-ins are not accepted.",
+   "status": "current"
+  },
+  "a181a341e6d8": {
+   "what": "USCIS is raising some fees by a small amount because of inflation. This is for fees from the H.R. 1 law.",
+   "who": "People who send certain requests: the yearly asylum fee, parole (Form I-131), first work permits for asylum, parole or TPS (Form I-765), and TPS applications (Form I-821).",
+   "dates": "New fees began Oct. 16, 2026, for requests postmarked on or after that date. Examples: yearly asylum fee $102 to $105; I-131 parole fee $1,020 to $1,050; I-765 initial $560 to $570; I-821 $510 to $520.",
+   "careful": "A request with the wrong fee is rejected. Check the USCIS fee page before you send money.",
+   "status": "current"
+  },
+  "d0ab52185851": {
+   "what": "USCIS is changing the fees for the EB-5 investor program so the fees pay for the cost of running it, including checks to stop fraud.",
+   "who": "People who apply through the EB-5 investor program. USCIS did not list the new amounts on this page.",
+   "dates": "The new fees were set to start on Nov. 30, 2026. USCIS says this is the final version of a rule first proposed in October 2025.",
+   "careful": "Check the USCIS EB-5 pages for the exact fee amounts.",
+   "status": "current"
+  },
+  "dff3218400ab": {
+   "what": "A person from Haiti pleaded guilty in Miami to falsely saying they were a U.S. citizen to register to vote and for voting in the 2024 election.",
+   "who": "This is a news item about one court case. It is not a rule change and does not describe how most immigrants are treated.",
+   "dates": "The plea was on Sept. 22, 2026. The most the person can get is up to five years in prison.",
+   "careful": "A judge decides the sentence later. Voting in a U.S. election by someone who is not a citizen is against the law.",
+   "status": "current"
+  },
+  "04fd05d1667d": {
+   "what": "USCIS says the limit (cap) for new H-2B seasonal worker petitions for the first half of fiscal year 2027 has been reached.",
+   "who": "U.S. employers who want new H-2B workers who start work before April 1, 2027.",
+   "dates": "The last day USCIS counted new petitions was Sept. 4, 2026. New petitions received after that day for those start dates will be rejected.",
+   "careful": "",
+   "status": "current"
+  },
+  "f27fc922616b": {
+   "what": "DHS made a rule that lets certain children born in the U.S. to foreign government employees register as lawful permanent residents (get a green card).",
+   "who": "Children born in the U.S. when neither parent is a U.S. citizen and at least one parent works for a foreign government. The rule lists who counts and who does not.",
+   "dates": "The rule started Sept. 4, 2026. It applies to children born on or after that date.",
+   "careful": "A court order in the CASA v. Trump case is in place. DHS said it will not use this rule for the children in that court's group unless the government gets relief from the order. This could change.",
+   "status": "uncertain"
+  },
+  "55ed6752e8d0": {
+   "what": "A federal court in California temporarily canceled a USCIS hold on green card applications from people chosen in the Diversity Visa lottery.",
+   "who": "People chosen for the 2026 Diversity Visa program, and their family members, who were affected by the USCIS hold (memo PM-602-0193).",
+   "dates": "The court order is dated Aug. 28, 2026. The case continues.",
+   "careful": "USCIS disagrees with the order but says it will follow it. Other court decisions can change this, so read the official page.",
+   "status": "uncertain"
+  },
+  "c857c586cef3": {
+   "what": "USCIS is opening a new office in Addis Ababa, Ethiopia. It will check foreign documents, look into suspected fraud, and collect DNA to confirm family relationships.",
+   "who": "People with USCIS cases connected to Ethiopia.",
+   "dates": "The office starts on Sept. 9, 2026. Services are by appointment only.",
+   "careful": "",
+   "status": "current"
+  },
+  "29bba39c196e": {
+   "what": "A federal court in California ordered USCIS to decide applications in the normal way, stopping two USCIS hold memos (PM 602-0192 and PM 602-0194).",
+   "who": "People from the 39 countries listed in Presidential Proclamations 10949 or 10998, or the Palestinian Authority, who have an asylum application (Form I-589) or another benefit request waiting, and whose case was held and not yet decided when the class was set.",
+   "dates": "The court order is dated Aug. 24, 2026.",
+   "careful": "USCIS disagrees with the order but says it will follow it, and will give new instructions as the court case goes on. Other court decisions can change this.",
+   "status": "uncertain"
+  },
+  "7240aa75c8cb": {
+   "what": "USCIS will start a new edition of the green card application, Form I-485, on Sept. 18, 2026. It was changed to match the new public charge rule.",
+   "who": "People who file Form I-485 (adjustment of status).",
+   "dates": "The old edition (01/20/25) is accepted if sent before Sept. 18, 2026 and rejected if sent on or after that day. The new edition (09/18/26) is accepted only on or after Sept. 18, 2026. There is no grace period.",
+   "careful": "Use the edition that matches your sending date. Check the Form I-485 page on uscis.gov.",
+   "status": "current"
+  },
+  "9946e9007407": {
+   "what": "USCIS gave new instructions to its officers about the \"public charge\" rule. Public charge means a person who is likely to depend on government benefits. It applies to people applying for a green card inside the U.S.",
+   "who": "People applying for a green card through adjustment of status, except those in exempt groups. Many family and job categories are covered. Some groups are exempt, such as asylees and refugees, special immigrant juveniles, T and U visa applicants, VAWA self-petitioners, and some others.",
+   "dates": "DHS announced the final rule on July 16, 2026, and it was published on July 20, 2026. It took effect on Sept. 18, 2026.",
+   "careful": "USCIS lists the exact covered and exempt groups. Read the official page to see if your group is covered. This does not decide any one person's case.",
+   "status": "current"
+  },
+  "8ad2429de06d": {
+   "what": "DHS made a rule that lets USCIS require some forms to be filed online. A form can be required online only after it has been available online for at least 180 days.",
+   "who": "People who file USCIS forms. They must use a USCIS online account. People who cannot file online can ask for a waiver if the online rule would cause hardship, and USCIS decides if it is given.",
+   "dates": "The rule started Aug. 11, 2026. USCIS must tell the public at least 60 days before it requires online filing for a form. DHS takes public comments until Oct. 13, 2026.",
+   "careful": "",
+   "status": "current"
+  },
+  "ed7b545c626e": {
+   "what": "USCIS says its officers can deny a request right away, without first asking for more evidence (an RFE) or sending a warning (a NOID), when the first filing is missing required evidence or does not show the person qualifies.",
+   "who": "People who send benefit requests to USCIS, including those already waiting.",
+   "dates": "The policy started Aug. 5, 2026, and applies to requests waiting or filed on or after that date.",
+   "careful": "The form instructions say what evidence is needed at filing. Send everything required the first time.",
+   "status": "current"
+  },
+  "fce0e1f377d7": {
+   "what": "USCIS says the H-1B limits for fiscal year 2027 are reached: 65,000 regular visas and 20,000 more for people with a U.S. master's degree or higher.",
+   "who": "People and employers who wanted a new H-1B in the 2027 yearly lottery.",
+   "dates": "The notice is dated July 17, 2026.",
+   "careful": "This is only about the yearly cap.",
+   "status": "current"
+  },
+  "183b0b4e2fd0": {
+   "what": "USCIS opened an asylum office in Atlanta.",
+   "who": "People who live in Georgia or Alabama and have filed, or are filing, for asylum.",
+   "dates": "From July 8, 2026, interviews may be at a new temporary Atlanta office, the Atlanta Field Office, or the Montgomery, Alabama Field Office. A permanent office is expected in 2027.",
+   "careful": "Read your interview notice to see where to go. Interviews are by appointment only.",
+   "status": "current"
+  },
+  "214901200c3b": {
+   "what": "USCIS shared an important notice for the clients of a former immigration lawyer, Alexandra Lozano. She is no longer allowed to practice law.",
+   "who": "People who had this lawyer and have a case waiting at USCIS.",
+   "dates": "She gave up her Washington law license on May 26, 2026 and closed her firm on June 10, 2026. On June 18, 2026 the Board of Immigration Appeals suspended her from practice.",
+   "careful": "Clients should give USCIS a new mailing address so their case can continue, or they can withdraw their application in writing. VAWA, T and U cases have their own address steps.",
+   "status": "current"
+  },
+  "a7877cde210c": {
+   "what": "A federal court in Rhode Island canceled (vacated) three USCIS hold memos (PM 602-0192, PM 602-0194 and PA 2025-26). USCIS says they should be treated as not in effect.",
+   "who": "People whose applications were held under those memos. The case was brought by groups and unions on behalf of many people.",
+   "dates": "The court order was June 5, 2026, with final judgment on June 11, 2026. It takes effect right away across USCIS.",
+   "careful": "USCIS disagrees but says it will follow the order, and will give new instructions as the case goes on. Other court decisions can change this.",
+   "status": "uncertain"
+  },
+  "772d42ab51fc": {
+   "what": "USCIS opened another asylum interview location in San Antonio, Texas.",
+   "who": "People who filed for asylum and live in the area of the Houston Asylum Office.",
+   "dates": "Since May 28, 2026, these people may be interviewed at the Houston or the San Antonio office.",
+   "careful": "Read your interview notice to see where to go.",
+   "status": "current"
+  },
+  "25b2bc4ec4ac": {
+   "what": "DHS automatically extended Temporary Protected Status (TPS) for Lebanon for six months. This happens when the Secretary does not decide in time.",
+   "who": "People who already have TPS for Lebanon and still meet the rules. Their work permits (EADs) already issued are valid through Nov. 27, 2026.",
+   "dates": "The extension ran from May 28, 2026 through Nov. 27, 2026.",
+   "careful": "That end date has passed. Check uscis.gov/tps for what happened next.",
+   "status": "outdated"
+  },
+  "c188f9f1de89": {
+   "what": "USCIS says the limit was reached for the second group of extra H-2B visas for returning workers for fiscal year 2026.",
+   "who": "U.S. businesses asking for returning H-2B workers with start dates from April 1 to April 30, 2026. The extra visas were only for businesses facing serious harm without the workers.",
+   "dates": "The last day for these petitions was April 21, 2026. The extra number was 27,736 visas.",
+   "careful": "",
+   "status": "current"
+  }
+ },
+ "page_matched": {
+  "checked_on": "2026-12-02",
+  "note": "For these items a program confirmed that the title and release date saved from the USCIS feed match the official USCIS page. It did not judge their meaning.",
+  "ids": [
+   "df91a4c50c53",
+   "e127026b377d",
+   "15d8c1fc8d63",
+   "b87180cb6969",
+   "f0c913f57cb0",
+   "44e6e4d93bed",
+   "91b06bdaa7aa",
+   "58c81eb6539e",
+   "ffe31bf794e5",
+   "42270fdb7787",
+   "280abf214c2c",
+   "858e7602d0ea",
+   "360867acfe9e",
+   "e65f8ec6036b",
+   "3b2f1098bc27",
+   "a690a7c2411f",
+   "4772fc4f900e",
+   "e926bf4fefad",
+   "95969f3a2876",
+   "cdd3348ed453",
+   "4b18808fe0e5",
+   "ef2b7137b3ac",
+   "215c2531275e",
+   "5ba2579d7496",
+   "50c91111157c",
+   "06f0bdf2490f",
+   "51149ab54d7a",
+   "fd35d6d7486c",
+   "2272e0c769a5"
+  ]
+ }
+}

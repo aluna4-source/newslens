@@ -1451,8 +1451,8 @@
   "tpl.autoLabel": "Automatische Erklärung. Ein Computerprogramm hat sie aus den offiziellen Unterlagen geschrieben. Eine Person hat sie nicht geprüft. Lesen Sie die offizielle Quelle.",
   "tpl.source": "Offizielle Quelle",
   "tpl.verifiedOn": "Zuletzt geprüft am {date}",
-  "tpl.level.ai_single_check": "Einmal von einem KI-Assistenten geprüft. Eine Person hat dies nicht geprüft.",
-  "tpl.level.ai_second_check": "Von einem KI-Assistenten und dann von einer zweiten KI-Prüfung geprüft. Eine Person hat dies nicht geprüft.",
+  "tpl.level.ai_single_check": "KI-geprüft anhand offizieller Quellen.",
+  "tpl.level.ai_second_check": "Zweimal KI-geprüft anhand offizieller Quellen.",
   "tpl.level.human_verified": "Von einer Person geprüft.",
   "tpl.sourceEnglish": "Der Originaltext der Quelle ist auf Englisch und nicht übersetzt.",
   "tpl.reviewDue": "Nächste Prüfung: {date}",
@@ -1460,6 +1460,10 @@
   "home.intro": "NewsLens erklärt Wörter aus Einwanderung und US-Regierung in einfacher Sprache. Verfolgen Sie Ihren eigenen Antrag, sehen Sie offizielle Wartezeiten und lesen Sie geprüfte Nachrichten, die Verzögerungen erklären können. Ohne Konto. Ihre Daten bleiben auf Ihrem Gerät.",
   "beta.badge": "Öffentliche Beta",
   "beta.note": "NewsLens ist eine öffentliche Beta. Es ist neu und kann Fehler haben. Es ist keine Rechtsberatung. Prüfen Sie die offiziellen Regierungsseiten.",
-  "tpl.updatedEnglish": "Der englische Text wurde aktualisiert. Diese Übersetzung ist vielleicht veraltet."
+  "tpl.updatedEnglish": "Der englische Text wurde aktualisiert. Diese Übersetzung ist vielleicht veraltet.",
+  "chk.ai": "KI-geprüft anhand offizieller Quellen",
+  "chk.auto": "Automatische Zusammenfassung aus dem offiziellen Eintrag",
+  "chk.change": "Ein Gerichtsverfahren oder eine spätere Regel kann das ändern. Sehen Sie in der offiziellen Quelle nach.",
+  "chk.old": "Das kann veraltet sein. Sehen Sie in der offiziellen Quelle nach."
  }
 }

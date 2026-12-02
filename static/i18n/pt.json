@@ -1451,8 +1451,8 @@
   "tpl.autoLabel": "Explicação automática. Um programa de computador a escreveu a partir do registro oficial. Uma pessoa não a verificou. Leia a fonte oficial.",
   "tpl.source": "Fonte oficial",
   "tpl.verifiedOn": "Última verificação: {date}",
-  "tpl.level.ai_single_check": "Verificado uma vez por um assistente de IA. Uma pessoa não verificou.",
-  "tpl.level.ai_second_check": "Verificado por um assistente de IA e depois por uma segunda verificação de IA. Uma pessoa não verificou.",
+  "tpl.level.ai_single_check": "Verificado por IA com fontes oficiais.",
+  "tpl.level.ai_second_check": "Verificado duas vezes por IA com fontes oficiais.",
   "tpl.level.human_verified": "Verificado por uma pessoa.",
   "tpl.sourceEnglish": "O texto original da fonte está em inglês e não foi traduzido.",
   "tpl.reviewDue": "Próxima revisão: {date}",
@@ -1460,6 +1460,10 @@
   "home.intro": "O NewsLens explica em linguagem simples as palavras de imigração e do governo dos EUA. Acompanhe o seu próprio pedido, veja os prazos oficiais e leia notícias verificadas que podem explicar atrasos. Sem conta. Suas informações ficam no seu dispositivo.",
   "beta.badge": "Beta pública",
   "beta.note": "O NewsLens é uma beta pública. É novo e pode ter erros. Não é aconselhamento jurídico. Consulte os sites oficiais do governo.",
-  "tpl.updatedEnglish": "O texto em inglês foi atualizado. Esta tradução pode estar desatualizada."
+  "tpl.updatedEnglish": "O texto em inglês foi atualizado. Esta tradução pode estar desatualizada.",
+  "chk.ai": "Verificado por IA com fontes oficiais",
+  "chk.auto": "Resumo automático do registro oficial",
+  "chk.change": "Um caso na justiça ou uma regra posterior pode mudar isto. Veja a fonte oficial.",
+  "chk.old": "Isto pode estar desatualizado. Veja a fonte oficial."
  }
 }

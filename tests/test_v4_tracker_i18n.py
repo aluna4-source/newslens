@@ -360,7 +360,7 @@ def test_every_template_is_used_by_the_app_and_nothing_is_hardcoded_english_in_a
     covered = {k for k in en if k in used or any(u.endswith(".") and k.startswith(u) for u in used)}
     assert en - covered <= set(), en - covered
     body = APP_JS.split("function autoNote")[1].split("// Automatic notes (rules")[0]
-    assert "tpl.autoLabel" in body and "tpl.sourceEnglish" in body and "tpl.review" in body
+    assert "chk.auto" in body and "chk.ai" in body and "tpl.sourceEnglish" in body and "tpl.review" in body
 
 
 def test_auto_explanations_carry_copied_facts_only():

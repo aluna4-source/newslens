@@ -1448,8 +1448,8 @@
   "tpl.autoLabel": "Automatic explanation. A computer program wrote this from the official record. A person has not checked it. Read the official source.",
   "tpl.source": "Official source",
   "tpl.verifiedOn": "Last verified on {date}",
-  "tpl.level.ai_single_check": "Checked once by an AI assistant. A person has not checked this.",
-  "tpl.level.ai_second_check": "Checked by an AI assistant and then by a second AI check. A person has not checked this.",
+  "tpl.level.ai_single_check": "AI-checked against official sources.",
+  "tpl.level.ai_second_check": "AI-checked twice against official sources.",
   "tpl.level.human_verified": "Checked by a person.",
   "tpl.sourceEnglish": "The original source text is in English and is not translated.",
   "tpl.reviewDue": "Next review due: {date}",
@@ -1457,6 +1457,10 @@
   "home.intro": "NewsLens explains immigration and U.S. government words in simple language. Follow your own application, see official wait times, and read checked news that may explain delays. No account. Your information stays on your device.",
   "beta.badge": "Public beta",
   "beta.note": "NewsLens is a public beta. It is new and may have mistakes. It is not legal advice. Check official government websites.",
-  "tpl.updatedEnglish": "The English text was updated. This translation may be out of date."
+  "tpl.updatedEnglish": "The English text was updated. This translation may be out of date.",
+  "chk.ai": "AI-checked against official sources",
+  "chk.auto": "Automatic summary from the official record",
+  "chk.change": "A court case or a later rule may change this. Check the official source.",
+  "chk.old": "This may be out of date. Check the official source."
  }
 }

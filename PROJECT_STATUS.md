@@ -96,3 +96,12 @@ Priority (user, 2026-12-01): finish application functionality before the remaini
 - Glossary: simpler openings for asylum, USCIS, delays, lawyer, ICE, deportation, Congress, green card (English); `revised` list in glossary.json shows "translation may be out of date" in other languages. Detailed text kept.
 - Tests: 440 passed, 21 skipped. **Not pushed; waiting for the user's approval.**
 - Still open: bulk translations, human review of translations and disruptions, screen-reader testing.
+
+## Content approval cleanup (2026-12-02)
+- Reviewed by Claude (AI) against the official pages on 2026-12-02: the 22 USCIS alerts/news that were in the review queue. Short plain English explanations (what, who, dates, what to be careful about) are in `content/news_reviews.json` (`method: ai_source_check`). They never claim a person checked them. The review queue is now empty.
+- 29 other (rule-based) news items: a program confirmed that title and release date match the official USCIS page (`page_matched`). Their notes are unchanged; they say "Automatic summary from the official record".
+- Warnings kept only where needed: court-order items (DV hold, hold-policy orders, the foreign-government-employee rule) say "A court case or a later rule may change this"; the Lebanon TPS item (ended Nov. 27, 2026) says "This may be out of date".
+- UI: the long "A person has not checked it" badge is gone from rows and notes. A quiet line next to the source link now says "AI-checked against official sources" (or "Automatic summary from the official record"), with the date. Disruption records say "AI-checked against official sources" (`tpl.level.*`); `human_verified` still says "Checked by a person" and is never set by AI. New strings chk.ai, chk.auto, chk.change, chk.old in 12 languages (machine-written, awaiting human review).
+- Future updates: simple items keep being published automatically by the existing rule-based validation (`autoexplain.py`); complicated ones (court, fees, delays, alerts, missing summary) still go to the review queue and show "no explanation yet". Reviews for new queue items are added to `content/news_reviews.json`.
+- Policy documents and bills (all already `verified`, `ai_source_check`) were not changed; their existing "AI check, not a lawyer" line remains. Tests: 443 passed, 21 skipped.
+- Not pushed. The earlier release commits are also still unpushed (GitHub sign-in needed). `data/cache/news.json` was refreshed by a local run and left uncommitted.

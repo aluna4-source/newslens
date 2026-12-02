@@ -13,6 +13,7 @@ No AI service is called by this website.
 """
 
 from autoexplain import build_review_queue, explain_news, explain_policy
+import json
 import logging
 import os
 from pathlib import Path
@@ -115,8 +116,32 @@ def _policy_documents(data, explained):
     return documents
 
 
+NEWS_REVIEWS_FILE = PROJECT_DIR / "content" / "news_reviews.json"
+
+
+def _news_reviews() -> dict:
+    """AI source checks of news items (content/news_reviews.json). Written by Claude, never by a person."""
+    try:
+        return json.loads(NEWS_REVIEWS_FILE.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+
+
+def _news_item(i: dict, reviews: dict) -> dict:
+    auto = explain_news(i)
+    r = (reviews.get("items") or {}).get(i.get("id"))
+    if r:  # read against the official page by an AI reviewer: a short plain explanation replaces the "no explanation yet" note
+        auto = {**auto, "review": False, "review_reasons": [], "ai_checked": True, "method": reviews.get("method", "ai_source_check"),
+                "checked_on": reviews.get("checked_on"), "what": r["what"], "who": r["who"], "dates": r.get("dates", ""),
+                "careful": r.get("careful", ""), "status": r.get("status", "current"), "facts": {}}
+    elif i.get("id") in (reviews.get("page_matched") or {}).get("ids", []) and not auto.get("review"):
+        auto = {**auto, "page_matched": True, "checked_on": reviews["page_matched"].get("checked_on")}
+    return {**i, "auto": auto}
+
+
 def _news_items(data):
-    return [{**i, "auto": explain_news(i)} for i in (data or {}).get("items", [])]
+    reviews = _news_reviews()
+    return [_news_item(i, reviews) for i in (data or {}).get("items", [])]
 
 
 @app.get("/api/review-queue")
