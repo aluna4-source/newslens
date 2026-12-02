@@ -19,6 +19,7 @@ PROJECT_DIR = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(PROJECT_DIR))
 
 import news  # noqa: E402
+import sources  # noqa: E402
 from news import DAILY_TARGET, check_story, load_archive, public_archive, spanish_mismatches  # noqa: E402
 
 NEWS_DIR = PROJECT_DIR / "content" / "news"
@@ -211,3 +212,49 @@ def test_agency_feed_is_newest_first(monkeypatch):
     items = sources.fetch_agency_news()
     assert [i["title"] for i in items] == ["a-new", "shared", "r-old"]
     assert [i["feed"] for i in items] == ["alert", "news_release", "news_release"]
+
+
+# ---------- Reliability: retries, "no news" vs "failed", saved copy kept ----------
+def test_failed_refresh_keeps_saved_items_and_says_failed(tmp_path, monkeypatch):
+    store = sources.DataStore(tmp_path, tmp_path / "w.json")
+    item = {"id": "a", "title": "Old release", "url": "https://x.gov/a", "published": "2099-01-01"}
+    store._write("news", {"fetched_at": "2026-01-01T00:00:00+00:00", "items": [item]})
+    monkeypatch.setattr(sources, "fetch_agency_news", lambda: (_ for _ in ()).throw(ValueError("bad feed")))
+    data = store.refresh_news()
+    assert data["items"] == [item] and data["last_check_status"] == "failed" and "bad feed" in data["last_error"]
+    assert data["fetched_at"] == "2026-01-01T00:00:00+00:00"  # last success is not overwritten
+
+
+def test_no_new_items_is_ok_not_failed_and_duplicates_removed(tmp_path, monkeypatch):
+    store = sources.DataStore(tmp_path, tmp_path / "w.json")
+    a = {"id": "a", "title": "Same Title!", "url": "https://x.gov/a", "published": "2099-01-01"}
+    b = {"id": "b", "title": "same title", "url": "https://x.gov/b", "published": "2099-01-01"}  # repeat of a
+    monkeypatch.setattr(sources, "fetch_agency_news", lambda: [dict(a), dict(b)])
+    first = store.refresh_news()
+    assert [i["id"] for i in first["items"]] == ["a"] and first["new_count"] == 1
+    monkeypatch.setattr(sources, "fetch_agency_news", lambda: [dict(a)])
+    second = store.refresh_news()
+    assert second["last_check_status"] == "ok" and second["new_count"] == 0 and second["last_error"] is None
+
+
+def test_items_that_leave_the_feed_are_kept_for_a_while(tmp_path, monkeypatch):
+    store = sources.DataStore(tmp_path, tmp_path / "w.json")
+    old = {"id": "o", "title": "Older", "url": "https://x.gov/o", "published": "2099-01-01"}
+    new = {"id": "n", "title": "Newer", "url": "https://x.gov/n", "published": "2099-02-01"}
+    monkeypatch.setattr(sources, "fetch_agency_news", lambda: [old])
+    store.refresh_news()
+    monkeypatch.setattr(sources, "fetch_agency_news", lambda: [new])
+    assert {i["id"] for i in store.refresh_news()["items"]} == {"o", "n"}
+
+
+def test_download_retries_temporary_errors_only(monkeypatch):
+    calls = []
+    def boom(*a, **k):
+        calls.append(1); raise TimeoutError("slow")
+    monkeypatch.setattr(sources.urllib.request, "urlopen", boom)
+    monkeypatch.setattr(sources, "RETRY_DELAYS", (0, 0))
+    try:
+        sources._get("https://x.gov/f")
+    except sources.SourceError:
+        pass
+    assert len(calls) == 3

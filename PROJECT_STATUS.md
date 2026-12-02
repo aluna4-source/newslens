@@ -23,6 +23,13 @@ _Updated 2026-12-01. Detailed batch log: `PROGRESS.md`._
 - Added: no-result state now offers "did you mean" links (weak matches, never an answer) or popular terms; 7 more terms are clickable throughout the app (immigrant visa, federal court, shutdown, backlog, appeal, processing time, State Dept).
 - Still open: only 73 entries. More entries need sources and checking; new text needs translation later (no new strings added this round).
 
+## News retrieval and reliability audit (2026-12-01)
+- Public site checked (curl, no login): the scheduled GitHub Action `Publish NewsLens` runs and succeeds (latest runs 2026-11-28, 11-29, 11-30 x2, 12-02); `api/news|policy|bills.json` on https://aluna4-source.github.io/newslens/ were refreshed on 2026-12-02. So daily official-data refresh works online, not only on the Mac.
+- **The public site is old:** it has no `api/daily-news.json` and an older news source label, because everything since V2.5 is committed locally but not pushed. Pushing is needed for the newest features (needs the user's go-ahead).
+- Added in `sources.py`: retries (2 retries with waits, only for timeouts/5xx/429); `last_check_status` ok/failed + `last_checked_at` + `new_count` (so "nothing new" is not "failed"); saved items kept if a refresh fails; items that leave a feed stay 180 days; duplicate removal (id, link, same title+day); `first_seen` date. Delay page now shows the existing "some sources could not be refreshed" warning when a refresh failed.
+- Not automatic (cannot be, without a paid AI): plain-language summaries of daily news stories are still written and checked by Claude sessions; automatic items show the agency's own words and are labelled "possibly related", never "confirmed". Confirmed disruptions need a sourced, second-checked entry.
+- Risks: GitHub disables scheduled workflows after 60 days with no repository activity; the workflow runs the tests first, so a failing test blocks the daily refresh.
+
 ## Structure and important files
 - `app.py` (Flask API), `build_static.py` (GitHub Pages build), `templates/index.html`, `static/app.js` (single-page app), `static/style.css`.
 - `content/` (library, explanations, news — English/Spanish originals; do not edit unless asked).

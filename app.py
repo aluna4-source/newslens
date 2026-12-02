@@ -72,6 +72,9 @@ def _freshness(name: str, data: dict | None) -> dict:
         "refreshing": data_store.is_refreshing(name),
         "last_error": data.get("last_error"),
         "last_error_at": data.get("last_error_at"),
+        "last_checked_at": data.get("last_checked_at"),
+        "last_check_status": data.get("last_check_status"),
+        "new_count": data.get("new_count"),
         "source": data.get("source"),
     }
 

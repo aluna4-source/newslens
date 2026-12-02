@@ -1895,6 +1895,8 @@
     const errors = [];
     const val = (r, name) => { if (r.status === "fulfilled") return r.value; errors.push(name); return null; };
     const dn = val(daily, "daily-news"), pol = val(policy, "policy"), nw = val(news, "news"), bl = val(bills, "bills");
+    // A failed refresh keeps the older saved items; say so (different from "checked, nothing new").
+    for (const [n, d] of [["policy", pol], ["news", nw], ["bills", bl]]) if (d && d.last_error && !errors.includes(n)) errors.push(n);
     for (const e of dn?.editions || []) for (const s of e.stories) {
       devs.push({ id: `story:${s.id}`, src: "story", official: s.primary_source.official !== false, title: L(s.headline), titleLang: s.headline[state.lang] ? state.lang : "en",
         date: s.primary_source.published, agency: s.primary_source.publisher, url: s.primary_source.url, href: `#/news/${s.edition}/${s.id.slice(s.edition.length + 1)}`,

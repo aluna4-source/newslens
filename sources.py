@@ -87,13 +87,26 @@ def _ssl_context():
 SSL_CONTEXT = _ssl_context()
 
 
+RETRY_DELAYS = (2, 6)   # seconds to wait before the 2nd and 3rd try
+
+
 def _get(url: str, *, accept: str = "*/*") -> bytes:
+    """Downloads a URL. Temporary problems (timeouts, 5xx, 429) are retried twice;
+    a clear refusal (404, 403...) is not, because trying again will not help."""
     request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": accept})
-    try:
-        with urllib.request.urlopen(request, timeout=TIMEOUT, context=SSL_CONTEXT) as response:
-            return response.read()
-    except Exception as error:  # network errors, HTTP errors, timeouts
-        raise SourceError(f"Could not download {url.split('?')[0]}: {error}") from error
+    last = None
+    for attempt in range(len(RETRY_DELAYS) + 1):
+        try:
+            with urllib.request.urlopen(request, timeout=TIMEOUT, context=SSL_CONTEXT) as response:
+                return response.read()
+        except Exception as error:  # network errors, HTTP errors, timeouts
+            last = error
+            code = getattr(error, "code", None)
+            if code is not None and code < 500 and code != 429:
+                break
+            if attempt < len(RETRY_DELAYS):
+                time.sleep(RETRY_DELAYS[attempt])
+    raise SourceError(f"Could not download {url.split('?')[0]}: {last}") from last
 
 
 def _now_iso() -> str:
@@ -476,6 +489,20 @@ def fetch_agency_news() -> list[dict]:
     items.sort(key=lambda i: i.get("published") or "", reverse=True)
     return items
 
+def dedupe_items(items: list[dict]) -> list[dict]:
+    """Removes repeats: same id, same link, or the same headline on the same day."""
+    seen, out = set(), []
+    for i in items:
+        title = re.sub(r"[^a-z0-9]+", " ", (i.get("title") or "").lower()).strip()
+        day = (i.get("published") or i.get("publication_date") or "")[:10]
+        keys = {("id", i.get("id")), ("url", i.get("url")), ("title", title, day) if title else None} - {None, ("id", None), ("url", None)}
+        if keys & seen:
+            continue
+        seen |= keys
+        out.append(i)
+    return out
+
+
 # ---------------------------------------------------------------------------
 # Cache: saved copies with "fetched at" times, refreshed in the background
 # ---------------------------------------------------------------------------
@@ -585,6 +612,8 @@ class DataStore:
         if not bills and previous:
             previous["last_error"] = "; ".join(errors[:3]) or "No bills could be downloaded."
             previous["last_error_at"] = _now_iso()
+            previous["last_checked_at"] = previous["last_error_at"]
+            previous["last_check_status"] = "failed"
             self._write("bills", previous)
             return previous
         data = {
@@ -593,43 +622,53 @@ class DataStore:
             "discovery": "congress.gov" if api_key else "watchlist only",
             "bills": bills,
             "errors": errors,
+            "last_checked_at": _now_iso(),
+            "last_check_status": "ok",
         }
         self._write("bills", data)
         return data
 
-    def refresh_policy(self) -> dict:
+    # --- shared refresh logic for policy and news ---
+    KEEP_DAYS = 180   # items that dropped out of a feed stay visible this long
+
+    def _finish_refresh(self, name: str, key: str, source: str, fetch, date_field: str, cap: int) -> dict:
+        """Downloads, merges with the saved copy, and records what happened.
+        Three outcomes are kept apart: ok with new items, ok with nothing new
+        (last_check_status "ok", new_count 0), and failed (the saved copy is
+        kept untouched and last_error says why)."""
+        previous = self.read(name) or {key: [], "fetched_at": None}
+        now = _now_iso()
         try:
-            docs = fetch_policy_updates()
-        except SourceError as error:
-            previous = self.read("policy") or {"documents": [], "fetched_at": None}
-            previous["last_error"] = str(error)
-            previous["last_error_at"] = _now_iso()
-            self._write("policy", previous)
+            fresh = fetch()
+        except Exception as error:  # a failed download must never erase saved information
+            previous.setdefault(key, [])
+            previous.update(last_error=str(error), last_error_at=now, last_checked_at=now, last_check_status="failed")
+            self._write(name, previous)
             return previous
+        old_ids = {i.get("id") for i in previous.get(key, [])}
+        for i in fresh:
+            i["first_seen"] = next((o.get("first_seen") for o in previous.get(key, []) if o.get("id") == i.get("id")), None) or now[:10]
+        cutoff = (datetime.now(timezone.utc).date().toordinal() - self.KEEP_DAYS)
+        kept = [o for o in previous.get(key, []) if o.get("id") not in {i["id"] for i in fresh}
+                and (o.get(date_field) or "9999")[:10] >= date.fromordinal(cutoff).isoformat()]
+        merged = dedupe_items(fresh + kept)
+        merged.sort(key=lambda i: i.get(date_field) or "", reverse=True)
         data = {
-            "fetched_at": _now_iso(),
-            "source": "Federal Register API (federalregister.gov)",
-            "documents": docs,
+            "fetched_at": now, "source": source, key: merged[:cap],
+            "last_checked_at": now, "last_check_status": "ok",
+            "new_count": len([i for i in merged if i.get("id") not in old_ids]),
+            "last_error": None, "last_error_at": None,
         }
-        self._write("policy", data)
+        self._write(name, data)
         return data
 
+    def refresh_policy(self) -> dict:
+        return self._finish_refresh("policy", "documents", "Federal Register API (federalregister.gov)",
+                                    fetch_policy_updates, "publication_date", 120)
+
     def refresh_news(self) -> dict:
-        try:
-            items = fetch_agency_news()
-        except (SourceError, ET.ParseError) as error:
-            previous = self.read("news") or {"items": [], "fetched_at": None}
-            previous["last_error"] = str(error)
-            previous["last_error_at"] = _now_iso()
-            self._write("news", previous)
-            return previous
-        data = {
-            "fetched_at": _now_iso(),
-            "source": "USCIS News Releases and Alerts RSS feeds (uscis.gov)",
-            "items": items,
-        }
-        self._write("news", data)
-        return data
+        return self._finish_refresh("news", "items", "USCIS News Releases and Alerts RSS feeds (uscis.gov)",
+                                    fetch_agency_news, "published", 90)
 
     def age_hours(self, name: str) -> float | None:
         data = self.read(name)
