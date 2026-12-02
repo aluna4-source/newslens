@@ -312,3 +312,25 @@ def test_every_disruption_has_the_required_facts():
             assert "caused your delay" not in txt.lower() and "is the reason for your" not in txt.lower().replace("does not prove that it is the reason for your", "")
         if d.get("status") in ("uncertain", "resolved"):
             assert d.get("text", {}).get("en", {}).get("status"), d["id"]
+
+
+def test_disruptions_have_nature_check_level_and_review_date():
+    natures = {"processing_delay", "decision_hold", "policy_restriction", "added_requirement", "service_interruption", "policy_change"}
+    levels = {"ai_single_check", "ai_second_check", "human_verified"}
+    for d in DIS["items"]:
+        assert d["nature"] in natures and d["verification_level"] in levels, d["id"]
+        assert d["review_due"] > d["checked_on"] and d["rechecked_on"] and d["recheck_note"], d["id"]
+        # a single AI check must never be described as independent or human verification
+        if d["verification_level"] == "ai_single_check":
+            assert "no second reviewer" in d["checked_by"], d["id"]
+    for key in ("reviewOverdue", "VLEVEL", "NATURE", "Not confirmed:"):
+        assert key in APP_JS
+
+
+def test_build_report_flags_overdue_and_ai_only_entries():
+    import build_static
+    from datetime import date
+    out = build_static.disruption_review_report(date(2027, 6, 1))
+    assert any("REVIEW OVERDUE" in x for x in out)
+    soon = build_static.disruption_review_report(date(2026, 12, 5))
+    assert any("review due" in x for x in soon) and any("not checked by a person" in x for x in soon)

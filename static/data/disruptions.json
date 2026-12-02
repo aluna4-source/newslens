@@ -1,5 +1,5 @@
 {
- "_about": "Documented processing or travel disruptions for 'Why is my application taking so long?'. Only add an item when every fact comes from an official source that a second reviewer has checked. Text is in static/i18n/<lang>.json under dis.<id>.* or, for items added in English only, in the item's own text.en. Optional fields: status (ongoing | uncertain | resolved, overrides the end date), match.processes / kinds / groups / timelines (which processes) and match.confirm=false (never call it confirmed for a person; show it as 'may apply'), more_sources. checked_by says how the check was done. 'match' decides when NewsLens may call the item a confirmed disruption that matches a user's answers; otherwise it is shown only as possibly relevant.",
+ "_about": "Documented processing or travel disruptions for 'Why is my application taking so long?'. Only add an item when every fact comes from an official source that a second reviewer has checked. Text is in static/i18n/<lang>.json under dis.<id>.* or, for items added in English only, in the item's own text.en. Optional fields: status (ongoing | uncertain | resolved, overrides the end date), match.processes / kinds / groups / timelines (which processes) and match.confirm=false (never call it confirmed for a person; show it as 'may apply'), more_sources. checked_by says how the check was done. 'match' decides when NewsLens may call the item a confirmed disruption that matches a user's answers; otherwise it is shown only as possibly relevant. Added 2026-12-01: nature (processing_delay | decision_hold | policy_restriction | added_requirement | service_interruption | policy_change), verification_level (ai_single_check | ai_second_check | human_verified), review_due (a date; after it the page shows 'may be out of date'), rechecked_on and recheck_note.",
  "items": [
   {
    "id": "cdc-ebola-entry-2026",
@@ -29,7 +29,12 @@
      "Kampala",
      "Juba"
     ]
-   }
+   },
+   "nature": "policy_restriction",
+   "verification_level": "ai_second_check",
+   "review_due": "2026-12-10",
+   "rechecked_on": "2026-12-01",
+   "recheck_note": "Rechecked in the Federal Register on December 1, 2026: the order published November 13, 2026 is still the newest one. It runs through December 10, 2026."
   },
   {
    "id": "uscis-hold-high-risk-countries-2025",
@@ -125,11 +130,16 @@
      "what": "In December 2025 and January 2026, USCIS told its officers to hold and review certain applications. The holds covered asylum applications and benefit requests from people from countries named in two presidential travel-restriction orders (Proclamations 10949 and 10998). On June 5, 2026, a federal court in Rhode Island canceled (vacated) the hold memos for the whole agency. On August 24, 2026, a federal court in California ordered USCIS to handle the held applications in the normal way and let a group of affected people sue together. USCIS says it disagrees but will follow the orders.",
      "when": "The hold memos are dated December 2, 2025 (PM-602-0192) and January 1, 2026 (PM-602-0194). The Rhode Island order is dated June 5, 2026, with final judgment on June 11, 2026. The California order is dated August 24, 2026.",
      "categories": "Applications filed with USCIS, such as asylum, green card (adjustment of status), citizenship (naturalization), and family or work petitions. Read the official pages for the full list.",
-     "who": "People from the 39 countries named in the two presidential orders: Afghanistan, Burma, Chad, Republic of the Congo, Equatorial Guinea, Eritrea, Haiti, Iran, Libya, Somalia, Sudan, Yemen, Burkina Faso, Laos, Mali, Niger, Sierra Leone, South Sudan, Syria, Burundi, Cuba, Togo, Venezuela, Turkmenistan, Angola, Antigua and Barbuda, Benin, Cote d'Ivoire, Dominica, Gabon, The Gambia, Malawi, Mauritania, Nigeria, Senegal, Tanzania, Tonga, Zambia, Zimbabwe. The California group also includes people with Palestinian Authority travel documents. Asylum applicants were also covered by the hold.",
+     "who": "People from the 39 countries named in the two presidential orders: Afghanistan, Burma, Chad, Republic of the Congo, Equatorial Guinea, Eritrea, Haiti, Iran, Libya, Somalia, Sudan, Yemen, Burkina Faso, Laos, Mali, Niger, Sierra Leone, South Sudan, Syria, Burundi, Cuba, Togo, Venezuela, Turkmenistan, Angola, Antigua and Barbuda, Benin, Cote d'Ivoire, Dominica, Gabon, The Gambia, Malawi, Mauritania, Nigeria, Senegal, Tanzania, Tonga, Zambia, Zimbabwe. The California group also includes people with Palestinian Authority travel documents. Asylum applicants were also covered by the hold. USCIS says it has lifted holds for some groups, such as some petitions filed by U.S. citizens, intercountry adoption forms, some special immigrant visa petitions, and asylum applications from people from other countries.",
      "effect": "While a hold applied, USCIS did not make a final decision on a held case, so the case could wait longer. Courts have now ordered USCIS to treat the holds as not in effect or to process held cases normally. USCIS says it will give new instructions, so it is not clear how fast each case will move.",
      "status": "Uncertain. Courts have blocked the hold policies, the cases are still in court, and USCIS says it will issue updated instructions. Check the USCIS pages for news."
     }
-   }
+   },
+   "nature": "decision_hold",
+   "verification_level": "ai_single_check",
+   "review_due": "2026-12-31",
+   "rechecked_on": "2026-12-01",
+   "recheck_note": "Rechecked on December 1, 2026: the USCIS alert list has nothing newer than the August 28 and September 4, 2026 court-order alerts."
   },
   {
    "id": "uscis-dv-adjustment-hold-2026",
@@ -171,7 +181,12 @@
      "effect": "While the hold applied, USCIS did not make final decisions on these applications, so applicants could wait longer. The Diversity Visa program has a yearly deadline, which is why the court order talks about the rest of the Diversity Visa year.",
      "status": "Uncertain. The memo is temporarily canceled while the case continues. USCIS says it will follow the order pending possible further court review. Check the USCIS page for news."
     }
-   }
+   },
+   "nature": "decision_hold",
+   "verification_level": "ai_single_check",
+   "review_due": "2026-12-31",
+   "rechecked_on": "2026-12-01",
+   "recheck_note": "Rechecked on December 1, 2026: the USCIS alert list has nothing newer than the September 4, 2026 alert."
   },
   {
    "id": "ead-automatic-extension-ended-2025",
@@ -213,14 +228,19 @@
      "effect": "Before, a renewal filed on time could keep your work permit valid while USCIS decided. Now, in covered categories, your work permit can end on its expiration date even if your renewal is still waiting. If the decision takes a long time, there could be a gap when you are not allowed to work. The rule does not say that decisions will be slower.",
      "status": "Ongoing. The final rule has been in effect since October 14, 2026."
     }
-   }
+   },
+   "nature": "policy_change",
+   "verification_level": "ai_single_check",
+   "review_due": "2027-03-01",
+   "rechecked_on": "2026-12-01",
+   "recheck_note": "Rechecked on December 1, 2026: a search of official sites found no court ruling about this rule. That does not prove none exists. DHS wrote that, if a court limits part of the rule, it wants the rest to stay."
   },
   {
    "id": "h1b-entry-payment-2025-2027",
    "type": "policy",
    "start": "2025-09-21",
    "end": "2027-09-21",
-   "status": "ongoing",
+   "status": "uncertain",
    "published": "2026-09-23",
    "agency": "The President",
    "checked_on": "2026-12-01",
@@ -239,15 +259,34 @@
    },
    "text": {
     "en": {
-     "title": "New H-1B workers from outside the U.S. need a $100,000 payment from the employer, with very few exceptions",
-     "what": "A presidential proclamation limits entry for certain H-1B workers unless the employer made a $100,000 payment with the petition. The President signed a new proclamation on September 18, 2026 that extends this for 12 more months. The Department of State checks that the payment was made during the visa process and approves only visa applications where it was paid.",
-     "when": "The first proclamation took effect September 21, 2025. The new proclamation was signed September 18, 2026 and published September 23, 2026. It runs until 12:00 a.m. eastern time on September 21, 2027, unless changed earlier.",
+     "title": "A $100,000 payment for new H-1B workers from outside the U.S. is in a proclamation, but a court cancelled the agency guidance for it",
+     "what": "A presidential proclamation says certain new H-1B workers can enter the United States only if the employer paid $100,000 with the petition. The President signed a new proclamation on September 18, 2026 that extends this for 12 more months. But on June 8, 2026, a federal court in Massachusetts cancelled (vacated) the agency guidance that carried out the payment. On July 24, 2026, the First Circuit Court of Appeals refused to pause that order. DHS says it disagrees, will follow the order for now, and still plans to collect the payment if the order is lifted.",
+     "when": "The first proclamation took effect September 21, 2025. The court order is dated June 8, 2026. The appeals court decision is dated July 24, 2026. The new proclamation was signed September 18, 2026 and published September 23, 2026. It runs until 12:00 a.m. eastern time on September 21, 2027, unless changed earlier.",
      "categories": "H-1B petitions for workers who are outside the United States and need to enter. The rule applies to people who enter or try to enter after the start date.",
      "who": "H-1B workers who are outside the United States and the employers who file for them. The proclamation says there are very limited exceptions. Read it to see them.",
-     "effect": "If the payment was not made, the worker can be refused a visa or entry. That can delay or stop a new worker from starting a job. It does not describe how long regular H-1B petitions take.",
-     "status": "Ongoing until September 21, 2027, unless changed earlier. Officials must give a recommendation on another extension within 30 days after the next H-1B lottery."
+     "effect": "If the payment rules apply to a petition, a missing payment can mean the visa or entry is refused, which can delay or stop a new worker from starting a job. Because of the court order, it is not clear right now how the payment is being checked. This is not about how long regular H-1B petitions take.",
+     "status": "Uncertain. A court cancelled the agency guidance, the appeal is still going, and a new proclamation was signed later. Check the USCIS H-1B page for news."
     }
-   }
+   },
+   "nature": "policy_restriction",
+   "verification_level": "ai_single_check",
+   "review_due": "2026-12-31",
+   "rechecked_on": "2026-12-01",
+   "recheck_note": "Rechecked on December 1, 2026: found a court order from June 8, 2026 (State of California v. Mullin) that cancelled the agency guidance for the payment. This changed the status to uncertain.",
+   "more_sources": [
+    {
+     "title": "H-1B FAQ (USCIS alert about the court order, with the First Circuit stay decision)",
+     "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+     "url": "https://www.uscis.gov/newsroom/alerts/h-1b-faq",
+     "official": true
+    },
+    {
+     "title": "Presidential Proclamation on Restriction on Entry of Certain Nonimmigrant Workers (USCIS alert)",
+     "publisher": "U.S. Citizenship and Immigration Services (USCIS)",
+     "url": "https://www.uscis.gov/newsroom/alerts/presidential-proclamation-on-restriction-on-entry-of-certain-nonimmigrant-workers",
+     "official": true
+    }
+   ]
   }
  ]
 }

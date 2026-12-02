@@ -94,7 +94,33 @@ def build(out_dir: Path, refresh: bool = False) -> dict:
     if os.environ.get("GITHUB_STEP_SUMMARY"):  # shows on the workflow run page
         with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:
             f.write(f"### NewsLens review queue\n{note}\n\n" + "\n".join(f"- {q['date']} {q['title']} ({'; '.join(q['reasons'])})" for q in queue[:30]) + "\n")
+    report = disruption_review_report()
+    for line in report:
+        print(line)
+    if report and os.environ.get("GITHUB_STEP_SUMMARY"):
+        with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:
+            f.write("### NewsLens disruptions to recheck\n" + "\n".join(f"- {x}" for x in report) + "\n")
     return summary
+
+
+def disruption_review_report(today=None) -> list[str]:
+    """Verified disruptions that are overdue for review, due within 14 days, or only checked by AI.
+    Overdue ones are shown to visitors as 'may be out of date' until someone rechecks them."""
+    from datetime import date, timedelta
+    today = today or date.today()
+    items = json.loads((PROJECT_DIR / "static" / "data" / "disruptions.json").read_text(encoding="utf-8"))["items"]
+    out = []
+    for d in items:
+        due = date.fromisoformat(d["review_due"]) if d.get("review_due") else None
+        if due is None:
+            out.append(f"{d['id']}: no review date set")
+        elif due < today:
+            out.append(f"{d['id']}: REVIEW OVERDUE since {due} (shown as 'may be out of date')")
+        elif due <= today + timedelta(days=14):
+            out.append(f"{d['id']}: review due {due}")
+        if d.get("verification_level") != "human_verified" and due is not None and due >= today:
+            out.append(f"{d['id']}: not checked by a person yet ({d.get('verification_level', 'unknown')})")
+    return out
 
 
 def main() -> None:

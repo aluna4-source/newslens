@@ -1975,7 +1975,23 @@
   }
   // Text of a disruption: translated strings when they exist, otherwise the item's own English text.
   const dtext = (d, part) => { const k = `dis.${d.id}.${part}`; return (T[state.lang] && T[state.lang][k]) ?? d.text?.en?.[part] ?? t(k); };
+  // What kind of development this is, and how it was checked. English labels (no translations yet), always shown with lang="en".
+  const NATURE = {
+    processing_delay: ["Processing delay", "Cases are taking longer to decide."],
+    decision_hold: ["Pause on decisions", "Officers stopped making final decisions on some cases."],
+    policy_restriction: ["Policy restriction", "A rule about who may enter or get a benefit. It is not the same as a slow case."],
+    added_requirement: ["Added requirement", "An extra step or proof that applicants must give."],
+    service_interruption: ["Service interruption", "An office or system is closed or not working."],
+    policy_change: ["Policy change", "A rule or policy changed. It may change what you must do or how long you may wait."],
+  };
+  const VLEVEL = {
+    ai_single_check: "Checked once by an AI assistant. A person has not checked this.",
+    ai_second_check: "Checked by an AI assistant and then by a second AI check. A person has not checked this.",
+    human_verified: "Checked by a person.",
+  };
+  function reviewOverdue(d) { const due = parseDay(d.review_due); return !!due && todayDate() > due; }
   function disruptionState(d) {
+    if (reviewOverdue(d)) return { key: "uncertain", text: `Review overdue since ${fmtDate(d.review_due)}. This may be out of date. Check the official source.` };
     if (d.status === "uncertain" || d.status === "resolved") return { key: d.status, text: dtext(d, "status") };
     const end = parseDay(d.end), today = todayDate();
     if (end && today > end) return { key: "uncertain", text: t("dis.ended", { date: fmtDate(d.end) }) };
@@ -2253,7 +2269,7 @@
     const q = (n, title, body) => `<div class="dq"><dt><span>${n}</span>${esc(title)}</dt><dd><p>${esc(body)}</p></dd></div>`;
     return `<li class="dev k-exec dis ${x.matches ? "match" : ""}"><details ${x.matches ? "open" : ""}>
       <summary><span class="urow-top"><span class="badge ${x.matches ? "bad" : "warn"}">${icon("alert")} ${esc(x.matches ? t("dis.matches") : t("dis.mayApply"))}</span>
-        <span class="badge neutral">${esc(t(`dtype.${d.type === "entry_restriction" ? "entry" : d.type}`))}</span><span class="badge ${s.key === "ongoing" ? "info" : "warn"}">${esc(s.text)}</span></span>
+        <span class="badge neutral">${esc(t(`dtype.${d.type === "entry_restriction" ? "entry" : d.type}`))}</span>${d.nature && NATURE[d.nature] ? `<span class="badge neutral" lang="en">${esc(NATURE[d.nature][0])}</span>` : ""}<span class="badge ${s.key === "ongoing" ? "info" : "warn"}">${esc(s.text)}</span></span>
         <strong class="urow-title">${esc(dtext(d, "title"))}</strong>
         <span class="urow-meta"><span>${esc(d.source.publisher)}</span><time>${esc(fmtDate(d.published))}</time></span></summary>
       <dl class="dqs">
@@ -2264,8 +2280,10 @@
         ${q(5, t("dev.q5"), dtext(d, "effect"))}
         ${q(6, t("dev.q6"), s.text)}
         <div class="dq"><dt><span>7</span>${esc(t("dev.q7"))}</dt><dd><p>${ext(d.source.url, d.source.publisher, "xp-src")}</p>${(d.more_sources || []).map((m) => `<p>${ext(m.url, m.title, "xp-src")}</p>`).join("")}</dd></div>
-        ${q(8, t("dev.q8"), t("dev.checked", { date: fmtDate(d.checked_on) }))}
+        ${q(8, t("dev.q8"), t("dev.checked", { date: fmtDate(d.checked_on) }) + (d.verification_level ? ` ${VLEVEL[d.verification_level] || ""}` : "") + (d.review_due ? ` Next review due ${fmtDate(d.review_due)}.` : "") + (d.recheck_note ? ` ${d.recheck_note}` : ""))}
       </dl>
+      ${d.nature && NATURE[d.nature] ? `<p class="tiny muted" lang="en"><strong>${esc(NATURE[d.nature][0])}:</strong> ${esc(NATURE[d.nature][1])}</p>` : ""}
+      <p class="tiny muted" lang="en"><strong>Confirmed:</strong> an official source says this government action is real. <strong>Not confirmed:</strong> that it is slowing your own case. NewsLens cannot see your case and only compares your answers.</p>
       <p class="tiny muted">${esc(t("dis.notCause"))}</p></details></li>`;
   }
   function inRange(date) {
