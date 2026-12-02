@@ -12,6 +12,8 @@ No account, no ads, no tracking, no paid service. Everything personal stays in y
 
 > NewsLens gives general educational information, **not legal advice**. Laws and policies change. Every page links to its official sources and shows when it was last checked.
 
+> **Public beta.** NewsLens is new and may have mistakes. It is not legal advice. Machine-written translations (11 languages besides English) have **not** been checked by a person; English text that has no translation yet is labeled as English (with a note) instead of being hidden. Translations of glossary entries whose English text was just simplified are marked "may be out of date". Verified disruptions are checked by one AI pass, not by a lawyer. Always check the official government source.
+
 ## How to start NewsLens on your Mac
 
 1. Open the **Terminal** app.

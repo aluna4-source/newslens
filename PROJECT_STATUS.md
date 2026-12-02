@@ -87,3 +87,12 @@ Priority (user, 2026-12-01): finish application functionality before the remaini
 3. Link check of all source URLs; final audit against all requests; set `REQUIRE_ALL_CONTENT_TRANSLATED = True` in tests.
 4. Update TESTING_NOTES / PRODUCT_AUDIT; commit.
 5. Upload to GitHub: the user regenerates a token and runs `upload-to-github.command` (everything since V2.5 is local only).
+
+## Public beta release prep (2026-12-01)
+- No new features. App is labeled **Public beta** (home intro, footer). Strings `home.intro`, `beta.badge`, `beta.note`, `tier.warning`, `tpl.updatedEnglish` added in 12 languages (machine-written, awaiting human review).
+- Delay section: heading "Government updates that may affect your application", badge "May apply to you", warning at section start (we do not know why an individual application is slow).
+- English-only content (disruptions, featured reading, news) is marked `lang="en" dir="ltr"` with a note; `markEnglish()` safety net for non-Latin languages.
+- Search: exact visa/form names (F-1, H-1B, I-485) now ranked first in the picker and in Explain It Simply (tracker card when no glossary entry is a literal match).
+- Glossary: simpler openings for asylum, USCIS, delays, lawyer, ICE, deportation, Congress, green card (English); `revised` list in glossary.json shows "translation may be out of date" in other languages. Detailed text kept.
+- Tests: 440 passed, 21 skipped. **Not pushed; waiting for the user's approval.**
+- Still open: bulk translations, human review of translations and disruptions, screen-reader testing.

@@ -601,7 +601,7 @@
   "tool.eoir_acis.help": "在美国司法部网站上查看听证日期和案件状态。",
   "tool.dol_flag": "美国劳工部处理时间",
   "tool.dol_flag.help": "劳工证 (PERM) 目前的处理时间。",
-  "tier.confirmed": "与您的回答相符的已确认中断",
+  "tier.confirmed": "可能影响您申请的政府消息",
   "tier.none": "目前还没有关于您具体延误原因的经过核实的解释。下面这些动态可能提供相关的背景信息。",
   "tier.possible": "可能有关的动态",
   "tier.possibleHelp": "提到您的流程的官方文件和经过核查的新闻。NewsLens 是按关键词来匹配的，所以有些可能不适用于您。如果没有直接证据，任何动态都不会被显示为您延误的原因。",
@@ -658,7 +658,7 @@
   "dtype.fees": "费用变化",
   "dtype.policy": "政策变化",
   "dtype.other": "其他动态",
-  "dis.matches": "与您的回答相符",
+  "dis.matches": "可能适用于您",
   "dis.mayApply": "可能适用于部分旅客",
   "dis.until": "有效期到 {date}（含当天）",
   "dis.ended": "计划于 {date} 结束。请查看它是否被延长。",
@@ -1455,6 +1455,11 @@
   "tpl.level.ai_second_check": "由人工智能助手检查，再由第二次人工智能检查。没有人检查过。",
   "tpl.level.human_verified": "由人检查过。",
   "tpl.sourceEnglish": "来源的原文是英文，没有翻译。",
-  "tpl.reviewDue": "下次复查日期：{date}"
+  "tpl.reviewDue": "下次复查日期：{date}",
+  "tier.warning": "这些消息可能有助于解释为什么有些人等得更久。我们不知道您自己的申请为什么更慢。",
+  "home.intro": "NewsLens 用简单的语言解释移民和美国政府的词语。您可以跟踪自己的申请，查看官方等待时间，阅读可能解释延误的已核查新闻。无需账号。您的信息只保存在您的设备上。",
+  "beta.badge": "公开测试版",
+  "beta.note": "NewsLens 是公开测试版。它很新，可能有错误。它不是法律建议。请查看政府官方网站。",
+  "tpl.updatedEnglish": "英文内容已更新。这个翻译可能已经过时。"
  }
 }

@@ -1154,5 +1154,15 @@
     "citizenship"
    ]
   }
+ ],
+ "revised": [
+  "asylum",
+  "congress",
+  "delays",
+  "deportation",
+  "green_card",
+  "ice",
+  "lawyer",
+  "uscis"
  ]
 }

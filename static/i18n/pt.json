@@ -601,7 +601,7 @@
   "tool.eoir_acis.help": "Datas de audiência e situação do caso no site do Departamento de Justiça.",
   "tool.dol_flag": "Tempos de processamento do Departamento do Trabalho",
   "tool.dol_flag.help": "Tempos de processamento atuais para a certificação de trabalho (PERM).",
-  "tier.confirmed": "Interrupções confirmadas que combinam com as suas respostas",
+  "tier.confirmed": "Notícias do governo que podem afetar o seu pedido",
   "tier.none": "No momento, não há explicação verificada para o seu atraso específico. As novidades abaixo podem dar um contexto útil.",
   "tier.possible": "Novidades que podem estar relacionadas",
   "tier.possibleHelp": "Documentos oficiais e notícias conferidas que mencionam o seu processo. O NewsLens encontra esses itens por palavras-chave, então alguns podem não se aplicar a você. Uma novidade nunca é mostrada como a causa do seu atraso sem prova direta.",
@@ -658,7 +658,7 @@
   "dtype.fees": "Mudança de taxas",
   "dtype.policy": "Mudança de política",
   "dtype.other": "Outra novidade",
-  "dis.matches": "Combina com as suas respostas",
+  "dis.matches": "Pode se aplicar a você",
   "dis.mayApply": "Pode se aplicar a alguns viajantes",
   "dis.until": "Em vigor até {date}",
   "dis.ended": "Marcado para terminar em {date}. Confira se foi prorrogado.",
@@ -1455,6 +1455,11 @@
   "tpl.level.ai_second_check": "Verificado por um assistente de IA e depois por uma segunda verificação de IA. Uma pessoa não verificou.",
   "tpl.level.human_verified": "Verificado por uma pessoa.",
   "tpl.sourceEnglish": "O texto original da fonte está em inglês e não foi traduzido.",
-  "tpl.reviewDue": "Próxima revisão: {date}"
+  "tpl.reviewDue": "Próxima revisão: {date}",
+  "tier.warning": "Estas notícias podem ajudar a explicar por que algumas pessoas esperam mais. Não sabemos por que o seu pedido em particular está demorando mais.",
+  "home.intro": "O NewsLens explica em linguagem simples as palavras de imigração e do governo dos EUA. Acompanhe o seu próprio pedido, veja os prazos oficiais e leia notícias verificadas que podem explicar atrasos. Sem conta. Suas informações ficam no seu dispositivo.",
+  "beta.badge": "Beta pública",
+  "beta.note": "O NewsLens é uma beta pública. É novo e pode ter erros. Não é aconselhamento jurídico. Consulte os sites oficiais do governo.",
+  "tpl.updatedEnglish": "O texto em inglês foi atualizado. Esta tradução pode estar desatualizada."
  }
 }

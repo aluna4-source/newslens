@@ -422,3 +422,17 @@ Backup tag `v2.5-pre-redesign` created before any change. Server: `.claude/launc
 | Console | After every check | No errors |
 
 Not tested: a real iPhone, a screen reader, Firefox or Safari (only the Chromium-based preview browser).
+
+## Public beta release check (2026-12-01)
+
+| Check | How | Result |
+|---|---|---|
+| Automated tests | `.venv/bin/python -m pytest -q` | **440 passed, 21 skipped** |
+| Translation check | `tools/check_translation.py --all` | 0 problems in 12 languages |
+| Home | Preview (offline, port 5056) | Welcoming intro and "Public beta" note shown; footer beta note added |
+| Explain It Simply | "F-1", "H-1B", "I-485", "asylum" | F-1 and H-1B go to the exact visa in Track My Process (no "Preference category" look-alike); I-485 and asylum show their own entries |
+| Delay section (N-400 journey) | Follow process, read "Why is my application taking so long?" | Heading "Government updates that may affect your application", warning "We do not know why your individual application is taking longer", badge "May apply to you" (not a warning color for "confirmed") |
+| Arabic (RTL) | Same journey | English-only passages carry `lang="en" dir="ltr"` and a "not translated yet" note |
+| Privacy | localStorage/sessionStorage cleared after test | Nothing sent to third parties |
+
+Not tested: real phones, screen readers, Safari/Firefox, native-speaker review of the new strings (home.intro, beta.*, tier.*, tpl.updatedEnglish) in 11 languages.

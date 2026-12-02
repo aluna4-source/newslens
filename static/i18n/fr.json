@@ -601,7 +601,7 @@
   "tool.eoir_acis.help": "Dates d'audience et statut du dossier sur le site du ministère de la Justice.",
   "tool.dol_flag": "Délais de traitement du Département du Travail",
   "tool.dol_flag.help": "Délais de traitement actuels pour la certification de travail (PERM).",
-  "tier.confirmed": "Perturbations confirmées qui correspondent à vos réponses",
+  "tier.confirmed": "Actualités du gouvernement qui peuvent toucher votre demande",
   "tier.none": "Aucune explication vérifiée de votre retard particulier n'est disponible pour le moment. Les nouveautés suivantes peuvent donner un contexte utile.",
   "tier.possible": "Nouveautés qui peuvent être liées",
   "tier.possibleHelp": "Documents officiels et nouvelles vérifiées qui mentionnent votre démarche. NewsLens les relie par mots-clés, donc certains peuvent ne pas vous concerner. Une nouveauté n'est jamais présentée comme la cause de votre retard sans preuve directe.",
@@ -658,7 +658,7 @@
   "dtype.fees": "Changement des frais",
   "dtype.policy": "Changement de politique",
   "dtype.other": "Autre nouveauté",
-  "dis.matches": "Correspond à vos réponses",
+  "dis.matches": "Peut s'appliquer à vous",
   "dis.mayApply": "Peut concerner certains voyageurs",
   "dis.until": "En vigueur jusqu'au {date} inclus",
   "dis.ended": "Doit se terminer le {date}. Vérifiez si cela a été prolongé.",
@@ -1455,6 +1455,11 @@
   "tpl.level.ai_second_check": "Vérifié par un assistant d'IA, puis par une deuxième vérification d'IA. Une personne ne l'a pas vérifié.",
   "tpl.level.human_verified": "Vérifié par une personne.",
   "tpl.sourceEnglish": "Le texte d'origine de la source est en anglais et n'est pas traduit.",
-  "tpl.reviewDue": "Prochaine vérification : {date}"
+  "tpl.reviewDue": "Prochaine vérification : {date}",
+  "tier.warning": "Ces actualités peuvent aider à expliquer pourquoi certaines personnes attendent plus longtemps. Nous ne savons pas pourquoi votre demande en particulier prend plus de temps.",
+  "home.intro": "NewsLens explique en langage simple les mots de l'immigration et du gouvernement américain. Suivez votre propre demande, voyez les délais officiels et lisez des actualités vérifiées qui peuvent expliquer les retards. Sans compte. Vos informations restent sur votre appareil.",
+  "beta.badge": "Bêta publique",
+  "beta.note": "NewsLens est une bêta publique. Il est nouveau et peut contenir des erreurs. Ce n'est pas un conseil juridique. Consultez les sites officiels du gouvernement.",
+  "tpl.updatedEnglish": "Le texte anglais a été mis à jour. Cette traduction peut être périmée."
  }
 }

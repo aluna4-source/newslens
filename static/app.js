@@ -615,12 +615,15 @@
 
     view.innerHTML = `
       <p class="greeting">${esc(greeting())}</p>
+      <section class="home-intro" aria-label="NewsLens"><p>${esc(t("home.intro"))}</p>
+        <p class="tiny muted"><span class="badge warn">${esc(t("beta.badge"))}</span> ${esc(t("beta.note"))}</p></section>
       ${featOk ? explainBox({ compact: true }) : ""}
       ${featured ? `<section class="hero hero-feature cover-${esc(featured._book.id)}" aria-labelledby="featured-title">
         <div class="hero-text">
-          <span class="eyebrow">${esc(t("home.featured"))} · ${esc(L(featured._book.title))}</span>
-          <h1 id="featured-title">${esc(L(featured.title))}</h1>
-          <p class="hero-sum">${esc(firstSentences(L(featured.summary), 1))}</p>
+          <span class="eyebrow">${esc(t("home.featured"))} · <span${enAttr(featured._book.title)}>${esc(L(featured._book.title))}</span></span>
+          <h1 id="featured-title"${enAttr(featured.title)}>${esc(L(featured.title))}</h1>
+          <p class="hero-sum"${enAttr(featured.summary)}>${esc(firstSentences(L(featured.summary), 1))}</p>
+          ${fallbackNote(featured.title)}
           <p class="meta">${icon("clock")} ${esc(t("home.minutes", { n: featured.reading_minutes || 3 }))} · ${esc(t("reader.lastVerified", { date: fmtDate(featured.last_verified) }))}</p>
           <a class="btn primary" href="#/read/${esc(featured._key)}">${esc(fp > 0 && fp < 100 ? t("home.continue") : t("home.startReading"))} ${icon("arrowRight")}</a>
         </div>
@@ -1669,12 +1672,23 @@
         <ul class="xp-links">${srcs.map((s) => `<li>${ext(s.url, s.title, "xp-src")}</li>`).join("")}</ul>
         ${g.related.length ? `<p class="xp-related"><span class="tiny muted">${esc(t("xp.related"))}</span> ${g.related.map((r) => `<a class="chip" href="#/explain/${esc(r)}">${esc(glText(r, "term"))}</a>`).join("")}</p>` : ""}
       </section>
-      ${trNote()}
+      ${trNote()}${state.lang !== "en" && (feat.glossary.revised || []).includes(id) ? `<p class="tr-note fallback">${icon("alert")} ${esc(t("tpl.updatedEnglish"))}</p>` : ""}
       <p class="tiny muted">${esc(t("xp.notAdvice"))}</p>
     </article>`;
   }
+  // The glossary entry lists this exact text (e.g. "I-485") as a name for itself, so the entry is the right answer.
+  function literalName(id, q) {
+    const k = fold(q).trim();
+    return [...new Set([state.lang, "en"])].some((l) => T[l] && [T[l][`gl.${id}.term`], ...String(T[l][`gl.${id}.aliases`] || "").split(/\s*[,،、，;]\s*/)].some((n) => n && fold(n).trim() === k));
+  }
   function explainResults(q) {
     const res = explainSearch(q);
+    const procs = exactProcesses(q);
+    if (procs.length && !(res[0] && literalName(res[0].g.id, q))) {
+      // A visa letter or form number we have no word explanation for (F-1, H-1B): never answer with a look-alike entry.
+      return procs.slice(0, 2).map((p) => `<div class="explain-card xp-none"><h3>${esc(p.code)} · ${esc(procName(p))}</h3><p>${esc(t("tr.ctaBody"))}</p>
+        <p><a class="btn primary small" href="#/track/add/${esc(p.id)}">${icon("arrowRight")} ${esc(t("tr.ctaTitle"))}</a></p></div>`).join("");
+    }
     if (!res.length) {
       // Weak matches are offered only as "did you mean" links, never as an answer.
       const near = explainSearch(q, 1, 14).slice(0, 4);
@@ -1748,7 +1762,22 @@
   }
   const GL_SKIP = "a, button, h1, h2, h3, h4, .gl, mark, input, textarea, select, label, .badge, .chip, .ktag, .official-text, .official-title, .eyebrow, .ex-num, .explain-card, .xp-box, .cover, svg, nav, summary, dt, .tb-group, .urow-meta, .bill-num, .no-gl, .stepper, .timeline, .tl-step, .masthead";
   let glObserver = null, glTimer = null, glBusy = false;
+  // Safety net: in languages that are not written in Latin letters, any plain English passage is marked lang="en" dir="ltr".
+  const NON_LATIN = ["zh", "hi", "ar", "bn", "ru", "ur"];
+  function markEnglish() {
+    const view = $("#view");
+    if (!view || !NON_LATIN.includes(state.lang)) return;
+    const walker = document.createTreeWalker(view, NodeFilter.SHOW_TEXT);
+    let n;
+    while ((n = walker.nextNode())) {
+      const el = n.parentElement, s = n.nodeValue.trim();
+      if (s.length < 15 || !/^[\x20-\x7E\u2019\u201C\u201D\u2013\u2014\u00B7]+$/.test(s) || (s.match(/[A-Za-z]{3,}/g) || []).length < 3) continue;
+      if (el.closest("[lang], .sr-only, script, style")) continue;
+      el.setAttribute("lang", "en"); el.setAttribute("dir", "ltr");
+    }
+  }
   function linkTerms() {
+    markEnglish();
     const view = $("#view");
     if (!view || !feat.glossary || glBusy) return;
     glBusy = true;
@@ -1824,6 +1853,8 @@
   // Under translated content: says how it was translated. Where it isn't translated yet: says the English original is shown.
   const langNote = (obj) => fallbackNote(obj) || (state.lang !== "en" && obj && typeof obj === "object" && obj[state.lang] ? trNote() : "");
   // Shown wherever content is not available in the chosen language: the English original appears instead.
+  // Attributes for English-only text shown inside another language: correct language and left-to-right direction.
+  const enAttr = (obj) => (state.lang !== "en" && obj && typeof obj === "object" && !obj[state.lang]) ? ' lang="en" dir="ltr"' : "";
   function fallbackNote(obj) {
     if (state.lang === "en" || !obj || typeof obj !== "object" || obj[state.lang]) return "";
     return `<p class="tr-note fallback">${icon("info")} ${esc(t("tr.fallback", { lang: langInfo().name }))}</p>`;
@@ -2045,11 +2076,20 @@
       return qt.every((w) => hay.includes(w)) || hay.includes(fq);
     });
   }
+  const codeKey = (x) => String(x || "").toLowerCase().replace(/[^a-z0-9]/g, "");
+  // A visa letter or form number the user typed exactly (F-1, H1B, I-485) comes first.
+  const exactProcesses = (q) => { const k = codeKey(q); if (k.length < 2) return [];
+    const raw = String(q).trim().toLowerCase(), all = feat.processes.processes;
+    const strict = all.filter((p) => String(p.code).toLowerCase() === raw || p.forms.some((f) => String(f).toLowerCase() === raw));
+    return strict.length ? strict : all.filter((p) => codeKey(p.code) === k || p.forms.some((f) => codeKey(f) === k)); };
   function pickerList(q) {
     const list = processMatches(q);
     if (!list.length) return `<p class="empty-line">${icon("info")} ${esc(t("tr.noProcess"))}</p>`;
-    return feat.processes.groups.map((g) => {
-      const items = list.filter((p) => p.group === g);
+    const exact = exactProcesses(q).filter((p) => list.includes(p));
+    const pkItem = (p) => `<li role="option" id="pk-${esc(p.id)}" tabindex="-1" aria-selected="false" data-action="pick-process" data-pid="${esc(p.id)}" class="pk-item">
+          <span class="pk-code">${esc(p.code || "·")}</span><span class="pk-name">${esc(procName(p))}<small>${esc(t(`pkind.${p.kind}`))}</small></span></li>`;
+    return exact.map(pkItem).join("") + feat.processes.groups.map((g) => {
+      const items = list.filter((p) => p.group === g && !exact.includes(p));
       if (!items.length) return "";
       return `<li role="presentation" class="pk-group">${esc(t(`pgroup.${g}`))}</li>${items.map((p) =>
         `<li role="option" id="pk-${esc(p.id)}" tabindex="-1" aria-selected="false" data-action="pick-process" data-pid="${esc(p.id)}" class="pk-item">
@@ -2283,19 +2323,24 @@
   function disItem(x, p) {
     const d = x.d;
     const s = disruptionState(d);
-    const q = (n, title, body) => `<div class="dq"><dt><span>${n}</span>${esc(title)}</dt><dd><p>${esc(body)}</p></dd></div>`;
+    // Text that exists only in English is marked lang="en" dir="ltr" and the card says so.
+    const isEn = (part) => state.lang !== "en" && !(T[state.lang] && T[state.lang][`dis.${d.id}.${part}`]);
+    const ea = (part) => isEn(part) ? ' lang="en" dir="ltr"' : "";
+    const anyEn = ["title", "what", "when", "categories", "who", "effect"].some(isEn);
+    const q = (n, title, body, part) => `<div class="dq"><dt><span>${n}</span>${esc(title)}</dt><dd><p${part ? ea(part) : ""}>${esc(body)}</p></dd></div>`;
     return `<li class="dev k-exec dis ${x.matches ? "match" : ""}"><details ${x.matches ? "open" : ""}>
-      <summary><span class="urow-top"><span class="badge ${x.matches ? "bad" : "warn"}">${icon("alert")} ${esc(x.matches ? t("dis.matches") : t("dis.mayApply"))}</span>
+      <summary><span class="urow-top"><span class="badge warn">${icon("alert")} ${esc(x.matches ? t("dis.matches") : t("dis.mayApply"))}</span>
         <span class="badge neutral">${esc(t(`dtype.${d.type === "entry_restriction" ? "entry" : d.type}`))}</span>${NATURE.includes(d.nature) ? `<span class="badge neutral">${esc(t(`tpl.nature.${d.nature}`))}</span>` : ""}<span class="badge ${s.key === "ongoing" ? "info" : "warn"}">${esc(s.text)}</span></span>
-        <strong class="urow-title">${esc(dtext(d, "title"))}</strong>
+        <strong class="urow-title"${ea("title")}>${esc(dtext(d, "title"))}</strong>
         <span class="urow-meta"><span>${esc(d.source.publisher)}</span><time>${esc(fmtDate(d.published))}</time></span></summary>
+      ${anyEn ? `<p class="tr-note fallback">${icon("info")} ${esc(t("tr.fallback", { lang: langInfo().name }))}</p>` : ""}
       <dl class="dqs">
-        ${q(1, t("dev.q1"), dtext(d, "what"))}
-        ${q(2, t("dev.q2"), dtext(d, "when"))}
-        ${q(3, t("dev.q3"), dtext(d, "categories"))}
-        ${q(4, t("dev.q4"), dtext(d, "who"))}
-        ${q(5, t("dev.q5"), dtext(d, "effect"))}
-        ${q(6, t("dev.q6"), s.text)}
+        ${q(1, t("dev.q1"), dtext(d, "what"), "what")}
+        ${q(2, t("dev.q2"), dtext(d, "when"), "when")}
+        ${q(3, t("dev.q3"), dtext(d, "categories"), "categories")}
+        ${q(4, t("dev.q4"), dtext(d, "who"), "who")}
+        ${q(5, t("dev.q5"), dtext(d, "effect"), "effect")}
+        ${q(6, t("dev.q6"), s.text, d.status === "uncertain" || d.status === "resolved" ? "status" : null)}
         <div class="dq"><dt><span>7</span>${esc(t("dev.q7"))}</dt><dd><p>${ext(d.source.url, d.source.publisher, "xp-src")}</p>${(d.more_sources || []).map((m) => `<p>${ext(m.url, m.title, "xp-src")}</p>`).join("")}</dd></div>
         ${q(8, t("dev.q8"), t("dev.checked", { date: fmtDate(d.checked_on) }) + (T.en[`tpl.level.${d.verification_level}`] ? ` ${t(`tpl.level.${d.verification_level}`)}` : "") + (d.review_due ? ` ${t("tpl.reviewDue", { date: fmtDate(d.review_due) })}` : ""))}
       </dl>
@@ -2321,7 +2366,7 @@
     if (!box) return;
     const matched = dis.filter((x) => x.matches);
     const general = dis.filter((x) => !x.matches);
-    let html = "";
+    let html = `<p class="tier-warning" role="note">${icon("info")} ${esc(t("tier.warning"))}</p>`;
     if (!devs) html += `<p class="stale-warning" role="status">${icon("alert")} ${esc(t("dev.loadFailed"))}</p>`;
     else {
       if (devs.errors.length) html += `<p class="stale-warning" role="status">${icon("alert")} ${esc(t("dev.partial", { list: devs.errors.join(", ") }))}</p>`;

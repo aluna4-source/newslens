@@ -601,7 +601,7 @@
   "tool.eoir_acis.help": "Tanggal sidang dan status kasus di situs Departemen Kehakiman AS.",
   "tool.dol_flag": "Waktu pemrosesan Departemen Tenaga Kerja AS",
   "tool.dol_flag.help": "Waktu pemrosesan saat ini untuk sertifikasi tenaga kerja (PERM).",
-  "tier.confirmed": "Gangguan yang sudah dipastikan dan cocok dengan jawaban Anda",
+  "tier.confirmed": "Berita pemerintah yang mungkin memengaruhi permohonan Anda",
   "tier.none": "Saat ini belum ada penjelasan terverifikasi untuk keterlambatan Anda yang spesifik. Perkembangan berikut mungkin memberi konteks yang relevan.",
   "tier.possible": "Perkembangan yang mungkin terkait",
   "tier.possibleHelp": "Dokumen resmi dan berita yang sudah diperiksa yang menyebut proses Anda. NewsLens mencocokkannya berdasarkan kata kunci, jadi sebagian mungkin tidak berlaku untuk Anda. Sebuah perkembangan tidak pernah ditampilkan sebagai penyebab keterlambatan Anda tanpa bukti langsung.",
@@ -658,7 +658,7 @@
   "dtype.fees": "Perubahan biaya",
   "dtype.policy": "Perubahan kebijakan",
   "dtype.other": "Perkembangan lain",
-  "dis.matches": "Cocok dengan jawaban Anda",
+  "dis.matches": "Mungkin berlaku untuk Anda",
   "dis.mayApply": "Mungkin berlaku untuk sebagian pelancong",
   "dis.until": "Berlaku sampai {date}",
   "dis.ended": "Dijadwalkan berakhir {date}. Periksa apakah masa berlakunya diperpanjang.",
@@ -1455,6 +1455,11 @@
   "tpl.level.ai_second_check": "Diperiksa oleh asisten AI lalu oleh pemeriksaan AI kedua. Belum ada orang yang memeriksanya.",
   "tpl.level.human_verified": "Diperiksa oleh seseorang.",
   "tpl.sourceEnglish": "Teks asli sumber ini berbahasa Inggris dan tidak diterjemahkan.",
-  "tpl.reviewDue": "Tinjauan berikutnya: {date}"
+  "tpl.reviewDue": "Tinjauan berikutnya: {date}",
+  "tier.warning": "Berita ini dapat membantu menjelaskan mengapa sebagian orang menunggu lebih lama. Kami tidak tahu mengapa permohonan Anda sendiri lebih lama.",
+  "home.intro": "NewsLens menjelaskan kata-kata imigrasi dan pemerintah AS dengan bahasa sederhana. Ikuti permohonan Anda sendiri, lihat waktu tunggu resmi, dan baca berita yang sudah diperiksa yang mungkin menjelaskan keterlambatan. Tanpa akun. Informasi Anda tetap di perangkat Anda.",
+  "beta.badge": "Beta publik",
+  "beta.note": "NewsLens adalah beta publik. Ini baru dan mungkin ada kesalahan. Ini bukan nasihat hukum. Periksa situs web resmi pemerintah.",
+  "tpl.updatedEnglish": "Teks bahasa Inggris sudah diperbarui. Terjemahan ini mungkin sudah usang."
  }
 }
