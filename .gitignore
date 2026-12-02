@@ -30,3 +30,9 @@ _site/
 # Local helper for uploading
 upload-to-github.command
 tools/todo/
+
+# Never publish: transcripts, archives, temporary files
+CONVERSATION_TRANSCRIPT*
+NEWSLENS_APP_CONVERSATION*
+*.zip
+*.tmp

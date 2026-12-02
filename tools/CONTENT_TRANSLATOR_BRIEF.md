@@ -3,7 +3,7 @@
 You translate long NewsLens content (library chapters, legal explanations, news summaries) into ONE language.
 NewsLens is a free education app about U.S. immigration law for immigrant families. Accuracy matters more than style.
 
-Project folder: /Users/alexaluna/Desktop/NewsLens_Agentic_Project. Do NOT run git. Only write files in `tools/todo/content/<LANG>/`.
+Project folder: the project folder. Do NOT run git. Only write files in `tools/todo/content/<LANG>/`.
 
 ## Steps
 1. List `tools/todo/content/<LANG>/*.todo.json`. Work in this order: `news-*`, then `library-*`, then `explanations-*`
