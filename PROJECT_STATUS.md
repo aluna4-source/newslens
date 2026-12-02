@@ -1,0 +1,47 @@
+# NewsLens project status
+
+_Updated 2026-12-01. Latest commit: `0164c2e`. Detailed batch log: `PROGRESS.md`._
+
+## Completed features
+- **V3.0 redesign:** navy/ivory/gold design, dark mode, 9 SVG book covers, newspaper-style news, reader toolbar, mobile bottom nav.
+- **Library:** 9 books, 27 chapters, 3 reading levels (Simple default), highlights, bookmarks, progress.
+- **Congress & Policy, Daily Immigration News:** bills, Federal Register rules, verified explanations with legal-status warnings.
+- **Track My Process:** 96 processes (visa / petition / application / status / program / court / step), dashboard, user-marked timeline, processing-time panel, official tools, multiple followed processes.
+- **"Why is my application taking so long?":** confirmed disruptions (sourced, checked) vs possibly related developments (keyword-matched, 8 questions, filters) vs background.
+- **Explain It Simply:** 73 sourced entries, typo/abbreviation/question search, clickable words.
+- **12-language interface** (all 1,403 strings in every language), language picker, RTL for ar/ur, per-script fonts.
+- **Privacy:** no accounts/IDs, private mode, Clear my data, Privacy page, no request logging, no trackers.
+- **Translation tooling:** `tools/check_translation.py`, `tools/i18n_todo.py`, `tools/content_translation.py` (todo/merge/verify), `tools/untranslated_scan.py`; repeatable news translation (tested end to end).
+
+## Structure and important files
+- `app.py` (Flask API), `build_static.py` (GitHub Pages build), `templates/index.html`, `static/app.js` (single-page app), `static/style.css`.
+- `content/` (library, explanations, news — English/Spanish originals; do not edit unless asked).
+- `static/i18n/<lang>.json` (interface text), `static/i18n/content/<lang>/{library,explanations,news}.json` (Phase 2 translations).
+- `static/data/{processes,glossary,disruptions}.json` (tracker catalog, Explain It Simply, verified disruptions).
+- Tests: `tests/` (419 passing). Docs: `README.md`, `TESTING_NOTES.md`, `PRODUCT_AUDIT.md`, `PROGRESS.md`.
+
+## Translation completion (Phase 2 content; fields done / total)
+| Lang | News /31 | Library /455 | Explanations /744 |
+|---|---|---|---|
+| fr | 31 | 455 | 668 |
+| de | 31 | 455 | 199 |
+| zh | 31 | 397 | 0 |
+| ru | 0 | 287 | 0 |
+| pt | 31 | 253 | 0 |
+| hi | 31 | 224 | 0 |
+| ar, bn, id, ur | 0 | 0 | 0 |
+English and Spanish content is original. Live numbers: `.venv/bin/python tools/content_translation.py status`.
+(3 translation subagents for fr/de/zh were still running when this was written; their merged work is saved by `merge`.)
+
+## Known issues
+- Interface: some strings keep English terms without a native equivalent (mostly hi, bn, ur; see `tools/untranslated_scan.py`). Fix files: `tools/todo/fix_<lang>.json`, apply with `tools/i18n_todo.py applyfix <lang>`.
+- Some hi/zh/ru content keeps English country/agency names; brief now requires native script.
+- travel.state.gov links could not be machine-checked (bot check); full link check of content URLs not yet completed.
+- Not tested: real iPhone, screen reader, Firefox/Safari.
+
+## Remaining work (priority order)
+1. Finish Phase 2 content translations (remaining ~70% of fields; resumable via `tools/content_translation.py todo|merge|verify`).
+2. Fix flagged untranslated English (interface, then content).
+3. Link check of all source URLs; final audit against all requests; set `REQUIRE_ALL_CONTENT_TRANSLATED = True` in tests.
+4. Update TESTING_NOTES / PRODUCT_AUDIT; commit.
+5. Upload to GitHub: the user regenerates a token and runs `upload-to-github.command` (everything since V2.5 is local only).
