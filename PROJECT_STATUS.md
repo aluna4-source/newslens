@@ -1,6 +1,6 @@
 # NewsLens project status
 
-_Updated 2026-12-01. Latest commit: `0164c2e`. Detailed batch log: `PROGRESS.md`._
+_Updated 2026-12-01. Detailed batch log: `PROGRESS.md`._
 
 ## Completed features
 - **V3.0 redesign:** navy/ivory/gold design, dark mode, 9 SVG book covers, newspaper-style news, reader toolbar, mobile bottom nav.
@@ -23,15 +23,15 @@ _Updated 2026-12-01. Latest commit: `0164c2e`. Detailed batch log: `PROGRESS.md`
 ## Translation completion (Phase 2 content; fields done / total)
 | Lang | News /31 | Library /455 | Explanations /744 |
 |---|---|---|---|
-| fr | 31 | 455 | 668 |
-| de | 31 | 455 | 199 |
-| zh | 31 | 397 | 0 |
+| fr | 31 | 455 | 744 (complete) |
+| de | 31 | 455 | 453 |
+| zh | 31 | 455 | 250 |
 | ru | 0 | 287 | 0 |
 | pt | 31 | 253 | 0 |
 | hi | 31 | 224 | 0 |
 | ar, bn, id, ur | 0 | 0 | 0 |
+Checked with a script: no duplicate or orphaned entries in any language file.
 English and Spanish content is original. Live numbers: `.venv/bin/python tools/content_translation.py status`.
-(3 translation subagents for fr/de/zh were still running when this was written; their merged work is saved by `merge`.)
 
 ## Known issues
 - Interface: some strings keep English terms without a native equivalent (mostly hi, bn, ur; see `tools/untranslated_scan.py`). Fix files: `tools/todo/fix_<lang>.json`, apply with `tools/i18n_todo.py applyfix <lang>`.
@@ -40,7 +40,8 @@ English and Spanish content is original. Live numbers: `.venv/bin/python tools/c
 - Not tested: real iPhone, screen reader, Firefox/Safari.
 
 ## Remaining work (priority order)
-1. Finish Phase 2 content translations (remaining ~70% of fields; resumable via `tools/content_translation.py todo|merge|verify`).
+Priority (user, 2026-12-01): finish application functionality before the remaining translations; translations later in small Sonnet batches.
+1. Finish Phase 2 content translations (resumable via `tools/content_translation.py todo|merge|verify`).
 2. Fix flagged untranslated English (interface, then content).
 3. Link check of all source URLs; final audit against all requests; set `REQUIRE_ALL_CONTENT_TRANSLATED = True` in tests.
 4. Update TESTING_NOTES / PRODUCT_AUDIT; commit.
