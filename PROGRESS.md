@@ -34,6 +34,9 @@ and `REQUIRE_ALL_CONTENT_TRANSLATED` in tests/test_v4_tracker_i18n.py is switche
   News chunks had disappeared from some to-do lists; fixed by regenerating, and replaced reliance on to-do files with
   `verify` (source-based completeness) plus a test.
 
+- 2026-12-01 (after second usage limit): recovered interrupted batches (hi +19, zh +13 chunks). Verify totals then:
+  fr 1093/1230, de 610/1230, zh 347/1230, ru 287/1230, pt 284/1230, hi 255/1230, ar/bn/id/ur 0/1230.
+
 ## How to continue after an interruption
 
 1. `git status` and `git log --oneline -5` to see the last milestone.
