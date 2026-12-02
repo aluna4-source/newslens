@@ -13,6 +13,11 @@ _Updated 2026-12-01. Detailed batch log: `PROGRESS.md`._
 - **Privacy:** no accounts/IDs, private mode, Clear my data, Privacy page, no request logging, no trackers.
 - **Translation tooling:** `tools/check_translation.py`, `tools/i18n_todo.py`, `tools/content_translation.py` (todo/merge/verify), `tools/untranslated_scan.py`; repeatable news translation (tested end to end).
 
+## Tracker / delay explanation audit (2026-12-01)
+- Already working: process picker (96), "Why is my application taking so long?" with confirmed vs possibly related vs background, date/source/agency/type filters, refresh.
+- Added: verified disruptions in `static/data/disruptions.json` can now match by process (`match.processes`, `kinds`, `groups`, `timelines`) and apply to everyone following that process when no `countries`/`consulate_words` are given. Previously only country/consulate entry restrictions could be "confirmed".
+- Still thin: only 1 verified disruption exists (needs sourced, second-checked items; do not invent). Possibly-related news is keyword-matched.
+
 ## Structure and important files
 - `app.py` (Flask API), `build_static.py` (GitHub Pages build), `templates/index.html`, `static/app.js` (single-page app), `static/style.css`.
 - `content/` (library, explanations, news — English/Spanish originals; do not edit unless asked).

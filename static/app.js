@@ -1945,15 +1945,24 @@
     if (score > 0 && f.consulate && f.consulate.length > 3 && has(f.consulate)) { score += 2; why.push(f.consulate); }
     return { score, why: [...new Set(why)].slice(0, 5) };
   }
+  // A verified disruption can name the processes it touches (match.processes / kinds / groups / timelines; all that
+  // are listed must fit) and, optionally, who it touches (countries / consulate_words). With no "who" rule, it applies
+  // to everyone who follows a matching process. Entry restrictions without a process rule keep the old behavior.
+  function disruptionAppliesTo(m, p) {
+    if (m.entry_processes && !p.entry) return false;
+    const rules = [["processes", p.id], ["kinds", p.kind], ["groups", p.group], ["timelines", p.timeline]];
+    return rules.every(([k, v]) => !(m[k] || []).length || m[k].includes(v));
+  }
   function confirmedDisruptions(j, p) {
     const f = j.f || {};
     const out = [];
     for (const d of feat.disruptions?.items || []) {
       const m = d.match || {};
-      if (m.entry_processes && !p.entry) continue;
+      if (!disruptionAppliesTo(m, p)) continue;
+      const hasWho = (m.countries || []).length || (m.consulate_words || []).length;
       const countryHit = f.citizenship && (m.countries || []).includes(f.citizenship);
       const postHit = f.consulate && (m.consulate_words || []).some((w) => fold(f.consulate).includes(fold(w)));
-      out.push({ d, matches: !!(countryHit || postHit) });
+      out.push({ d, matches: hasWho ? !!(countryHit || postHit) : true });
     }
     return out;
   }

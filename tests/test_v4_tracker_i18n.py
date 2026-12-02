@@ -119,6 +119,17 @@ def test_disruptions_are_sourced_and_checked():
             assert EN.get(f"dis.{d['id']}.{part}"), (d["id"], part)
 
 
+def test_disruption_match_rules_name_real_processes():
+    cat = json.loads((STATIC / "data" / "processes.json").read_text(encoding="utf-8"))
+    ids = {p["id"] for p in cat["processes"]}
+    for d in DIS["items"]:
+        m = d["match"]
+        assert set(m.get("processes", [])) <= ids, d["id"]
+        assert set(m.get("kinds", [])) <= set(cat["kinds"]), d["id"]
+        assert set(m.get("groups", [])) <= set(cat["groups"]), d["id"]
+    assert "disruptionAppliesTo" in APP_JS
+
+
 def test_no_verified_explanation_sentence_is_exact():
     assert EN["tier.none"] == ("No verified explanation for your specific delay is currently available. "
                                "The following developments may provide relevant context.")
