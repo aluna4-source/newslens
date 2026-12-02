@@ -1629,7 +1629,7 @@
     if (hits === nt.length && (nt.length > 1 || typos)) return 40 + nt.length * 5 - typos * 2;
     return (hits / nt.length) * 28;
   }
-  function explainSearch(q) {
+  function explainSearch(q, min = 14, max = Infinity) {
     const fq = fold(q).trim();
     if (!fq) return [];
     const qt = toks(q).filter((w) => !QSTOP.has(w));
@@ -1641,7 +1641,7 @@
         const s = nameScore(fq, qt, n, nt, cjk);
         if (s > 0) score = Math.max(score, s + (main ? 3 : 0));
       }
-      if (score >= 14) out.push({ g: it.g, score });
+      if (score >= min && score < max) out.push({ g: it.g, score });
     }
     return out.sort((a, b) => b.score - a.score);
   }
@@ -1671,7 +1671,11 @@
   function explainResults(q) {
     const res = explainSearch(q);
     if (!res.length) {
+      // Weak matches are offered only as "did you mean" links, never as an answer.
+      const near = explainSearch(q, 1, 14).slice(0, 4);
+      const pop = near.length ? near.map((r) => r.g.id) : (feat.glossary?.popular || []).slice(0, 5);
       return `<div class="explain-card xp-none"><h3>${esc(t("xp.noneTitle"))}</h3><p>${esc(t("xp.noneBody"))}</p>
+        <p class="xp-related"><span class="tiny muted">${esc(t(near.length ? "xp.alsoMatches" : "xp.popular"))}</span> ${pop.map((id) => `<a class="chip" href="#/explain/${esc(id)}">${esc(glText(id, "term"))}</a>`).join("")}</p>
         <p><button class="btn small" type="button" data-action="search-library" data-q="${esc(q)}">${icon("search")} ${esc(t("xp.searchLibrary"))}</button>
         ${ext("https://www.uscis.gov/tools/glossary", t("xp.uscisGlossary"))}</p></div>`;
     }
@@ -1712,7 +1716,7 @@
     "priority_date", "visa_bulletin", "retrogression", "chargeability", "preference_category", "immediate_relative", "derivative",
     "administrative_processing", "rfe", "biometrics", "receipt_notice", "i94", "labor_certification", "ead", "advance_parole", "parole",
     "asylum", "refugee", "deportation", "notice_to_appear", "daca", "tps", "waiver", "inadmissibility", "naturalization", "uscis", "dhs",
-    "cbp", "ice", "green_card", "supreme_court", "constitution", "immigration_court"];
+    "cbp", "ice", "green_card", "immigrant_visa", "federal_court", "government_shutdown", "backlog", "appeal", "processing_time", "state_dept", "supreme_court", "constitution", "immigration_court"];
   const matcherCache = {};
   function termMatchers(lang) {
     if (matcherCache[lang]) return matcherCache[lang];

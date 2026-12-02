@@ -270,3 +270,9 @@ def test_content_marked_complete_really_is_complete(code, part):
     if not (meta.get("complete") or REQUIRE_ALL_CONTENT_TRANSLATED):
         pytest.skip(f"{code} {part} still in progress (see PROGRESS.md)")
     assert content_translation.gaps(code, part) == []
+
+
+def test_explain_none_state_only_suggests_never_answers():
+    assert "explainSearch(q, 1, 14)" in APP_JS  # weak matches become links, not an answer
+    for id_ in ("backlog", "appeal", "processing_time", "federal_court"):
+        assert f'"{id_}"' in APP_JS.split("const LINKABLE")[1].split("];")[0]

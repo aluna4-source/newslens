@@ -18,6 +18,11 @@ _Updated 2026-12-01. Detailed batch log: `PROGRESS.md`._
 - Added: verified disruptions in `static/data/disruptions.json` can now match by process (`match.processes`, `kinds`, `groups`, `timelines`) and apply to everyone following that process when no `countries`/`consulate_words` are given. Previously only country/consulate entry restrictions could be "confirmed".
 - Still thin: only 1 verified disruption exists (needs sourced, second-checked items; do not invent). Possibly-related news is keyword-matched.
 
+## Explain It Simply audit (2026-12-01)
+- Already complete: prominent search box (home + `#/explain`), local fuzzy search (typos, aliases, abbreviations, question words in 12 languages), everyday example per entry, chapters + official sources, clickable terms, "no checked explanation" state (no guessing).
+- Added: no-result state now offers "did you mean" links (weak matches, never an answer) or popular terms; 7 more terms are clickable throughout the app (immigrant visa, federal court, shutdown, backlog, appeal, processing time, State Dept).
+- Still open: only 73 entries. More entries need sources and checking; new text needs translation later (no new strings added this round).
+
 ## Structure and important files
 - `app.py` (Flask API), `build_static.py` (GitHub Pages build), `templates/index.html`, `static/app.js` (single-page app), `static/style.css`.
 - `content/` (library, explanations, news — English/Spanish originals; do not edit unless asked).
